@@ -1,0 +1,22 @@
+{
+  "name": "foliatrace",
+  "version": "0.12.3",
+  "private": true,
+  "type": "module",
+  "description": "Source-bound historical plant identity and modern evidence research system.",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "probe": "node scripts/probe-public-apis.mjs",
+    "inventory": "node scripts/inventory.mjs",
+    "preview": "node scripts/start.mjs",
+    "start": "node scripts/start.mjs",
+    "verify:ui": "node scripts/verify_interface.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.0",
+    "playwright-core": "1.64.1"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+fastapi==0.141.1
+uvicorn
+httpx
+numpy==2.3.1
+scipy==1.16.0
+scikit-learn==1.7.0
+rapidfuzz
+beautifulsoup4==4.14.2
+onnxruntime
+tokenizers
+python-multipart
+truststore
+matplotlib==3.10.7
+psutil==7.2.2

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.md text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.sql text eol=lf
+# Scientific snapshot/model-lock hashes cover exact released bytes on every OS.
+data/demo/*.json -text
+data/models.lock.json -text
+benchmark/historical_transfer/*.json -text
