@@ -1,0 +1,1040 @@
+{
+  "scope": "Archaic or context-specific English herbal names that vernacular databases miss or misassign. Each entry is a candidate proposal for review, never an identification. Compiled with AI assistance from standard botanical usage; candidates still pass through regional and description evidence.",
+  "names": {
+    "acorn": {
+      "species": [
+        "Quercus robur",
+        "Quercus petraea"
+      ]
+    },
+    "alehoof": {
+      "species": [
+        "Glechoma hederacea"
+      ]
+    },
+    "alkanet": {
+      "species": [
+        "Alkanna tinctoria",
+        "Pentaglottis sempervirens"
+      ]
+    },
+    "anemone": {
+      "species": [
+        "Anemone nemorosa",
+        "Anemone pulsatilla"
+      ]
+    },
+    "wood anemone": {
+      "species": [
+        "Anemone nemorosa"
+      ]
+    },
+    "angelica": {
+      "species": [
+        "Angelica archangelica",
+        "Angelica sylvestris"
+      ]
+    },
+    "master wort": {
+      "species": [
+        "Angelica archangelica",
+        "Imperatoria ostruthium"
+      ]
+    },
+    "apple": {
+      "species": [
+        "Malus domestica",
+        "Malus sylvestris"
+      ]
+    },
+    "arum": {
+      "species": [
+        "Arum maculatum"
+      ]
+    },
+    "asparagus": {
+      "species": [
+        "Asparagus officinalis"
+      ]
+    },
+    "avens": {
+      "species": [
+        "Geum urbanum",
+        "Geum rivale"
+      ]
+    },
+    "bennet herb": {
+      "species": [
+        "Geum urbanum"
+      ]
+    },
+    "barberry": {
+      "species": [
+        "Berberis vulgaris"
+      ]
+    },
+    "barley": {
+      "species": [
+        "Hordeum vulgare"
+      ]
+    },
+    "basil": {
+      "species": [
+        "Ocimum basilicum",
+        "Clinopodium vulgare"
+      ]
+    },
+    "bean": {
+      "species": [
+        "Vicia faba",
+        "Phaseolus vulgaris"
+      ]
+    },
+    "belladonna": {
+      "species": [
+        "Atropa belladonna"
+      ]
+    },
+    "betony": {
+      "species": [
+        "Betonica officinalis",
+        "Stachys sylvatica"
+      ]
+    },
+    "bilberry": {
+      "species": [
+        "Vaccinium myrtillus"
+      ]
+    },
+    "whortleberry": {
+      "species": [
+        "Vaccinium myrtillus"
+      ]
+    },
+    "whinberry": {
+      "species": [
+        "Vaccinium myrtillus"
+      ]
+    },
+    "blackberry": {
+      "species": [
+        "Rubus fruticosus",
+        "Rubus ulmifolius"
+      ]
+    },
+    "bluebell": {
+      "species": [
+        "Hyacinthoides non-scripta",
+        "Campanula rotundifolia"
+      ]
+    },
+    "wild hyacinth": {
+      "species": [
+        "Hyacinthoides non-scripta"
+      ]
+    },
+    "bog bean": {
+      "species": [
+        "Menyanthes trifoliata"
+      ]
+    },
+    "marsh trefoil": {
+      "species": [
+        "Menyanthes trifoliata"
+      ]
+    },
+    "borage": {
+      "species": [
+        "Borago officinalis"
+      ]
+    },
+    "bryony": {
+      "species": [
+        "Bryonia dioica",
+        "Tamus communis"
+      ]
+    },
+    "buckthorn": {
+      "species": [
+        "Rhamnus cathartica",
+        "Frangula alnus"
+      ]
+    },
+    "buttercup": {
+      "species": [
+        "Ranunculus acris",
+        "Ranunculus bulbosus",
+        "Ranunculus repens"
+      ]
+    },
+    "cabbage": {
+      "species": [
+        "Brassica oleracea"
+      ]
+    },
+    "capsicum": {
+      "species": [
+        "Capsicum annuum",
+        "Capsicum frutescens"
+      ]
+    },
+    "cayenne": {
+      "species": [
+        "Capsicum annuum",
+        "Capsicum frutescens"
+      ]
+    },
+    "caraway": {
+      "species": [
+        "Carum carvi"
+      ]
+    },
+    "carrot": {
+      "species": [
+        "Daucus carota"
+      ]
+    },
+    "centaury": {
+      "species": [
+        "Centaurium erythraea"
+      ]
+    },
+    "cherry": {
+      "species": [
+        "Prunus avium",
+        "Prunus cerasus"
+      ]
+    },
+    "chervil": {
+      "species": [
+        "Anthriscus cerefolium",
+        "Myrrhis odorata"
+      ]
+    },
+    "beaked parsley": {
+      "species": [
+        "Anthriscus sylvestris",
+        "Anthriscus cerefolium"
+      ]
+    },
+    "horse chestnut": {
+      "species": [
+        "Aesculus hippocastanum"
+      ]
+    },
+    "sweet chestnut": {
+      "species": [
+        "Castanea sativa"
+      ]
+    },
+    "chestnut": {
+      "species": [
+        "Castanea sativa",
+        "Aesculus hippocastanum"
+      ]
+    },
+    "chickweed": {
+      "species": [
+        "Stellaria media"
+      ]
+    },
+    "christmas rose": {
+      "species": [
+        "Helleborus niger"
+      ]
+    },
+    "black hellebore": {
+      "species": [
+        "Helleborus niger"
+      ]
+    },
+    "cinnamon": {
+      "species": [
+        "Cinnamomum verum"
+      ]
+    },
+    "cloves": {
+      "species": [
+        "Syzygium aromaticum"
+      ]
+    },
+    "clover": {
+      "species": [
+        "Trifolium pratense",
+        "Trifolium repens"
+      ]
+    },
+    "club moss": {
+      "species": [
+        "Lycopodium clavatum"
+      ]
+    },
+    "coltsfoot": {
+      "species": [
+        "Tussilago farfara"
+      ]
+    },
+    "comfrey": {
+      "species": [
+        "Symphytum officinale"
+      ]
+    },
+    "coriander": {
+      "species": [
+        "Coriandrum sativum"
+      ]
+    },
+    "cress": {
+      "species": [
+        "Lepidium sativum",
+        "Nasturtium officinale"
+      ]
+    },
+    "currant": {
+      "species": [
+        "Ribes nigrum",
+        "Ribes rubrum"
+      ]
+    },
+    "daffodil": {
+      "species": [
+        "Narcissus pseudonarcissus"
+      ]
+    },
+    "daisy": {
+      "species": [
+        "Bellis perennis"
+      ]
+    },
+    "dandelion": {
+      "species": [
+        "Taraxacum officinale"
+      ]
+    },
+    "dock": {
+      "species": [
+        "Rumex obtusifolius",
+        "Rumex crispus"
+      ]
+    },
+    "dodder": {
+      "species": [
+        "Cuscuta epithymum",
+        "Cuscuta europaea"
+      ]
+    },
+    "dodder of thyme": {
+      "species": [
+        "Cuscuta epithymum"
+      ]
+    },
+    "epithymum": {
+      "species": [
+        "Cuscuta epithymum"
+      ]
+    },
+    "dog s mercury": {
+      "species": [
+        "Mercurialis perennis"
+      ]
+    },
+    "elecampane": {
+      "species": [
+        "Inula helenium"
+      ]
+    },
+    "eyebright": {
+      "species": [
+        "Euphrasia officinalis",
+        "Euphrasia nemorosa"
+      ]
+    },
+    "fennel": {
+      "species": [
+        "Foeniculum vulgare"
+      ]
+    },
+    "fern": {
+      "species": [
+        "Dryopteris filix-mas",
+        "Pteridium aquilinum",
+        "Polypodium vulgare"
+      ]
+    },
+    "fig": {
+      "species": [
+        "Ficus carica"
+      ]
+    },
+    "flag": {
+      "species": [
+        "Iris pseudacorus",
+        "Acorus calamus"
+      ]
+    },
+    "common flag": {
+      "species": [
+        "Iris pseudacorus"
+      ]
+    },
+    "flax": {
+      "species": [
+        "Linum usitatissimum"
+      ]
+    },
+    "linseed": {
+      "species": [
+        "Linum usitatissimum"
+      ]
+    },
+    "garlic": {
+      "species": [
+        "Allium sativum"
+      ]
+    },
+    "ginger": {
+      "species": [
+        "Zingiber officinale"
+      ]
+    },
+    "gooseberry": {
+      "species": [
+        "Ribes uva-crispa"
+      ]
+    },
+    "goosefoot": {
+      "species": [
+        "Chenopodium bonus-henricus",
+        "Chenopodium album"
+      ]
+    },
+    "goosegrass": {
+      "species": [
+        "Galium aparine"
+      ]
+    },
+    "goutweed": {
+      "species": [
+        "Aegopodium podagraria"
+      ]
+    },
+    "grape": {
+      "species": [
+        "Vitis vinifera"
+      ]
+    },
+    "vine": {
+      "species": [
+        "Vitis vinifera"
+      ]
+    },
+    "groundsel": {
+      "species": [
+        "Senecio vulgaris"
+      ]
+    },
+    "hawthorn": {
+      "species": [
+        "Crataegus monogyna",
+        "Crataegus laevigata"
+      ]
+    },
+    "whitethorn": {
+      "species": [
+        "Crataegus monogyna",
+        "Crataegus laevigata"
+      ]
+    },
+    "hemlock": {
+      "species": [
+        "Conium maculatum"
+      ]
+    },
+    "hop": {
+      "species": [
+        "Humulus lupulus"
+      ]
+    },
+    "hops": {
+      "species": [
+        "Humulus lupulus"
+      ]
+    },
+    "horehound": {
+      "species": [
+        "Marrubium vulgare",
+        "Ballota nigra"
+      ]
+    },
+    "white horehound": {
+      "species": [
+        "Marrubium vulgare"
+      ]
+    },
+    "black horehound": {
+      "species": [
+        "Ballota nigra"
+      ]
+    },
+    "horse radish": {
+      "species": [
+        "Armoracia rusticana"
+      ]
+    },
+    "horseradish": {
+      "species": [
+        "Armoracia rusticana"
+      ]
+    },
+    "house leek": {
+      "species": [
+        "Sempervivum tectorum"
+      ]
+    },
+    "hyssop": {
+      "species": [
+        "Hyssopus officinalis"
+      ]
+    },
+    "ivy": {
+      "species": [
+        "Hedera helix"
+      ]
+    },
+    "common ivy": {
+      "species": [
+        "Hedera helix"
+      ]
+    },
+    "ground ivy": {
+      "species": [
+        "Glechoma hederacea"
+      ]
+    },
+    "juniper": {
+      "species": [
+        "Juniperus communis"
+      ]
+    },
+    "knapweed": {
+      "species": [
+        "Centaurea nigra"
+      ]
+    },
+    "lesser knapweed": {
+      "species": [
+        "Centaurea nigra"
+      ]
+    },
+    "lavender cotton": {
+      "species": [
+        "Santolina chamaecyparissus"
+      ]
+    },
+    "leek": {
+      "species": [
+        "Allium ampeloprasum",
+        "Allium porrum"
+      ]
+    },
+    "lemon": {
+      "species": [
+        "Citrus limon"
+      ]
+    },
+    "lentil": {
+      "species": [
+        "Lens culinaris"
+      ]
+    },
+    "lettuce": {
+      "species": [
+        "Lactuca sativa",
+        "Lactuca virosa"
+      ]
+    },
+    "lily of the valley": {
+      "species": [
+        "Convallaria majalis"
+      ]
+    },
+    "lime tree": {
+      "species": [
+        "Tilia platyphyllos",
+        "Tilia cordata",
+        "Tilia europaea"
+      ]
+    },
+    "loosestrife": {
+      "species": [
+        "Lythrum salicaria",
+        "Lysimachia vulgaris"
+      ]
+    },
+    "willow herb": {
+      "species": [
+        "Lythrum salicaria",
+        "Epilobium hirsutum"
+      ]
+    },
+    "mallow": {
+      "species": [
+        "Malva sylvestris",
+        "Malva neglecta"
+      ]
+    },
+    "marsh mallow": {
+      "species": [
+        "Althaea officinalis"
+      ]
+    },
+    "marshmallow": {
+      "species": [
+        "Althaea officinalis"
+      ]
+    },
+    "marjoram": {
+      "species": [
+        "Origanum vulgare",
+        "Origanum majorana"
+      ]
+    },
+    "milfoil": {
+      "species": [
+        "Achillea millefolium"
+      ]
+    },
+    "mistletoe": {
+      "species": [
+        "Viscum album"
+      ]
+    },
+    "mountain ash": {
+      "species": [
+        "Sorbus aucuparia"
+      ]
+    },
+    "mountain mint": {
+      "species": [
+        "Clinopodium nepeta",
+        "Clinopodium ascendens"
+      ]
+    },
+    "calamint": {
+      "species": [
+        "Clinopodium nepeta",
+        "Clinopodium ascendens",
+        "Clinopodium menthifolium"
+      ]
+    },
+    "mugwort": {
+      "species": [
+        "Artemisia vulgaris"
+      ]
+    },
+    "mullein": {
+      "species": [
+        "Verbascum thapsus"
+      ]
+    },
+    "mustard": {
+      "species": [
+        "Sinapis alba",
+        "Brassica nigra"
+      ]
+    },
+    "nep": {
+      "species": [
+        "Nepeta cataria"
+      ]
+    },
+    "nettle": {
+      "species": [
+        "Urtica dioica",
+        "Urtica urens"
+      ]
+    },
+    "deadly night shade": {
+      "species": [
+        "Atropa belladonna"
+      ]
+    },
+    "deadly nightshade": {
+      "species": [
+        "Atropa belladonna"
+      ]
+    },
+    "nutmeg": {
+      "species": [
+        "Myristica fragrans"
+      ]
+    },
+    "oat": {
+      "species": [
+        "Avena sativa"
+      ]
+    },
+    "onion": {
+      "species": [
+        "Allium cepa"
+      ]
+    },
+    "orange": {
+      "species": [
+        "Citrus sinensis",
+        "Citrus aurantium"
+      ]
+    },
+    "orchid": {
+      "species": [
+        "Orchis mascula",
+        "Dactylorhiza maculata"
+      ]
+    },
+    "parsley": {
+      "species": [
+        "Petroselinum crispum"
+      ]
+    },
+    "pea": {
+      "species": [
+        "Lathyrus oleraceus"
+      ]
+    },
+    "peach": {
+      "species": [
+        "Prunus persica"
+      ]
+    },
+    "pear": {
+      "species": [
+        "Pyrus communis"
+      ]
+    },
+    "pellitory": {
+      "species": [
+        "Parietaria judaica",
+        "Parietaria officinalis",
+        "Anacyclus pyrethrum"
+      ]
+    },
+    "pennyroyal": {
+      "species": [
+        "Mentha pulegium"
+      ]
+    },
+    "periwinkle": {
+      "species": [
+        "Vinca minor",
+        "Vinca major"
+      ]
+    },
+    "pimpernel": {
+      "species": [
+        "Anagallis arvensis"
+      ]
+    },
+    "pink": {
+      "species": [
+        "Dianthus caryophyllus",
+        "Dianthus plumarius"
+      ]
+    },
+    "poppy": {
+      "species": [
+        "Papaver somniferum",
+        "Papaver rhoeas"
+      ]
+    },
+    "potato": {
+      "species": [
+        "Solanum tuberosum"
+      ]
+    },
+    "primrose": {
+      "species": [
+        "Primula vulgaris"
+      ]
+    },
+    "quince": {
+      "species": [
+        "Cydonia oblonga"
+      ]
+    },
+    "ragwort": {
+      "species": [
+        "Jacobaea vulgaris"
+      ]
+    },
+    "raspberry": {
+      "species": [
+        "Rubus idaeus"
+      ]
+    },
+    "rice": {
+      "species": [
+        "Oryza sativa"
+      ]
+    },
+    "rose": {
+      "species": [
+        "Rosa canina",
+        "Rosa gallica",
+        "Rosa damascena"
+      ]
+    },
+    "rue": {
+      "species": [
+        "Ruta graveolens"
+      ]
+    },
+    "rush": {
+      "species": [
+        "Juncus effusus",
+        "Juncus conglomeratus"
+      ]
+    },
+    "saffron": {
+      "species": [
+        "Crocus sativus",
+        "Colchicum autumnale"
+      ]
+    },
+    "meadow saffron": {
+      "species": [
+        "Colchicum autumnale"
+      ]
+    },
+    "cultivated saffron": {
+      "species": [
+        "Crocus sativus"
+      ]
+    },
+    "savin": {
+      "species": [
+        "Juniperus sabina"
+      ]
+    },
+    "scurvy grass": {
+      "species": [
+        "Cochlearia officinalis"
+      ]
+    },
+    "selfheal": {
+      "species": [
+        "Prunella vulgaris"
+      ]
+    },
+    "shepherd s purse": {
+      "species": [
+        "Capsella bursa-pastoris"
+      ]
+    },
+    "silverweed": {
+      "species": [
+        "Potentilla anserina",
+        "Argentina anserina"
+      ]
+    },
+    "skullcap": {
+      "species": [
+        "Scutellaria galericulata",
+        "Scutellaria lateriflora"
+      ]
+    },
+    "sloe": {
+      "species": [
+        "Prunus spinosa"
+      ]
+    },
+    "soapwort": {
+      "species": [
+        "Saponaria officinalis"
+      ]
+    },
+    "solomon s seal": {
+      "species": [
+        "Polygonatum multiflorum",
+        "Polygonatum odoratum"
+      ]
+    },
+    "southernwood": {
+      "species": [
+        "Artemisia abrotanum"
+      ]
+    },
+    "speedwell": {
+      "species": [
+        "Veronica officinalis"
+      ]
+    },
+    "spinach": {
+      "species": [
+        "Spinacia oleracea"
+      ]
+    },
+    "spindle tree": {
+      "species": [
+        "Euonymus europaeus"
+      ]
+    },
+    "spurge": {
+      "species": [
+        "Euphorbia lathyris",
+        "Euphorbia helioscopia",
+        "Euphorbia peplus"
+      ]
+    },
+    "stitchwort": {
+      "species": [
+        "Rabelera holostea",
+        "Stellaria graminea"
+      ]
+    },
+    "strawberry": {
+      "species": [
+        "Fragaria vesca"
+      ]
+    },
+    "succory": {
+      "species": [
+        "Cichorium intybus"
+      ]
+    },
+    "sundew": {
+      "species": [
+        "Drosera rotundifolia"
+      ]
+    },
+    "thistle": {
+      "species": [
+        "Silybum marianum",
+        "Centaurea benedicta",
+        "Cirsium vulgare"
+      ]
+    },
+    "thousand leaf": {
+      "species": [
+        "Achillea millefolium"
+      ]
+    },
+    "toadflax": {
+      "species": [
+        "Linaria vulgaris"
+      ]
+    },
+    "tomato": {
+      "species": [
+        "Solanum lycopersicum"
+      ]
+    },
+    "love apple": {
+      "species": [
+        "Solanum lycopersicum"
+      ]
+    },
+    "tormentil": {
+      "species": [
+        "Potentilla erecta"
+      ]
+    },
+    "turnip": {
+      "species": [
+        "Brassica rapa"
+      ]
+    },
+    "turpentine": {
+      "species": [
+        "Pinus sylvestris",
+        "Pinus pinaster",
+        "Pistacia terebinthus"
+      ]
+    },
+    "verbena": {
+      "species": [
+        "Verbena officinalis"
+      ]
+    },
+    "vervain": {
+      "species": [
+        "Verbena officinalis"
+      ]
+    },
+    "violet": {
+      "species": [
+        "Viola odorata"
+      ]
+    },
+    "viper s bugloss": {
+      "species": [
+        "Echium vulgare"
+      ]
+    },
+    "walnut": {
+      "species": [
+        "Juglans regia"
+      ]
+    },
+    "wart wort": {
+      "species": [
+        "Euphorbia helioscopia"
+      ]
+    },
+    "wart weed": {
+      "species": [
+        "Euphorbia helioscopia"
+      ]
+    },
+    "wild thyme": {
+      "species": [
+        "Thymus serpyllum",
+        "Thymus praecox"
+      ]
+    },
+    "mother of thyme": {
+      "species": [
+        "Thymus serpyllum",
+        "Thymus praecox"
+      ]
+    },
+    "wood sage": {
+      "species": [
+        "Teucrium scorodonia"
+      ]
+    },
+    "woodsorrell": {
+      "species": [
+        "Oxalis acetosella"
+      ]
+    },
+    "woundwort": {
+      "species": [
+        "Stachys sylvatica",
+        "Stachys palustris"
+      ]
+    },
+    "yew": {
+      "species": [
+        "Taxus baccata"
+      ]
+    },
+    "rowan": {
+      "species": [
+        "Sorbus aucuparia"
+      ]
+    },
+    "elder flower": {
+      "species": [
+        "Sambucus nigra"
+      ]
+    },
+    "peruvian bark": {
+      "species": [
+        "Cinchona officinalis",
+        "Cinchona calisaya",
+        "Cinchona pubescens"
+      ],
+      "scope": "Historical trade name for cinchona bark; species hypotheses remain unresolved."
+    }
+  }
+}

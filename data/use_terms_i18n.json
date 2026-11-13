@@ -1,0 +1,4212 @@
+{
+ "scope": "Lexical retrieval aids for non-English sources in 19 languages. Term stems are matched at word starts; they are not diagnostic equivalence. Compiled with AI assistance; stems that begin ordinary words are written as whole forms.",
+ "stopwords": {
+  "it": [
+   "il",
+   "della",
+   "delle",
+   "che",
+   "per",
+   "con",
+   "gli",
+   "sono",
+   "nel",
+   "una",
+   "viene",
+   "si",
+   "di",
+   "è",
+   "alla",
+   "sul",
+   "dalla",
+   "lo",
+   "come",
+   "e",
+   "la",
+   "in",
+   "ogni",
+   "anche",
+   "molto",
+   "più",
+   "questo"
+  ],
+  "de": [
+   "der",
+   "die",
+   "das",
+   "und",
+   "ist",
+   "mit",
+   "gegen",
+   "wird",
+   "werden",
+   "bei",
+   "von",
+   "den",
+   "dem",
+   "ein",
+   "eine",
+   "sich",
+   "zu"
+  ],
+  "fr": [
+   "les",
+   "des",
+   "est",
+   "une",
+   "dans",
+   "pour",
+   "avec",
+   "contre",
+   "sont",
+   "aux",
+   "le",
+   "du",
+   "et",
+   "au",
+   "on",
+   "sur",
+   "la",
+   "de"
+  ],
+  "es": [
+   "los",
+   "las",
+   "del",
+   "una",
+   "para",
+   "con",
+   "contra",
+   "son",
+   "por",
+   "que",
+   "el",
+   "y",
+   "como",
+   "usan",
+   "se usa",
+   "de",
+   "la",
+   "se",
+   "en"
+  ],
+  "pt": [
+   "os",
+   "das",
+   "dos",
+   "uma",
+   "para",
+   "com",
+   "contra",
+   "são",
+   "pelo",
+   "não",
+   "é",
+   "em",
+   "do",
+   "da",
+   "o",
+   "é usado",
+   "as",
+   "e",
+   "à",
+   "ao",
+   "meu",
+   "muito",
+   "até",
+   "num",
+   "está",
+   "também"
+  ],
+  "sq": [
+   "dhe",
+   "për",
+   "nga",
+   "një",
+   "është",
+   "janë",
+   "me",
+   "të",
+   "si",
+   "përdoret",
+   "në",
+   "pihet",
+   "ka",
+   "kundër",
+   "përdoren",
+   "shumë",
+   "kur",
+   "nuk",
+   "edhe"
+  ],
+  "hr": [
+   "za",
+   "kod",
+   "protiv",
+   "koristi",
+   "se",
+   "od",
+   "je",
+   "su",
+   "ili",
+   "kao",
+   "i",
+   "pije",
+   "u"
+  ],
+  "ro": [
+   "și",
+   "pentru",
+   "este",
+   "sunt",
+   "împotriva",
+   "cu",
+   "din",
+   "se",
+   "folosește",
+   "în",
+   "la",
+   "de",
+   "bea"
+  ],
+  "tr": [
+   "ve",
+   "için",
+   "bir",
+   "olarak",
+   "kullanılır",
+   "ile",
+   "karşı",
+   "bu",
+   "de",
+   "da",
+   "olan",
+   "içilir"
+  ],
+  "la": [
+   "et",
+   "ad",
+   "contra",
+   "cum",
+   "herba",
+   "radix",
+   "folia",
+   "sanat",
+   "valet"
+  ],
+  "en": [
+   "the",
+   "and",
+   "of",
+   "with",
+   "for",
+   "is",
+   "are",
+   "was",
+   "it",
+   "this"
+  ],
+  "mk": [
+   "во",
+   "со",
+   "кога",
+   "тоа",
+   "оваа",
+   "овој",
+   "многу",
+   "нема"
+  ],
+  "sl": [
+   "in",
+   "pri",
+   "iz",
+   "ki",
+   "tudi",
+   "uporablja",
+   "pomaga",
+   "ali",
+   "kot",
+   "v"
+  ],
+  "pl": [
+   "się",
+   "przy",
+   "jest",
+   "oraz",
+   "lub",
+   "stosuje",
+   "dla",
+   "przeciw",
+   "w",
+   "z",
+   "do",
+   "na"
+  ],
+  "cs": [
+   "se",
+   "při",
+   "pro",
+   "proti",
+   "používá",
+   "užívá",
+   "nebo",
+   "jako",
+   "je",
+   "na",
+   "k",
+   "a",
+   "v",
+   "ve",
+   "do",
+   "že",
+   "jsou",
+   "také",
+   "který",
+   "ale",
+   "jak"
+  ],
+  "sk": [
+   "sa",
+   "pri",
+   "pre",
+   "proti",
+   "používa",
+   "alebo",
+   "ako",
+   "je",
+   "sú",
+   "na",
+   "a",
+   "v",
+   "vo",
+   "do",
+   "že",
+   "tiež",
+   "ktorý",
+   "ale",
+   "každé",
+   "každý"
+  ],
+  "hu": [
+   "a",
+   "az",
+   "és",
+   "egy",
+   "ellen",
+   "is",
+   "jó",
+   "vagy",
+   "mint",
+   "el",
+   "használják",
+   "van",
+   "nem",
+   "hogy",
+   "minden",
+   "meg",
+   "be",
+   "ki",
+   "sok",
+   "ami"
+  ],
+  "nl": [
+   "de",
+   "het",
+   "een",
+   "en",
+   "van",
+   "bij",
+   "voor",
+   "wordt",
+   "tegen",
+   "met",
+   "als",
+   "is"
+  ],
+  "uk": [
+   "і",
+   "та",
+   "від",
+   "для",
+   "при",
+   "це",
+   "що",
+   "проти"
+  ]
+ },
+ "conditions": {
+  "cough": {
+   "el": [
+    "βήχα",
+    "βήχας",
+    "βρογχίτ",
+    "βηχ"
+   ],
+   "it": [
+    "tosse",
+    "bronchit",
+    "tossi",
+    "tossire"
+   ],
+   "de": [
+    "husten",
+    "bronchitis"
+   ],
+   "fr": [
+    "toux",
+    "bronchite",
+    "tousser"
+   ],
+   "es": [
+    "tos",
+    "bronquitis",
+    "toser"
+   ],
+   "pt": [
+    "tosse",
+    "bronquite",
+    "tossir"
+   ],
+   "sq": [
+    "kollë",
+    "kolle",
+    "bronkit",
+    "kollit"
+   ],
+   "hr": [
+    "kašalj",
+    "kašlj",
+    "bronhitis"
+   ],
+   "ro": [
+    "tuse",
+    "bronșit",
+    "tusă",
+    "tușe"
+   ],
+   "tr": [
+    "öksürük",
+    "bronşit"
+   ],
+   "la": [
+    "tussis",
+    "tussim"
+   ],
+   "bg": [
+    "кашлица",
+    "кашлиц",
+    "кашаљ",
+    "кашљ",
+    "бронхит"
+   ],
+   "mk": [
+    "кашлица",
+    "кашал",
+    "кашл",
+    "бронхит"
+   ],
+   "sl": [
+    "kašelj",
+    "kašlj",
+    "bronhitis"
+   ],
+   "pl": [
+    "kaszel",
+    "kaszl",
+    "bronchit"
+   ],
+   "cs": [
+    "kašel",
+    "kašl",
+    "bronchitid"
+   ],
+   "sk": [
+    "kašeľ",
+    "kašľ",
+    "bronchitíd"
+   ],
+   "hu": [
+    "köhög",
+    "köhécsel",
+    "hörghurut",
+    "bronchitis"
+   ],
+   "nl": [
+    "hoest",
+    "bronchitis"
+   ],
+   "uk": [
+    "кашл",
+    "кашель",
+    "бронхіт"
+   ]
+  },
+  "oral_throat_care": {
+   "el": [
+    "πονόλαιμ",
+    "στοματίτ",
+    "ουλίτ",
+    "πονολαιμ",
+    "λαιμ",
+    "γαργαρ",
+    "αμυγδαλ"
+   ],
+   "it": [
+    "mal di gola",
+    "gengiv",
+    "stomatit",
+    "gola",
+    "gargar",
+    "colluttor"
+   ],
+   "de": [
+    "halsschmerz",
+    "zahnfleisch",
+    "mundschleimhaut",
+    "gurgel",
+    "halsweh",
+    "mundspül",
+    "rachen",
+    "mandelentzünd"
+   ],
+   "fr": [
+    "mal de gorge",
+    "gingivite",
+    "gencives",
+    "gorge",
+    "gargaris",
+    "bain de bouche",
+    "aphte"
+   ],
+   "es": [
+    "dolor de garganta",
+    "encías",
+    "gingivitis",
+    "garganta",
+    "gárgara",
+    "enjuague bucal",
+    "aftas",
+    "anginas"
+   ],
+   "pt": [
+    "dor de garganta",
+    "gengiv",
+    "garganta",
+    "gargarej",
+    "aftas"
+   ],
+   "sq": [
+    "dhimbje fyti",
+    "fyti",
+    "mishrat",
+    "gargar",
+    "fyt"
+   ],
+   "hr": [
+    "grlobolj",
+    "desni",
+    "grlo",
+    "grla",
+    "grlu",
+    "grgljanj",
+    "ispiranje usta",
+    "angin"
+   ],
+   "ro": [
+    "durere în gât",
+    "gingivit",
+    "gât",
+    "gargar",
+    "amigdal"
+   ],
+   "tr": [
+    "boğaz ağrısı",
+    "diş eti",
+    "boğaz",
+    "gargara"
+   ],
+   "la": [
+    "faucium",
+    "gingivis"
+   ],
+   "bg": [
+    "гърло",
+    "грло",
+    "венци",
+    "гаргар"
+   ],
+   "mk": [
+    "грло",
+    "гргор",
+    "крајници",
+    "венци"
+   ],
+   "sl": [
+    "grlo",
+    "grla",
+    "grgranj",
+    "dlesn",
+    "angin"
+   ],
+   "pl": [
+    "gardł",
+    "płukan",
+    "dziąs",
+    "angin"
+   ],
+   "cs": [
+    "v krku",
+    "bolest krku",
+    "kloktá",
+    "výplach",
+    "dásn",
+    "angín"
+   ],
+   "sk": [
+    "hrdl",
+    "kloktan",
+    "ďasn",
+    "angín"
+   ],
+   "hu": [
+    "torok",
+    "torka",
+    "gargariz",
+    "ínygyullad",
+    "szájöblít",
+    "mandulagyullad"
+   ],
+   "nl": [
+    "keel",
+    "gorgel",
+    "mondspoel",
+    "tandvlees",
+    "angina"
+   ],
+   "uk": [
+    "горл",
+    "полоскан",
+    "ясен",
+    "ангін"
+   ]
+  },
+  "digestive_symptoms": {
+   "el": [
+    "στομάχ",
+    "δυσπεψ",
+    "κοιλιακ",
+    "πέψη",
+    "κοιλιά",
+    "στομαχ",
+    "χωνεψ"
+   ],
+   "it": [
+    "stomaco",
+    "digestion",
+    "dispepsia",
+    "coliche",
+    "pancia",
+    "ventre",
+    "intestin",
+    "mal di pancia",
+    "digerir",
+    "flatulen",
+    "bruciore di stomaco"
+   ],
+   "de": [
+    "magen",
+    "verdauung",
+    "bauchschmerz",
+    "koliken",
+    "bauch",
+    "darm",
+    "blähung"
+   ],
+   "fr": [
+    "estomac",
+    "digestion",
+    "coliques",
+    "ventre",
+    "ballonnement",
+    "intestin",
+    "digérer",
+    "maux de ventre",
+    "flatulen",
+    "brûlures d'estomac",
+    "douleurs abdominales",
+    "douleur abdominale"
+   ],
+   "es": [
+    "estómago",
+    "digestión",
+    "cólicos",
+    "barriga",
+    "vientre",
+    "empacho",
+    "indigesti",
+    "digerir",
+    "flatulen",
+    "acidez"
+   ],
+   "pt": [
+    "estômago",
+    "digestão",
+    "cólicas",
+    "barriga",
+    "indigest",
+    "digerir",
+    "flatulên",
+    "azia"
+   ],
+   "sq": [
+    "stomak",
+    "tretje",
+    "barku",
+    "stomaku",
+    "dhimbje barku",
+    "fryrje"
+   ],
+   "hr": [
+    "želuc",
+    "probav",
+    "trbuh",
+    "stomak",
+    "crijev",
+    "nadim",
+    "nadut",
+    "probavn"
+   ],
+   "ro": [
+    "stomac",
+    "digestie",
+    "colici",
+    "burtă",
+    "balonar"
+   ],
+   "tr": [
+    "mide",
+    "hazımsızlık",
+    "karın ağrısı",
+    "şişkinlik",
+    "sindirim",
+    "karın"
+   ],
+   "la": [
+    "stomachus",
+    "stomachi",
+    "ventris"
+   ],
+   "bg": [
+    "стомах",
+    "стомак",
+    "храносмил",
+    "корем",
+    "колики",
+    "подуван"
+   ],
+   "mk": [
+    "стомак",
+    "желуд",
+    "варењ",
+    "дигести",
+    "надуеност",
+    "колики"
+   ],
+   "sl": [
+    "želod",
+    "prebav",
+    "trebuh",
+    "napihnjen",
+    "kolik"
+   ],
+   "pl": [
+    "żołąd",
+    "trawien",
+    "niestrawn",
+    "brzuch",
+    "wzdęci",
+    "kolk"
+   ],
+   "cs": [
+    "žalud",
+    "trávení",
+    "břich",
+    "nadýmán",
+    "kolik"
+   ],
+   "sk": [
+    "žalúd",
+    "trávenie",
+    "trávia",
+    "brucha",
+    "brucho",
+    "nadúvan",
+    "kolik"
+   ],
+   "hu": [
+    "gyomor",
+    "gyomr",
+    "emészt",
+    "hasfájás",
+    "haspuffad",
+    "puffadás",
+    "bélgörcs",
+    "kólika"
+   ],
+   "nl": [
+    "maag",
+    "spijsvertering",
+    "buikpijn",
+    "darm",
+    "winderig",
+    "indigestie"
+   ],
+   "uk": [
+    "шлун",
+    "травлен",
+    "живіт",
+    "живот",
+    "здуття",
+    "кольк"
+   ]
+  },
+  "diarrhoea": {
+   "el": [
+    "διάρρο",
+    "δυσεντερ"
+   ],
+   "it": [
+    "diarrea",
+    "dissenteri"
+   ],
+   "de": [
+    "durchfall",
+    "ruhr"
+   ],
+   "fr": [
+    "diarrhée",
+    "dysenteri"
+   ],
+   "es": [
+    "diarrea",
+    "disenteri"
+   ],
+   "pt": [
+    "diarreia",
+    "disenteri"
+   ],
+   "sq": [
+    "diarre",
+    "dizenteri"
+   ],
+   "hr": [
+    "proljev",
+    "dizenterij",
+    "proliv"
+   ],
+   "ro": [
+    "diaree",
+    "dizenteri"
+   ],
+   "tr": [
+    "ishal",
+    "dizanteri"
+   ],
+   "la": [
+    "fluxus ventris",
+    "diarrhoea"
+   ],
+   "bg": [
+    "диари",
+    "дијаре",
+    "разстройство"
+   ],
+   "mk": [
+    "дијареа",
+    "пролив",
+    "дизентери"
+   ],
+   "sl": [
+    "driska",
+    "drisk",
+    "griža"
+   ],
+   "pl": [
+    "biegunk",
+    "biegunce",
+    "rozwolnien",
+    "czerwonk"
+   ],
+   "cs": [
+    "průjm",
+    "úplavic"
+   ],
+   "sk": [
+    "hnačk"
+   ],
+   "hu": [
+    "hasmenés",
+    "vérhas"
+   ],
+   "nl": [
+    "diarree",
+    "buikloop"
+   ],
+   "uk": [
+    "діаре",
+    "пронос"
+   ]
+  },
+  "wounds": {
+   "el": [
+    "τραύμα",
+    "πληγ",
+    "έλκ"
+   ],
+   "it": [
+    "ferite",
+    "ferita",
+    "piaghe",
+    "ulcer"
+   ],
+   "de": [
+    "wunde",
+    "wunden",
+    "geschwür",
+    "verletzung",
+    "schnittwund"
+   ],
+   "fr": [
+    "plaie",
+    "blessure",
+    "ulcère",
+    "plaies",
+    "blessures",
+    "coupure"
+   ],
+   "es": [
+    "heridas",
+    "herida",
+    "úlcera",
+    "llagas",
+    "cortadas"
+   ],
+   "pt": [
+    "feridas",
+    "ferida",
+    "úlcera",
+    "chagas"
+   ],
+   "sq": [
+    "plagë",
+    "plage",
+    "plagët",
+    "plagos"
+   ],
+   "hr": [
+    "ran",
+    "čir"
+   ],
+   "ro": [
+    "răni",
+    "ulcer",
+    "rană",
+    "rănil"
+   ],
+   "tr": [
+    "yara",
+    "ülser"
+   ],
+   "la": [
+    "vulnera",
+    "vulnus",
+    "ulcera"
+   ],
+   "bg": [
+    "рани",
+    "рана",
+    "язв"
+   ],
+   "mk": [
+    "рана",
+    "рани",
+    "раните",
+    "чир"
+   ],
+   "sl": [
+    "rane",
+    "rana",
+    "ranah",
+    "ranam",
+    "celjenje ran"
+   ],
+   "pl": [
+    "rany",
+    "ranę",
+    "rana",
+    "ranach",
+    "ranami",
+    "gojenie ran",
+    "owrzodzen"
+   ],
+   "cs": [
+    "rány",
+    "rána",
+    "ranách",
+    "hojení ran",
+    "vřed"
+   ],
+   "sk": [
+    "rany",
+    "rana",
+    "ranách",
+    "hojenie rán",
+    "vred"
+   ],
+   "hu": [
+    "sebek",
+    "sebekre",
+    "sebre",
+    "sebeket",
+    "sebgyógy",
+    "fekély"
+   ],
+   "nl": [
+    "wond",
+    "zweren",
+    "zweer"
+   ],
+   "uk": [
+    "рани",
+    "рана",
+    "виразк"
+   ]
+  },
+  "burns": {
+   "el": [
+    "έγκαυμ",
+    "εγκαύμ"
+   ],
+   "it": [
+    "ustion",
+    "scottatur",
+    "bruciatur"
+   ],
+   "de": [
+    "verbrennung",
+    "brandwund"
+   ],
+   "fr": [
+    "brûlure"
+   ],
+   "es": [
+    "quemadura"
+   ],
+   "pt": [
+    "queimadura"
+   ],
+   "sq": [
+    "djegie",
+    "djegi"
+   ],
+   "hr": [
+    "opeklin",
+    "opekotin"
+   ],
+   "ro": [
+    "arsur"
+   ],
+   "tr": [
+    "yanık"
+   ],
+   "la": [
+    "ustiones"
+   ],
+   "bg": [
+    "изгаряни",
+    "изгорени",
+    "опекотин"
+   ],
+   "mk": [
+    "изгореници",
+    "изгорен"
+   ],
+   "sl": [
+    "opeklin"
+   ],
+   "pl": [
+    "oparzen"
+   ],
+   "cs": [
+    "popálen",
+    "spálen"
+   ],
+   "sk": [
+    "popálen"
+   ],
+   "hu": [
+    "égés",
+    "égési",
+    "égett"
+   ],
+   "nl": [
+    "brandwond",
+    "verbranding"
+   ],
+   "uk": [
+    "опік",
+    "опіки"
+   ]
+  },
+  "pain": {
+   "el": [
+    "πόνο",
+    "πόνος",
+    "ρευματ",
+    "μώλωπ"
+   ],
+   "it": [
+    "dolor",
+    "reumat",
+    "contusion",
+    "lividur"
+   ],
+   "de": [
+    "schmerz",
+    "rheuma",
+    "quetsch",
+    "prellung"
+   ],
+   "fr": [
+    "douleur",
+    "rhumatism",
+    "contusion",
+    "ecchymose"
+   ],
+   "es": [
+    "dolor",
+    "reuma",
+    "contusi",
+    "moretón",
+    "moratón"
+   ],
+   "pt": [
+    "dor",
+    "reumat",
+    "contus",
+    "hematoma"
+   ],
+   "sq": [
+    "dhimbje",
+    "reumatiz",
+    "dhemb"
+   ],
+   "hr": [
+    "bol",
+    "reumat",
+    "modric",
+    "nagnječ",
+    "reum"
+   ],
+   "ro": [
+    "durere",
+    "reumatism",
+    "vânătăi",
+    "contuzi"
+   ],
+   "tr": [
+    "ağrı",
+    "romatizma",
+    "morluk"
+   ],
+   "la": [
+    "dolor",
+    "dolorem"
+   ],
+   "bg": [
+    "болки",
+    "болка",
+    "ревмат",
+    "натъртван"
+   ],
+   "mk": [
+    "болки",
+    "болка",
+    "ревмат"
+   ],
+   "sl": [
+    "bolečin",
+    "boleč",
+    "revmat"
+   ],
+   "pl": [
+    "ból",
+    "bóle",
+    "bólu",
+    "reumat",
+    "stłuczen",
+    "siniak"
+   ],
+   "cs": [
+    "bolest",
+    "boles",
+    "revmat",
+    "modřin",
+    "pohmožd"
+   ],
+   "sk": [
+    "bolesť",
+    "bolest",
+    "reumat",
+    "modrin"
+   ],
+   "hu": [
+    "fájdalom",
+    "fájdalm",
+    "fájás",
+    "reuma",
+    "zúzód"
+   ],
+   "nl": [
+    "pijn",
+    "reuma",
+    "kneuzing"
+   ],
+   "uk": [
+    "біль",
+    "болі",
+    "болю",
+    "ревмат",
+    "забит"
+   ]
+  },
+  "headache": {
+   "el": [
+    "πονοκέφαλ",
+    "κεφαλαλγ"
+   ],
+   "it": [
+    "mal di testa",
+    "cefalea",
+    "dolor di testa"
+   ],
+   "de": [
+    "kopfschmerz"
+   ],
+   "fr": [
+    "mal de tête",
+    "céphalée",
+    "maux de tête"
+   ],
+   "es": [
+    "dolor de cabeza",
+    "cefalea"
+   ],
+   "pt": [
+    "dor de cabeça"
+   ],
+   "sq": [
+    "dhimbje koke"
+   ],
+   "hr": [
+    "glavobolj"
+   ],
+   "ro": [
+    "durere de cap"
+   ],
+   "tr": [
+    "baş ağrısı"
+   ],
+   "la": [
+    "dolor capitis"
+   ],
+   "bg": [
+    "главобол",
+    "главобољ"
+   ],
+   "mk": [
+    "главоболк",
+    "главобол"
+   ],
+   "sl": [
+    "glavobol"
+   ],
+   "pl": [
+    "ból głowy",
+    "bóle głowy",
+    "bólu głowy"
+   ],
+   "cs": [
+    "bolest hlavy",
+    "bolesti hlavy"
+   ],
+   "sk": [
+    "bolesť hlavy",
+    "bolesti hlavy"
+   ],
+   "hu": [
+    "fejfájás"
+   ],
+   "nl": [
+    "hoofdpijn"
+   ],
+   "uk": [
+    "головний біль",
+    "головного болю",
+    "головн"
+   ]
+  },
+  "fever": {
+   "el": [
+    "πυρετ"
+   ],
+   "it": [
+    "febbre"
+   ],
+   "de": [
+    "fieber"
+   ],
+   "fr": [
+    "fièvre"
+   ],
+   "es": [
+    "fiebre"
+   ],
+   "pt": [
+    "febre"
+   ],
+   "sq": [
+    "ethe",
+    "temperaturë"
+   ],
+   "hr": [
+    "groznic",
+    "temperatur",
+    "vrućic"
+   ],
+   "ro": [
+    "febr"
+   ],
+   "tr": [
+    "ateş"
+   ],
+   "la": [
+    "febris",
+    "febrem"
+   ],
+   "bg": [
+    "треска",
+    "температур"
+   ],
+   "mk": [
+    "треска",
+    "температур",
+    "грозница"
+   ],
+   "sl": [
+    "vročin",
+    "povišan"
+   ],
+   "pl": [
+    "gorączk"
+   ],
+   "cs": [
+    "horečk",
+    "horečce"
+   ],
+   "sk": [
+    "horúčk"
+   ],
+   "hu": [
+    "lázra",
+    "lázat",
+    "lázas",
+    "lázcsillap",
+    "láz ellen"
+   ],
+   "nl": [
+    "koorts"
+   ],
+   "uk": [
+    "гарячк",
+    "лихоманк",
+    "температур"
+   ]
+  },
+  "sleep": {
+   "el": [
+    "αϋπνί",
+    "αυπνι",
+    "ύπνο",
+    "υπνο",
+    "αυπν"
+   ],
+   "it": [
+    "insonnia",
+    "dormire",
+    "sonno"
+   ],
+   "de": [
+    "schlaflosigkeit",
+    "schlaf",
+    "einschlaf"
+   ],
+   "fr": [
+    "insomnie",
+    "dormir",
+    "sommeil"
+   ],
+   "es": [
+    "insomnio",
+    "dormir",
+    "sueño"
+   ],
+   "pt": [
+    "insônia",
+    "dormir",
+    "sono"
+   ],
+   "sq": [
+    "pagjumësi",
+    "gjumë",
+    "gjum",
+    "pagjum"
+   ],
+   "hr": [
+    "nesanic",
+    "spavanj",
+    "za san",
+    "bolji san"
+   ],
+   "ro": [
+    "insomni",
+    "somn",
+    "dormi"
+   ],
+   "tr": [
+    "uykusuzluk",
+    "uyku",
+    "uyumak"
+   ],
+   "la": [
+    "insomnia"
+   ],
+   "bg": [
+    "безсъни",
+    "несаниц",
+    "сън",
+    "заспиван"
+   ],
+   "mk": [
+    "несоница",
+    "спиење",
+    "заспив",
+    "за сон",
+    "подобар сон"
+   ],
+   "sl": [
+    "nespečnost",
+    "spanj",
+    "za spanje",
+    "zaspa"
+   ],
+   "pl": [
+    "bezsenn",
+    "zasypian",
+    "spać",
+    "na sen",
+    "ze snem"
+   ],
+   "cs": [
+    "nespavost",
+    "spánk",
+    "usínán",
+    "spaní"
+   ],
+   "sk": [
+    "nespavosť",
+    "spánk",
+    "zaspávan",
+    "spanie"
+   ],
+   "hu": [
+    "álmatlanság",
+    "alvás",
+    "alvászavar",
+    "elalvás",
+    "aludni"
+   ],
+   "nl": [
+    "slapeloos",
+    "slaap",
+    "inslapen",
+    "slapen"
+   ],
+   "uk": [
+    "безсонн",
+    "засинан",
+    "спати",
+    "для сну",
+    "розлади сну"
+   ]
+  },
+  "anxiety": {
+   "el": [
+    "άγχος",
+    "αγχ",
+    "νευρ",
+    "ανησυχ",
+    "στρες"
+   ],
+   "it": [
+    "ansia",
+    "nervosism",
+    "nervi",
+    "agitazion",
+    "stress",
+    "calmant"
+   ],
+   "de": [
+    "angst",
+    "nervosität",
+    "nervös",
+    "unruhe",
+    "beruhig",
+    "stress"
+   ],
+   "fr": [
+    "anxiété",
+    "nervosit",
+    "nerfs",
+    "angoiss",
+    "stress",
+    "calmant"
+   ],
+   "es": [
+    "ansiedad",
+    "nervios",
+    "angusti",
+    "estrés",
+    "calmant"
+   ],
+   "pt": [
+    "ansiedade",
+    "nervos",
+    "angúst",
+    "estresse",
+    "calmant"
+   ],
+   "sq": [
+    "ankth",
+    "nerva",
+    "nervoz",
+    "stres",
+    "qetës"
+   ],
+   "hr": [
+    "tjeskob",
+    "anksiozn",
+    "nervoz",
+    "živc",
+    "nemir",
+    "stres",
+    "smirenj"
+   ],
+   "ro": [
+    "anxietat",
+    "nervozit",
+    "nervi",
+    "neliniș",
+    "stres",
+    "calmant"
+   ],
+   "tr": [
+    "kaygı",
+    "anksiyete",
+    "sinir",
+    "stres",
+    "huzursuz"
+   ],
+   "la": [
+    "anxietas"
+   ],
+   "bg": [
+    "тревожност",
+    "нервност",
+    "нерви",
+    "стрес",
+    "успокоя"
+   ],
+   "mk": [
+    "нерви",
+    "нервоз",
+    "стрес",
+    "немир",
+    "смирувањ"
+   ],
+   "sl": [
+    "živc",
+    "nemir",
+    "tesnob",
+    "stres",
+    "pomirjev"
+   ],
+   "pl": [
+    "nerw",
+    "niepokoj",
+    "niepokój",
+    "stres",
+    "uspokaj"
+   ],
+   "cs": [
+    "nerv",
+    "úzkost",
+    "neklid",
+    "stres",
+    "uklidn"
+   ],
+   "sk": [
+    "nerv",
+    "úzkosť",
+    "nepokoj",
+    "stres",
+    "upokoj"
+   ],
+   "hu": [
+    "idegesség",
+    "idegek",
+    "idegekre",
+    "idegnyugtató",
+    "nyugtalan",
+    "szorong",
+    "stressz",
+    "nyugtat"
+   ],
+   "nl": [
+    "onrust",
+    "zenuw",
+    "angst",
+    "stress",
+    "kalmer"
+   ],
+   "uk": [
+    "тривог",
+    "нерв",
+    "неспок",
+    "стрес",
+    "заспок"
+   ]
+  },
+  "urinary": {
+   "el": [
+    "ουροποι",
+    "ουρολοιμ",
+    "ουροδ",
+    "ουρολ",
+    "ουρηθρ",
+    "ουρησ",
+    "κυστιτ"
+   ],
+   "it": [
+    "diuretic",
+    "cistit",
+    "vie urinarie",
+    "urinar",
+    "vescica"
+   ],
+   "de": [
+    "blasen",
+    "harnweg",
+    "harntreibend",
+    "harn"
+   ],
+   "fr": [
+    "diurétique",
+    "cystite",
+    "urinair",
+    "vessie"
+   ],
+   "es": [
+    "diurético",
+    "cistitis",
+    "urinari",
+    "vejiga"
+   ],
+   "pt": [
+    "diurético",
+    "cistite",
+    "urinári",
+    "bexiga"
+   ],
+   "sq": [
+    "diuretik",
+    "urinar",
+    "urinë",
+    "fshikëz"
+   ],
+   "hr": [
+    "diuretik",
+    "mokraćn",
+    "mjehur"
+   ],
+   "ro": [
+    "diuretic",
+    "cistit",
+    "urinar",
+    "vezic"
+   ],
+   "tr": [
+    "idrar söktürücü",
+    "sistit",
+    "idrar"
+   ],
+   "la": [
+    "urinam"
+   ],
+   "bg": [
+    "пикоч",
+    "диуретич",
+    "цистит",
+    "уринар",
+    "мехур"
+   ],
+   "mk": [
+    "мочн",
+    "мочен",
+    "уринар",
+    "диурет",
+    "цистит",
+    "меур"
+   ],
+   "sl": [
+    "sečn",
+    "sečil",
+    "mehur",
+    "diuret",
+    "cistit"
+   ],
+   "pl": [
+    "moczow",
+    "moczopęd",
+    "pęcherz"
+   ],
+   "cs": [
+    "močov",
+    "močopud",
+    "měchýř",
+    "cystitid"
+   ],
+   "sk": [
+    "močov",
+    "močopud",
+    "mechúr",
+    "cystitíd"
+   ],
+   "hu": [
+    "vizelet",
+    "vizelethajt",
+    "húgyút",
+    "hólyag"
+   ],
+   "nl": [
+    "urine",
+    "plasdrijv",
+    "blaas",
+    "urinewegen",
+    "vochtafdrijv"
+   ],
+   "uk": [
+    "сечо",
+    "сечогінн",
+    "сечов",
+    "міхур",
+    "цистит"
+   ]
+  },
+  "skin": {
+   "el": [
+    "έκζεμ",
+    "δερματ",
+    "δέρμ"
+   ],
+   "it": [
+    "eczema",
+    "dermatit",
+    "pelle",
+    "acne"
+   ],
+   "de": [
+    "ekzem",
+    "hautkrank",
+    "hautausschlag",
+    "haut",
+    "akne"
+   ],
+   "fr": [
+    "eczéma",
+    "dermatite",
+    "peau",
+    "acné"
+   ],
+   "es": [
+    "eczema",
+    "dermatitis",
+    "piel",
+    "acné"
+   ],
+   "pt": [
+    "eczema",
+    "dermatite",
+    "pele",
+    "acne"
+   ],
+   "sq": [
+    "ekzem",
+    "lëkur"
+   ],
+   "hr": [
+    "ekcem",
+    "kožn",
+    "koža",
+    "kože",
+    "akne"
+   ],
+   "ro": [
+    "eczem",
+    "dermatit",
+    "piele",
+    "acnee"
+   ],
+   "tr": [
+    "egzama",
+    "cilt hastal",
+    "cilt",
+    "deri",
+    "akne"
+   ],
+   "la": [
+    "scabies"
+   ],
+   "bg": [
+    "кожа",
+    "кожни",
+    "екзем",
+    "дерматит",
+    "обрив"
+   ],
+   "mk": [
+    "кожа",
+    "кожни",
+    "кожата",
+    "екцем",
+    "дерматит",
+    "осип"
+   ],
+   "sl": [
+    "kožne",
+    "kožni",
+    "koža",
+    "kože",
+    "kožo",
+    "ekcem",
+    "izpuščaj",
+    "dermatit"
+   ],
+   "pl": [
+    "skóry",
+    "skórze",
+    "skórę",
+    "skórn",
+    "wyprysk",
+    "egzem",
+    "wysypk",
+    "trądzik",
+    "łuszczyc"
+   ],
+   "cs": [
+    "kůže",
+    "kůži",
+    "kožní",
+    "ekzém",
+    "vyrážk",
+    "akné",
+    "lupénk"
+   ],
+   "sk": [
+    "kože",
+    "koži",
+    "kožn",
+    "ekzém",
+    "vyrážk",
+    "akné"
+   ],
+   "hu": [
+    "bőrbaj",
+    "bőrbetegség",
+    "bőrre",
+    "bőrön",
+    "bőrt",
+    "bőrgyullad",
+    "ekcéma",
+    "kiütés",
+    "pattanás"
+   ],
+   "nl": [
+    "huid",
+    "eczeem",
+    "huiduitslag",
+    "acne"
+   ],
+   "uk": [
+    "шкір",
+    "екзем",
+    "висип",
+    "дерматит"
+   ]
+  },
+  "menstrual": {
+   "el": [
+    "δυσμηνόρ",
+    "έμμην"
+   ],
+   "it": [
+    "mestru"
+   ],
+   "de": [
+    "menstruation",
+    "regelschmerz"
+   ],
+   "fr": [
+    "règles douloureuses",
+    "dysménorrhée"
+   ],
+   "es": [
+    "menstru"
+   ],
+   "pt": [
+    "menstru"
+   ],
+   "sq": [
+    "menstruacion"
+   ],
+   "hr": [
+    "menstruac"
+   ],
+   "ro": [
+    "menstru"
+   ],
+   "tr": [
+    "adet sancı"
+   ],
+   "la": [
+    "menses",
+    "menstrua"
+   ],
+   "bg": [
+    "менструа"
+   ],
+   "mk": [
+    "менструа"
+   ],
+   "sl": [
+    "menstrua",
+    "mesečn"
+   ],
+   "pl": [
+    "miesiączk",
+    "menstruac"
+   ],
+   "cs": [
+    "menstrua",
+    "menstruač"
+   ],
+   "sk": [
+    "menštrua",
+    "menstrua"
+   ],
+   "hu": [
+    "menstruáció",
+    "havi vérzés",
+    "havivérzés"
+   ],
+   "nl": [
+    "menstruatie",
+    "ongesteld"
+   ],
+   "uk": [
+    "менструа"
+   ]
+  },
+  "bleeding": {
+   "el": [
+    "αιμορραγ"
+   ],
+   "it": [
+    "emorragi"
+   ],
+   "de": [
+    "blutung"
+   ],
+   "fr": [
+    "hémorragie",
+    "saignement"
+   ],
+   "es": [
+    "hemorragia"
+   ],
+   "pt": [
+    "hemorragia"
+   ],
+   "sq": [
+    "gjakderdhj"
+   ],
+   "hr": [
+    "krvarenj"
+   ],
+   "ro": [
+    "hemoragi"
+   ],
+   "tr": [
+    "kanama"
+   ],
+   "la": [
+    "sanguinem sistit"
+   ],
+   "bg": [
+    "кървене",
+    "кръвоизлив",
+    "крварењ"
+   ],
+   "mk": [
+    "крварење",
+    "крвавење"
+   ],
+   "sl": [
+    "krvavitev",
+    "krvavenj"
+   ],
+   "pl": [
+    "krwawien",
+    "krwotok"
+   ],
+   "cs": [
+    "krvácen"
+   ],
+   "sk": [
+    "krvácan"
+   ],
+   "hu": [
+    "vérzés",
+    "vérzéscsillap"
+   ],
+   "nl": [
+    "bloeding",
+    "bloedstelp"
+   ],
+   "uk": [
+    "кровотеч"
+   ]
+  },
+  "kidney_stones": {
+   "el": [
+    "νεφρολιθ",
+    "πέτρα στα νεφρά",
+    "νεφρ"
+   ],
+   "it": [
+    "calcoli renali",
+    "reni",
+    "calcoli",
+    "renella"
+   ],
+   "de": [
+    "nierenstein",
+    "niere"
+   ],
+   "fr": [
+    "calculs rénaux",
+    "reins",
+    "calculs"
+   ],
+   "es": [
+    "cálculos renales",
+    "riñon",
+    "cálculos"
+   ],
+   "pt": [
+    "pedras nos rins",
+    "rins",
+    "cálculos"
+   ],
+   "sq": [
+    "gurë në veshka",
+    "veshk"
+   ],
+   "hr": [
+    "bubrežni kamen",
+    "bubreg",
+    "bubrez",
+    "bubrež"
+   ],
+   "ro": [
+    "pietre la rinichi",
+    "rinichi"
+   ],
+   "tr": [
+    "böbrek taşı",
+    "böbrek"
+   ],
+   "la": [
+    "calculos"
+   ],
+   "bg": [
+    "бъбречни камъни",
+    "камъни в бъбреците",
+    "камен у бубрегу",
+    "бъбре",
+    "бубрег"
+   ],
+   "mk": [
+    "бубрег",
+    "бубрези",
+    "бубрежн"
+   ],
+   "sl": [
+    "ledvic"
+   ],
+   "pl": [
+    "nerk",
+    "kamica"
+   ],
+   "cs": [
+    "ledvin"
+   ],
+   "sk": [
+    "obličk"
+   ],
+   "hu": [
+    "vese",
+    "vesekő"
+   ],
+   "nl": [
+    "nier"
+   ],
+   "uk": [
+    "нирк",
+    "нирков"
+   ]
+  },
+  "respiratory": {
+   "el": [
+    "κρυολόγ",
+    "άσθμα",
+    "γρίπη",
+    "συνάχ",
+    "καταρρ",
+    "πνευμον",
+    "βρογχ",
+    "κρύωμα"
+   ],
+   "it": [
+    "raffreddor",
+    "asma",
+    "influenz",
+    "catarr",
+    "polmon",
+    "bronch"
+   ],
+   "de": [
+    "erkältung",
+    "asthma",
+    "grippe",
+    "katarrh",
+    "schnupfen",
+    "lunge",
+    "bronch",
+    "verschleim"
+   ],
+   "fr": [
+    "rhume",
+    "asthme",
+    "grippe",
+    "catarrh",
+    "poumon",
+    "bronch"
+   ],
+   "es": [
+    "resfri",
+    "asma",
+    "gripe",
+    "catarr",
+    "catarro",
+    "pulmon",
+    "bronqu",
+    "constipado"
+   ],
+   "pt": [
+    "resfriado",
+    "asma",
+    "gripe",
+    "catarr",
+    "pulm",
+    "bronq"
+   ],
+   "sq": [
+    "ftohje",
+    "astm",
+    "grip",
+    "mushkëri",
+    "rrufë"
+   ],
+   "hr": [
+    "prehlad",
+    "nahlad",
+    "astm",
+    "grip",
+    "katar",
+    "pluć",
+    "bronh"
+   ],
+   "ro": [
+    "răceal",
+    "astm",
+    "grip",
+    "guturai",
+    "plămân",
+    "bronș",
+    "răcel"
+   ],
+   "tr": [
+    "soğuk algınl",
+    "astım",
+    "grip",
+    "nezle",
+    "akciğer",
+    "bronş",
+    "üşütme"
+   ],
+   "bg": [
+    "настинк",
+    "простуд",
+    "прехлад",
+    "астма",
+    "грип",
+    "хрема",
+    "бял дроб",
+    "бронх"
+   ],
+   "mk": [
+    "настинк",
+    "простуд",
+    "грип",
+    "астма",
+    "бели дробови",
+    "бронх",
+    "кивав"
+   ],
+   "sl": [
+    "prehlad",
+    "gripa",
+    "astma",
+    "pljuč",
+    "bronh",
+    "nahod"
+   ],
+   "pl": [
+    "przeziębien",
+    "grypa",
+    "grypy",
+    "astm",
+    "płuc",
+    "oskrzel",
+    "katar"
+   ],
+   "cs": [
+    "nachlazen",
+    "nachladn",
+    "chřipk",
+    "astma",
+    "plic",
+    "průdušk",
+    "rýma"
+   ],
+   "sk": [
+    "prechladnut",
+    "chrípk",
+    "astma",
+    "pľúc",
+    "priedušk",
+    "nádch"
+   ],
+   "hu": [
+    "megfázás",
+    "meghűlés",
+    "influenza",
+    "asztma",
+    "tüdő",
+    "hörg",
+    "nátha",
+    "légúti"
+   ],
+   "nl": [
+    "verkoudheid",
+    "verkouden",
+    "griep",
+    "astma",
+    "longen",
+    "luchtweg",
+    "bronch"
+   ],
+   "uk": [
+    "застуд",
+    "грип",
+    "астм",
+    "легень",
+    "легені",
+    "бронх",
+    "нежит"
+   ]
+  },
+  "liver_jaundice": {
+   "el": [
+    "ήπαρ",
+    "συκώτ",
+    "ίκτερ",
+    "χολή"
+   ],
+   "it": [
+    "fegato",
+    "itterizi",
+    "epati",
+    "biliar"
+   ],
+   "de": [
+    "leber",
+    "gelbsucht",
+    "galle"
+   ],
+   "fr": [
+    "foie",
+    "jaunisse",
+    "hépat",
+    "biliair"
+   ],
+   "es": [
+    "hígado",
+    "ictericia",
+    "bilis",
+    "hepát"
+   ],
+   "pt": [
+    "fígado",
+    "icterícia",
+    "bílis",
+    "hepát"
+   ],
+   "sq": [
+    "mëlçi",
+    "verdhëz",
+    "tëmth",
+    "mëlçis"
+   ],
+   "hr": [
+    "jetr",
+    "žutic",
+    "žuč"
+   ],
+   "ro": [
+    "ficat",
+    "icter",
+    "fiere"
+   ],
+   "tr": [
+    "karaciğer",
+    "sarılık",
+    "safra"
+   ],
+   "bg": [
+    "черен дроб",
+    "черния дроб",
+    "жълтениц",
+    "жлъчк",
+    "јетр",
+    "жутиц"
+   ],
+   "mk": [
+    "црн дроб",
+    "црниот дроб",
+    "жолтица",
+    "жолчк",
+    "хепати"
+   ],
+   "sl": [
+    "jeter",
+    "jetr",
+    "zlatenic",
+    "žolč"
+   ],
+   "pl": [
+    "wątrob",
+    "żółtacz",
+    "żółć",
+    "żółci"
+   ],
+   "cs": [
+    "jater",
+    "játr",
+    "žloutenk",
+    "žluč"
+   ],
+   "sk": [
+    "pečeň",
+    "pečen",
+    "žltačk",
+    "žlč"
+   ],
+   "hu": [
+    "májra",
+    "májat",
+    "májnak",
+    "májbaj",
+    "májbetegség",
+    "májműköd",
+    "sárgaság",
+    "epekő",
+    "epebánt",
+    "epehajt"
+   ],
+   "nl": [
+    "leverkwal",
+    "leveraandoen",
+    "de lever",
+    "geelzucht",
+    "galblaas",
+    "galsteen"
+   ],
+   "uk": [
+    "печінк",
+    "печінц",
+    "жовтяниц",
+    "жовч"
+   ]
+  },
+  "inflammation": {
+   "el": [
+    "φλεγμον",
+    "πρήξ",
+    "οίδημ"
+   ],
+   "it": [
+    "infiammaz",
+    "gonfior"
+   ],
+   "de": [
+    "entzündung",
+    "schwellung",
+    "geschwulst"
+   ],
+   "fr": [
+    "inflammation",
+    "enflure",
+    "gonflement"
+   ],
+   "es": [
+    "inflamaci",
+    "hinchaz"
+   ],
+   "pt": [
+    "inflamaç",
+    "inchaç"
+   ],
+   "sq": [
+    "inflamacion",
+    "ënjtje",
+    "enjtje"
+   ],
+   "hr": [
+    "upal",
+    "oteklin",
+    "otekn"
+   ],
+   "ro": [
+    "inflamaț",
+    "umflătur"
+   ],
+   "tr": [
+    "iltihap",
+    "şişlik"
+   ],
+   "bg": [
+    "възпален",
+    "подут",
+    "упал"
+   ],
+   "mk": [
+    "воспалени",
+    "оток"
+   ],
+   "sl": [
+    "vnetj",
+    "oteklin",
+    "otekl"
+   ],
+   "pl": [
+    "zapalen",
+    "obrzęk",
+    "opuchl"
+   ],
+   "cs": [
+    "zánět",
+    "otok",
+    "oteklin"
+   ],
+   "sk": [
+    "zápal",
+    "opuch",
+    "oteklin"
+   ],
+   "hu": [
+    "gyullad",
+    "duzzanat",
+    "ödéma"
+   ],
+   "nl": [
+    "ontsteking",
+    "zwelling"
+   ],
+   "uk": [
+    "запален",
+    "набряк"
+   ]
+  },
+  "constipation": {
+   "el": [
+    "δυσκοιλιότ",
+    "καθαρτικ"
+   ],
+   "it": [
+    "stitichezz",
+    "lassativ"
+   ],
+   "de": [
+    "verstopfung",
+    "abführ"
+   ],
+   "fr": [
+    "constipation",
+    "laxatif"
+   ],
+   "es": [
+    "estreñimiento",
+    "laxant"
+   ],
+   "pt": [
+    "prisão de ventre",
+    "laxant"
+   ],
+   "sq": [
+    "kapsllëk",
+    "laksativ"
+   ],
+   "hr": [
+    "zatvor",
+    "opstipac",
+    "laksativ"
+   ],
+   "ro": [
+    "constipaț",
+    "laxativ"
+   ],
+   "tr": [
+    "kabızl",
+    "müshil"
+   ],
+   "bg": [
+    "запек",
+    "слабителн"
+   ],
+   "mk": [
+    "запек",
+    "лаксатив"
+   ],
+   "sl": [
+    "zaprtost",
+    "odvaj"
+   ],
+   "pl": [
+    "zaparc",
+    "przeczyszcz"
+   ],
+   "cs": [
+    "zácp",
+    "projímav"
+   ],
+   "sk": [
+    "zápch",
+    "preháňad"
+   ],
+   "hu": [
+    "székrekedés",
+    "hashajt"
+   ],
+   "nl": [
+    "verstopping",
+    "laxeer",
+    "laxer"
+   ],
+   "uk": [
+    "запор",
+    "проносн"
+   ]
+  },
+  "nausea_vomiting": {
+   "el": [
+    "ναυτία",
+    "εμετ"
+   ],
+   "it": [
+    "nausea",
+    "vomito",
+    "vomit"
+   ],
+   "de": [
+    "übelkeit",
+    "erbrechen",
+    "brechreiz"
+   ],
+   "fr": [
+    "nausée",
+    "vomissement",
+    "nausé",
+    "vomir"
+   ],
+   "es": [
+    "náusea",
+    "vómito",
+    "vomit"
+   ],
+   "pt": [
+    "náusea",
+    "vómito",
+    "vômito",
+    "enjoo"
+   ],
+   "sq": [
+    "të përziera",
+    "të vjella"
+   ],
+   "hr": [
+    "mučnin",
+    "povraćanj"
+   ],
+   "ro": [
+    "greață",
+    "vărsătur",
+    "vomă"
+   ],
+   "tr": [
+    "bulantı",
+    "kusma",
+    "mide bulant"
+   ],
+   "bg": [
+    "гадене",
+    "повръщане",
+    "мучнин"
+   ],
+   "mk": [
+    "гадење",
+    "повраќање",
+    "мачнин"
+   ],
+   "sl": [
+    "slabost v želodcu",
+    "bruhanj",
+    "siljenje"
+   ],
+   "pl": [
+    "nudnoś",
+    "mdłoś",
+    "wymiot"
+   ],
+   "cs": [
+    "nevolnost",
+    "zvracen"
+   ],
+   "sk": [
+    "nevoľnosť",
+    "zvracan",
+    "vracan"
+   ],
+   "hu": [
+    "hányinger",
+    "hányás",
+    "émelyg"
+   ],
+   "nl": [
+    "misselijk",
+    "braken",
+    "overgeven"
+   ],
+   "uk": [
+    "нудот",
+    "блюван"
+   ]
+  },
+  "joint_gout": {
+   "el": [
+    "αρθρίτ",
+    "αρθρώσ",
+    "ισχιαλγ",
+    "ουρική"
+   ],
+   "it": [
+    "gotta",
+    "artrit",
+    "sciatic",
+    "articolaz"
+   ],
+   "de": [
+    "gicht",
+    "arthritis",
+    "ischias",
+    "gelenk"
+   ],
+   "fr": [
+    "arthrite",
+    "sciatique",
+    "articula"
+   ],
+   "es": [
+    "artritis",
+    "ciática",
+    "articula"
+   ],
+   "pt": [
+    "artrite",
+    "ciátic",
+    "articula"
+   ],
+   "sq": [
+    "artrit",
+    "nyje",
+    "përdhes"
+   ],
+   "hr": [
+    "giht",
+    "artritis",
+    "išijas",
+    "zglob"
+   ],
+   "ro": [
+    "gută",
+    "artrit",
+    "sciatic",
+    "articula"
+   ],
+   "tr": [
+    "eklem",
+    "siyatik",
+    "artrit"
+   ],
+   "bg": [
+    "подагра",
+    "артрит",
+    "ставни",
+    "ставите",
+    "ишиас"
+   ],
+   "mk": [
+    "подагра",
+    "артрит",
+    "зглоб",
+    "ишијас"
+   ],
+   "sl": [
+    "protin",
+    "artritis",
+    "sklepov",
+    "sklepih",
+    "išias"
+   ],
+   "pl": [
+    "artretyzm",
+    "stawów",
+    "stawach",
+    "rwa kulszow",
+    "dna moczanow"
+   ],
+   "cs": [
+    "artritid",
+    "kloub",
+    "ischias"
+   ],
+   "sk": [
+    "artritíd",
+    "kĺb",
+    "ischias"
+   ],
+   "hu": [
+    "köszvény",
+    "ízület",
+    "isiász",
+    "reumás"
+   ],
+   "nl": [
+    "jicht",
+    "gewricht",
+    "ischias",
+    "artritis",
+    "artrose"
+   ],
+   "uk": [
+    "подагр",
+    "артрит",
+    "суглоб",
+    "ішіас"
+   ]
+  },
+  "toothache": {
+   "el": [
+    "πονόδοντ",
+    "δόντ"
+   ],
+   "it": [
+    "mal di denti",
+    "denti"
+   ],
+   "de": [
+    "zahnschmerz",
+    "zahnweh"
+   ],
+   "fr": [
+    "mal de dents",
+    "rage de dents"
+   ],
+   "es": [
+    "dolor de muelas",
+    "muela"
+   ],
+   "pt": [
+    "dor de dente"
+   ],
+   "sq": [
+    "dhimbje dhëmbi",
+    "dhëmb"
+   ],
+   "hr": [
+    "zubobolj",
+    "zub"
+   ],
+   "ro": [
+    "durere de dinți",
+    "măsea"
+   ],
+   "tr": [
+    "diş ağrı"
+   ],
+   "bg": [
+    "зъбобол",
+    "зубобољ"
+   ],
+   "mk": [
+    "забоболк",
+    "болка во забите",
+    "забите"
+   ],
+   "sl": [
+    "zobobol",
+    "zobje",
+    "zobeh",
+    "zobov"
+   ],
+   "pl": [
+    "ból zęba",
+    "bóle zębów",
+    "bólu zęba",
+    "zęby",
+    "zębów",
+    "zęba"
+   ],
+   "cs": [
+    "zubů",
+    "zuby",
+    "bolest zubu"
+   ],
+   "sk": [
+    "bolesť zubov",
+    "zubov",
+    "zuby"
+   ],
+   "hu": [
+    "fogfájás",
+    "fogak",
+    "fogakra"
+   ],
+   "nl": [
+    "kiespijn",
+    "tandpijn",
+    "tanden"
+   ],
+   "uk": [
+    "зубний біль",
+    "зуби",
+    "зубів",
+    "зубного"
+   ]
+  },
+  "eye": {
+   "el": [
+    "μάτι",
+    "ματιών",
+    "επιπεφυκ"
+   ],
+   "it": [
+    "occhi",
+    "congiuntivit"
+   ],
+   "de": [
+    "augen",
+    "bindehaut"
+   ],
+   "fr": [
+    "yeux",
+    "conjonctivit"
+   ],
+   "es": [
+    "ojos",
+    "conjuntivit"
+   ],
+   "pt": [
+    "olhos",
+    "conjuntivit"
+   ],
+   "sq": [
+    "konjuktivit",
+    "sytë",
+    "syve",
+    "syri"
+   ],
+   "hr": [
+    "oči",
+    "očiju",
+    "konjunktivit"
+   ],
+   "ro": [
+    "ochi",
+    "conjunctivit"
+   ],
+   "tr": [
+    "göz"
+   ],
+   "bg": [
+    "очите",
+    "очи",
+    "конюнктивит"
+   ],
+   "mk": [
+    "очи",
+    "очите",
+    "конјунктивит"
+   ],
+   "sl": [
+    "oči",
+    "očes",
+    "konjunktivit"
+   ],
+   "pl": [
+    "oczu",
+    "oczy",
+    "oczn",
+    "spojówk"
+   ],
+   "cs": [
+    "oči",
+    "očí",
+    "očn",
+    "spojivk"
+   ],
+   "sk": [
+    "oči",
+    "očí",
+    "očn",
+    "spojivk"
+   ],
+   "hu": [
+    "szemre",
+    "szemet",
+    "szemek",
+    "szemmosás",
+    "szemborogatás",
+    "szemgyullad",
+    "szembetegség",
+    "kötőhártya"
+   ],
+   "nl": [
+    "ogen",
+    "oogontst",
+    "oogbad",
+    "bindvlies"
+   ],
+   "uk": [
+    "очей",
+    "очі",
+    "очима",
+    "кон'юнктивіт"
+   ]
+  },
+  "ear": {
+   "el": [
+    "αυτί",
+    "ωτίτ"
+   ],
+   "it": [
+    "orecchi",
+    "otite"
+   ],
+   "de": [
+    "ohrenschmerz",
+    "ohren"
+   ],
+   "fr": [
+    "oreille",
+    "otite"
+   ],
+   "es": [
+    "oído",
+    "otitis"
+   ],
+   "pt": [
+    "ouvido",
+    "otite"
+   ],
+   "hr": [
+    "uhobolj",
+    "otitis"
+   ],
+   "ro": [
+    "ureche",
+    "otit"
+   ],
+   "tr": [
+    "kulak"
+   ],
+   "bg": [
+    "ушите",
+    "отит"
+   ],
+   "sq": [
+    "veshi",
+    "veshët",
+    "veshëve",
+    "otit"
+   ],
+   "mk": [
+    "увото",
+    "ушите",
+    "отитис"
+   ],
+   "sl": [
+    "ušes",
+    "ušesa",
+    "otitis"
+   ],
+   "pl": [
+    "ucha",
+    "uszu",
+    "ucho"
+   ],
+   "cs": [
+    "ucha",
+    "ucho",
+    "středního ucha"
+   ],
+   "sk": [
+    "ucha",
+    "ucho"
+   ],
+   "hu": [
+    "fülfájás",
+    "fülgyullad",
+    "fülzúgás",
+    "fülbe"
+   ],
+   "nl": [
+    "oorpijn",
+    "oorontsteking",
+    "oren"
+   ],
+   "uk": [
+    "вух",
+    "отит"
+   ]
+  },
+  "parasites": {
+   "el": [
+    "σκουλήκ",
+    "παράσιτ"
+   ],
+   "it": [
+    "vermi",
+    "parassit",
+    "tenia"
+   ],
+   "de": [
+    "würmer",
+    "wurm",
+    "bandwurm",
+    "parasit"
+   ],
+   "fr": [
+    "vermifuge",
+    "ténia",
+    "parasit"
+   ],
+   "es": [
+    "lombric",
+    "parásit",
+    "gusanos",
+    "tenia"
+   ],
+   "pt": [
+    "vermes",
+    "lombriga",
+    "parasit"
+   ],
+   "sq": [
+    "krimba",
+    "parazit"
+   ],
+   "hr": [
+    "glist",
+    "parazit",
+    "trakavic"
+   ],
+   "ro": [
+    "viermi",
+    "parazi",
+    "tenie"
+   ],
+   "tr": [
+    "solucan",
+    "parazit"
+   ],
+   "bg": [
+    "глисти",
+    "паразит"
+   ],
+   "mk": [
+    "глисти",
+    "паразит",
+    "црви"
+   ],
+   "sl": [
+    "glist",
+    "parazit",
+    "trakulj",
+    "črvi"
+   ],
+   "pl": [
+    "robak",
+    "glist",
+    "pasożyt",
+    "tasiemiec"
+   ],
+   "cs": [
+    "škrkav",
+    "parazit",
+    "tasemnic",
+    "roup"
+   ],
+   "sk": [
+    "hlíst",
+    "parazit",
+    "pásomnic",
+    "červy"
+   ],
+   "hu": [
+    "féreg",
+    "férgek",
+    "giliszt",
+    "bélféreg",
+    "parazit",
+    "galandféreg"
+   ],
+   "nl": [
+    "wormen",
+    "worm",
+    "lintworm",
+    "parasiet"
+   ],
+   "uk": [
+    "глист",
+    "паразит",
+    "гельмінт"
+   ]
+  },
+  "heart": {
+   "el": [
+    "καρδι"
+   ],
+   "it": [
+    "cuore",
+    "cardia"
+   ],
+   "de": [
+    "herz"
+   ],
+   "fr": [
+    "coeur",
+    "cœur",
+    "cardia"
+   ],
+   "es": [
+    "corazón",
+    "cardí"
+   ],
+   "pt": [
+    "coração",
+    "cardí"
+   ],
+   "sq": [
+    "zemër",
+    "zemr"
+   ],
+   "hr": [
+    "srca",
+    "srce",
+    "srč",
+    "kardi"
+   ],
+   "ro": [
+    "inimă",
+    "cardia"
+   ],
+   "tr": [
+    "kalp"
+   ],
+   "bg": [
+    "сърце",
+    "сърдеч",
+    "срце",
+    "срчан"
+   ],
+   "mk": [
+    "срце",
+    "срцев"
+   ],
+   "sl": [
+    "srce",
+    "srčn",
+    "srca"
+   ],
+   "pl": [
+    "serce",
+    "serca",
+    "sercow"
+   ],
+   "cs": [
+    "srdce",
+    "srdeční",
+    "srdečn"
+   ],
+   "sk": [
+    "srdce",
+    "srdcov",
+    "srdca"
+   ],
+   "hu": [
+    "szívbaj",
+    "szívpanasz",
+    "szívre",
+    "szívműköd",
+    "szívbetegség",
+    "szívdobogás"
+   ],
+   "nl": [
+    "hartkl",
+    "hartziek",
+    "het hart",
+    "hartaand"
+   ],
+   "uk": [
+    "серц",
+    "серцев"
+   ]
+  },
+  "haemorrhoids": {
+   "el": [
+    "αιμορροΐδ"
+   ],
+   "it": [
+    "emorroid"
+   ],
+   "de": [
+    "hämorrhoid"
+   ],
+   "fr": [
+    "hémorroïd"
+   ],
+   "es": [
+    "hemorroid",
+    "almorrana"
+   ],
+   "pt": [
+    "hemorroid"
+   ],
+   "sq": [
+    "hemoroid"
+   ],
+   "hr": [
+    "hemoroid",
+    "šuljev"
+   ],
+   "ro": [
+    "hemoroiz"
+   ],
+   "tr": [
+    "hemoroid",
+    "basur"
+   ],
+   "bg": [
+    "хемороид"
+   ],
+   "mk": [
+    "хемороид"
+   ],
+   "sl": [
+    "hemoroid",
+    "zlata žila"
+   ],
+   "pl": [
+    "hemoroid",
+    "żylaki odbytu"
+   ],
+   "cs": [
+    "hemoroid",
+    "hemeroid"
+   ],
+   "sk": [
+    "hemoroid"
+   ],
+   "hu": [
+    "aranyér",
+    "aranyeres"
+   ],
+   "nl": [
+    "aambei"
+   ],
+   "uk": [
+    "геморо"
+   ]
+  },
+  "hypertension": {
+   "el": [
+    "υπέρτασ"
+   ],
+   "it": [
+    "ipertens",
+    "pressione alta"
+   ],
+   "de": [
+    "bluthochdruck",
+    "hypertonie"
+   ],
+   "fr": [
+    "hypertension"
+   ],
+   "es": [
+    "hipertens",
+    "presión alta"
+   ],
+   "pt": [
+    "hipertens",
+    "pressão alta"
+   ],
+   "sq": [
+    "hipertension",
+    "tension i lartë"
+   ],
+   "hr": [
+    "hipertenzi",
+    "visok tlak",
+    "visoki tlak",
+    "krvni tlak"
+   ],
+   "ro": [
+    "hipertensi"
+   ],
+   "tr": [
+    "hipertansiyon",
+    "tansiyon"
+   ],
+   "bg": [
+    "хипертони",
+    "високо кръвно",
+    "висок притисак"
+   ],
+   "mk": [
+    "висок притисок",
+    "висок крвен притисок",
+    "хипертензи",
+    "крвен притисок"
+   ],
+   "sl": [
+    "visok krvni tlak",
+    "hipertenzi",
+    "krvni tlak"
+   ],
+   "pl": [
+    "nadciśnien",
+    "wysokie ciśnienie",
+    "ciśnienie krwi"
+   ],
+   "cs": [
+    "vysoký krevní tlak",
+    "hypertenz",
+    "krevní tlak"
+   ],
+   "sk": [
+    "vysoký krvný tlak",
+    "hypertenzi",
+    "krvný tlak"
+   ],
+   "hu": [
+    "magas vérnyomás",
+    "vérnyomás",
+    "hipertónia"
+   ],
+   "nl": [
+    "hoge bloeddruk",
+    "bloeddruk",
+    "hypertensie"
+   ],
+   "uk": [
+    "гіпертон",
+    "високий тиск"
+   ]
+  },
+  "diabetes": {
+   "el": [
+    "διαβήτ"
+   ],
+   "it": [
+    "diabet"
+   ],
+   "de": [
+    "diabetes",
+    "zuckerkrank"
+   ],
+   "fr": [
+    "diabèt"
+   ],
+   "es": [
+    "diabet"
+   ],
+   "pt": [
+    "diabet"
+   ],
+   "sq": [
+    "diabet"
+   ],
+   "hr": [
+    "dijabet"
+   ],
+   "ro": [
+    "diabet"
+   ],
+   "tr": [
+    "diyabet",
+    "şeker hastal"
+   ],
+   "bg": [
+    "диабет",
+    "дијабет"
+   ],
+   "mk": [
+    "дијабет",
+    "шеќерна болест"
+   ],
+   "sl": [
+    "sladkorn",
+    "diabet"
+   ],
+   "pl": [
+    "cukrzyc"
+   ],
+   "cs": [
+    "cukrovk",
+    "diabet"
+   ],
+   "sk": [
+    "cukrovk",
+    "diabet"
+   ],
+   "hu": [
+    "cukorbetegség",
+    "cukorbaj",
+    "diabétesz"
+   ],
+   "nl": [
+    "suikerziekte",
+    "diabetes"
+   ],
+   "uk": [
+    "діабет",
+    "цукров"
+   ]
+  },
+  "anaemia": {
+   "el": [
+    "αναιμ"
+   ],
+   "it": [
+    "anemi"
+   ],
+   "de": [
+    "anämie",
+    "blutarmut"
+   ],
+   "fr": [
+    "anémi"
+   ],
+   "es": [
+    "anemi"
+   ],
+   "pt": [
+    "anemi"
+   ],
+   "sq": [
+    "anemi"
+   ],
+   "hr": [
+    "anemi",
+    "slabokrvn"
+   ],
+   "ro": [
+    "anemi"
+   ],
+   "tr": [
+    "anemi",
+    "kansızl"
+   ],
+   "bg": [
+    "анеми",
+    "малокръв",
+    "малокрв"
+   ],
+   "mk": [
+    "анемија",
+    "малокрвност",
+    "малокрв"
+   ],
+   "sl": [
+    "slabokrvn",
+    "anemij"
+   ],
+   "pl": [
+    "anemi",
+    "niedokrwist"
+   ],
+   "cs": [
+    "chudokrevnost",
+    "anemi"
+   ],
+   "sk": [
+    "chudokrvnosť",
+    "anémi",
+    "anemi"
+   ],
+   "hu": [
+    "vérszegény",
+    "anémia"
+   ],
+   "nl": [
+    "bloedarmoede",
+    "anemie"
+   ],
+   "uk": [
+    "анемі",
+    "недокрів",
+    "малокрів"
+   ]
+  },
+  "childbirth_lactation": {
+   "el": [
+    "τοκετ",
+    "θηλασμ",
+    "γαλουχ"
+   ],
+   "it": [
+    "parto",
+    "allatt"
+   ],
+   "de": [
+    "geburt",
+    "wochenbett",
+    "milchbildung"
+   ],
+   "fr": [
+    "accouchement",
+    "allaitement",
+    "lactation"
+   ],
+   "es": [
+    "parto",
+    "lactanc"
+   ],
+   "pt": [
+    "parto",
+    "amament",
+    "lactaç"
+   ],
+   "hr": [
+    "porod",
+    "dojenj",
+    "laktacij"
+   ],
+   "ro": [
+    "naștere",
+    "alăptare",
+    "lactați"
+   ],
+   "tr": [
+    "doğum",
+    "emzir"
+   ],
+   "bg": [
+    "раждане",
+    "кърмене",
+    "порођај"
+   ],
+   "mk": [
+    "породување",
+    "доење",
+    "раѓање"
+   ],
+   "sl": [
+    "porod",
+    "dojenj",
+    "laktacij"
+   ],
+   "pl": [
+    "poród",
+    "porodu",
+    "karmien",
+    "laktacj"
+   ],
+   "cs": [
+    "porod",
+    "kojen",
+    "laktac"
+   ],
+   "sk": [
+    "pôrod",
+    "dojčen",
+    "laktác"
+   ],
+   "hu": [
+    "szülés",
+    "szoptat",
+    "tejelválaszt"
+   ],
+   "nl": [
+    "bevalling",
+    "borstvoed",
+    "zogen"
+   ],
+   "uk": [
+    "пологи",
+    "пологів",
+    "лактаці",
+    "годуван"
+   ]
+  },
+  "poison_bites": {
+   "el": [
+    "δάγκωμα",
+    "τσίμπημα"
+   ],
+   "it": [
+    "morso",
+    "morsi",
+    "puntur"
+   ],
+   "de": [
+    "biss",
+    "insektenstich"
+   ],
+   "fr": [
+    "morsure",
+    "piqûre"
+   ],
+   "es": [
+    "mordedur",
+    "picadur"
+   ],
+   "pt": [
+    "mordedur",
+    "picad"
+   ],
+   "sq": [
+    "kafshim",
+    "pickim"
+   ],
+   "hr": [
+    "ugriz",
+    "ubod"
+   ],
+   "ro": [
+    "mușcătur",
+    "înțepătur"
+   ],
+   "tr": [
+    "ısırık",
+    "sokma"
+   ],
+   "bg": [
+    "ухапван",
+    "ужилван",
+    "ујед"
+   ],
+   "mk": [
+    "каснување",
+    "убод"
+   ],
+   "sl": [
+    "piki",
+    "pikov",
+    "ugriz"
+   ],
+   "pl": [
+    "ukąszen",
+    "użądlen"
+   ],
+   "cs": [
+    "kousnut",
+    "bodnut",
+    "štípnut"
+   ],
+   "sk": [
+    "uhryznut",
+    "bodnut",
+    "štípan"
+   ],
+   "hu": [
+    "csípés",
+    "marás"
+   ],
+   "nl": [
+    "insectenbe",
+    "insectenst",
+    "muggenbe",
+    "wespenst",
+    "bijenst",
+    "slangenbeet"
+   ],
+   "uk": [
+    "укус",
+    "ужален"
+   ]
+  },
+  "nervous": {
+   "el": [
+    "σπασμ",
+    "κράμπ"
+   ],
+   "it": [
+    "crampi",
+    "spasm",
+    "convulsi"
+   ],
+   "de": [
+    "krampf",
+    "krämpfe"
+   ],
+   "fr": [
+    "crampe",
+    "spasme",
+    "convulsion"
+   ],
+   "es": [
+    "calambre",
+    "espasm",
+    "convulsi"
+   ],
+   "pt": [
+    "cãibra",
+    "espasm",
+    "convulsõ"
+   ],
+   "sq": [
+    "ngërç",
+    "spazm"
+   ],
+   "hr": [
+    "grč",
+    "spazm"
+   ],
+   "ro": [
+    "crampe",
+    "spasm"
+   ],
+   "tr": [
+    "kramp",
+    "spazm"
+   ],
+   "bg": [
+    "спазм",
+    "крамп",
+    "грчев"
+   ],
+   "mk": [
+    "грч",
+    "спазм"
+   ],
+   "sl": [
+    "krč",
+    "spazm"
+   ],
+   "pl": [
+    "skurcz",
+    "kurcz",
+    "spazm"
+   ],
+   "cs": [
+    "křeč",
+    "spasm"
+   ],
+   "sk": [
+    "kŕč",
+    "spazm"
+   ],
+   "hu": [
+    "görcs",
+    "izomgörcs"
+   ],
+   "nl": [
+    "kramp",
+    "spasm"
+   ],
+   "uk": [
+    "судом",
+    "спазм"
+   ]
+  },
+  "depression": {
+   "el": [
+    "κατάθλιψ",
+    "μελαγχολ"
+   ],
+   "it": [
+    "depression",
+    "malinconi"
+   ],
+   "de": [
+    "depression",
+    "schwermut",
+    "melanchol"
+   ],
+   "fr": [
+    "dépression",
+    "mélancol"
+   ],
+   "es": [
+    "depresi",
+    "melancol"
+   ],
+   "pt": [
+    "depress",
+    "melancol"
+   ],
+   "sq": [
+    "depresion"
+   ],
+   "hr": [
+    "depresi",
+    "sjeta"
+   ],
+   "ro": [
+    "depresi",
+    "melancol"
+   ],
+   "tr": [
+    "depresyon",
+    "melankol"
+   ],
+   "bg": [
+    "депреси"
+   ],
+   "mk": [
+    "депреси",
+    "меланхол"
+   ],
+   "sl": [
+    "depresij",
+    "otožn"
+   ],
+   "pl": [
+    "depresj",
+    "przygnęb"
+   ],
+   "cs": [
+    "depres",
+    "sklíčen"
+   ],
+   "sk": [
+    "depresi",
+    "skleslosť"
+   ],
+   "hu": [
+    "depresszi",
+    "búskomor",
+    "levert"
+   ],
+   "nl": [
+    "depressie",
+    "neerslachtig",
+    "somberheid"
+   ],
+   "uk": [
+    "депресі",
+    "пригнічен"
+   ]
+  },
+  "migraine": {
+   "el": [
+    "ημικραν"
+   ],
+   "it": [
+    "emicrania"
+   ],
+   "de": [
+    "migräne"
+   ],
+   "fr": [
+    "migraine"
+   ],
+   "es": [
+    "migraña"
+   ],
+   "pt": [
+    "enxaqueca"
+   ],
+   "sq": [
+    "migren"
+   ],
+   "hr": [
+    "migren"
+   ],
+   "ro": [
+    "migren"
+   ],
+   "tr": [
+    "migren"
+   ],
+   "bg": [
+    "мигрен"
+   ],
+   "mk": [
+    "мигрен"
+   ],
+   "sl": [
+    "migren"
+   ],
+   "pl": [
+    "migren"
+   ],
+   "cs": [
+    "migrén"
+   ],
+   "sk": [
+    "migrén"
+   ],
+   "hu": [
+    "migrén"
+   ],
+   "nl": [
+    "migraine"
+   ],
+   "uk": [
+    "мігрен"
+   ]
+  },
+  "cancer": {
+   "el": [
+    "καρκίν"
+   ],
+   "it": [
+    "cancro"
+   ],
+   "de": [
+    "krebs"
+   ],
+   "fr": [
+    "cancer"
+   ],
+   "es": [
+    "cáncer"
+   ],
+   "pt": [
+    "câncer",
+    "cancro"
+   ],
+   "sq": [
+    "kancer"
+   ],
+   "hr": [
+    "karcinom"
+   ],
+   "ro": [
+    "cancer"
+   ],
+   "tr": [
+    "kanser"
+   ],
+   "bg": [
+    "тумор",
+    "онкол"
+   ],
+   "mk": [
+    "канцер",
+    "карцином",
+    "тумор"
+   ],
+   "sl": [
+    "rakav",
+    "rakasta",
+    "tumor"
+   ],
+   "pl": [
+    "nowotw"
+   ],
+   "cs": [
+    "rakovin",
+    "nádor"
+   ],
+   "sk": [
+    "rakovin",
+    "nádor"
+   ],
+   "hu": [
+    "rákos",
+    "daganat"
+   ],
+   "nl": [
+    "kanker",
+    "tumor"
+   ],
+   "uk": [
+    "онкол",
+    "пухлин"
+   ]
+  }
+ },
+ "preparations": {
+  "el": [
+   "αφέψημα",
+   "έγχυμα",
+   "τσάι",
+   "αλοιφή",
+   "βάμμα",
+   "έλαιο",
+   "λάδι",
+   "κατάπλασμα",
+   "σιρόπι"
+  ],
+  "it": [
+   "decotto",
+   "infuso",
+   "tisana",
+   "unguento",
+   "tintura",
+   "olio",
+   "impacco",
+   "sciroppo",
+   "macerato"
+  ],
+  "de": [
+   "abkochung",
+   "aufguss",
+   "tee",
+   "salbe",
+   "tinktur",
+   "öl",
+   "umschlag",
+   "sirup"
+  ],
+  "fr": [
+   "décoction",
+   "infusion",
+   "tisane",
+   "pommade",
+   "teinture",
+   "huile",
+   "cataplasme",
+   "sirop"
+  ],
+  "es": [
+   "decocción",
+   "infusión",
+   "tisana",
+   "ungüento",
+   "tintura",
+   "aceite",
+   "cataplasma",
+   "jarabe"
+  ],
+  "pt": [
+   "decocção",
+   "infusão",
+   "chá",
+   "pomada",
+   "tintura",
+   "óleo",
+   "cataplasma",
+   "xarope"
+  ],
+  "sq": [
+   "çaj",
+   "zierje",
+   "infuzion",
+   "pomadë",
+   "tinkturë",
+   "vaj",
+   "shurup"
+  ],
+  "hr": [
+   "čaj",
+   "dekokt",
+   "infuz",
+   "mast",
+   "tinktur",
+   "ulje",
+   "oblog",
+   "sirup"
+  ],
+  "ro": [
+   "decoct",
+   "infuzie",
+   "ceai",
+   "unguent",
+   "tinctură",
+   "ulei",
+   "cataplasmă",
+   "sirop"
+  ],
+  "tr": [
+   "kaynatma",
+   "demleme",
+   "çay",
+   "merhem",
+   "tentür",
+   "yağ",
+   "lapa",
+   "şurup"
+  ],
+  "la": [
+   "decoctum",
+   "infusum",
+   "unguentum",
+   "tinctura",
+   "oleum",
+   "syrupus"
+  ],
+  "bg": [
+   "чай",
+   "отвара",
+   "запарка",
+   "запарк",
+   "тинктура",
+   "мехлем",
+   "мазило",
+   "компрес",
+   "сироп",
+   "масло",
+   "олио"
+  ],
+  "mk": [
+   "чај",
+   "отвар",
+   "запарка",
+   "тинктура",
+   "маст",
+   "масло",
+   "облог",
+   "сируп",
+   "мелем"
+  ],
+  "sl": [
+   "čaj",
+   "prevretek",
+   "poparek",
+   "mazilo",
+   "tinktur",
+   "olje",
+   "obkladek",
+   "sirup"
+  ],
+  "pl": [
+   "herbat",
+   "napar",
+   "odwar",
+   "maść",
+   "nalewk",
+   "olej",
+   "okład",
+   "syrop",
+   "wyciąg"
+  ],
+  "cs": [
+   "čaj",
+   "odvar",
+   "nálev",
+   "mast",
+   "tinktur",
+   "olej",
+   "obklad",
+   "sirup"
+  ],
+  "sk": [
+   "čaj",
+   "odvar",
+   "záparu",
+   "nálev",
+   "masť",
+   "tinktúr",
+   "olej",
+   "obklad",
+   "sirup"
+  ],
+  "hu": [
+   "tea",
+   "főzet",
+   "forrázat",
+   "kenőcs",
+   "tinktúra",
+   "olaj",
+   "borogatás",
+   "szirup"
+  ],
+  "nl": [
+   "thee",
+   "afkooksel",
+   "aftreksel",
+   "zalf",
+   "tinctuur",
+   "olie",
+   "kompres",
+   "siroop"
+  ],
+  "uk": [
+   "чай",
+   "відвар",
+   "настій",
+   "мазь",
+   "настоянк",
+   "олія",
+   "компрес",
+   "сироп"
+  ]
+ }
+}

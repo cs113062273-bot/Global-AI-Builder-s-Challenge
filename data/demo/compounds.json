@@ -1,0 +1,80 @@
+[
+  {
+    "name": "apigenin",
+    "cid": 5280443,
+    "molecular_formula": "C15H10O5",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/5280443",
+    "licence": "PUBLIC_IDENTIFIER_METADATA; PubChem source terms apply",
+    "provenance": {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/apigenin/property/MolecularFormula,CanonicalSMILES/JSON",
+      "retrieved_at": "2026-10-20T07:02:45.926350+00:00",
+      "sha256": "19966b72e073cc97933850f053f29eb482a62443afdf74d98944d4ced5ae8f63",
+      "bytes": 210
+    }
+  },
+  {
+    "name": "salicin",
+    "cid": 439503,
+    "molecular_formula": "C13H18O7",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/439503",
+    "licence": "PUBLIC_IDENTIFIER_METADATA; PubChem source terms apply",
+    "provenance": {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/salicin/property/MolecularFormula,CanonicalSMILES/JSON",
+      "retrieved_at": "2026-10-20T07:02:46.801950+00:00",
+      "sha256": "8a2b32ed9463369ac259746bbd20df65038fb59411bcd374430e83cf68fe4e25",
+      "bytes": 206
+    }
+  },
+  {
+    "name": "hypericin",
+    "cid": 3663,
+    "molecular_formula": "C30H16O8",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/3663",
+    "licence": "PUBLIC_IDENTIFIER_METADATA; PubChem source terms apply",
+    "provenance": {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/hypericin/property/MolecularFormula,CanonicalSMILES/JSON",
+      "retrieved_at": "2026-10-20T07:02:47.589263+00:00",
+      "sha256": "66666848624954e4080704c5ad28e4efe089cbbfbca1884680732e9d8c3812f8",
+      "bytes": 252
+    }
+  },
+  {
+    "name": "parthenolide",
+    "cid": 6473881,
+    "molecular_formula": "C15H20O3",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6473881",
+    "licence": "PUBLIC_IDENTIFIER_METADATA; PubChem source terms apply",
+    "provenance": {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/parthenolide/property/MolecularFormula,CanonicalSMILES/JSON",
+      "retrieved_at": "2026-10-20T07:02:47.996342+00:00",
+      "sha256": "191a6dcbcf60bef79c997bb94b6a9d598a978ebe98d5592a41b021ddab5993ac",
+      "bytes": 205
+    }
+  },
+  {
+    "name": "menthol",
+    "cid": 1254,
+    "molecular_formula": "C10H20O",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/1254",
+    "licence": "PUBLIC_IDENTIFIER_METADATA; PubChem source terms apply",
+    "provenance": {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/menthol/property/MolecularFormula,CanonicalSMILES/JSON",
+      "retrieved_at": "2026-10-20T07:02:48.401828+00:00",
+      "sha256": "f718e7c8d23eb2aeb1ce4954a4500ca5d2381f3c99d349be17f216b978e37d40",
+      "bytes": 183
+    }
+  },
+  {
+    "name": "valerenic acid",
+    "cid": 6440940,
+    "molecular_formula": "C15H22O2",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6440940",
+    "licence": "PUBLIC_IDENTIFIER_METADATA; PubChem source terms apply",
+    "provenance": {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/valerenic%20acid/property/MolecularFormula,CanonicalSMILES/JSON",
+      "retrieved_at": "2026-10-20T07:02:49.336730+00:00",
+      "sha256": "deabc81d521dc3a8e82551f86b6e9371f0f49aafa218a490f3e7f2d8b18e22a9",
+      "bytes": 200
+    }
+  }
+]

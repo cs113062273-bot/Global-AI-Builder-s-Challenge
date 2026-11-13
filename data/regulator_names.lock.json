@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-11-03T06:10:09.468327+00:00",
+  "file": "data/demo/regulator_names.json",
+  "sha256": "487db48ac6298cf69f725d89b8eeebe7ff77a99d9f46c4ef7d69e319539f0726",
+  "taxa": 97,
+  "languages": [
+    "en",
+    "el",
+    "sq",
+    "it",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "tr",
+    "bg",
+    "sr",
+    "hr",
+    "ro",
+    "la",
+    "zh",
+    "hi",
+    "ar",
+    "ru"
+  ],
+  "licence": "CC0-1.0",
+  "url": "https://query.wikidata.org/sparql"
+}

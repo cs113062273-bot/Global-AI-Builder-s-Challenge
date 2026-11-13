@@ -1,0 +1,820 @@
+{
+ "tier": "SINGLE_AI_ANNOTATOR",
+ "annotator": "Claude (AI model) reading each statement. Not a human domain expert.",
+ "seed": 20261120,
+ "n": 80,
+ "predicted_use": 60,
+ "predicted_not_use": 20,
+ "population": {
+  "read_as_use": 1591,
+  "read_otherwise": 447
+ },
+ "precision": 0.933,
+ "recall_estimated": 0.971,
+ "plant_name_correct": 0.983,
+ "topic_correct": 0.95,
+ "note": "Drawn after the 2026-11-02 rule changes, which voided the earlier audits. A bare effect does not count as a use.",
+ "items": [
+  {
+   "n": 1,
+   "book": "corpus",
+   "entry": "LAVENDER.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "and when made into a gargle, for curing an ulcerated sore throat."
+  },
+  {
+   "n": 2,
+   "book": "corpus",
+   "entry": "PLANTAIN.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The root and leaves contain an acrid juice, dispersed by heat, which is of service for irritability of the bladder."
+  },
+  {
+   "n": 3,
+   "book": "corpus",
+   "entry": "MUSTARD.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "\"When in the leaf,\" says John Evelyn in his Acetaria , \"Mustard, especially in young seedling plants, is of incomparable effect to quicken and revive the spirits, strengthening the memory, expelling heaviness, preventing the vertiginous palsy, and a laudable cephalic, besides being an approved antis"
+  },
+  {
+   "n": 4,
+   "book": "corpus",
+   "entry": "[256] HONEY.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "When mixed with flour, and spread on linen, or leather, it has long been a simple remedy for bringing boils to maturity."
+  },
+  {
+   "n": 5,
+   "book": "corpus",
+   "entry": "EYEBRIGHT.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "A medicinal tincture (H.) is prepared from the whole plant with spirit of wine, of which an admirably useful lotion may be made together with rose water for simple inflammation of the eyes, with a bloodshot condition of their outer coats."
+  },
+  {
+   "n": 6,
+   "book": "corpus",
+   "entry": "TURNIP.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The juice made into syrup is an old domestic remedy for coughs and hoarseness."
+  },
+  {
+   "n": 7,
+   "book": "corpus",
+   "entry": "CENTAURY.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "but for muscular rheumatism the infusion should be made with boiling water."
+  },
+  {
+   "n": 8,
+   "book": "corpus",
+   "entry": "TOADFLAX.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The bruised leaves are useful externally for curing blotches on the face, and for piles."
+  },
+  {
+   "n": 9,
+   "book": "corpus",
+   "entry": "APPLE.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Just a few grains, from three to six, not enough to produce any sensible medicinal effect, taken once a day for three or four weeks, will surely dispel a crop of warts."
+  },
+  {
+   "n": 10,
+   "book": "corpus",
+   "entry": "HYSSOP.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Of the dried leaves from five to twenty-five grains will act as a drastic vermifuge to expel worms."
+  },
+  {
+   "n": 11,
+   "book": "corpus",
+   "entry": "GARDEN VALERIAN.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Pliny saith, That the powder of the root given in drink, or the decoction thereof taken, helps all stoppings and stranglings in any part of the body, whether they proceed of pains in the chest or sides, and takes them away."
+  },
+  {
+   "n": 12,
+   "book": "corpus",
+   "entry": "IVY (Ground).",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "In A Thousand Notable Things , it is stated, \"The juice of Ground Ivy sniffed up into the nostrils out of a spoon, or a saucer, purgeth the head marvellously, and taketh away the greatest and oldest pain thereof that is: the medicine is worth gold, though it is very cheap."
+  },
+  {
+   "n": 13,
+   "book": "corpus",
+   "entry": "ANISEED.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "For the restlessness of languid digestion, a dose of essence of Aniseed in hot water at bedtime is much to be commended."
+  },
+  {
+   "n": 14,
+   "book": "corpus",
+   "entry": "ANEMONE (Wood).",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "When applied in lotions every night for five or six times consecutively, it will heal indolent ulcers;"
+  },
+  {
+   "n": 15,
+   "book": "corpus",
+   "entry": "FERNS.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "which is given as a favourite medicine in pulmonary catarrh."
+  },
+  {
+   "n": 16,
+   "book": "corpus",
+   "entry": "[102] CHESTNUTS (Horse, ",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Of the Horse Chestnut tincture, two or three drops, with a spoonful of water, taken before meals and at bedtime, will cure almost any simple case of piles in a week."
+  },
+  {
+   "n": 17,
+   "book": "corpus",
+   "entry": "MALLOWS.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The laxative properties of the Mallow, both as regards its emollient leaves, and its radix altheoe efficacior , were told of by Cicero and Horace."
+  },
+  {
+   "n": 18,
+   "book": "corpus",
+   "entry": "GRAPES (see also VINE).",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": true,
+   "text": "For this reason, both grapes and honey do good to the affection known as thrush, with sore raw mouth, and tongue in ulcerative white patches, coming on as a derangement of the health."
+  },
+  {
+   "n": 19,
+   "book": "corpus",
+   "entry": "[207] FUMITORY.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The famous physician, John of Milan, extolled Fumitory as a sovereign remedy against malarious fever."
+  },
+  {
+   "n": 20,
+   "book": "corpus",
+   "entry": "BETONY.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Meyrick says, inveterate headaches after resisting every other remedy, have been cured by taking daily at breakfast a decoction made from the leaves and tops of the Wood Betony."
+  },
+  {
+   "n": 21,
+   "book": "corpus",
+   "entry": "PLANTAIN.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Accordingly, Dr. Hale found that, of all his remedies [435] for the toothache, none could compare with the Plantago major ."
+  },
+  {
+   "n": 22,
+   "book": "corpus",
+   "entry": "SKULLCAP.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Likewise, this decoction, in common with an extract of the herb, has been given curatively for intermittent fever and ague, as well as for some depressed, and disordered states of the nervous system."
+  },
+  {
+   "n": 23,
+   "book": "corpus",
+   "entry": "ORANGE.",
+   "predicted_use": true,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "But if the acids of the Orange are greater in quantity than can be properly corrected by the bile (as in persons with a small liver, and feeble digestive powers), they seem, by some prejudicial union with that liquid, to acquire a purgative quality, and to provoke diarrhoea, with colicky pains."
+  },
+  {
+   "n": 24,
+   "book": "corpus",
+   "entry": "FENNEL.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Likewise a hot infusion, made by pouring half-a-pint of boiling water on a teaspoonful of the bruised seeds will comfort belly ache in the infant, if given in teaspoonful doses sweetened with sugar, and will prove an active remedy in promoting female monthly regularity, if taken at the periodical ti"
+  },
+  {
+   "n": 25,
+   "book": "corpus",
+   "entry": "ROSEMARY.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "It helps those that are liver-grown, by opening the obstructions thereof."
+  },
+  {
+   "n": 26,
+   "book": "corpus",
+   "entry": "MALLOWS AND MARSHMALLOWS",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The flowers boiled in oil or water (as every one is disposed) whereunto a little honey and allum is put, is an excellent gargle to wash, cleanse or heal any sore mouth or throat in a short space."
+  },
+  {
+   "n": 27,
+   "book": "corpus",
+   "entry": "YARROW, CALLED NOSE-BLEE",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "and certainly a very profitable herb it is in cramps, and therefore called Militaris."
+  },
+  {
+   "n": 28,
+   "book": "corpus",
+   "entry": "TOMATO (or LOVE APPLE).",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Dr. Bennett declares the Tomato to be the most useful and the least harmful of all known medicines for correcting derangements of the liver."
+  },
+  {
+   "n": 29,
+   "book": "corpus",
+   "entry": "GARLIC, LEEK, and ONION.",
+   "predicted_use": true,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "It is true the Attic husbandmen ate it from remote times, probably in part to drive away by its odour venomous creatures from assailing them;"
+  },
+  {
+   "n": 30,
+   "book": "corpus",
+   "entry": "PIMPERNEL.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "It contains an essential oil and a bitter resin, which are useful as warmly carminative to relieve flatulent indigestion, and to promote the monthly flow in women."
+  },
+  {
+   "n": 31,
+   "book": "corpus",
+   "entry": "[267] HOREHOUND (White a",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "\"For comforting the spleen and liver—get for juice, Pale Horehound."
+  },
+  {
+   "n": 32,
+   "book": "corpus",
+   "entry": "GRASSES.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "It certainly palliates irritation of the urinary passages, and helps to relieve against gravel."
+  },
+  {
+   "n": 33,
+   "book": "corpus",
+   "entry": "FEVERFEW.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The herb is also known as \"Maydeweed,\" because useful against hysterical distempers, to which young women are subject."
+  },
+  {
+   "n": 34,
+   "book": "corpus",
+   "entry": "[248] HEMLOCK and HENBAN",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "This has been applied externally with benefit for scirrhous cancer, and to ease the pain of nervous gout."
+  },
+  {
+   "n": 35,
+   "book": "corpus",
+   "entry": "SUNFLOWER.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": true,
+   "topic_error": false,
+   "text": "Tamarinds are an efficient laxative if enough (from one to two ounces) can be taken at a time: but this quantity is inconvenient, and apt to clog by its excess of sweetness."
+  },
+  {
+   "n": 36,
+   "book": "corpus",
+   "entry": "GRAPES (see also VINE).",
+   "predicted_use": true,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "If eaten to excess, especially by young persons, grapes will make the tongue and the lining membrane of the mouth sore, just as honey often acts."
+  },
+  {
+   "n": 37,
+   "book": "corpus",
+   "entry": "CAMOMILE.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": true,
+   "text": "The bathing with a decoction of Camomile takes away weariness, eases pains, to what part of the body soever they be applied."
+  },
+  {
+   "n": 38,
+   "book": "corpus",
+   "entry": "YEW.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The fresh leaves were administered to three children near Manchester for worms."
+  },
+  {
+   "n": 39,
+   "book": "corpus",
+   "entry": "ORANGE.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The fresh juice of Oranges is antiseptic, and will prevent scurvy if taken in moderation daily."
+  },
+  {
+   "n": 40,
+   "book": "corpus",
+   "entry": "POTATO.",
+   "predicted_use": true,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Our invaluable Potato, which enters so largely into the dietary of all classes, belongs to the Nightshade tribe of [442] dangerous plants, though termed \"solanaceous\" as a natural order because of the sedative properties which its several genera exercise to lull pain."
+  },
+  {
+   "n": 41,
+   "book": "corpus",
+   "entry": "COMFREY.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "[121] The whole plant, beaten to a cataplasm, and applied hot as a poultice, has always been deemed excellent for soothing pain in any tender, inflamed or suppurating part."
+  },
+  {
+   "n": 42,
+   "book": "corpus",
+   "entry": "GOOSEFOOT.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The term, English Mercury, has been given because of its excellent remedial qualities against indigestion, and bears out the proverb: \"Be thou sick or whole, put [229] Mercury in thy koole."
+  },
+  {
+   "n": 43,
+   "book": "corpus",
+   "entry": "CLOVER.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "When administered, on the principle of curative affinity, in much smaller doses, it is singularly beneficial against nervous headaches, with oppression of the brain, acting helpfully within five minutes."
+  },
+  {
+   "n": 44,
+   "book": "corpus",
+   "entry": "JUNIPER.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "These remedies are of service also in catarrh of the urinary passages;"
+  },
+  {
+   "n": 45,
+   "book": "corpus",
+   "entry": "MISTLETOE.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Dr. J. Wilde has shown that the Mistletoe possesses a high repute in rural Hampshire for the cure of St. Vitus's dance, and similar spasmodic nervous complaints."
+  },
+  {
+   "n": 46,
+   "book": "corpus",
+   "entry": "MALLOWS AND MARSHMALLOWS",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "But the roots are of more special use for those purposes, as well for coughs, hoarseness, shortness of breath and wheezings, being boiled in wine, or honeyed water, and drank."
+  },
+  {
+   "n": 47,
+   "book": "corpus",
+   "entry": "TURPENTINE.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Syrup of tar is an officinal medicine in the United States of America for chronic bronchitis, and winter cough."
+  },
+  {
+   "n": 48,
+   "book": "corpus",
+   "entry": "IVY, Common ( Araliaceoe",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": true,
+   "text": "Ivy gum dissolved in vinegar is a good filling for a hollow tooth which is causing neuralgic toothache: and an infusion of the leaves made with cold water, will, after standing for twenty-four hours, relieve sore and smarting eyes if used rather frequently as a lotion."
+  },
+  {
+   "n": 49,
+   "book": "corpus",
+   "entry": "LIQUORICE.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The juice of Liquorice is as effectual in all the diseases of the breast and lungs, the reins and bladder, as the decoction."
+  },
+  {
+   "n": 50,
+   "book": "corpus",
+   "entry": "ROSEMARY.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Rosemary wine, taken in small quantities, acts as a quieting cordial to a heart of which the action is excitable or palpitating, and it relieves ally accompanying dropsy by stimulating the kidneys."
+  },
+  {
+   "n": 51,
+   "book": "corpus",
+   "entry": "MUSTARD.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "When swallowed whole in teaspoonful doses three or four times a day, they exercise a laxative effect mechanically, and are voided without undergoing any perceptible change, only the outer skin being a little softened and mucilaginous."
+  },
+  {
+   "n": 52,
+   "book": "corpus",
+   "entry": "NETTLE.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "\"Burns,\" says Lucomsky, \"may be rapidly cured by applying over them linen cloths well wetted with an alcoholic tincture of the Stinging Nettle prepared from the fresh plant, this being diluted with an equal, or a double quantity of cold water."
+  },
+  {
+   "n": 53,
+   "book": "corpus",
+   "entry": "FEVERFEW.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "An infusion of them made with boiling water and allowed to become cold, will allay any distressing sensitiveness to pain in a highly nervous subject, and will afford relief to the faceache or earache of a dyspeptic or rheumatic person."
+  },
+  {
+   "n": 54,
+   "book": "corpus",
+   "entry": "MINTS. (Pennyroyal, Pepp",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "but the chief purpose to which it has long been devoted, is that of promoting, the monthly flow with women."
+  },
+  {
+   "n": 55,
+   "book": "corpus",
+   "entry": "LILY OF THE VALLEY.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "whilst Gerard advised it for gout."
+  },
+  {
+   "n": 56,
+   "book": "corpus",
+   "entry": "MINTS. (Pennyroyal, Pepp",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "If added to an ordinary embrocation the oil of [336] Pennyroyal increases the reddening and the benumbing (anodyne) effects, acting in the same way as, menthol (oil of Peppermint) for promptly dispelling severe neuralgic pain."
+  },
+  {
+   "n": 57,
+   "book": "corpus",
+   "entry": "[248] HEMLOCK and HENBAN",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "also, they dispense a compound liniment of Henbane, which, when applied to the skin-surface on piline, is of great service for relieving obstinate rheumatic pains."
+  },
+  {
+   "n": 58,
+   "book": "corpus",
+   "entry": "DOCK.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The round-leaved Dock, and the sharp-pointed Dock, together with the bloody-veined Dock (which is very conspicuous because of its veins and petioles abounding in a blood-coloured juice), make respectively with their astringent roots a useful infusion against bleedings and fluxes;"
+  },
+  {
+   "n": 59,
+   "book": "corpus",
+   "entry": "HORSE RADISH ( Radix , a",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Hence it promises to be of signal use for relieving chronic rheumatism, and for remedying scurvy."
+  },
+  {
+   "n": 60,
+   "book": "corpus",
+   "entry": "[495] SCURVY GRASS.",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Externally, the juice will cleanse and heal foul ulcers, and ill-favoured eruptions."
+  },
+  {
+   "n": 61,
+   "book": "corpus",
+   "entry": "HAWTHORN (Whitethorn).",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Haws, when dried, make an infusion which will act on the kidneys;"
+  },
+  {
+   "n": 62,
+   "book": "corpus",
+   "entry": "THE DWARF-ELDER.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Either leaves or bark of Elder, stripped upwards as you gather it, causes vomiting."
+  },
+  {
+   "n": 63,
+   "book": "corpus",
+   "entry": "STRAWBERRY.",
+   "predicted_use": false,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "An infusion of the leaves is of excellent service in Dysentery."
+  },
+  {
+   "n": 64,
+   "book": "corpus",
+   "entry": "PARSLEY.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "and if going still further, it will induce epileptiform convulsions."
+  },
+  {
+   "n": 65,
+   "book": "corpus",
+   "entry": "SPINDLE TREE (Celastraco",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The bark is mildly aperient and causes no nausea, whilst at the same time stimulating the liver somewhat freely."
+  },
+  {
+   "n": 66,
+   "book": "corpus",
+   "entry": "MINTS. (Pennyroyal, Pepp",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "but a measure of caution should be exercised, as was shown a while ago by the school-boy, whom his mother furnished affectionately after the holidays with a bottle of supersaturated pilules to be taken one or two at a time against any incipient catarrh or cold."
+  },
+  {
+   "n": 67,
+   "book": "corpus",
+   "entry": "WORMWOOD.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": ") He in the Virgin troubles none with the cholic, but them that know not themselves (for who knows himself, may easily know all the world."
+  },
+  {
+   "n": 68,
+   "book": "corpus",
+   "entry": "MUSHROOMS.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "They are subject to the depredations of certain animalcules, which excavate the tubers so that they soon become riddled with worms."
+  },
+  {
+   "n": 69,
+   "book": "corpus",
+   "entry": "[207] FUMITORY.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "being found likewise in fields and waste places, but its infusion produces purgative effects."
+  },
+  {
+   "n": 70,
+   "book": "corpus",
+   "entry": "RICE.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "[463] Rice cannot be properly substituted in place of succulent green vegetables dietetically for any length of time, or it would induce scurvy."
+  },
+  {
+   "n": 71,
+   "book": "corpus",
+   "entry": "BOG BEAN (or Marsh-trefo",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "\" The name Buckbean is perhaps a corruption of scorbutus , scurvy;"
+  },
+  {
+   "n": 72,
+   "book": "corpus",
+   "entry": "COLTSFOOT.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The botanical name of Coltsfoot is Tussilago farfara , signifying tussis ago , \"I drive away a cold\";"
+  },
+  {
+   "n": 73,
+   "book": "corpus",
+   "entry": "PARSLEY.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The root acts more readily on the kidneys than other parts of the herb;"
+  },
+  {
+   "n": 74,
+   "book": "corpus",
+   "entry": "CELANDINE (Greater, and ",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Animals poisoned by the greater Celandine have developed active and pernicious congestion of the lungs and liver."
+  },
+  {
+   "n": 75,
+   "book": "corpus",
+   "entry": "SUNDEW.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Dr. Curie, of Paris, fed cats with this plant, and they died subsequently with all the symptoms of lung consumption, their chest organs being afterwards found studded with tubercular deposit though cats are not ordinarily liable to tubercle."
+  },
+  {
+   "n": 76,
+   "book": "corpus",
+   "entry": "WART-WORT, OR WART-WEED.",
+   "predicted_use": false,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "For cancerous excrescences from five to ten drops of the fresh juice, or of the mother tincture (H.) should be given steadily three times a day, this quantity being reduced if it should move the bowels too freely."
+  },
+  {
+   "n": 77,
+   "book": "corpus",
+   "entry": "AGRIMONY.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Provers of the plant have found it produce a \"bilious fever,\" with severe headache, redness of the face, nausea, soreness over the liver, constipation, and high-coloured urine."
+  },
+  {
+   "n": 78,
+   "book": "corpus",
+   "entry": "CARROT.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The seeds are warm and aromatic to the taste, whilst they are slightly diuretic."
+  },
+  {
+   "n": 79,
+   "book": "corpus",
+   "entry": "YEW.",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The symptoms induced by provings of the leaves and juice in toxic quantities, have been sick headache, with giddiness, feeble, faltering pulse, coldness of the extremities, diarrhoea, and general prostration."
+  },
+  {
+   "n": 80,
+   "book": "corpus",
+   "entry": "TOMATO (or LOVE APPLE).",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The Staff of the Cancer Hospital at Brompton have emphatically declared \"they see no ground whatever for supposing that the eating of Tomatoes predisposes to cancer."
+  }
+ ],
+ "protocol": "Fixed seed draw from rules frozen for this audit; items read one by one."
+}

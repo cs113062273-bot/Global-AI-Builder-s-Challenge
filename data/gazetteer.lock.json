@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-11-01T12:39:10.329930+00:00",
+  "file": "data/demo/taxa_gazetteer.json",
+  "sha256": "b354ac834f034bfaa88725c736f26c8a1da72131a54a0bebff43a399664dbb53",
+  "taxa": 10056,
+  "languages": [
+    "en",
+    "el",
+    "sq",
+    "it",
+    "de",
+    "fr",
+    "es",
+    "pt",
+    "tr",
+    "bg",
+    "sr",
+    "hr",
+    "ro",
+    "la",
+    "zh",
+    "hi",
+    "ar",
+    "ru"
+  ],
+  "licence": "CC0-1.0",
+  "url": "https://query.wikidata.org/sparql"
+}

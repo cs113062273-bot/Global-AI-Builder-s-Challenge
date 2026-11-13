@@ -1,0 +1,2068 @@
+{
+  "created_at": "2026-10-20T12:37:59.754658+00:00",
+  "rule": {
+    "region": "GB",
+    "min_region_records": 100,
+    "match": "English vernacular equal to the alias or ending with it as a whole phrase",
+    "scope": "ACCEPTED species in the same genus, absent from the snapshot",
+    "backbone_dataset": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"
+  },
+  "interpretation": "Name-collision signal only. GBIF occurrence counts include casual and cultivated records; they are not historical distributions.",
+  "taxa_sha256": "62b99686a0fc8fcaf556825d834e8297816e7994ced56d78bfa0aa5ae0b8eaa0",
+  "aliases": {
+    "gbif:2927004": {
+      "garden sage": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=garden+sage&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926981&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:26:41.707488+00:00"
+      },
+      "golden sage": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=golden+sage&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926981&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:26:42.637669+00:00"
+      },
+      "culinary sage": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=culinary+sage&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926981&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:26:43.592112+00:00"
+      },
+      "kitchen sage": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=kitchen+sage&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926981&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:26:44.498712+00:00"
+      },
+      "common sage": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+sage&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926981&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:26:45.472205+00:00"
+      },
+      "sage": {
+        "congeners_sharing_name": 100,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=sage&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926981&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:26:47.897379+00:00"
+      }
+    },
+    "gbif:8370958": {
+      "scented mayweed": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=scented+mayweed&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:30.188905+00:00"
+      },
+      "crown mayweed": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=crown+mayweed&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:31.172374+00:00"
+      },
+      "german camomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=german+camomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:32.119977+00:00"
+      },
+      "hungarian chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=hungarian+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:33.106456+00:00"
+      },
+      "scented chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=scented+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:34.083983+00:00"
+      },
+      "wild chamomile": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3103791,
+            "name": "Matricaria discoidea",
+            "shared_vernacular": [
+              "wild chamomile"
+            ],
+            "region_records": 225364,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3103791&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=wild+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:35.094627+00:00"
+      },
+      "german chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=german+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:36.868259+00:00"
+      },
+      "chamomile": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3103791,
+            "name": "Matricaria discoidea",
+            "shared_vernacular": [
+              "False Chamomile",
+              "Rayless Chamomile",
+              "Rayless chamomile"
+            ],
+            "region_records": 225364,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3103791&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:37.844073+00:00"
+      },
+      "german mayweed": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=german+mayweed&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:38.840925+00:00"
+      },
+      "blue chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=blue+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:39.804291+00:00"
+      },
+      "annual chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=annual+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:40.837952+00:00"
+      },
+      "false chamomile": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3103791,
+            "name": "Matricaria discoidea",
+            "shared_vernacular": [
+              "False Chamomile",
+              "false chamomile"
+            ],
+            "region_records": 225364,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3103791&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=false+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:41.837705+00:00"
+      },
+      "true chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=true+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:42.793942+00:00"
+      },
+      "fragrant chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=fragrant+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:43.767457+00:00"
+      },
+      "matricaria": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=matricaria&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:44.754433+00:00"
+      },
+      "sweet false chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=sweet+false+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:45.761584+00:00"
+      },
+      "common chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3103757&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:46.721431+00:00"
+      }
+    },
+    "gbif:5391599": {
+      "english chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=english+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=8424370&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:47.457451+00:00"
+      },
+      "corn chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=corn+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=8424370&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:48.237292+00:00"
+      },
+      "garden chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=garden+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=8424370&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:48.975249+00:00"
+      },
+      "sweet chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=sweet+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=8424370&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:49.777425+00:00"
+      },
+      "chamomile": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=8424370&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:50.479471+00:00"
+      },
+      "noble chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=noble+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=8424370&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:52.336283+00:00"
+      },
+      "roman chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=roman+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=8424370&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:53.124442+00:00"
+      },
+      "russian chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=russian+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=8424370&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:53.854503+00:00"
+      },
+      "common chamomile": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+chamomile&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=8424370&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:54.570566+00:00"
+      }
+    },
+    "gbif:5372513": {
+      "white willow": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 5372512,
+            "name": "Salix rubens",
+            "shared_vernacular": [
+              "Hybrid White Willow",
+              "hybrid white willow"
+            ],
+            "region_records": 810,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5372512&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=white+willow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3039576&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:55.573901+00:00"
+      },
+      "golden willow": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 5373037,
+            "name": "Salix sepulcralis",
+            "shared_vernacular": [
+              "Golden Willow",
+              "golden willow"
+            ],
+            "region_records": 667,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5373037&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=golden+willow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3039576&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:57.453618+00:00"
+      },
+      "cricket bat willow": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=cricket+bat+willow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3039576&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:58.908909+00:00"
+      },
+      "european willow": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 5372875,
+            "name": "Salix myrsinifolia",
+            "shared_vernacular": [
+              "European willow"
+            ],
+            "region_records": 4370,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5372875&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=european+willow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3039576&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:28:59.897500+00:00"
+      }
+    },
+    "gbif:5372829": {
+      "hybrid white willow": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 5372512,
+            "name": "Salix rubens",
+            "shared_vernacular": [
+              "Hybrid White Willow",
+              "hybrid white willow"
+            ],
+            "region_records": 810,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5372512&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=hybrid+white+willow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3039576&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:02.312034+00:00"
+      },
+      "crack willow": {
+        "congeners_sharing_name": 2,
+        "congeners_in_region": [
+          {
+            "gbif_key": 5372638,
+            "name": "Salix pendulina",
+            "shared_vernacular": [
+              "Weeping Crack Willow",
+              "weeping crack willow"
+            ],
+            "region_records": 924,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5372638&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 5372512,
+            "name": "Salix rubens",
+            "shared_vernacular": [
+              "Fahl-Weide (DE); Hohe Weide; Hybrid Crack-willow",
+              "Hybrid Crack Willow",
+              "Hybrid Crack-willow"
+            ],
+            "region_records": 810,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5372512&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=crack+willow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3039576&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:03.238939+00:00"
+      },
+      "brittle willow": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=brittle+willow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3039576&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:06.147768+00:00"
+      },
+      "hybrid crack willow": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 5372512,
+            "name": "Salix rubens",
+            "shared_vernacular": [
+              "Fahl-Weide (DE); Hohe Weide; Hybrid Crack-willow",
+              "Hybrid Crack Willow",
+              "Hybrid Crack-willow"
+            ],
+            "region_records": 810,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5372512&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=hybrid+crack+willow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3039576&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:06.891251+00:00"
+      }
+    },
+    "gbif:3189486": {
+      "common st john s wort": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+st+john+s+wort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:07.660953+00:00"
+      },
+      "klamath weed": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=klamath+weed&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:08.635287+00:00"
+      },
+      "perforate st john s wort": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=perforate+st+john+s+wort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:09.382987+00:00"
+      },
+      "st john s wort": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=st+john+s+wort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:10.106076+00:00"
+      },
+      "touch and heal": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=touch+and+heal&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:11.891616+00:00"
+      },
+      "gammock": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=gammock&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:12.879852+00:00"
+      },
+      "penny john": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=penny+john&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:13.864810+00:00"
+      },
+      "tiptonweed": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=tiptonweed&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:14.846725+00:00"
+      },
+      "goatsbeard": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=goatsbeard&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:15.831159+00:00"
+      },
+      "st johnswort": {
+        "congeners_sharing_name": 58,
+        "congeners_in_region": [
+          {
+            "gbif_key": 6436469,
+            "name": "Hypericum tetrapterum",
+            "shared_vernacular": [
+              "square-stalk St. Johnswort"
+            ],
+            "region_records": 88234,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=6436469&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3189543,
+            "name": "Hypericum humifusum",
+            "shared_vernacular": [
+              "Trailing St. Johnswort",
+              "trailing St. Johnswort"
+            ],
+            "region_records": 36188,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189543&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=st+johnswort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:29:17.432349+00:00"
+      },
+      "klamathweed": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=klamathweed&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:09.030571+00:00"
+      },
+      "st john s grass": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=st+john+s+grass&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:09.782945+00:00"
+      },
+      "racecourseweed": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=racecourseweed&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:10.771430+00:00"
+      },
+      "saint john s wort": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=saint+john+s+wort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:11.556055+00:00"
+      },
+      "rosin rose": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=rosin+rose&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:12.565174+00:00"
+      },
+      "herb john": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=herb+john&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:13.582091+00:00"
+      },
+      "common st johnswort": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+st+johnswort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:14.592349+00:00"
+      },
+      "goatweed": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=goatweed&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189452&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:15.583626+00:00"
+      }
+    },
+    "gbif:2888763": {
+      "garðabruða": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=gar%C3%B0abru%C3%B0a&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888741&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:16.613599+00:00"
+      },
+      "cat s valerian": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=cat+s+valerian&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888741&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:17.341770+00:00"
+      },
+      "valerian": {
+        "congeners_sharing_name": 26,
+        "congeners_in_region": [
+          {
+            "gbif_key": 2888762,
+            "name": "Valeriana dioica",
+            "shared_vernacular": [
+              "Marsh Valerian",
+              "Northern Valerian",
+              "Woods Valerian"
+            ],
+            "region_records": 26604,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2888762&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 4095186,
+            "name": "Valeriana pyrenaica",
+            "shared_vernacular": [
+              "Pyranean Valerian",
+              "Pyrenean Valerian"
+            ],
+            "region_records": 3266,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=4095186&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=valerian&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888741&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:18.695007+00:00"
+      },
+      "garden heliotrope": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=garden+heliotrope&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888741&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:43.865733+00:00"
+      },
+      "garden valerian": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=garden+valerian&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888741&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:44.846657+00:00"
+      },
+      "european valerian": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=european+valerian&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888741&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:45.819316+00:00"
+      },
+      "common valerian": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+valerian&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888741&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:46.845988+00:00"
+      },
+      "allheal": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=allheal&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888741&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:47.811796+00:00"
+      }
+    },
+    "gbif:3118430": {
+      "featherfew": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=featherfew&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3118160&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:48.748933+00:00"
+      },
+      "feather leaved tansy": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=feather+leaved+tansy&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3118160&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:49.695089+00:00"
+      },
+      "feverfew": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=feverfew&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3118160&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:50.662724+00:00"
+      },
+      "common feverfew": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+feverfew&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3118160&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:52.406777+00:00"
+      }
+    },
+    "gbif:8707933": {
+      "hairy peppermint": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=hairy+peppermint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:53.131606+00:00"
+      },
+      "white peppermint": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=white+peppermint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:53.864009+00:00"
+      },
+      "black peppermint": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=black+peppermint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:54.614046+00:00"
+      },
+      "peppermint": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 2927189,
+            "name": "Mentha pulegium",
+            "shared_vernacular": [
+              "peppermint"
+            ],
+            "region_records": 3971,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2927189&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=peppermint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:55.574786+00:00"
+      },
+      "curly mint": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=curly+mint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:57.686438+00:00"
+      }
+    },
+    "gbif:2927175": {
+      "bush mint": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=bush+mint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:58.594270+00:00"
+      },
+      "spearmint": {
+        "congeners_sharing_name": 2,
+        "congeners_in_region": [
+          {
+            "gbif_key": 7923052,
+            "name": "Mentha gracilis",
+            "shared_vernacular": [
+              "Scotch Spearmint",
+              "Scotch spearmint",
+              "Scottish Spearmint"
+            ],
+            "region_records": 278,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=7923052&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=spearmint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:30:59.521260+00:00"
+      },
+      "spear mint": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=spear+mint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:04.622804+00:00"
+      }
+    },
+    "gbif:2927208": {
+      "water mint": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=water+mint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:06.245930+00:00"
+      },
+      "bergamot mint": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=bergamot+mint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:07.261223+00:00"
+      },
+      "lemon mint": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=lemon+mint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:08.188029+00:00"
+      },
+      "mint": {
+        "congeners_sharing_name": 17,
+        "congeners_in_region": [
+          {
+            "gbif_key": 2927192,
+            "name": "Mentha arvensis",
+            "shared_vernacular": [
+              "Common Mint",
+              "Corn Mint",
+              "European Corn Mint"
+            ],
+            "region_records": 40701,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2927192&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 2927190,
+            "name": "Mentha suaveolens",
+            "shared_vernacular": [
+              "Apple Mint",
+              "Apple mint",
+              "Big-leaved Mint"
+            ],
+            "region_records": 4568,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2927190&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 8004895,
+            "name": "Mentha villosa",
+            "shared_vernacular": [
+              "Apple Mint",
+              "Apple-mint",
+              "Bowles Mint"
+            ],
+            "region_records": 1661,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=8004895&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 8172952,
+            "name": "Mentha verticillata",
+            "shared_vernacular": [
+              "Mint",
+              "mint",
+              "whorled mint"
+            ],
+            "region_records": 1080,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=8172952&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 2927174,
+            "name": "Mentha requienii",
+            "shared_vernacular": [
+              "Corsican Mint",
+              "Corsican mint",
+              "creeping mint"
+            ],
+            "region_records": 424,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2927174&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 7923052,
+            "name": "Mentha gracilis",
+            "shared_vernacular": [
+              "Bushy Mint",
+              "Cardiac Mint",
+              "Ginger Mint"
+            ],
+            "region_records": 278,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=7923052&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3893979,
+            "name": "Mentha wirtgeniana",
+            "shared_vernacular": [
+              "Redstem Mint"
+            ],
+            "region_records": 253,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3893979&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 7510173,
+            "name": "Mentha longifolia",
+            "shared_vernacular": [
+              "Biblical mint",
+              "Horse Mint",
+              "silver mint"
+            ],
+            "region_records": 218,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=7510173&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=mint&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:09.573749+00:00"
+      },
+      "aromatic thyme": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=aromatic+thyme&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927173&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:26.462675+00:00"
+      }
+    },
+    "gbif:3120060": {
+      "old man s mustard": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=old+man+s+mustard&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:27.714162+00:00"
+      },
+      "yarrow milfoil": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=yarrow+milfoil&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:28.919802+00:00"
+      },
+      "arrowroot": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=arrowroot&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:30.124711+00:00"
+      },
+      "carpenter s weed": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=carpenter+s+weed&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:30.890249+00:00"
+      },
+      "hundred leaved grass": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=hundred+leaved+grass&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:32.130023+00:00"
+      },
+      "bloodwort": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=bloodwort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:33.382036+00:00"
+      },
+      "plumajillo": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=plumajillo&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:34.602882+00:00"
+      },
+      "old man s pepper": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=old+man+s+pepper&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:35.529691+00:00"
+      },
+      "knight s milfoil": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=knight+s+milfoil&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:36.482738+00:00"
+      },
+      "common yarrow": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+yarrow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:37.663237+00:00"
+      },
+      "devil s plaything": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=devil+s+plaything&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:38.436909+00:00"
+      },
+      "milfoil": {
+        "congeners_sharing_name": 4,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=milfoil&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:39.707100+00:00"
+      },
+      "northern yarrow": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=northern+yarrow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:44.778818+00:00"
+      },
+      "gordaldo": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=gordaldo&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:46.008184+00:00"
+      },
+      "bad man s plaything": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=bad+man+s+plaything&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:46.727489+00:00"
+      },
+      "field hop": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=field+hop&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:47.964340+00:00"
+      },
+      "devil s nettle": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=devil+s+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:48.777749+00:00"
+      },
+      "dog daisy": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=dog+daisy&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:50.004130+00:00"
+      },
+      "dog fennel": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=dog+fennel&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:51.236561+00:00"
+      },
+      "yarrow": {
+        "congeners_sharing_name": 19,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3120333,
+            "name": "Achillea ptarmica",
+            "shared_vernacular": [
+              "Pearl Yarrow",
+              "Sneezeweed Yarrow",
+              "Sneezewort Yarrow"
+            ],
+            "region_records": 94728,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3120333&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3120284,
+            "name": "Achillea filipendulina",
+            "shared_vernacular": [
+              "Fern Leaf Yarrow",
+              "Fern-leaf Yarrow",
+              "Fern-leaf yarrow"
+            ],
+            "region_records": 1025,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3120284&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3120024,
+            "name": "Achillea nobilis",
+            "shared_vernacular": [
+              "Noble Yarrow",
+              "Noble yarrow",
+              "noble yarrow"
+            ],
+            "region_records": 542,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3120024&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=yarrow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:31:52.670759+00:00"
+      },
+      "knyghten": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=knyghten&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:11.356789+00:00"
+      },
+      "western yarrow": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=western+yarrow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:12.624136+00:00"
+      },
+      "eerie": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=eerie&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:13.825095+00:00"
+      },
+      "nosebleed plant": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=nosebleed+plant&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:15.012859+00:00"
+      },
+      "milenrama": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=milenrama&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:16.246555+00:00"
+      },
+      "death flower": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=death+flower&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3119995&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:17.490285+00:00"
+      }
+    },
+    "gbif:3152520": {
+      "common marsh mallow": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+marsh+mallow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3152518&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:18.440970+00:00"
+      },
+      "common marshmallow": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+marshmallow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3152518&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:19.387327+00:00"
+      },
+      "european marsh mallow": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=european+marsh+mallow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3152518&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:20.328839+00:00"
+      },
+      "white mallow": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=white+mallow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3152518&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:21.260459+00:00"
+      },
+      "marshmallow": {
+        "congeners_sharing_name": 3,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3152521,
+            "name": "Althaea hirsuta",
+            "shared_vernacular": [
+              "Hairy marshmallow",
+              "hairy marshmallow",
+              "rough marshmallow"
+            ],
+            "region_records": 936,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3152521&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=marshmallow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3152518&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:22.215742+00:00"
+      },
+      "marsh mallow": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3152521,
+            "name": "Althaea hirsuta",
+            "shared_vernacular": [
+              "Rough Marsh-mallow",
+              "hairy marsh-mallow",
+              "rough marsh-mallow"
+            ],
+            "region_records": 936,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3152521&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=marsh+mallow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3152518&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:26.004893+00:00"
+      }
+    },
+    "gbif:3189767": {
+      "broadleaf plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=broadleaf+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:27.070264+00:00"
+      },
+      "broad leaved plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=broad+leaved+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:28.066142+00:00"
+      },
+      "grand plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=grand+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:29.058122+00:00"
+      },
+      "great plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=great+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:30.010020+00:00"
+      },
+      "greater plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=greater+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:30.973817+00:00"
+      },
+      "nipple seed plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=nipple+seed+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:31.962034+00:00"
+      },
+      "ratstail plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=ratstail+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:32.976714+00:00"
+      },
+      "common plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:33.957579+00:00"
+      },
+      "plantain": {
+        "congeners_sharing_name": 51,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3189739,
+            "name": "Plantago coronopus",
+            "shared_vernacular": [
+              "Buck's Horn Plantain",
+              "Buck's-Horn Plantain",
+              "Buck's-horn Plantain"
+            ],
+            "region_records": 69135,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189739&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3189747,
+            "name": "Plantago media",
+            "shared_vernacular": [
+              "Hoary Plantain",
+              "Hoary plantain",
+              "hoary plantain"
+            ],
+            "region_records": 66940,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189747&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3189755,
+            "name": "Plantago maritima",
+            "shared_vernacular": [
+              "Saltmarsh Plantain",
+              "Sea Plantain",
+              "Seashore Plantain"
+            ],
+            "region_records": 62964,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189755&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3189762,
+            "name": "Plantago arenaria",
+            "shared_vernacular": [
+              "Branched Plantain",
+              "Sand Plantain",
+              "branched plantain"
+            ],
+            "region_records": 340,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189762&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 7303104,
+            "name": "Plantago afra",
+            "shared_vernacular": [
+              "African plantain",
+              "Glandular Plantain",
+              "glandular plantain"
+            ],
+            "region_records": 110,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=7303104&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:32:35.596137+00:00"
+      },
+      "rippleseed plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=rippleseed+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:23.121363+00:00"
+      },
+      "whiteman s foot": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=whiteman+s+foot&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:23.965781+00:00"
+      },
+      "buckhorn plantain": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3189739,
+            "name": "Plantago coronopus",
+            "shared_vernacular": [
+              "Buckhorn plantain",
+              "buckhorn plantain"
+            ],
+            "region_records": 69135,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189739&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=buckhorn+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:25.167487+00:00"
+      },
+      "ripple seed plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=ripple+seed+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:26.121163+00:00"
+      },
+      "large plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=large+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:27.103321+00:00"
+      }
+    },
+    "gbif:8208358": {
+      "rib grass": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=rib+grass&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:28.335743+00:00"
+      },
+      "lanceleaf plantain": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3189747,
+            "name": "Plantago media",
+            "shared_vernacular": [
+              "lanceleaf plantain"
+            ],
+            "region_records": 66940,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189747&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=lanceleaf+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:29.803405+00:00"
+      },
+      "lamb s tongue": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=lamb+s+tongue&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:30.552906+00:00"
+      },
+      "narrowleaf plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=narrowleaf+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:31.790053+00:00"
+      },
+      "buckhorn plantain": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3189739,
+            "name": "Plantago coronopus",
+            "shared_vernacular": [
+              "Buckhorn plantain",
+              "buckhorn plantain"
+            ],
+            "region_records": 69135,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3189739&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=buckhorn+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:25.167487+00:00"
+      },
+      "narrow leaved plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=narrow+leaved+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:33.001650+00:00"
+      },
+      "ribleaf": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=ribleaf&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:34.335888+00:00"
+      },
+      "ribwort": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=ribwort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:35.544343+00:00"
+      },
+      "ribwort plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=ribwort+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:36.707465+00:00"
+      },
+      "buckhorn": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=buckhorn&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:37.986265+00:00"
+      },
+      "narrow leaved ribwort": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=narrow+leaved+ribwort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:39.159540+00:00"
+      },
+      "german psyllium": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=german+psyllium&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:40.337824+00:00"
+      },
+      "ripplegrass": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=ripplegrass&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:41.515845+00:00"
+      },
+      "wild sago": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=wild+sago&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:42.708258+00:00"
+      },
+      "lanceleaf indianwheat": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=lanceleaf+indianwheat&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:43.883123+00:00"
+      },
+      "narrow eaved plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=narrow+eaved+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:45.125932+00:00"
+      },
+      "lance leaved plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=lance+leaved+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:46.283327+00:00"
+      },
+      "ribgrass": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=ribgrass&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:47.455911+00:00"
+      },
+      "small plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=small+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:48.591478+00:00"
+      },
+      "narrow leaf plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=narrow+leaf+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:49.744521+00:00"
+      },
+      "english plantain": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=english+plantain&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:50.997435+00:00"
+      },
+      "english plantai": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=english+plantai&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3189695&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:52.180051+00:00"
+      }
+    },
+    "gbif:7960979": {
+      "wild nettle": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=wild+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:53.103713+00:00"
+      },
+      "giant nettle": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=giant+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:54.005953+00:00"
+      },
+      "european nettle": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=european+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:55.015039+00:00"
+      },
+      "tall nettle": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=tall+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:55.937386+00:00"
+      },
+      "california nettle": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=california+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:56.860712+00:00"
+      },
+      "common nettle": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:57.824311+00:00"
+      },
+      "slender nettle": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=slender+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:33:58.815167+00:00"
+      },
+      "stinging nettle": {
+        "congeners_sharing_name": 3,
+        "congeners_in_region": [
+          {
+            "gbif_key": 5361815,
+            "name": "Urtica urens",
+            "shared_vernacular": [
+              "English Stinging Nettle",
+              "English stinging nettle",
+              "Lesser Stinging Nettle"
+            ],
+            "region_records": 50854,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5361815&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=stinging+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:01.198664+00:00"
+      },
+      "nettle": {
+        "congeners_sharing_name": 18,
+        "congeners_in_region": [
+          {
+            "gbif_key": 5361815,
+            "name": "Urtica urens",
+            "shared_vernacular": [
+              "Annual Nettle",
+              "Burning Nettle",
+              "Dog Nettle"
+            ],
+            "region_records": 50854,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5361815&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 5670646,
+            "name": "Urtica pilulifera",
+            "shared_vernacular": [
+              "Roman Nettle",
+              "Roman nettle",
+              "roman nettle"
+            ],
+            "region_records": 130,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5670646&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 7602322,
+            "name": "Urtica incisa",
+            "shared_vernacular": [
+              "Australian Nettle",
+              "Australian swamp nettle",
+              "Scrub Nettle"
+            ],
+            "region_records": 101,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=7602322&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:04.024684+00:00"
+      },
+      "common stinging nettle": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+stinging+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:18.267050+00:00"
+      },
+      "big sting nettle": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=big+sting+nettle&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2984391&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:19.163645+00:00"
+      }
+    },
+    "gbif:10902460": {
+      "rosemary": {
+        "congeners_sharing_name": 2,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=rosemary&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926981&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:19.905242+00:00"
+      }
+    },
+    "gbif:5341442": {
+      "common thyme": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+thyme&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926960&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:22.971227+00:00"
+      },
+      "thyme": {
+        "congeners_sharing_name": 24,
+        "congeners_in_region": [
+          {
+            "gbif_key": 5341449,
+            "name": "Thymus praecox",
+            "shared_vernacular": [
+              "Creeping Thyme",
+              "Mother Of Thyme",
+              "Mother of Thyme"
+            ],
+            "region_records": 113401,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5341449&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 5341443,
+            "name": "Thymus pulegioides",
+            "shared_vernacular": [
+              "Creeping Thyme",
+              "Large Thyme",
+              "Large Wild Thyme"
+            ],
+            "region_records": 6762,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5341443&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 6409622,
+            "name": "Thymus serpyllum",
+            "shared_vernacular": [
+              "Breckland Thyme",
+              "Breckland Wild Thyme",
+              "Breckland thyme"
+            ],
+            "region_records": 1347,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=6409622&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=thyme&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926960&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:24.253155+00:00"
+      },
+      "garden thyme": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=garden+thyme&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926960&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:46.143177+00:00"
+      },
+      "english thyme": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=english+thyme&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2926960&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:47.161812+00:00"
+      }
+    },
+    "gbif:2888728": {
+      "common elderberry": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 6369819,
+            "name": "Sambucus canadensis",
+            "shared_vernacular": [
+              "Common Elderberry",
+              "common elderberry"
+            ],
+            "region_records": 409,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=6369819&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+elderberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888721&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:48.103809+00:00"
+      },
+      "black elderberry": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 6369819,
+            "name": "Sambucus canadensis",
+            "shared_vernacular": [
+              "American Black Elderberry",
+              "American black elderberry",
+              "black elderberry"
+            ],
+            "region_records": 409,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=6369819&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=black+elderberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888721&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:49.853715+00:00"
+      },
+      "european elderberry": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=european+elderberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888721&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:50.813171+00:00"
+      },
+      "european black elder": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=european+black+elder&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888721&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:51.788818+00:00"
+      },
+      "elderberry": {
+        "congeners_sharing_name": 9,
+        "congeners_in_region": [
+          {
+            "gbif_key": 2888723,
+            "name": "Sambucus racemosa",
+            "shared_vernacular": [
+              "American red elderberry",
+              "Coastal Red Elderberry",
+              "European Red Elderberry"
+            ],
+            "region_records": 6636,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2888723&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 2888722,
+            "name": "Sambucus ebulus",
+            "shared_vernacular": [
+              "Dwarf elderberry",
+              "dwarf elderberry"
+            ],
+            "region_records": 4798,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2888722&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 6369819,
+            "name": "Sambucus canadensis",
+            "shared_vernacular": [
+              "American Black Elderberry",
+              "American black elderberry",
+              "American elderberry"
+            ],
+            "region_records": 409,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=6369819&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=elderberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888721&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:34:53.036607+00:00"
+      },
+      "elder": {
+        "congeners_sharing_name": 16,
+        "congeners_in_region": [
+          {
+            "gbif_key": 2888723,
+            "name": "Sambucus racemosa",
+            "shared_vernacular": [
+              "European Red Elder",
+              "European red elder",
+              "Pacific Coast Red Elder"
+            ],
+            "region_records": 6636,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2888723&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 2888722,
+            "name": "Sambucus ebulus",
+            "shared_vernacular": [
+              "Dwarf Elder",
+              "danewort, dwarf elder",
+              "dwarf elder"
+            ],
+            "region_records": 4798,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2888722&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 6369819,
+            "name": "Sambucus canadensis",
+            "shared_vernacular": [
+              "American Elder",
+              "American elder",
+              "Canadian elder"
+            ],
+            "region_records": 409,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=6369819&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=elder&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888721&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:00.716401+00:00"
+      },
+      "europen elder": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=europen+elder&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888721&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:12.382519+00:00"
+      },
+      "black elder": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=black+elder&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888721&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:13.360092+00:00"
+      },
+      "west indian elder": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=west+indian+elder&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888721&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:14.457583+00:00"
+      },
+      "european black elderberry": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=european+black+elderberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2888721&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:15.444165+00:00"
+      }
+    },
+    "gbif:5341501": {
+      "lemon balm": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=lemon+balm&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927330&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:16.422455+00:00"
+      },
+      "tea balm": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=tea+balm&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927330&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:17.449026+00:00"
+      },
+      "lemonbalm": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=lemonbalm&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927330&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:18.427835+00:00"
+      },
+      "bee herb": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=bee+herb&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927330&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:19.398449+00:00"
+      },
+      "sweet balm": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=sweet+balm&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927330&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:20.346920+00:00"
+      },
+      "balm": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=balm&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927330&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:21.346777+00:00"
+      },
+      "garden balm": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=garden+balm&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927330&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:22.303282+00:00"
+      },
+      "common balm": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+balm&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927330&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:23.221982+00:00"
+      },
+      "beebalm": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=beebalm&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927330&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:24.232192+00:00"
+      },
+      "melissa": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=melissa&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927330&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:25.181811+00:00"
+      }
+    },
+    "gbif:2927305": {
+      "lavender": {
+        "congeners_sharing_name": 29,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=lavender&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927302&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:27.217639+00:00"
+      },
+      "common lavender": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+lavender&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927302&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:53.018956+00:00"
+      },
+      "english lavendar": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=english+lavendar&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927302&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:53.805454+00:00"
+      },
+      "garden lavender": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=garden+lavender&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927302&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:54.617978+00:00"
+      },
+      "english lavender": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=english+lavender&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2927302&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:55.361528+00:00"
+      }
+    },
+    "gbif:2965732": {
+      "drop": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=drop&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2965731&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:56.165407+00:00"
+      },
+      "licorice": {
+        "congeners_sharing_name": 5,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=licorice&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2965731&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:35:57.142142+00:00"
+      },
+      "liquorice": {
+        "congeners_sharing_name": 4,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=liquorice&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2965731&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:04.342510+00:00"
+      },
+      "liquorice root": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=liquorice+root&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2965731&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:08.870555+00:00"
+      },
+      "sweetwood": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=sweetwood&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2965731&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:09.570521+00:00"
+      },
+      "cultivated licorice": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=cultivated+licorice&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2965731&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:10.344009+00:00"
+      },
+      "licorice root": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=licorice+root&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=2965731&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:11.135840+00:00"
+      }
+    },
+    "gbif:5414995": {
+      "purple foxglove": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=purple+foxglove&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3172032&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:12.173208+00:00"
+      },
+      "common foxglove": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+foxglove&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3172032&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:13.287745+00:00"
+      },
+      "fairy cap": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=fairy+cap&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3172032&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:14.424510+00:00"
+      },
+      "digitalis": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=digitalis&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3172032&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:15.449454+00:00"
+      },
+      "foxglove": {
+        "congeners_sharing_name": 10,
+        "congeners_in_region": [
+          {
+            "gbif_key": 5414990,
+            "name": "Digitalis lutea",
+            "shared_vernacular": [
+              "Small Yellow Foxglove",
+              "Straw Foxglove",
+              "Straw foxglove"
+            ],
+            "region_records": 372,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5414990&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=foxglove&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3172032&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:17.344356+00:00"
+      }
+    },
+    "gbif:3121319": {
+      "absinthe": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=absinthe&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:26.447380+00:00"
+      },
+      "common sagewort": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3121461,
+            "name": "Artemisia campestris",
+            "shared_vernacular": [
+              "Common Sagewort",
+              "common sagewort"
+            ],
+            "region_records": 988,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3121461&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+sagewort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:27.463693+00:00"
+      },
+      "absinthe wormwood": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=absinthe+wormwood&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:29.278571+00:00"
+      },
+      "wormwood": {
+        "congeners_sharing_name": 88,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3120946,
+            "name": "Artemisia vulgaris",
+            "shared_vernacular": [
+              "Common Wormwood",
+              "Common wormwood",
+              "Eurasian Wormwood"
+            ],
+            "region_records": 169953,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3120946&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3121650,
+            "name": "Artemisia maritima",
+            "shared_vernacular": [
+              "Sea Wormwood",
+              "sea wormwood"
+            ],
+            "region_records": 5859,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3121650&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3121461,
+            "name": "Artemisia campestris",
+            "shared_vernacular": [
+              "Field Wormwood",
+              "Pacific Wormwood",
+              "Pacific wormwood"
+            ],
+            "region_records": 988,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3121461&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3121226,
+            "name": "Artemisia biennis",
+            "shared_vernacular": [
+              "Biennial Wormwood",
+              "Biennial wormwood",
+              "biennial wormwood"
+            ],
+            "region_records": 321,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3121226&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3121391,
+            "name": "Artemisia stelleriana",
+            "shared_vernacular": [
+              "Beach Wormwood",
+              "Beach wormwood",
+              "Hoary Wormwood"
+            ],
+            "region_records": 306,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3121391&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 8042568,
+            "name": "Artemisia abrotanum",
+            "shared_vernacular": [
+              "Southern Wormwood",
+              "southern wormwood"
+            ],
+            "region_records": 245,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=8042568&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3121563,
+            "name": "Artemisia norvegica",
+            "shared_vernacular": [
+              "Highland Wormwood",
+              "Norwegian Wormwood",
+              "alpine wormwood"
+            ],
+            "region_records": 198,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3121563&country=GB&limit=0"
+          },
+          {
+            "gbif_key": 3121581,
+            "name": "Artemisia dracunculus",
+            "shared_vernacular": [
+              "Dragon Wormwood",
+              "Linear-leaved Wormwood",
+              "Silky Wormwood"
+            ],
+            "region_records": 167,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3121581&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=wormwood&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:36:31.010190+00:00"
+      },
+      "absinth sagewort": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=absinth+sagewort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:37:53.076740+00:00"
+      },
+      "wormwood plant": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=wormwood+plant&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:37:54.051182+00:00"
+      },
+      "lad s love": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=lad+s+love&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:37:54.788355+00:00"
+      },
+      "common wormwood": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 3120946,
+            "name": "Artemisia vulgaris",
+            "shared_vernacular": [
+              "Common Wormwood",
+              "Common wormwood",
+              "common wormwood"
+            ],
+            "region_records": 169953,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=3120946&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=common+wormwood&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:37:55.733925+00:00"
+      },
+      "absinthium": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=absinthium&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:37:56.734959+00:00"
+      },
+      "absinth wormwood": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=absinth+wormwood&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:37:57.750515+00:00"
+      },
+      "absinthe sagewort": {
+        "congeners_sharing_name": 0,
+        "congeners_in_region": [],
+        "search_url": "https://api.gbif.org/v1/species/search?q=absinthe+sagewort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:37:58.690716+00:00"
+      },
+      "old man": {
+        "congeners_sharing_name": 1,
+        "congeners_in_region": [
+          {
+            "gbif_key": 8042568,
+            "name": "Artemisia abrotanum",
+            "shared_vernacular": [
+              "Old-man",
+              "old-man"
+            ],
+            "region_records": 245,
+            "region_records_url": "https://api.gbif.org/v1/occurrence/search?taxonKey=8042568&country=GB&limit=0"
+          }
+        ],
+        "search_url": "https://api.gbif.org/v1/species/search?q=old+man&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=3120641&status=ACCEPTED&rank=SPECIES&limit=100",
+        "retrieved_at": "2026-10-20T12:37:59.754658+00:00"
+      }
+    }
+  }
+}

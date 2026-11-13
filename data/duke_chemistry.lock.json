@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-11-02T05:12:58.059255+00:00",
+  "archive": "https://ndownloader.figshare.com/files/43363335",
+  "archive_sha256": "ff325bc477c355799d12194e2d172c9e181ba44e59056c5ca97f41db595b7d19",
+  "file": "data/demo/duke_chemistry.json",
+  "sha256": "7f4e60285f5b040422dec6755578baff7147166d389900a509db3cad8efd494f",
+  "licence": "CC0-1.0",
+  "species_with_chemistry": 2058,
+  "species_with_topic_activity": 1459,
+  "chemicals": 23004,
+  "widespread_chemicals": 53,
+  "widespread_threshold": 0.08
+}

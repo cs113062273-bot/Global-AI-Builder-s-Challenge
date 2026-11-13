@@ -1,0 +1,157 @@
+{
+ "tier": "BLIND_FREE_TEXT_ROUND_8",
+ "written_at": "2026-11-03",
+ "rule": "Ten short texts in languages and styles a reviewer might paste, with the expected genus and use for each plant, written before the one blind run and not edited after. A name counts when the expected genus leads its candidates; a use counts when any statement carries the expected use.",
+ "script_sha256_at_first_run": "6579c6397191f3db691a71c3f05838547b6cf4442e4565752d357730410d2c3b",
+ "texts": {
+  "albanian": "Çaji i sherebelës pihet për dhimbje fyti. Gjethet e hithrës zihen dhe pihen për anemi. Lulet e kamomilit përdoren për sytë.",
+  "bulgarian": "Чай от лайка се пие при болки в стомаха. Жълт кантарион се използва за рани и изгаряния.",
+  "turkish": "Ihlamur çayı soğuk algınlığı için içilir. Adaçayı boğaz ağrısı için gargara yapılır.",
+  "portuguese": "O chá de erva-cidreira é usado para a insônia e a ansiedade. As folhas de eucalipto são fervidas para a tosse.",
+  "romanian": "Ceaiul de mușețel se bea pentru durerile de stomac. Frunzele de pătlagină se pun pe răni.",
+  "spanish": "La ruda se usa contra los dolores menstruales y el romero para el reumatismo.",
+  "english_1650": "Wormwood is a great help to the stomach and expels worms. The juice of Celandine is good to take away the dimness of the sight.",
+  "gora_fieldnotes": "In Albanian villages of the Gora region, the aerial parts of Teucrium chamaedrys are boiled and the decoction is drunk for diabetes. Juniper berries (Juniperus communis) are chewed against kidney stones, and walnut leaves are used in baths for skin rashes.",
+  "croatian": "Čaj od lipe pije se protiv prehlade i kašlja, a list koprive za reumu.",
+  "german_1850": "Der Wermuth ist ein bewährtes Mittel bei Magenschwäche. Holunderblüthen treiben den Schweiß."
+ },
+ "expected": {
+  "albanian": [
+   {
+    "genus": "Salvia",
+    "use": "oral throat care"
+   },
+   {
+    "genus": "Urtica",
+    "use": "anaemia"
+   },
+   {
+    "genus": "Matricaria",
+    "use": "eye"
+   }
+  ],
+  "bulgarian": [
+   {
+    "genus": "Matricaria",
+    "use": "digestive symptoms"
+   },
+   {
+    "genus": "Hypericum",
+    "use": "wounds"
+   }
+  ],
+  "turkish": [
+   {
+    "genus": "Tilia",
+    "use": "respiratory"
+   },
+   {
+    "genus": "Salvia",
+    "use": "oral throat care"
+   }
+  ],
+  "portuguese": [
+   {
+    "genus": "Melissa|Lippia|Cymbopogon",
+    "use": "sleep"
+   },
+   {
+    "genus": "Eucalyptus",
+    "use": "cough"
+   }
+  ],
+  "romanian": [
+   {
+    "genus": "Matricaria",
+    "use": "digestive symptoms"
+   },
+   {
+    "genus": "Plantago",
+    "use": "wounds"
+   }
+  ],
+  "spanish": [
+   {
+    "genus": "Ruta",
+    "use": "menstrual"
+   },
+   {
+    "genus": "Salvia|Rosmarinus",
+    "use": "joint gout|pain"
+   }
+  ],
+  "english_1650": [
+   {
+    "genus": "Artemisia",
+    "use": "parasites"
+   },
+   {
+    "genus": "Chelidonium",
+    "use": "eye"
+   }
+  ],
+  "gora_fieldnotes": [
+   {
+    "genus": "Teucrium",
+    "use": "diabetes"
+   },
+   {
+    "genus": "Juniperus",
+    "use": "kidney stones"
+   },
+   {
+    "genus": "Juglans",
+    "use": "skin"
+   }
+  ],
+  "croatian": [
+   {
+    "genus": "Tilia",
+    "use": "respiratory"
+   },
+   {
+    "genus": "Urtica",
+    "use": "pain|joint gout"
+   }
+  ],
+  "german_1850": [
+   {
+    "genus": "Artemisia",
+    "use": "digestive symptoms"
+   },
+   {
+    "genus": "Sambucus",
+    "use": null
+   }
+  ]
+ },
+ "first_run": {
+  "run_at": "2026-11-03T14:20+08:00",
+  "names_leading": [
+   19,
+   22
+  ],
+  "uses": [
+   15,
+   21
+  ],
+  "other_leading_names": [
+   [
+    "bulgarian",
+    "Чай",
+    "Camellia sinensis"
+   ],
+   [
+    "turkish",
+    "soğuk",
+    "Salix alba"
+   ],
+   [
+    "portuguese",
+    "chá",
+    "Camellia sinensis"
+   ]
+  ]
+ },
+ "caveat": "The first run is the blind figure. The current figure follows fixes the first run prompted (Bulgarian detection, tea as a drink, short local names, inflection), so it is a development figure."
+}

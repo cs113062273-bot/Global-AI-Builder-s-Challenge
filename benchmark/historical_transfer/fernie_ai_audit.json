@@ -1,0 +1,24 @@
+{
+  "reviewer": "Claude (AI model) reading the stored support span. NOT a human domain expert; not gold.",
+  "reviewed_at": "2026-10-20T12:22:45.669469+00:00",
+  "default_verdict": "SUBJECT",
+  "policy": "Primary metrics use records whose AI verdict is SUBJECT. All-record metrics are reported alongside. Verdicts were assigned from the support spans before any resolver evaluation on this set.",
+  "verdicts": {
+    "fernie-3": {
+      "verdict": "MODERNIZATION_HOMONYM",
+      "note": "Author writes genus Pimpinella (anise). GBIF genus match returned Sanguisorba, a homonym/synonym collision. The intended referent is Pimpinella anisum; out of the 24-taxon snapshot either way."
+    },
+    "fernie-70": {
+      "verdict": "ONE_OF_SEVERAL",
+      "note": "Section covers three marigolds; the first binomial (corn marigold) is one of several subjects."
+    },
+    "fernie-84": {
+      "verdict": "ONE_OF_SEVERAL",
+      "note": "Section covers pea and bean; the binomial names the kidney bean only."
+    },
+    "fernie-135": {
+      "verdict": "COMPARISON_PLANT",
+      "note": "Pulmonaria (lungwort) is named as a relative of viper's bugloss, not the section subject (Echium vulgare)."
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "created_at": "2026-11-02T04:21:37.357208+00:00",
+  "seed": 20261108,
+  "items": [
+    {
+      "id": "S1",
+      "source": "Fernie 1897",
+      "plant": "Periwinkle",
+      "sentence": "If gathered in the Spring, and made into a syrup, they will impart all their virtues, and this is excellent to keep the bowels of children gently open, as well as to overcome habitual constipation in grown persons.",
+      "topic": "digestive symptoms"
+    },
+    {
+      "id": "S2",
+      "source": "Fernie 1897",
+      "plant": "[296] Knapweed (The Lesser)",
+      "sentence": "It has been found useful in strengthless indigestion, especially when this is complicated with sluggish torpor of the liver.",
+      "topic": "digestive symptoms"
+    },
+    {
+      "id": "S3",
+      "source": "Fernie 1897",
+      "plant": "Goosegrass",
+      "sentence": "by which plan, after a short [233] time, he dispersed very frightful tumours in the breast.",
+      "topic": "inflammation"
+    },
+    {
+      "id": "S4",
+      "source": "Fernie 1897",
+      "plant": "Fennel",
+      "sentence": "This likewise proves of service as a poultice to resolve chronic swellings.",
+      "topic": "inflammation"
+    },
+    {
+      "id": "S5",
+      "source": "Fernie 1897",
+      "plant": "Periwinkle",
+      "sentence": "The flowers of the greater Periwinkle are gently purgative, but lose their effect by drying.",
+      "topic": "constipation"
+    },
+    {
+      "id": "S6",
+      "source": "Fernie 1897",
+      "plant": "[296] Knapweed (The Lesser)",
+      "sentence": "Dr. Withering relates that a decoction made from these hard heads has afforded at least a temporary relief in cases of diabetes mellitus, \"by diminishing the quantity of urine, and dispelling the sweetness.",
+      "topic": "diabetes"
+    },
+    {
+      "id": "S7",
+      "source": "Fernie 1897",
+      "plant": "Spurge",
+      "sentence": "The botanical title Spurge is derived from expurgare , to act as a purgative, because of the acrid juice possessing this property.",
+      "topic": "constipation"
+    },
+    {
+      "id": "S8",
+      "source": "Fernie 1897",
+      "plant": "[267] Horehound (White And Black)",
+      "sentence": "It doth wonderfully, and above credit, ease such as have been long sicke of any consumption of the lungs;",
+      "topic": "respiratory"
+    },
+    {
+      "id": "S9",
+      "source": "Fernie 1897",
+      "plant": "[248] Hemlock And Henbane",
+      "sentence": "\" \"This tree,\" says Lyte, \"is altogether venomous and against man's nature;",
+      "topic": "poison bites"
+    },
+    {
+      "id": "S10",
+      "source": "Fernie 1897",
+      "plant": "Yew",
+      "sentence": "The juice of the tree and of its leaves is a rapidly fatal poison, the symptoms corresponding in a very remarkable way with those which follow the bites of venomous snakes.",
+      "topic": "poison bites"
+    },
+    {
+      "id": "S11",
+      "source": "Fernie 1897",
+      "plant": "Hyssop",
+      "sentence": "Its decoction is milder of action, and proves beneficial [280] in cases of jaundice.",
+      "topic": "liver jaundice"
+    },
+    {
+      "id": "S12",
+      "source": "Fernie 1897",
+      "plant": "Tarragon",
+      "sentence": "to which, as to other Dragon herbs, was ascribed the faculty of curing the bites and stings of venomous beasts, and of mad dogs.",
+      "topic": "poison bites"
+    },
+    {
+      "id": "S13",
+      "source": "Fernie 1897",
+      "plant": "Lime Tree, Flowers Of ( Tiliaceoe )",
+      "sentence": "\" [318] Hoffman knew a case of chronic epilepsy recovered by a use of the flowers in infusion drunk as tea.",
+      "topic": "epilepsy"
+    },
+    {
+      "id": "S14",
+      "source": "Fernie 1897",
+      "plant": "Thistles",
+      "sentence": "They act as a demulcent in catarrh and pleurisy, being also a favourite food of Goldfinches.",
+      "topic": "respiratory"
+    },
+    {
+      "id": "S15",
+      "source": "Culpeper 1850",
+      "plant": "Plantain",
+      "sentence": "The juice or decoction made either of itself, or other things of the like nature, is of much use and good effect for old and hollow ulcers that are hard to be cured, and for cankers and sores in the mouth or privy parts of man or woman;",
+      "topic": "wounds"
+    },
+    {
+      "id": "S16",
+      "source": "Fernie 1897",
+      "plant": "Woodsorrell ( See Also \"Docks.\" )",
+      "sentence": "But too habitual use of such a salad or sauce has led to the formation of gouty crystals (oxalate of lime) in the urine, with considerable irritation of the kidneys.",
+      "topic": "kidney stones"
+    },
+    {
+      "id": "S17",
+      "source": "Fernie 1897",
+      "plant": "Clover",
+      "sentence": "The likelihood is that whatever virtue the red clover can boast for counteracting a scrofulous disposition, and as antidotal to cancer, resides in its highly-elaborated lime, silica, and other earthy salts.",
+      "topic": "cancer"
+    },
+    {
+      "id": "S18",
+      "source": "Fernie 1897",
+      "plant": "Dandelion",
+      "sentence": "and in Derbyshire the juice of the stalk is applied to remove warts.",
+      "topic": "skin"
+    },
+    {
+      "id": "S19",
+      "source": "Fernie 1897",
+      "plant": "Mints. (Pennyroyal, Peppermint, And Spearmint)",
+      "sentence": "A hot infusion, taken as tea, soothes stomach ache, allays sickness, and stays colicky diarrhoea.",
+      "topic": "digestive symptoms"
+    },
+    {
+      "id": "S20",
+      "source": "Culpeper 1850",
+      "plant": "Balm",
+      "sentence": "It is very good to help digestion, and open obstructions of the brain, and hath so much purging quality in it (saith Avicen) as to expel those melancholy vapours from the spirits and blood which are in the heart and arteries, although it cannot do so in other parts of the body.",
+      "topic": "depression"
+    },
+    {
+      "id": "S21",
+      "source": "Fernie 1897",
+      "plant": "Ferns",
+      "sentence": "and to bite off close to the ground the first Fern which appears in the Spring, is said, in Cornwall, to cure toothache, and to prevent its return during the remainder of the year.",
+      "topic": "toothache"
+    },
+    {
+      "id": "S22",
+      "source": "Fernie 1897",
+      "plant": "[326] Marigold",
+      "sentence": "\" In common with the larger Oxeye Daisy ( Chrysanthemum leucanthemum ) it has proved of late very successful in checking the night sweats of pulmonary consumption.",
+      "topic": "respiratory"
+    },
+    {
+      "id": "S23",
+      "source": "Culpeper 1850",
+      "plant": "Buck’S-Horn Plantain",
+      "sentence": "] This being sown of seed, rises up at first with small, long, narrow, hairy, dark green leaves like grass, without any division or gash in them, but those that follow are gashed in on both sides the leaves into three or four gashes, and pointed at the ends, resembling the knags of a buck’s horn (whereof it took its name), and being well wound round about the root upon the ground, in order one by another, thereby resembling the form of a star, from among which rise up divers hairy stalks, about a hand’s breadth high, bearing every one a small, long spiky head, like to those of the common Plantain having such like bloomings and seed after them.",
+      "topic": "wounds"
+    },
+    {
+      "id": "S24",
+      "source": "Fernie 1897",
+      "plant": "Garlic, Leek, And Onion",
+      "sentence": "Raw Onions increase the flow of urine, and promote perspiration, insomuch, that a diet of them, with bread, has many a time cured dropsy coming on through a chill at first, or from exposure to cold.",
+      "topic": "dropsy oedema"
+    },
+    {
+      "id": "S25",
+      "source": "Fernie 1897",
+      "plant": "Pimpernel",
+      "sentence": "The bruised plant has been applied externally for healing ulcers, burns, whitlows, and for the mitigation of swollen piles.",
+      "topic": "wounds"
+    },
+    {
+      "id": "S26",
+      "source": "Culpeper 1850",
+      "plant": "Plantain",
+      "sentence": "The juice mixed with oil of roses, and the temples and forehead anointed therewith, eases the pains of the head proceeding from heat, and helps lunatic and frantic persons very much;",
+      "topic": "pain"
+    },
+    {
+      "id": "S27",
+      "source": "Fernie 1897",
+      "plant": "[248] Hemlock And Henbane",
+      "sentence": "Baron Stoerck first brought the plant into repute (1760) as a medicine of extraordinary efficacy for curing inveterate scirrhus, cancer, and ulcers, such as were hitherto deemed irremediable.",
+      "topic": "wounds"
+    },
+    {
+      "id": "S28",
+      "source": "Fernie 1897",
+      "plant": "Turpentine",
+      "sentence": "The arrest of bleeding and the continued freedom from glandular infection after a prolonged use of this Chian Turpentine were highly important points in the improvement produced.",
+      "topic": "bleeding"
+    },
+    {
+      "id": "S29",
+      "source": "Culpeper 1850",
+      "plant": "Garden Valerian",
+      "sentence": "It is of excellent property to heal any inward sores or wounds, and also for outward hurts or wounds, and drawing away splinters or thorns out of the flesh.",
+      "topic": "wounds"
+    },
+    {
+      "id": "S30",
+      "source": "Culpeper 1850",
+      "plant": "Camomile",
+      "sentence": "and there is nothing more profitable to the sides and region of the liver and spleen than it.",
+      "topic": "liver jaundice"
+    },
+    {
+      "id": "N1",
+      "source": "Fernie 1897",
+      "plant": "Angelica (Also Called Master-Wort)",
+      "excerpt": "The wild Angelica grows commonly throughout England in wet places as an umbelliferous plant, with a tall hollow stem, out of which boys like to make pipes. It is purple, furrowed, and downy, bearing white flowers tinged with pink. But the herb is not useful as a simple until cultivated in our gardens, the larger variety being chosen for this purpose, and bearing the name Archangelica .\n\n\"Angelica, the happy counterbane, Sent down from heaven by some celestial scout, As well its name and nature both avow't.\"\n\nIt came to this country from northern latitudes in 1568. The aromatic stems are grown ",
+      "options": [
+        "Angelica archangelica",
+        "Angelica atropurpurea",
+        "Angelica pachycarpa",
+        "Angelica sylvestris"
+      ]
+    },
+    {
+      "id": "N2",
+      "source": "Fernie 1897",
+      "plant": "Feverfew",
+      "excerpt": "The Feverfew is one of the wild Chamomiles ( Pyrethrum Parthenium ), or Matricaria , so called because especially useful for motherhood. Its botanical names come from the Latin febrifugus , putting fever to flight, and parthenos , a virgin. The herb is a Composite plant, and grows in every hedgerow, with numerous small heads of yellow flowers, having outermost white rays, but with an upright stem; whereas that of the true garden Chamomile is procumbent. The whole plant has a pungent odour, and is particularly disliked by bees. A double variety is cultivated in gardens for ornamental purposes.\n",
+      "options": [
+        "Parthenium hysterophorus",
+        "Tanacetum parthenium"
+      ]
+    },
+    {
+      "id": "N3",
+      "source": "Fernie 1897",
+      "plant": "Pellitory",
+      "excerpt": "A plant belonging to the order of Nettles, the Pellitory of the Wall, or Paritory— Parietaria , from the Latin parietes , walls—is a favourite Herbal Simple in many [424] rural districts. It grows commonly on dry walls, and is in flower all the summer. The leaves are narrow, hairy, and reddish; the stems are brittle, and the small blossoms hairy, in clusters. Their filaments are so elastic that if touched before the flower has expanded, they suddenly spring from their in curved position, and scatter the pollen broadcast.\n\nAn infusion of the plant is a popular medicine to stimulate the kidneys,",
+      "options": [
+        "Anacyclus pyrethrum",
+        "Parietaria floridana",
+        "Parietaria judaica",
+        "Parietaria officinalis"
+      ]
+    },
+    {
+      "id": "N4",
+      "source": "Fernie 1897",
+      "plant": "[124] Cowslip",
+      "excerpt": "Our English pastures and meadows, especially where the soil is of blue lias clay, become brilliantly gay, \"with gaudy cowslips drest,\" quite early in the spring. But it is a mistake to suppose that these flowers are a favourite food with cows, who, in fact, never eat them if they can help it. The name Cowslip is really derived, says Dr. Prior, from the Flemish words, kous loppe , meaning \"hose flap,\" a humble part of woollen nether garments. But Skeat thinks it arose from the fact that the plant was supposed to spring up where a patch of cow dung had fallen.\n\nOriginally, the Mullein—which has ",
+      "options": [
+        "Caltha palustris",
+        "Primula veris"
+      ]
+    },
+    {
+      "id": "N5",
+      "source": "Culpeper 1850",
+      "plant": "Loosestrife Or Willow-Herb",
+      "excerpt": "Descript. ] Common yellow Loosestrife grows to be four or five feet high, or more, with great round stalks, a little crested, diversly branched from the middle of them to the tops into great and long branches, on all which, at the joints, there grow long and narrow leaves, but broader below, and usually two at a joint, yet sometimes three or four, somewhat like willow leaves, smooth on the edges, and of a fair green colour from the upper joints of the branches, and at the tops of them also stand many yellow flowers of five leaves a-piece, with divers yellow threads in the middle, which turn in",
+      "options": [
+        "Lysimachia commixta",
+        "Lysimachia producta",
+        "Lysimachia vulgaris",
+        "Lythrum salicaria"
+      ]
+    },
+    {
+      "id": "N6",
+      "source": "Culpeper 1850",
+      "plant": "Calamint, Or Mountain-Mint",
+      "excerpt": "Descript. ] This is a small herb, seldom rising above a foot high, with square hairy, and woody stalks, and two small hoary leaves set at a joint, about the height of Marjoram, or not much bigger, a little dented about the edges, and of a very fierce or quick scent, as the whole herb is: The flowers stand at several spaces of the stalk, from the middle almost upwards, which are small and gaping like to those of the Mints, of a pale bluish colour: After which follow small, round blackish seed. The root is small and woody, with divers small strings spreading within the ground, and dies not, but ",
+      "options": [
+        "Clinopodium nepeta",
+        "Monarda didyma"
+      ]
+    },
+    {
+      "id": "N7",
+      "source": "Fernie 1897",
+      "plant": "Toadflax",
+      "excerpt": "The Toadflax, or Flaxweed ( Linaria vulgaris ) belongs to the scrofula-curing order of plants, getting its name from linum , flax, and being termed \"toad\" by a [566] mistaken translation of its Latin title Bubonio , this having been wrongly read bufonio ,— belonging to a toad,—or because having a flower (as the Snapdragon) like a toad's mouth: whereas \"bubonio\" means \"useful for the groins.\"\n\nIt is an upright herbaceous plant most common in hedges, having leaves like grass of a dull sea green aspect, and bearing dense clusters of yellow flowers shaped like those of the garden Snapdragon, with ",
+      "options": [
+        "Chaenorhinum minus",
+        "Kickxia elatine",
+        "Linaria sepium",
+        "Linaria vulgaris"
+      ]
+    },
+    {
+      "id": "N8",
+      "source": "Fernie 1897",
+      "plant": "Nettle",
+      "excerpt": "No plant is more commonplace and plentiful in our fields and hedges throughout an English summer than the familiar stinging Nettle. And yet most persons unknowingly include under this single appellation several distinct herbs. Actually as Nettles are to be found: the annual Urtica dioica , or true Stinging Nettle; the perennial Urtica urens (burning); the White Dead Nettle; the Archangel, or Yellow Weasel Snout, and the Purple Hedge Nettle. This title \"Urtica\" comes ab urendo , \"from burning.\"\n\nThe plant which stings has a round hairy stalk, and carries only a dull colourless bloom, whereas th",
+      "options": [
+        "Urtica dioica",
+        "Urtica urens"
+      ]
+    },
+    {
+      "id": "N9",
+      "source": "Fernie 1897",
+      "plant": "Agrimony",
+      "excerpt": "The Agrimony is a Simple well known to all country folk, and abundant throughout England in the fields and woods, as a popular domestic medicinal herb. It belongs to the Rose order of plants, and blossoms from June to September with small yellow flowers, which sit close along slender spikes a foot high, smelling like apricots, and called by the rustics \"Church Steeples.\" Botanically it bears the names Agrimonia Eupatoria , of which the first is derived from the Greek, and means \"shining,\" because the herb is thought to cure cataract of the eye; and the second bears reference to the liver, as i",
+      "options": [
+        "Agrimonia bracteata",
+        "Agrimonia eupatoria",
+        "Agrimonia gryposepala"
+      ]
+    },
+    {
+      "id": "N10",
+      "source": "Fernie 1897",
+      "plant": "Buckthorn",
+      "excerpt": "The common Buckthorn grows in our woods and thickets, and used to be popularly known because of the purgative syrup made from its juice and berries. It bears dense branches of small green flowers, followed by the black berries, which purge violently. If gathered before they are ripe they furnish a yellow dye. When ripe, if mixed with gum arabic and lime water, they form the pigment called \"Bladder Green.\" Until late in the present century— O dura ilia messorum! —English rustics, when requiring an aperient dose for themselves or their children, had recourse to the syrup of Buckthorn. But its ac",
+      "options": [
+        "Frangula alnus",
+        "Rhamnus cathartica"
+      ]
+    },
+    {
+      "id": "N11",
+      "source": "Fernie 1897",
+      "plant": "[307] Lettuce",
+      "excerpt": "Our garden Lettuce is a cultivated variety of the wild, or strong-scented Lettuce ( Lactuca virosa ), which grows, with prickly leaves, on banks and waysides in chalky districts throughout England and Wales. It belongs to the Composite order of plants, and contains the medicinal properties of the plant more actively than does the Lettuce produced for the kitchen. An older form of the name is Lettouce , which is still retained in Scotland.\n\nChemically the wild Lettuce contains lactucin, lactucopricin, asparagin, mannite, albumen, gum, and resin, together with oxalic, malic, and citric acids; th",
+      "options": [
+        "Lactuca sativa",
+        "Lactuca virosa"
+      ]
+    },
+    {
+      "id": "N12",
+      "source": "Fernie 1897",
+      "plant": "Strawberry",
+      "excerpt": "Properly, our familiar Strawberry plant is a native of cold climates, and so hardy that it bears fruit freely in Lapland. When mixed with reindeer cream, and dried in the form of a sausage, this constitutes Kappatialmas, the plum pudding of the Polar regions.\n\n\"Strawberry\" is from the Anglo-Saxon Strowberige , of which the first syllable refers to anything strewn. The wild woodland Strawberry ( Fragaria vesca ) is the progenitor of our highly cultivated and delicious fruit. This little hedgerow and sylvan plant has a root which is very astringent, so that when held in the mouth it will stay an",
+      "options": [
+        "Fragaria ananassa",
+        "Fragaria vesca"
+      ]
+    },
+    {
+      "id": "N13",
+      "source": "Fernie 1897",
+      "plant": "Marjoram",
+      "excerpt": "The common Marjoram ( Origanum ) grows frequently as a wild labiate plant on dry, bushy places, especially in chalky districts throughout Britain, the whole herb being fragrantly aromatic, and bearing flowers of a deep red colour. When cultivated in our kitchen gardens it becomes a favourite pot herb, as \"Sweet Marjoram,\" with thin compact spikes, and more elliptical leaves than the wild Marjoram. Its generic title, Origanum , means in Greek, the joy of the mountains ( oros-ganos ) on which it grows.\n\nThis plant and the Pennyroyal are often called \"Organ.\" Its dried leaves are put as a pleasan",
+      "options": [
+        "Origanum majorana",
+        "Origanum vulgare"
+      ]
+    },
+    {
+      "id": "N14",
+      "source": "Fernie 1897",
+      "plant": "Basil",
+      "excerpt": "The herb Sweet Basil ( Ocymum Basilicum ) is so called because \"the smell thereof is fit for a king's house.\" It grows commonly in our kitchen gardens, but in England it dies down every year, and the seeds have to be sown annually. Botanically, it is named \"basilicon,\" or royal, probably because used of old in some regal unguent, or bath, or medicine.\n\nThis, and the wild Basil, belong to the Labiate order of plants. The leaves of the Sweet Basil, when slightly bruised, exhale a delightful odour; they gave the distinctive flavour to the original Fetter-Lane sausages.\n\nThe Wild Basil ( Calaminth",
+      "options": [
+        "Clinopodium vulgare",
+        "Ocimum basilicum",
+        "Ocimum campechianum"
+      ]
+    },
+    {
+      "id": "N15",
+      "source": "Fernie 1897",
+      "plant": "Viper'S Bugloss",
+      "excerpt": "The Simpler's passing consideration should be given to this tall handsome English herb which grows frequently in gravel pits, and on walls. It belongs to the Borage tribe (see page 60), and, in common with the Lungwort ( Pulmonaria ), the Comfrey, and the ordinary Bugloss, abounds in a soft mucilaginous saline juice. This is demulcent to the chest, or to the urinary passages, being also slightly laxative. Bees favour the said plants, which are rich in honey. Each herb goes by the rustic name of \"Abraham, Isaac, and Jacob,\" because bearing spires of tricoloured flowers, blue, purple, and red. T",
+      "options": [
+        "Echium plantagineum",
+        "Echium vulgare"
+      ]
+    },
+    {
+      "id": "R1",
+      "plant": "Crocus sativus",
+      "topic": "depression",
+      "title": "The Efficacy of Saffron in the Treatment of Mild to Moderate Depression: A Meta-analysis.",
+      "finding": "95% CI: 0.369 - 1.412, p = 0.001), and non-inferior to tested antidepressant drugs (g = - 0.246;"
+    },
+    {
+      "id": "R2",
+      "plant": "Salvia rosmarinus",
+      "topic": "memory cognition",
+      "title": "Acute ingestion of rosemary water: Evidence of cognitive and cerebrovascular effects in healthy adults.",
+      "finding": "RESULTS: Analysis of the data revealed a number of statistically significant, small, beneficial effects of rosemary water on cognition, consistent with those found previously for the inhalation of the aroma of rosemary essential oil."
+    },
+    {
+      "id": "R3",
+      "plant": "Glycyrrhiza glabra",
+      "topic": "respiratory",
+      "title": "Enhancement of Fat Oxidation by Licorice Flavonoid Oil in Healthy Humans during Light Exercise.",
+      "finding": "Furthermore, repeated ingestion of 300 mg of LFO for 8 d decreased respiratory exchange during the recovery period following 40 min of 30% Vo2max exercise on a treadmill."
+    },
+    {
+      "id": "R4",
+      "plant": "Crocus sativus",
+      "topic": "depression",
+      "title": "Effect of saffron on depression, anxiety and mood disorder: a GRADE assessed systematic review and meta-analysis of 34 randomized controlled trials.",
+      "finding": "The certainty of evidence was rated as moderate according to the GRADE Working Group criteria.In conclusion, the findings suggest that saffron supplementation may be an effective complementary intervention for reducing self-reported depressive and anxiety symptoms in adults."
+    },
+    {
+      "id": "R5",
+      "plant": "Thymus vulgaris",
+      "topic": "cough",
+      "title": "Thymus vulgaris ameliorates cough in children with asthma exacerbation: a randomized, triple-blind, placebo-controlled clinical trial.",
+      "finding": "CONCLUSION: The results show that TV syrup may be useful as an adjuvant treatment in children with asthma exacerbations."
+    },
+    {
+      "id": "R6",
+      "plant": "Mentha spicata",
+      "topic": "pain",
+      "title": "High-rosmarinic acid spearmint tea in the management of knee osteoarthritis symptoms.",
+      "finding": "Consumption of high-rosA tea warrants further consideration as a potential complementary therapy to reduce pain in OA."
+    },
+    {
+      "id": "R7",
+      "plant": "Melissa officinalis",
+      "topic": "anxiety",
+      "title": "Effects of a traditional herbal formula containing Melissa officinalis, Pimpinella anisum, and Rosa damascena on anxiety and depression in patients with constipation-predominant irritable bowel syndrome (IBS-C): A double-blind randomized clinical trial.",
+      "finding": "CONCLUSION: MPR considerably improved anxiety and depression in patients with IBS-C compared to the placebo without serious side effects."
+    },
+    {
+      "id": "R8",
+      "plant": "Cichorium intybus",
+      "topic": "liver jaundice",
+      "title": "Turmeric and chicory seed have beneficial effects on obesity markers and lipid profile in non-alcoholic fatty liver disease (NAFLD).",
+      "finding": "In conclusion, turmeric and chicory seed supplementation can be significantly useful in management of NAFLD risk factors."
+    },
+    {
+      "id": "R9",
+      "plant": "Lavandula angustifolia",
+      "topic": "depression",
+      "title": "The effects of Lavender and Chamomile essential oil inhalation aromatherapy on depression, anxiety and stress in older community-dwelling people: A randomized controlled trial.",
+      "finding": "CONCLUSION: Inhalation aromatherapy with both lavender and chamomile essential oils helped decrease depression, anxiety, and stress levels in community-dwelling older adults."
+    },
+    {
+      "id": "R10",
+      "plant": "Verbascum thapsus",
+      "topic": "pain",
+      "title": "Naturopathic treatment for ear pain in children.",
+      "finding": "CONCLUSIONS: This study suggests that in cases of ear pain caused by AOM in children in which active treatment, besides a simple 2- to 3-day waiting period, is needed, an herbal extract solution may be beneficial."
+    },
+    {
+      "id": "R11",
+      "plant": "Glycyrrhiza glabra",
+      "topic": "cough",
+      "title": "Effect of preoperative licorice lozenges on incidence of postextubation cough and sore throat in smokers undergoing general anesthesia and endotracheal intubation.",
+      "finding": "CONCLUSION: Use of licorice lozenges is efficacious for reducing the distressing complaint of POST in postoperative period among smokers."
+    },
+    {
+      "id": "R12",
+      "plant": "Salvia officinalis",
+      "topic": "memory cognition",
+      "title": "A randomised double-blind placebo-controlled pilot trial of a combined extract of sage, rosemary and melissa, traditional herbal medicines, on the enhancement of memory in normal healthy subjects, including influence of age.",
+      "finding": "CONCLUSION: This pilot study indicates that an oral preparation of SRM at the selected dose and for the period of administration is more effective than a placebo in supported verbal episodic memory in healthy subjects under 63 years of age."
+    },
+    {
+      "id": "R13",
+      "plant": "Crocus sativus",
+      "topic": "heart",
+      "title": "Effect of cinnamon, cardamom, saffron and ginger consumption on blood pressure and a marker of endothelial function in patients with type 2 diabetes mellitus: A randomized controlled clinical trial.",
+      "finding": "Although administration of these herbal medicines as supplementary remedies could affect BP and sICAM-1 concentrations, there was no significant difference between the plants in terms of influencing anthropometric measures, BP and endothelial function."
+    },
+    {
+      "id": "R14",
+      "plant": "Melissa officinalis",
+      "topic": "digestive symptoms",
+      "title": "Dietary modifications for infantile colic.",
+      "finding": "There were insufficient studies, thus limiting the use of meta-analysis."
+    },
+    {
+      "id": "R15",
+      "plant": "Salvia rosmarinus",
+      "topic": "memory cognition",
+      "title": "Systematic review of clinical trials assessing pharmacological properties of Salvia species on memory, cognitive impairment and Alzheimer's disease.",
+      "finding": "Unfortunately, promising beneficial effects are debased by methodological issues, use of different herbal preparations (extracts, essential oil, use of raw material), lack of details on herbal products used."
+    }
+  ]
+}

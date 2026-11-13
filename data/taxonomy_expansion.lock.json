@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-10-21T03:54:43.529420+00:00",
+  "file": "data/demo/taxa_extended.json",
+  "sha256": "f1910ec0d795fb81cb8542bb625a795fe40876861c9d2fb452eee31922768422",
+  "additional_taxa": 119,
+  "observed_strings": 183,
+  "source_sha256": "6fb5bc1cbea04cea8eb4c4082027928f6eb0f71c3f68617ed0529e1543264169",
+  "licence": "CC-BY-4.0",
+  "url": "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+  "rule": "Strict exact Plantae species match; accepted record fetched separately; nonexact, nonplant and non-species withheld; scientific aliases only."
+}

@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-10-21T03:51:08.541379+00:00",
+  "file": "data/demo/fernie_passages.json",
+  "sha256": "6fb5bc1cbea04cea8eb4c4082027928f6eb0f71c3f68617ed0529e1543264169",
+  "sections": 176,
+  "licence": "PUBLIC_DOMAIN_HISTORICAL_TEXT",
+  "source_provenance": {
+    "url": "https://www.gutenberg.org/cache/epub/19352/pg19352-images.html",
+    "retrieved_at": "2026-10-20T12:21:08.085623+00:00",
+    "sha256": "0a8d75a38e0457c3c941d0f7092d4d4e06a43d23554b29be1c194b70acd58bc8",
+    "bytes": 1294493
+  },
+  "transform": "v2: h3 and spaced-uppercase-paragraph chapter boundaries, including cross-reference-only separators; paragraph prose; whitespace normalized; original h3 IDs retained; no frozen identity labels imported."
+}

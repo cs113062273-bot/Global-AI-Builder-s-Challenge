@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-02T05:28:01.950083+00:00",
+  "source": "https://www.ema.europa.eu/en/documents/report/medicines-output-herbal_medicines-report_en.xlsx",
+  "source_sha256": "76826860564de8fac5fd3fe0496cd555e0022dc69129ca30ed7dbb4175826f5f",
+  "file": "data/demo/ema_herbal.json",
+  "sha256": "93ef0ef34654e2101a50e0ed5fded25714ec5ef3cd78ca099c13ee2f9a97773b",
+  "herbal_substances_listed": 204,
+  "monographs_read": 106,
+  "unread": [
+    {
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/hederae-helicis-folium",
+      "error": "no indication read"
+    },
+    {
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/ricini-oleum",
+      "error": "no indication read"
+    }
+  ]
+}

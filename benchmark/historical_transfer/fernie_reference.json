@@ -1,0 +1,2212 @@
+{
+  "created_at": "2026-10-20T12:21:58.319751+00:00",
+  "rule_version": "fernie-heading-binomial-0.1",
+  "tier": "SOURCE_ASSERTED_REFERENCE",
+  "not": "Not expert gold. Not a validated historical referent. The query is the section heading only.",
+  "source": {
+    "id": "fernie-19352",
+    "title": "Herbal Simples Approved for Modern Uses of Cure, William Thomas Fernie, 2nd ed. (Bristol: John Wright, 1897); Project Gutenberg ebook 19352",
+    "url": "https://www.gutenberg.org/cache/epub/19352/pg19352-images.html",
+    "licence": "PUBLIC_DOMAIN_HISTORICAL_TEXT",
+    "terms": "https://www.gutenberg.org/policy/license.html",
+    "retrieved_at": "2026-10-20T12:21:08.085623+00:00",
+    "sha256": "0a8d75a38e0457c3c941d0f7092d4d4e06a43d23554b29be1c194b70acd58bc8",
+    "bytes": 1294493
+  },
+  "construction": {
+    "heading_query": "Section heading text before an em dash, comma or parenthesis; page markers removed",
+    "label": "First author-written parenthetical Latin name within the first 600 characters of the section, excluding family-like names and cited authorities",
+    "modernization": "GBIF backbone species/match (kingdom Plantae); synonym usages resolve to the accepted species key",
+    "snapshot": "data/demo/taxa.json at build time"
+  },
+  "records": [
+    {
+      "id": "fernie-3",
+      "query": "ANISEED",
+      "heading": "ANISEED.",
+      "anchor": "id00143",
+      "author_name": "Pimpinella",
+      "support": "The Anise ( Pimpinella ), from \"bipenella,\" because of its secon",
+      "support_offset_in_section": 10,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:3029383",
+      "reference_name": "Sanguisorba",
+      "reference_genus": "Sanguisorba",
+      "gbif_match": {
+        "usageKey": 3027402,
+        "acceptedUsageKey": 3029383,
+        "scientificName": "Pimpinella Ség.",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 95,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 3029383,
+        "family": "Rosaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Pimpinella&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-8",
+      "query": "BARBERRY",
+      "heading": "BARBERRY.",
+      "anchor": "id00181",
+      "author_name": "Berberis",
+      "support": "The Common Barberry ( Berberis ), which gives its name to a special orde",
+      "support_offset_in_section": 20,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:3033893",
+      "reference_name": "Berberis",
+      "reference_genus": "Berberis",
+      "gbif_match": {
+        "usageKey": 3033893,
+        "acceptedUsageKey": null,
+        "scientificName": "Berberis L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 96,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 3033893,
+        "family": "Berberidaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Berberis&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-10",
+      "query": "BASIL",
+      "heading": "BASIL.",
+      "anchor": "id00190",
+      "author_name": "Ocymum basilicum",
+      "support": "The herb Sweet Basil ( Ocymum Basilicum ) is so called because \"the smell thereof",
+      "support_offset_in_section": 21,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:2927096",
+      "reference_name": "Ocimum basilicum",
+      "reference_genus": "Ocimum",
+      "gbif_match": {
+        "usageKey": 2927096,
+        "acceptedUsageKey": null,
+        "scientificName": "Ocimum basilicum L.",
+        "status": "ACCEPTED",
+        "matchType": "FUZZY",
+        "confidence": 89,
+        "rank": "SPECIES",
+        "speciesKey": 2927096,
+        "genusKey": 2874693,
+        "family": "Lamiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Ocymum+basilicum&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_FUZZY_MATCHED"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-12",
+      "query": "BLACKBERRY",
+      "heading": "BLACKBERRY.",
+      "anchor": "id00217",
+      "author_name": "Rubus fructicosus",
+      "support": "This is the well-known fruit of the Common Bramble ( Rubus fructicosus ), which grows in every English hedgerow,",
+      "support_offset_in_section": 51,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:8436459",
+      "reference_name": "Rubus fruticosus",
+      "reference_genus": "Rubus",
+      "gbif_match": {
+        "usageKey": 8436459,
+        "acceptedUsageKey": null,
+        "scientificName": "Rubus fruticosus L.",
+        "status": "ACCEPTED",
+        "matchType": "FUZZY",
+        "confidence": 95,
+        "rank": "SPECIES",
+        "speciesKey": 8436459,
+        "genusKey": 2988638,
+        "family": "Rosaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Rubus+fructicosus&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_FUZZY_MATCHED"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-14",
+      "query": "BROOM",
+      "heading": "BROOM.",
+      "anchor": "id00249",
+      "author_name": "Cytisus scoparius",
+      "support": "The Broom, or Link ( Cytisus scoparius ) is a leguminous shrub which is well kno",
+      "support_offset_in_section": 19,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:5354656",
+      "reference_name": "Cytisus scoparius",
+      "reference_genus": "Cytisus",
+      "gbif_match": {
+        "usageKey": 5354656,
+        "acceptedUsageKey": null,
+        "scientificName": "Cytisus scoparius (L.) Link",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 5354656,
+        "genusKey": 8089532,
+        "family": "Fabaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Cytisus+scoparius&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-17",
+      "query": "BUTTERCUP",
+      "heading": "BUTTERCUP.",
+      "anchor": "id00280",
+      "author_name": "Ranunculus bulbosis",
+      "support": "The most common Buttercup of our fields ( Ranunculus bulbosis ) needs no detailed description. It belon",
+      "support_offset_in_section": 40,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3033329",
+      "reference_name": "Ranunculus bulbosus",
+      "reference_genus": "Ranunculus",
+      "gbif_match": {
+        "usageKey": 3033329,
+        "acceptedUsageKey": null,
+        "scientificName": "Ranunculus bulbosus L.",
+        "status": "ACCEPTED",
+        "matchType": "FUZZY",
+        "confidence": 96,
+        "rank": "SPECIES",
+        "speciesKey": 3033329,
+        "genusKey": 3033294,
+        "family": "Ranunculaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Ranunculus+bulbosis&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_FUZZY_MATCHED"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-25",
+      "query": "CHERRY",
+      "heading": "[98] CHERRY.",
+      "anchor": "id00350",
+      "author_name": "Cerasus",
+      "support": "The wild Cherry ( Cerasus ), which occurs of two distinct kinds, ha",
+      "support_offset_in_section": 16,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:3020559",
+      "reference_name": "Prunus",
+      "reference_genus": "Prunus",
+      "gbif_match": {
+        "usageKey": 7884917,
+        "acceptedUsageKey": 3020559,
+        "scientificName": "Cerasus Mill.",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 96,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 3020559,
+        "family": "Rosaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Cerasus&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-28",
+      "query": "CLOVER",
+      "heading": "CLOVER.",
+      "anchor": "id00389",
+      "author_name": "Trifolium pratense",
+      "support": "y field and on every grass plot, as not to need any detailed description. The special variety endowed with medicinal and curative virtues, is the Meadow Clover ( Trifolium pratense ), or red clover, called by some, Cockshe",
+      "support_offset_in_section": 314,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:8324121",
+      "reference_name": "Trifolium pratense",
+      "reference_genus": "Trifolium",
+      "gbif_match": {
+        "usageKey": 8324121,
+        "acceptedUsageKey": null,
+        "scientificName": "Trifolium pratense L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 8324121,
+        "genusKey": 2973363,
+        "family": "Fabaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Trifolium+pratense&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-35",
+      "query": "CUMIN",
+      "heading": "CUMIN.",
+      "anchor": "id00481",
+      "author_name": "Cuminum cyminum",
+      "support": "Cumin ( Cuminum cyminum ) is not half sufficiently known, or este",
+      "support_offset_in_section": 6,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3034775",
+      "reference_name": "Cuminum cyminum",
+      "reference_genus": "Cuminum",
+      "gbif_match": {
+        "usageKey": 3034775,
+        "acceptedUsageKey": null,
+        "scientificName": "Cuminum cyminum L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 3034775,
+        "genusKey": 3034774,
+        "family": "Apiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Cuminum+cyminum&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-40",
+      "query": "DATE",
+      "heading": "DATE.",
+      "anchor": "id00541",
+      "author_name": "Phoenix dactylifera",
+      "support": "ts; also because they soothe an irritable chest, and promote expectoration; whilst, furthermore, they prevent costiveness. Dates are the fruit of the Date palm ( Phoenix dactylifera ), or, Tree of Life.\n\nIn old English Bibl",
+      "support_offset_in_section": 472,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:6109699",
+      "reference_name": "Phoenix dactylifera",
+      "reference_genus": "Phoenix",
+      "gbif_match": {
+        "usageKey": 6109699,
+        "acceptedUsageKey": null,
+        "scientificName": "Phoenix dactylifera L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 6109699,
+        "genusKey": 2732076,
+        "family": "Arecaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Phoenix+dactylifera&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-41",
+      "query": "DILL",
+      "heading": "[156] DILL.",
+      "anchor": "id00560",
+      "author_name": "Anethum graveolens",
+      "support": "well know, a sovereign remedy for wind in the infant; whilst they serve equally well to correct flatulence in the grown up \"gourmet.\" This highly scented plant ( Anethum graveolens ) is of Asiatic origin, growing wild also",
+      "support_offset_in_section": 259,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3034646",
+      "reference_name": "Anethum graveolens",
+      "reference_genus": "Anethum",
+      "gbif_match": {
+        "usageKey": 3034646,
+        "acceptedUsageKey": null,
+        "scientificName": "Anethum graveolens L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 3034646,
+        "genusKey": 3034645,
+        "family": "Apiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Anethum+graveolens&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-44",
+      "query": "ELECAMPANE",
+      "heading": "ELECAMPANE.",
+      "anchor": "id00619",
+      "author_name": "Enula campana",
+      "support": " downy plant, from three to five feet high, of the Composite order, with broad leaves, and bright, yellow flowers. Campania is the original source of the plant ( Enula campana ), which is called also Elf-wort, and Elf",
+      "support_offset_in_section": 390,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:4222861",
+      "reference_name": "Enula",
+      "reference_genus": "Enula",
+      "gbif_match": {
+        "usageKey": 4222861,
+        "acceptedUsageKey": null,
+        "scientificName": "Enula Neck., 1790",
+        "status": "DOUBTFUL",
+        "matchType": "HIGHERRANK",
+        "confidence": 92,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 4222861,
+        "family": "Asteraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Enula+campana&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-48",
+      "query": "FEVERFEW",
+      "heading": "FEVERFEW.",
+      "anchor": "id00685",
+      "author_name": "Pyrethrum parthenium",
+      "support": "The Feverfew is one of the wild Chamomiles ( Pyrethrum Parthenium ), or Matricaria , so called because espe",
+      "support_offset_in_section": 43,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3118430",
+      "reference_name": "Tanacetum parthenium",
+      "reference_genus": "Tanacetum",
+      "gbif_match": {
+        "usageKey": 5395314,
+        "acceptedUsageKey": 3118430,
+        "scientificName": "Pyrethrum parthenium (L.) Sm.",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 3118430,
+        "genusKey": 3118160,
+        "family": "Asteraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Pyrethrum+parthenium&kingdom=Plantae&verbose=false",
+      "in_snapshot": true,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-50",
+      "query": "FLAX",
+      "heading": "FLAX (LINSEED).",
+      "anchor": "id00725",
+      "author_name": "Linum usitatissimum",
+      "support": "ng to the soil in England, and therefore not favoured in home growth for commercial uses. The seeds come to us chiefly from the Baltic. Nevertheless, the plant ( Linum usitatissimum ) is by no means uncommon in our cornfiel",
+      "support_offset_in_section": 377,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:2873861",
+      "reference_name": "Linum usitatissimum",
+      "reference_genus": "Linum",
+      "gbif_match": {
+        "usageKey": 2873861,
+        "acceptedUsageKey": null,
+        "scientificName": "Linum usitatissimum L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 2873861,
+        "genusKey": 2873855,
+        "family": "Linaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Linum+usitatissimum&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-51",
+      "query": "FOXGLOVE",
+      "heading": "FOXGLOVE.",
+      "anchor": "id00732",
+      "author_name": "Digitalis purpurea",
+      "support": "The purple Foxglove ( Digitalis purpurea ) which every one knows and admires for i",
+      "support_offset_in_section": 20,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:5414995",
+      "reference_name": "Digitalis purpurea",
+      "reference_genus": "Digitalis",
+      "gbif_match": {
+        "usageKey": 5414995,
+        "acceptedUsageKey": null,
+        "scientificName": "Digitalis purpurea L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 5414995,
+        "genusKey": 3172032,
+        "family": "Plantaginaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Digitalis+purpurea&kingdom=Plantae&verbose=false",
+      "in_snapshot": true,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-52",
+      "query": "FUMITORY",
+      "heading": "[207] FUMITORY.",
+      "anchor": "id00739",
+      "author_name": "Fumaria officinalis",
+      "support": "The common Fumitory ( Fumaria officinalis ) is a small grey-green plant, bearing we",
+      "support_offset_in_section": 20,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:5334217",
+      "reference_name": "Fumaria officinalis",
+      "reference_genus": "Fumaria",
+      "gbif_match": {
+        "usageKey": 5334217,
+        "acceptedUsageKey": null,
+        "scientificName": "Fumaria officinalis L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 5334217,
+        "genusKey": 2888567,
+        "family": "Papaveraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Fumaria+officinalis&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-53",
+      "query": "GOOSEBERRY",
+      "heading": "GOOSEBERRY.",
+      "anchor": "id00810",
+      "author_name": "Ribes grossularia",
+      "support": "The Gooseberry ( Ribes grossularia ) gets its name from kruesbar , which sig",
+      "support_offset_in_section": 15,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:2986095",
+      "reference_name": "Ribes",
+      "reference_genus": "Ribes",
+      "gbif_match": {
+        "usageKey": 2986095,
+        "acceptedUsageKey": null,
+        "scientificName": "Ribes L.",
+        "status": "ACCEPTED",
+        "matchType": "HIGHERRANK",
+        "confidence": 99,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 2986095,
+        "family": "Grossulariaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Ribes+grossularia&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-55",
+      "query": "GOOSEGRASS",
+      "heading": "GOOSEGRASS.",
+      "anchor": "id00840",
+      "author_name": "Galium aparine",
+      "support": "by the tough, straggling coils of the Clivers, Goosegrass, or, Hedgeheriff, growing so freely there, and a sad despoiler of feathers.\n\nThe medicinal Goosegrass ( Galium aparine ), which is a highly useful curative Simp",
+      "support_offset_in_section": 353,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:2913548",
+      "reference_name": "Galium aparine",
+      "reference_genus": "Galium",
+      "gbif_match": {
+        "usageKey": 2913548,
+        "acceptedUsageKey": null,
+        "scientificName": "Galium aparine L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 2913548,
+        "genusKey": 2913027,
+        "family": "Rubiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Galium+aparine&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-60",
+      "query": "HOP",
+      "heading": "HOP.",
+      "anchor": "id00994",
+      "author_name": "Humulus lupulus",
+      "support": "The Hop ( Humulus lupulus ) belongs to the Nettle tribe ( Cannabine",
+      "support_offset_in_section": 8,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:2984535",
+      "reference_name": "Humulus lupulus",
+      "reference_genus": "Humulus",
+      "gbif_match": {
+        "usageKey": 2984535,
+        "acceptedUsageKey": null,
+        "scientificName": "Humulus lupulus L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 2984535,
+        "genusKey": 2984534,
+        "family": "Cannabaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Humulus+lupulus&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-62",
+      "query": "JOHN'S WORT",
+      "heading": "[287] JOHN'S WORT.",
+      "anchor": "id01102",
+      "author_name": "Hypericum peiforatum",
+      "support": "The wild Saint John's Wort ( Hypericum peiforatum ) is a frequent plant in our woods and he",
+      "support_offset_in_section": 27,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3189486",
+      "reference_name": "Hypericum perforatum",
+      "reference_genus": "Hypericum",
+      "gbif_match": {
+        "usageKey": 3189486,
+        "acceptedUsageKey": null,
+        "scientificName": "Hypericum perforatum L.",
+        "status": "ACCEPTED",
+        "matchType": "FUZZY",
+        "confidence": 96,
+        "rank": "SPECIES",
+        "speciesKey": 3189486,
+        "genusKey": 3189452,
+        "family": "Hypericaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Hypericum+peiforatum&kingdom=Plantae&verbose=false",
+      "in_snapshot": true,
+      "label_flags": [
+        "AUTHOR_NAME_FUZZY_MATCHED"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-65",
+      "query": "LEMON",
+      "heading": "LEMON.",
+      "anchor": "id01158",
+      "author_name": "Citrus limonum",
+      "support": "The Lemon ( Citrus Limonum ) is so common of use in admixing refresh",
+      "support_offset_in_section": 10,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:7647136",
+      "reference_name": "Citrus limon",
+      "reference_genus": "Citrus",
+      "gbif_match": {
+        "usageKey": 3190175,
+        "acceptedUsageKey": 7647136,
+        "scientificName": "Citrus × limonum Risso",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 7647136,
+        "genusKey": 3190155,
+        "family": "Rutaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Citrus+limonum&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-67",
+      "query": "LETTUCE",
+      "heading": "[307] LETTUCE.",
+      "anchor": "id01188",
+      "author_name": "Lactuca virosa",
+      "support": "Our garden Lettuce is a cultivated variety of the wild, or strong-scented Lettuce ( Lactuca virosa ), which grows, with prickly leaves, on b",
+      "support_offset_in_section": 82,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3140346",
+      "reference_name": "Lactuca virosa",
+      "reference_genus": "Lactuca",
+      "gbif_match": {
+        "usageKey": 3140346,
+        "acceptedUsageKey": null,
+        "scientificName": "Lactuca virosa L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 3140346,
+        "genusKey": 3140231,
+        "family": "Asteraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Lactuca+virosa&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-70",
+      "query": "MARIGOLD",
+      "heading": "[326] MARIGOLD.",
+      "anchor": "id01274",
+      "author_name": "Chrysanthemum segetum",
+      "support": "nt was called Mary Gowles. Three varieties of the Marigold exercise medicinal virtues which constitute them Herbal Simples of a useful nature—the Corn Marigold ( Chrysanthemum segetum ), found in our cornfields; the cultivate",
+      "support_offset_in_section": 189,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:7638492",
+      "reference_name": "Chrysanthemum segetum",
+      "reference_genus": "Chrysanthemum",
+      "gbif_match": {
+        "usageKey": 7638492,
+        "acceptedUsageKey": null,
+        "scientificName": "Chrysanthemum segetum Forssk. ex DC., 1838",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 7638492,
+        "genusKey": 3150746,
+        "family": "Asteraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Chrysanthemum+segetum&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-71",
+      "query": "MARJORAM",
+      "heading": "MARJORAM.",
+      "anchor": "id01292",
+      "author_name": "Origanum",
+      "support": "The common Marjoram ( Origanum ) grows frequently as a wild labiate plan",
+      "support_offset_in_section": 20,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:2926611",
+      "reference_name": "Origanum",
+      "reference_genus": "Origanum",
+      "gbif_match": {
+        "usageKey": 2926611,
+        "acceptedUsageKey": null,
+        "scientificName": "Origanum L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 96,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 2926611,
+        "family": "Lamiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Origanum&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-74",
+      "query": "MULBERRY",
+      "heading": "MULBERRY.",
+      "anchor": "id01378",
+      "author_name": "Morus nigra",
+      "support": "The Mulberry tree ( Morus nigra ) has been cultivated in England since th",
+      "support_offset_in_section": 18,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:5361888",
+      "reference_name": "Morus nigra",
+      "reference_genus": "Morus",
+      "gbif_match": {
+        "usageKey": 5361888,
+        "acceptedUsageKey": null,
+        "scientificName": "Morus nigra L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 5361888,
+        "genusKey": 2984545,
+        "family": "Moraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Morus+nigra&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-75",
+      "query": "MULLEIN",
+      "heading": "MULLEIN.",
+      "anchor": "id01394",
+      "author_name": "Verbascum thapsus",
+      "support": "The great Mullein ( Verbascum thapsus ) grows freely in England on dry banks an",
+      "support_offset_in_section": 18,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3171949",
+      "reference_name": "Verbascum thapsus",
+      "reference_genus": "Verbascum",
+      "gbif_match": {
+        "usageKey": 3171949,
+        "acceptedUsageKey": null,
+        "scientificName": "Verbascum thapsus L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 3171949,
+        "genusKey": 2928970,
+        "family": "Scrophulariaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Verbascum+thapsus&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-77",
+      "query": "MUSTARD",
+      "heading": "MUSTARD.",
+      "anchor": "id01445",
+      "author_name": "Brassica sinapistrum",
+      "support": "The wild Mustard ( Brassica Sinapistrum ), a Cruciferous herb commonly called Che",
+      "support_offset_in_section": 17,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3047598",
+      "reference_name": "Sinapis arvensis",
+      "reference_genus": "Sinapis",
+      "gbif_match": {
+        "usageKey": 3047602,
+        "acceptedUsageKey": 3047598,
+        "scientificName": "Brassica sinapistrum Boiss.",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 3047598,
+        "genusKey": 3047584,
+        "family": "Brassicaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Brassica+sinapistrum&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-83",
+      "query": "PARSNIP",
+      "heading": "PARSNIP.",
+      "anchor": "id01555",
+      "author_name": "Pastinaca sativa",
+      "support": "The Wild Parsnip ( Pastinaca sativa ) grows on the borders of ploughed fields",
+      "support_offset_in_section": 17,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:8262702",
+      "reference_name": "Pastinaca sativa",
+      "reference_genus": "Pastinaca",
+      "gbif_match": {
+        "usageKey": 8262702,
+        "acceptedUsageKey": null,
+        "scientificName": "Pastinaca sativa L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 8262702,
+        "genusKey": 9009923,
+        "family": "Apiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Pastinaca+sativa&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-84",
+      "query": "PEA AND BEAN",
+      "heading": "PEA AND BEAN.",
+      "anchor": "id01561",
+      "author_name": "Phaseolus vulgaris",
+      "support": "eese), whilst furthermore possessing certain medicinal properties, the Bean and the Pea have a claim to be classed with Herbal Simples.\n\nThe common Kidney Bean ( Phaseolus vulgaris ) is a native of the Indies, but widely c",
+      "support_offset_in_section": 245,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:5350452",
+      "reference_name": "Phaseolus vulgaris",
+      "reference_genus": "Phaseolus",
+      "gbif_match": {
+        "usageKey": 5350452,
+        "acceptedUsageKey": null,
+        "scientificName": "Phaseolus vulgaris L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 5350452,
+        "genusKey": 2947798,
+        "family": "Fabaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Phaseolus+vulgaris&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-85",
+      "query": "PEACH",
+      "heading": "PEACH.",
+      "anchor": "id01572",
+      "author_name": "Amygdabus persica",
+      "support": "The Peach ( Amygdabus Persica ), the apple of Persia, began to be culti",
+      "support_offset_in_section": 10,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:8149923",
+      "reference_name": "Prunus persica",
+      "reference_genus": "Prunus",
+      "gbif_match": {
+        "usageKey": 5369552,
+        "acceptedUsageKey": 8149923,
+        "scientificName": "Amygdalus persica L.",
+        "status": "SYNONYM",
+        "matchType": "FUZZY",
+        "confidence": 88,
+        "rank": "SPECIES",
+        "speciesKey": 8149923,
+        "genusKey": 3020559,
+        "family": "Rosaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Amygdabus+persica&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_FUZZY_MATCHED",
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-92",
+      "query": "POPPY",
+      "heading": "POPPY.",
+      "anchor": "id01657",
+      "author_name": "Papaver rhoeas",
+      "support": "The Scarlet Poppy of our cornfields ( Papaver Rhoeas ) is one of the most brilliant and famili",
+      "support_offset_in_section": 36,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:2888443",
+      "reference_name": "Papaver rhoeas",
+      "reference_genus": "Papaver",
+      "gbif_match": {
+        "usageKey": 2888443,
+        "acceptedUsageKey": null,
+        "scientificName": "Papaver rhoeas L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 2888443,
+        "genusKey": 2888431,
+        "family": "Papaveraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Papaver+rhoeas&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-94",
+      "query": "PRIMROSE",
+      "heading": "PRIMROSE.",
+      "anchor": "id01698",
+      "author_name": "Primula veris",
+      "support": "The Common Primrose ( Primula veris ) is the most widely known of our English",
+      "support_offset_in_section": 20,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:8377689",
+      "reference_name": "Primula veris",
+      "reference_genus": "Primula",
+      "gbif_match": {
+        "usageKey": 8377689,
+        "acceptedUsageKey": null,
+        "scientificName": "Primula veris L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 8377689,
+        "genusKey": 8026112,
+        "family": "Primulaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Primula+veris&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-95",
+      "query": "QUINCE",
+      "heading": "QUINCE.",
+      "anchor": "id01712",
+      "author_name": "Cydonia",
+      "support": "The Quince ( Cydonia ) is cultivated sparingly in our orchards",
+      "support_offset_in_section": 11,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:2986441",
+      "reference_name": "Cydonia",
+      "reference_genus": "Cydonia",
+      "gbif_match": {
+        "usageKey": 2986441,
+        "acceptedUsageKey": null,
+        "scientificName": "Cydonia Tourn. ex Mill",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 96,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 2986441,
+        "family": "Rosaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Cydonia&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-96",
+      "query": "RADISH",
+      "heading": "RADISH.",
+      "anchor": "id01723",
+      "author_name": "Raphanus sativus",
+      "support": "The common garden Radish ( Raphanus sativus ) is a Cruciferous plant, and a cultivate",
+      "support_offset_in_section": 25,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:7678610",
+      "reference_name": "Raphanus sativus",
+      "reference_genus": "Raphanus",
+      "gbif_match": {
+        "usageKey": 7678610,
+        "acceptedUsageKey": null,
+        "scientificName": "Raphanus sativus L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 7678610,
+        "genusKey": 3040962,
+        "family": "Brassicaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Raphanus+sativus&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-97",
+      "query": "RAGWORT",
+      "heading": "RAGWORT.",
+      "anchor": "id01732",
+      "author_name": "Senecio jacoboea",
+      "support": "The Ragwort ( Senecio Jacoboea ) is a very common plant in our meadows, ",
+      "support_offset_in_section": 12,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:8965572",
+      "reference_name": "Senecio jacobaea",
+      "reference_genus": "Senecio",
+      "gbif_match": {
+        "usageKey": 8965572,
+        "acceptedUsageKey": null,
+        "scientificName": "Senecio jacobaea Loscos & Pardo",
+        "status": "ACCEPTED",
+        "matchType": "FUZZY",
+        "confidence": 95,
+        "rank": "SPECIES",
+        "speciesKey": 8965572,
+        "genusKey": 3106738,
+        "family": "Asteraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Senecio+jacoboea&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_FUZZY_MATCHED"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-98",
+      "query": "RASPBERRY",
+      "heading": "RASPBERRY.",
+      "anchor": "id01739",
+      "author_name": "Rubus idoeus",
+      "support": "The Raspberry ( Rubus Idoeus ) occurs wild plentifully in the woods of",
+      "support_offset_in_section": 14,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:2993094",
+      "reference_name": "Rubus idaeus",
+      "reference_genus": "Rubus",
+      "gbif_match": {
+        "usageKey": 2993094,
+        "acceptedUsageKey": null,
+        "scientificName": "Rubus idaeus L.",
+        "status": "ACCEPTED",
+        "matchType": "FUZZY",
+        "confidence": 95,
+        "rank": "SPECIES",
+        "speciesKey": 2993094,
+        "genusKey": 2988638,
+        "family": "Rosaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Rubus+idoeus&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_FUZZY_MATCHED"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-101",
+      "query": "ROSEMARY",
+      "heading": "ROSEMARY.",
+      "anchor": "id01802",
+      "author_name": "Rosmarinus",
+      "support": "ncy and its aromatic virtues. It came originally from the South of Europe and the Levant, and was introduced into England before the Norman Conquest. The shrub ( Rosmarinus ) takes its compound name from ros , dew,",
+      "support_offset_in_section": 276,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:2926981",
+      "reference_name": "Salvia",
+      "reference_genus": "Salvia",
+      "gbif_match": {
+        "usageKey": 2926633,
+        "acceptedUsageKey": 2926981,
+        "scientificName": "Rosmarinus L.",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 96,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 2926981,
+        "family": "Lamiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Rosmarinus&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-105",
+      "query": "SAVIN",
+      "heading": "SAVIN.",
+      "anchor": "id01912",
+      "author_name": "Sabina",
+      "support": "Savin, the Juniper Savin ( Sabina ), or Saffern, is a herb which grows free",
+      "support_offset_in_section": 25,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:2684359",
+      "reference_name": "Juniperus",
+      "reference_genus": "Juniperus",
+      "gbif_match": {
+        "usageKey": 7326281,
+        "acceptedUsageKey": 2684359,
+        "scientificName": "Sabina Mill.",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 96,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 2684359,
+        "family": "Cupressaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Sabina&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-110",
+      "query": "SKULLCAP",
+      "heading": "SKULLCAP.",
+      "anchor": "id02027",
+      "author_name": "Scutellaria",
+      "support": "A useful medicinal tincture (H.) is made from the Skullcap ( Scutellaria ), which is a Labiate plant of frequent g",
+      "support_offset_in_section": 59,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:2926730",
+      "reference_name": "Scutellaria",
+      "reference_genus": "Scutellaria",
+      "gbif_match": {
+        "usageKey": 2926730,
+        "acceptedUsageKey": null,
+        "scientificName": "Scutellaria L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 96,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 2926730,
+        "family": "Lamiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Scutellaria&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-112",
+      "query": "SOAPWORT",
+      "heading": "SOAPWORT.",
+      "anchor": "id02057",
+      "author_name": "Saponaria officinalis",
+      "support": "The Soapwort ( Saponaria officinalis ) grows commonly in England near villages",
+      "support_offset_in_section": 13,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3085360",
+      "reference_name": "Saponaria officinalis",
+      "reference_genus": "Saponaria",
+      "gbif_match": {
+        "usageKey": 3085360,
+        "acceptedUsageKey": null,
+        "scientificName": "Saponaria officinalis L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 3085360,
+        "genusKey": 3085356,
+        "family": "Caryophyllaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Saponaria+officinalis&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-113",
+      "query": "SOLOMON'S SEAL",
+      "heading": "SOLOMON'S SEAL.",
+      "anchor": "id02068",
+      "author_name": "Convallaria polygonatum",
+      "support": "The Solomon's Seal ( Convallaria polygonatum ) is a handsome woodland plant by no mean",
+      "support_offset_in_section": 19,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:7876528",
+      "reference_name": "Convallaria polygonatum",
+      "reference_genus": "Convallaria",
+      "gbif_match": {
+        "usageKey": 7876528,
+        "acceptedUsageKey": null,
+        "scientificName": "Convallaria polygonatum Muhl.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 7876528,
+        "genusKey": 2752066,
+        "family": "Asparagaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Convallaria+polygonatum&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-116",
+      "query": "SPINACH",
+      "heading": "SPINACH.",
+      "anchor": "id02097",
+      "author_name": "Lapathum hortense",
+      "support": "Spinach ( Lapathum hortense ) is a Persian plant which has been culti",
+      "support_offset_in_section": 8,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:2889019",
+      "reference_name": "Rumex patientia",
+      "reference_genus": "Rumex",
+      "gbif_match": {
+        "usageKey": 4034373,
+        "acceptedUsageKey": 7344610,
+        "scientificName": "Lapathum hortense Garsault",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 2889019,
+        "genusKey": 2888942,
+        "family": "Polygonaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Lapathum+hortense&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-118",
+      "query": "STITCHWORT",
+      "heading": "STITCHWORT.",
+      "anchor": "id02110",
+      "author_name": "Stellaria holostea",
+      "support": "The Stitchworts, greater and less ( Stellaria holostea ), grow very abundantly as herbal weeds i",
+      "support_offset_in_section": 34,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:11071158",
+      "reference_name": "Rabelera holostea",
+      "reference_genus": "Rabelera",
+      "gbif_match": {
+        "usageKey": 5384676,
+        "acceptedUsageKey": 11071158,
+        "scientificName": "Stellaria holostea L.",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 11071158,
+        "genusKey": 11086674,
+        "family": "Caryophyllaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Stellaria+holostea&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-119",
+      "query": "STRAWBERRY",
+      "heading": "STRAWBERRY.",
+      "anchor": "id02125",
+      "author_name": "Fragaria vesca",
+      "support": "g of the Polar regions.\n\n\"Strawberry\" is from the Anglo-Saxon Strowberige , of which the first syllable refers to anything strewn. The wild woodland Strawberry ( Fragaria vesca ) is the progenitor of our highly cultiva",
+      "support_offset_in_section": 396,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3029817",
+      "reference_name": "Fragaria vesca",
+      "reference_genus": "Fragaria",
+      "gbif_match": {
+        "usageKey": 3029817,
+        "acceptedUsageKey": null,
+        "scientificName": "Fragaria vesca L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 3029817,
+        "genusKey": 3029779,
+        "family": "Rosaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Fragaria+vesca&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-120",
+      "query": "SUCCORY",
+      "heading": "SUCCORY.",
+      "anchor": "id02149",
+      "author_name": "Cichorium intybus",
+      "support": "The Wild Succory ( Cichorium intybus ) is a common roadside English plant, whi",
+      "support_offset_in_section": 17,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:5392252",
+      "reference_name": "Cichorium intybus",
+      "reference_genus": "Cichorium",
+      "gbif_match": {
+        "usageKey": 5392252,
+        "acceptedUsageKey": null,
+        "scientificName": "Cichorium intybus L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 5392252,
+        "genusKey": 3106707,
+        "family": "Asteraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Cichorium+intybus&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-122",
+      "query": "SUNFLOWER",
+      "heading": "SUNFLOWER.",
+      "anchor": "id02171",
+      "author_name": "Helianthus annuus",
+      "support": "The Sunflower ( Helianthus annuus ) which is so popular and brilliant an or",
+      "support_offset_in_section": 14,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:9206251",
+      "reference_name": "Helianthus annuus",
+      "reference_genus": "Helianthus",
+      "gbif_match": {
+        "usageKey": 9206251,
+        "acceptedUsageKey": null,
+        "scientificName": "Helianthus annuus L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 9206251,
+        "genusKey": 3119134,
+        "family": "Asteraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Helianthus+annuus&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-124",
+      "query": "TARRAGON",
+      "heading": "TARRAGON.",
+      "anchor": "id02205",
+      "author_name": "Artemisia dracunculus",
+      "support": "The kitchen herb Tarragon ( Artemisia dracunculus ) is cultivated in England, and more comm",
+      "support_offset_in_section": 26,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3121581",
+      "reference_name": "Artemisia dracunculus",
+      "reference_genus": "Artemisia",
+      "gbif_match": {
+        "usageKey": 3121581,
+        "acceptedUsageKey": null,
+        "scientificName": "Artemisia dracunculus L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 3121581,
+        "genusKey": 3120641,
+        "family": "Asteraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Artemisia+dracunculus&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-126",
+      "query": "THYME",
+      "heading": "THYME.",
+      "anchor": "id02235",
+      "author_name": "Thymus serpyllum",
+      "support": "The Wild English thyme ( Thymus serpyllum ) belongs to the Labiate plants, and take",
+      "support_offset_in_section": 23,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:6409622",
+      "reference_name": "Thymus serpyllum",
+      "reference_genus": "Thymus",
+      "gbif_match": {
+        "usageKey": 6409622,
+        "acceptedUsageKey": null,
+        "scientificName": "Thymus serpyllum L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 6409622,
+        "genusKey": 2926960,
+        "family": "Lamiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Thymus+serpyllum&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-127",
+      "query": "TOADFLAX",
+      "heading": "TOADFLAX.",
+      "anchor": "id02264",
+      "author_name": "Linaria vulgaris",
+      "support": "The Toadflax, or Flaxweed ( Linaria vulgaris ) belongs to the scrofula-curing order of",
+      "support_offset_in_section": 26,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:5415020",
+      "reference_name": "Linaria vulgaris",
+      "reference_genus": "Linaria",
+      "gbif_match": {
+        "usageKey": 5415020,
+        "acceptedUsageKey": null,
+        "scientificName": "Linaria vulgaris Mill.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 5415020,
+        "genusKey": 3172168,
+        "family": "Plantaginaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Linaria+vulgaris&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-128",
+      "query": "TORMENTIL",
+      "heading": "[573] TORMENTIL.",
+      "anchor": "id02302",
+      "author_name": "Potentilla tormentilla",
+      "support": "The Tormentil ( Potentilla Tormentilla ) belongs to the tribe of wild Roses, and",
+      "support_offset_in_section": 14,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:5365576",
+      "reference_name": "Potentilla erecta",
+      "reference_genus": "Potentilla",
+      "gbif_match": {
+        "usageKey": 5365611,
+        "acceptedUsageKey": 5365576,
+        "scientificName": "Potentilla tormentilla (Crantz) Neck.",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 5365576,
+        "genusKey": 8079058,
+        "family": "Rosaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Potentilla+tormentilla&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-129",
+      "query": "TURNIP",
+      "heading": "TURNIP.",
+      "anchor": "id02305",
+      "author_name": "Brassica rapa",
+      "support": "The Turnip ( Brassica Rapa ) belongs to the Cruciferous Cabbage trib",
+      "support_offset_in_section": 11,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:7903057",
+      "reference_name": "Brassica rapa",
+      "reference_genus": "Brassica",
+      "gbif_match": {
+        "usageKey": 7903057,
+        "acceptedUsageKey": null,
+        "scientificName": "Brassica rapa L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 7903057,
+        "genusKey": 3042506,
+        "family": "Brassicaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Brassica+rapa&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-133",
+      "query": "VINE",
+      "heading": "VINE.",
+      "anchor": "id02377",
+      "author_name": "Vitis vinifera",
+      "support": "The fruit of the Vine ( Vitis vinifera ) has already been treated of here under ",
+      "support_offset_in_section": 22,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:5372392",
+      "reference_name": "Vitis vinifera",
+      "reference_genus": "Vitis",
+      "gbif_match": {
+        "usageKey": 5372392,
+        "acceptedUsageKey": null,
+        "scientificName": "Vitis vinifera L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 5372392,
+        "genusKey": 7467468,
+        "family": "Vitaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Vitis+vinifera&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-134",
+      "query": "VIOLET",
+      "heading": "VIOLET.",
+      "anchor": "id02381",
+      "author_name": "Viola tricolor",
+      "support": "The Wild violet or Pansy ( Viola tricolor ) is found commonly throughout Great Brit",
+      "support_offset_in_section": 25,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:5331347",
+      "reference_name": "Viola tricolor",
+      "reference_genus": "Viola",
+      "gbif_match": {
+        "usageKey": 5331347,
+        "acceptedUsageKey": null,
+        "scientificName": "Viola tricolor L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 5331347,
+        "genusKey": 2874237,
+        "family": "Violaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Viola+tricolor&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-135",
+      "query": "VIPER'S BUGLOSS",
+      "heading": "VIPER'S BUGLOSS.",
+      "anchor": "id02409",
+      "author_name": "Pulmonaria",
+      "support": " tall handsome English herb which grows frequently in gravel pits, and on walls. It belongs to the Borage tribe (see page 60), and, in common with the Lungwort ( Pulmonaria ), the Comfrey, and the ordinary Bugloss,",
+      "support_offset_in_section": 219,
+      "reference_rank": "GENUS",
+      "reference_taxon_id": "gbif:2925903",
+      "reference_name": "Pulmonaria",
+      "reference_genus": "Pulmonaria",
+      "gbif_match": {
+        "usageKey": 2925903,
+        "acceptedUsageKey": null,
+        "scientificName": "Pulmonaria L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 96,
+        "rank": "GENUS",
+        "speciesKey": null,
+        "genusKey": 2925903,
+        "family": "Boraginaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Pulmonaria&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-136",
+      "query": "WALLFLOWER",
+      "heading": "WALLFLOWER.",
+      "anchor": "id02411",
+      "author_name": "Cheiranthus cheiri",
+      "support": "The Wallflower, or Handfiower ( Cheiranthus cheiri ), or Wall-gilliflower, has been cultivat",
+      "support_offset_in_section": 30,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3048203",
+      "reference_name": "Erysimum cheiri",
+      "reference_genus": "Erysimum",
+      "gbif_match": {
+        "usageKey": 5375597,
+        "acceptedUsageKey": 3048203,
+        "scientificName": "Cheiranthus cheiri L.",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 3048203,
+        "genusKey": 3048056,
+        "family": "Brassicaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Cheiranthus+cheiri&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-139",
+      "query": "WOODRUFF",
+      "heading": "WOODRUFF.",
+      "anchor": "id02485",
+      "author_name": "Asperula odorata",
+      "support": "Concerning the Sweet Woodruff ( Asperula odorata ), it is a favourite little plant growing",
+      "support_offset_in_section": 30,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:2914642",
+      "reference_name": "Galium odoratum",
+      "reference_genus": "Galium",
+      "gbif_match": {
+        "usageKey": 2914643,
+        "acceptedUsageKey": 2914642,
+        "scientificName": "Asperula odorata L.",
+        "status": "SYNONYM",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 2914642,
+        "genusKey": 2913027,
+        "family": "Rubiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Asperula+odorata&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [
+        "AUTHOR_NAME_IS_MODERN_SYNONYM"
+      ],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-140",
+      "query": "WORMWOOD",
+      "heading": "WORMWOOD.",
+      "anchor": "id02509",
+      "author_name": "Artemisia absinthium",
+      "support": "The common Wormwood ( Artemisia absinthium ) has been partly considered here togethe",
+      "support_offset_in_section": 20,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3121319",
+      "reference_name": "Artemisia absinthium",
+      "reference_genus": "Artemisia",
+      "gbif_match": {
+        "usageKey": 3121319,
+        "acceptedUsageKey": null,
+        "scientificName": "Artemisia absinthium L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 100,
+        "rank": "SPECIES",
+        "speciesKey": 3121319,
+        "genusKey": 3120641,
+        "family": "Asteraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Artemisia+absinthium&kingdom=Plantae&verbose=false",
+      "in_snapshot": true,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-141",
+      "query": "WOUNDWORT",
+      "heading": "[615] WOUNDWORT.",
+      "anchor": "id02524",
+      "author_name": "Stachys sylvatica",
+      "support": "The Hedge Woundwort ( Stachys sylvatica ) is a common Labiate plant in our hedges",
+      "support_offset_in_section": 20,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:2927282",
+      "reference_name": "Stachys sylvatica",
+      "reference_genus": "Stachys",
+      "gbif_match": {
+        "usageKey": 2927282,
+        "acceptedUsageKey": null,
+        "scientificName": "Stachys sylvatica L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 2927282,
+        "genusKey": 2927228,
+        "family": "Lamiaceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Stachys+sylvatica&kingdom=Plantae&verbose=false",
+      "in_snapshot": false,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    },
+    {
+      "id": "fernie-142",
+      "query": "YARROW",
+      "heading": "YARROW.",
+      "anchor": "id02533",
+      "author_name": "Achillea millefolium",
+      "support": "The Yarrow, from hiera , holy herb ( Achillea millefolium ), or Milfoil, is so called from the very",
+      "support_offset_in_section": 35,
+      "reference_rank": "SPECIES",
+      "reference_taxon_id": "gbif:3120060",
+      "reference_name": "Achillea millefolium",
+      "reference_genus": "Achillea",
+      "gbif_match": {
+        "usageKey": 3120060,
+        "acceptedUsageKey": null,
+        "scientificName": "Achillea millefolium L.",
+        "status": "ACCEPTED",
+        "matchType": "EXACT",
+        "confidence": 99,
+        "rank": "SPECIES",
+        "speciesKey": 3120060,
+        "genusKey": 3119995,
+        "family": "Asteraceae"
+      },
+      "gbif_match_url": "https://api.gbif.org/v1/species/match?name=Achillea+millefolium&kingdom=Plantae&verbose=false",
+      "in_snapshot": true,
+      "label_flags": [],
+      "tier": "SOURCE_ASSERTED_REFERENCE"
+    }
+  ],
+  "excluded": [
+    {
+      "title": "[1] INTRODUCTION.",
+      "reason": "NOT_A_PLANT_SECTION_OR_TOO_SHORT"
+    },
+    {
+      "title": "[15] ACORN.",
+      "query": "ACORN",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "AGRIMONY.",
+      "query": "AGRIMONY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "APPLE.",
+      "query": "APPLE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "ARUM—THE COMMON.",
+      "query": "ARUM",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "ASPARAGUS.",
+      "query": "ASPARAGUS",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "BALM.",
+      "query": "BALM",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "BARLEY.",
+      "query": "BARLEY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "BETONY.",
+      "query": "BETONY",
+      "author_name": "Stachys betonica",
+      "reason": "REFERENCE_RANK_FAMILY_NOT_USABLE"
+    },
+    {
+      "title": "[60] BORAGE.",
+      "query": "BORAGE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "BRYONY.",
+      "query": "BRYONY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "BUCKTHORN.",
+      "query": "BUCKTHORN",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CABBAGE.",
+      "query": "CABBAGE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CAPSICUM (CAYENNE).",
+      "query": "CAPSICUM",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CARAWAY.",
+      "query": "CARAWAY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CHAMOMILE.",
+      "query": "CHAMOMILE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CARROT.",
+      "query": "CARROT",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CELERY.",
+      "query": "CELERY",
+      "author_name": "Small ache",
+      "reason": "REFERENCE_RANK_KINGDOM_NOT_USABLE"
+    },
+    {
+      "title": "CENTAURY.",
+      "query": "CENTAURY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CHICKWEED.",
+      "query": "CHICKWEED",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CHRISTMAS ROSE—BLACK HELLEBORE.",
+      "query": "CHRISTMAS ROSE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CLUB MOSS.",
+      "query": "CLUB MOSS",
+      "author_name": "Club moss",
+      "reason": "REFERENCE_RANK_KINGDOM_NOT_USABLE"
+    },
+    {
+      "title": "COLTSFOOT.",
+      "query": "COLTSFOOT",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "COMFREY.",
+      "query": "COMFREY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CORIANDER.",
+      "query": "CORIANDER",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "[124] COWSLIP.",
+      "query": "COWSLIP",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "[127] CRESSES.",
+      "query": "CRESSES",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "CURRANTS.",
+      "query": "CURRANTS",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "DAFFODIL.",
+      "query": "DAFFODIL",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "DAISY.",
+      "query": "DAISY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "DANDELION.",
+      "query": "DANDELION",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "DOCK.",
+      "query": "DOCK",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "ELDER.",
+      "query": "ELDER",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "EYEBRIGHT.",
+      "query": "EYEBRIGHT",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "FENNEL.",
+      "query": "FENNEL",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "FERNS.",
+      "query": "FERNS",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "FIGS.",
+      "query": "FIGS",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "GOOSEFOOT.",
+      "query": "GOOSEFOOT",
+      "author_name": "Stinking goosefoot",
+      "reason": "REFERENCE_RANK_KINGDOM_NOT_USABLE"
+    },
+    {
+      "title": "GOUTWEED.",
+      "query": "GOUTWEED",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "GRASSES.",
+      "query": "GRASSES",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "GROUNDSEL.",
+      "query": "GROUNDSEL",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "[256] HONEY.",
+      "query": "HONEY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "HYSSOP.",
+      "query": "HYSSOP",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "JUNIPER.",
+      "query": "JUNIPER",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "LAVENDER.",
+      "query": "LAVENDER",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "[305] LENTIL.",
+      "query": "LENTIL",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "LILY OF THE VALLEY.",
+      "query": "LILY OF THE VALLEY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "MALLOWS.",
+      "query": "MALLOWS",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "MISTLETOE.",
+      "query": "MISTLETOE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "[350] MOUNTAIN ASH.",
+      "query": "MOUNTAIN ASH",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "MUSHROOMS.",
+      "query": "MUSHROOMS",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "NETTLE.",
+      "query": "NETTLE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "OAT.",
+      "query": "OAT",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "ORANGE.",
+      "query": "ORANGE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "ORCHIDS.",
+      "query": "ORCHIDS",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "PARSLEY.",
+      "query": "PARSLEY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "PEAR.",
+      "query": "PEAR",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "PELLITORY.",
+      "query": "PELLITORY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "PERIWINKLE.",
+      "query": "PERIWINKLE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "PIMPERNEL.",
+      "query": "PIMPERNEL",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "PINK.",
+      "query": "PINK",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "PLANTAIN.",
+      "query": "PLANTAIN",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "POTATO.",
+      "query": "POTATO",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "RICE.",
+      "query": "RICE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "ROSES.",
+      "query": "ROSES",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "RUE.",
+      "query": "RUE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "[479] RUSHES.",
+      "query": "RUSHES",
+      "author_name": "Pool rush",
+      "reason": "REFERENCE_RANK_KINGDOM_NOT_USABLE"
+    },
+    {
+      "title": "SAGE.",
+      "query": "SAGE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "[495] SCURVY GRASS.",
+      "query": "SCURVY GRASS",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "SELFHEAL.",
+      "query": "SELFHEAL",
+      "author_name": "Europoea",
+      "reason": "REFERENCE_RANK_KINGDOM_NOT_USABLE"
+    },
+    {
+      "title": "SHEPHERD'S PURSE.",
+      "query": "SHEPHERD'S PURSE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "SILVERWEED.",
+      "query": "SILVERWEED",
+      "author_name": "Silverweed",
+      "reason": "REFERENCE_RANK_KINGDOM_NOT_USABLE"
+    },
+    {
+      "title": "SLOE.",
+      "query": "SLOE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "SOUTHERNWOOD.",
+      "query": "SOUTHERNWOOD",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "SPEEDWELL.",
+      "query": "SPEEDWELL",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "SPURGE.",
+      "query": "SPURGE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "SUNDEW.",
+      "query": "SUNDEW",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "TANSY.",
+      "query": "TANSY",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "THISTLES.",
+      "query": "THISTLES",
+      "author_name": "Blessed thistle",
+      "reason": "REFERENCE_RANK_KINGDOM_NOT_USABLE"
+    },
+    {
+      "title": "TURPENTINE.",
+      "query": "TURPENTINE",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "VALERIAN.",
+      "query": "VALERIAN",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "VERBENA.",
+      "query": "VERBENA",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "WALNUT.",
+      "query": "WALNUT",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "WART-WORT, OR WART-WEED.",
+      "query": "WART-WORT",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "YEW.",
+      "query": "YEW",
+      "reason": "NO_AUTHOR_BINOMIAL_IN_OPENING"
+    },
+    {
+      "title": "[625] INDEX.",
+      "reason": "NOT_A_PLANT_SECTION_OR_TOO_SHORT"
+    }
+  ]
+}

@@ -1,0 +1,2407 @@
+[
+  {
+    "id": "taxonomy-1",
+    "query": "Betonica brachyodonta",
+    "expected": [
+      "gbif:2927004"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8073738",
+    "group": "gbif:2927004",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-2",
+    "query": "Salvia officinalis lavandulifolia",
+    "expected": [
+      "gbif:2927004"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7875715",
+    "group": "gbif:2927004",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-3",
+    "query": "Common Sage",
+    "expected": [
+      "gbif:2927004"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927004/vernacularNames?limit=200",
+    "group": "gbif:2927004",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-4",
+    "query": "Culinary Sage",
+    "expected": [
+      "gbif:2927004"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927004/vernacularNames?limit=200",
+    "group": "gbif:2927004",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-5",
+    "query": "Golden Sage",
+    "expected": [
+      "gbif:2927004"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927004/vernacularNames?limit=200",
+    "group": "gbif:2927004",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-11",
+    "query": "Anthemis vulgaris",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/4239741",
+    "group": "gbif:8370958",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-12",
+    "query": "Camomilla patens",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3103779",
+    "group": "gbif:8370958",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-13",
+    "query": "Chamaemelum chamomilla",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/5701904",
+    "group": "gbif:8370958",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-14",
+    "query": "Chamaemelum suaveolens",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/5391089",
+    "group": "gbif:8370958",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-15",
+    "query": "Chamaemelum vulgare",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/5391083",
+    "group": "gbif:8370958",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-16",
+    "query": "Chamomilla chamomilla",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8058861",
+    "group": "gbif:8370958",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-17",
+    "query": "Chamomilla chamomilla courrantiana",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/6291913",
+    "group": "gbif:8370958",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-18",
+    "query": "Annual Chamomile",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200",
+    "group": "gbif:8370958",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-19",
+    "query": "crown mayweed",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200",
+    "group": "gbif:8370958",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-20",
+    "query": "German camomile",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200",
+    "group": "gbif:8370958",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-26",
+    "query": "? parthenioides",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11317700",
+    "group": "gbif:5391599",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-27",
+    "query": "Anacyclus aureus",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7356685",
+    "group": "gbif:5391599",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-28",
+    "query": "Anacyclus nobilis",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3105280",
+    "group": "gbif:5391599",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-29",
+    "query": "Anthemis apiifolia",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3122613",
+    "group": "gbif:5391599",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-30",
+    "query": "Anthemis aurea",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8250967",
+    "group": "gbif:5391599",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-31",
+    "query": "Anthemis chamomilla-romana",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3105268",
+    "group": "gbif:5391599",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-32",
+    "query": "Anthemis nobilis",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3105279",
+    "group": "gbif:5391599",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-33",
+    "query": "Chamomile",
+    "expected": [
+      "gbif:5391599",
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200",
+    "group": "gbif:5391599",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-34",
+    "query": "Common Chamomile",
+    "expected": [
+      "gbif:5391599",
+      "gbif:8370958"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200",
+    "group": "gbif:5391599",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-35",
+    "query": "English Chamomile",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200",
+    "group": "gbif:5391599",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-41",
+    "query": "Argorips cerulea",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3804713",
+    "group": "gbif:5372513",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-42",
+    "query": "Salix alba sericea",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7696323",
+    "group": "gbif:5372513",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-43",
+    "query": "Salix alba argentea",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7657572",
+    "group": "gbif:5372513",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-44",
+    "query": "Salix alba ovalis",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7482407",
+    "group": "gbif:5372513",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-45",
+    "query": "Cricket-bat Willow",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5372513/vernacularNames?limit=200",
+    "group": "gbif:5372513",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-46",
+    "query": "European willow",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5372513/vernacularNames?limit=200",
+    "group": "gbif:5372513",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-47",
+    "query": "white willow",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5372513/vernacularNames?limit=200",
+    "group": "gbif:5372513",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-53",
+    "query": "Psatherips fragilis",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3804007",
+    "group": "gbif:5372829",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-54",
+    "query": "Salix fragilis bullata",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12284544",
+    "group": "gbif:5372829",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-55",
+    "query": "Salix fragilis comosa",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/10896707",
+    "group": "gbif:5372829",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-56",
+    "query": "Salix fragilis subglabrisquamis",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/10794427",
+    "group": "gbif:5372829",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-57",
+    "query": "Salix fragilis sublaxiflora",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/10829711",
+    "group": "gbif:5372829",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-58",
+    "query": "Salix fragilis fragilis",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7266385",
+    "group": "gbif:5372829",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-59",
+    "query": "Salix fragilis angustifolia",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11996469",
+    "group": "gbif:5372829",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-60",
+    "query": "crack willow",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5372829/vernacularNames?limit=200",
+    "group": "gbif:5372829",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-61",
+    "query": "Crack-willow",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5372829/vernacularNames?limit=200",
+    "group": "gbif:5372829",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-62",
+    "query": "brittle willow",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5372829/vernacularNames?limit=200",
+    "group": "gbif:5372829",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-68",
+    "query": "Hypericum perforatum floribundum",
+    "expected": [
+      "gbif:3189486"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12291232",
+    "group": "gbif:3189486",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-69",
+    "query": "common St. John's wort",
+    "expected": [
+      "gbif:3189486"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200",
+    "group": "gbif:3189486",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-70",
+    "query": "common St. Johnswort",
+    "expected": [
+      "gbif:3189486"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200",
+    "group": "gbif:3189486",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-71",
+    "query": "Gammock",
+    "expected": [
+      "gbif:3189486"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200",
+    "group": "gbif:3189486",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-77",
+    "query": "Valeriana exaltata",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8063531",
+    "group": "gbif:2888763",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-78",
+    "query": "Valeriana nipponica",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7558199",
+    "group": "gbif:2888763",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-79",
+    "query": "Valeriana officinalis exaltata",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7943703",
+    "group": "gbif:2888763",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-80",
+    "query": "Valeriana officinalis sarkayi",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8223326",
+    "group": "gbif:2888763",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-81",
+    "query": "Valeriana officinalis angustifolia",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8066048",
+    "group": "gbif:2888763",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-82",
+    "query": "Valeriana officinalis latifolia",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8267929",
+    "group": "gbif:2888763",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-83",
+    "query": "Valeriana officinalis officinalis",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7298818",
+    "group": "gbif:2888763",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-84",
+    "query": "common valerian",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200",
+    "group": "gbif:2888763",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-85",
+    "query": "European valerian",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200",
+    "group": "gbif:2888763",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-86",
+    "query": "garden heliotrope",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200",
+    "group": "gbif:2888763",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-92",
+    "query": "Chamaemelum parthenium",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/5395321",
+    "group": "gbif:3118430",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-93",
+    "query": "Chrysanthemum parthenium",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3118436",
+    "group": "gbif:3118430",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-94",
+    "query": "Chrysanthemum parthenium brachyglossum",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11970365",
+    "group": "gbif:3118430",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-95",
+    "query": "Chrysanthemum parthenium macroglossum",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12143646",
+    "group": "gbif:3118430",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-96",
+    "query": "Chrysanthemum parthenium discoideum",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12381333",
+    "group": "gbif:3118430",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-97",
+    "query": "Chrysanthemum persicum",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/4234970",
+    "group": "gbif:3118430",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-98",
+    "query": "Chrysanthemum praealtum",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3118438",
+    "group": "gbif:3118430",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-99",
+    "query": "Feverfew",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3118430/vernacularNames?limit=200",
+    "group": "gbif:3118430",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-100",
+    "query": "feather-leaved tansy",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3118430/vernacularNames?limit=200",
+    "group": "gbif:3118430",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-101",
+    "query": "featherfew",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3118430/vernacularNames?limit=200",
+    "group": "gbif:3118430",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-107",
+    "query": "Mentha x piperita",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "INPUT_SYNONYM_MATCH",
+    "source_url": "https://api.gbif.org/v1/species/match?name=Mentha+x+piperita&kingdom=Plantae&verbose=true",
+    "group": "gbif:8707933",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-108",
+    "query": "Mentha aquatica piperita",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7993346",
+    "group": "gbif:8707933",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-109",
+    "query": "Mentha aquatica langii",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7946986",
+    "group": "gbif:8707933",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-110",
+    "query": "Mentha canescens schultzii",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7872064",
+    "group": "gbif:8707933",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-111",
+    "query": "Mentha glomerata piperita",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11304759",
+    "group": "gbif:8707933",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-112",
+    "query": "Mentha hortensis citrata",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3900061",
+    "group": "gbif:8707933",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-113",
+    "query": "Mentha lavanduliodora",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/4931107",
+    "group": "gbif:8707933",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-114",
+    "query": "peppermint",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/8707933/vernacularNames?limit=200",
+    "group": "gbif:8707933",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-115",
+    "query": "black peppermint",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/8707933/vernacularNames?limit=200",
+    "group": "gbif:8707933",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-116",
+    "query": "curly mint",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/8707933/vernacularNames?limit=200",
+    "group": "gbif:8707933",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-122",
+    "query": "Mentha crispata",
+    "expected": [
+      "gbif:2927175"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8514831",
+    "group": "gbif:2927175",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-123",
+    "query": "Mentha rubicunda",
+    "expected": [
+      "gbif:2927175"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3896169",
+    "group": "gbif:2927175",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-125",
+    "query": "Mentha viridis angustifolia",
+    "expected": [
+      "gbif:2927175"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7386417",
+    "group": "gbif:2927175",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-126",
+    "query": "bush mint",
+    "expected": [
+      "gbif:2927175"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927175/vernacularNames?limit=200",
+    "group": "gbif:2927175",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-127",
+    "query": "Spear Mint",
+    "expected": [
+      "gbif:2927175"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927175/vernacularNames?limit=200",
+    "group": "gbif:2927175",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-128",
+    "query": "spearmint",
+    "expected": [
+      "gbif:2927175"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927175/vernacularNames?limit=200",
+    "group": "gbif:2927175",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-134",
+    "query": "Marrubium aquaticum",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3882130",
+    "group": "gbif:2927208",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-135",
+    "query": "Mentha acuta",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8194625",
+    "group": "gbif:2927208",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-136",
+    "query": "Mentha acutata",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3904158",
+    "group": "gbif:2927208",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-137",
+    "query": "Mentha adspersa",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3904132",
+    "group": "gbif:2927208",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-138",
+    "query": "Mentha affinis",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8390502",
+    "group": "gbif:2927208",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-139",
+    "query": "Mentha aquatica ambigua",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7458087",
+    "group": "gbif:2927208",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-140",
+    "query": "Mentha aquatica aquatica",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7309327",
+    "group": "gbif:2927208",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-141",
+    "query": "Aromatic Thyme",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927208/vernacularNames?limit=200",
+    "group": "gbif:2927208",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-142",
+    "query": "Mint",
+    "expected": [
+      "gbif:2927175",
+      "gbif:2927208",
+      "gbif:8707933"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927208/vernacularNames?limit=200",
+    "group": "gbif:2927208",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-143",
+    "query": "water mint",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927208/vernacularNames?limit=200",
+    "group": "gbif:2927208",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-149",
+    "query": "Achillea borealis arenicola",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11252401",
+    "group": "gbif:3120060",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-150",
+    "query": "Achillea ceretanica",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3120097",
+    "group": "gbif:3120060",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-151",
+    "query": "Achillea intermedia",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8348293",
+    "group": "gbif:3120060",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-152",
+    "query": "Achillea lanulosa alpicola",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11222540",
+    "group": "gbif:3120060",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-153",
+    "query": "Achillea lanulosa arachnoidea",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11288427",
+    "group": "gbif:3120060",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-154",
+    "query": "Achillea lanulosa eradiata",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11333721",
+    "group": "gbif:3120060",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-155",
+    "query": "Achillea lanulosa peroutkyi",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11264011",
+    "group": "gbif:3120060",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-156",
+    "query": "bloodwort",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200",
+    "group": "gbif:3120060",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-157",
+    "query": "carpenter's weed",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200",
+    "group": "gbif:3120060",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-158",
+    "query": "common yarrow",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200",
+    "group": "gbif:3120060",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-164",
+    "query": "Althaea balearica",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3933819",
+    "group": "gbif:3152520",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-165",
+    "query": "Althaea kragujevacensis",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8018280",
+    "group": "gbif:3152520",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-166",
+    "query": "Althaea multiflora",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3933360",
+    "group": "gbif:3152520",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-167",
+    "query": "Althaea officinalis indica",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12305656",
+    "group": "gbif:3152520",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-168",
+    "query": "Althaea officinalis laciniata",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12118144",
+    "group": "gbif:3152520",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-169",
+    "query": "Althaea officinalis obtusifolia",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12354210",
+    "group": "gbif:3152520",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-170",
+    "query": "Althaea officinalis obtusiuscula",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12348914",
+    "group": "gbif:3152520",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-171",
+    "query": "common marshmallow",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3152520/vernacularNames?limit=200",
+    "group": "gbif:3152520",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-172",
+    "query": "European marsh-mallow",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3152520/vernacularNames?limit=200",
+    "group": "gbif:3152520",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-173",
+    "query": "marsh-mallow",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3152520/vernacularNames?limit=200",
+    "group": "gbif:3152520",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-179",
+    "query": "Plantago adriatica",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/4156076",
+    "group": "gbif:3189767",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-180",
+    "query": "Plantago altissima",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/9033518",
+    "group": "gbif:3189767",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-181",
+    "query": "Plantago angustata",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/4155730",
+    "group": "gbif:3189767",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-182",
+    "query": "Plantago borysthenica",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/4155962",
+    "group": "gbif:3189767",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-183",
+    "query": "Plantago bracteata",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/4155916",
+    "group": "gbif:3189767",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-184",
+    "query": "Plantago compressiscapa",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/10941229",
+    "group": "gbif:3189767",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-185",
+    "query": "Plantago crenata",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/4156132",
+    "group": "gbif:3189767",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-186",
+    "query": "broadleaf plantain",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200",
+    "group": "gbif:3189767",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-202",
+    "query": "buckhorn plantain",
+    "expected": [
+      "gbif:3189767",
+      "gbif:8208358"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200",
+    "group": "gbif:8208358",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-188",
+    "query": "common plantain",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200",
+    "group": "gbif:3189767",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-194",
+    "query": "Arnoglossum lanceolatum",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/5680082",
+    "group": "gbif:8208358",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-195",
+    "query": "Arnoglossum lanceolatum ramosum",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12377331",
+    "group": "gbif:8208358",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-196",
+    "query": "Arnoglossum lanceolatum roseum",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12269522",
+    "group": "gbif:8208358",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-197",
+    "query": "Arnoglossum lanceolatum trinervium",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12337146",
+    "group": "gbif:8208358",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-198",
+    "query": "Lagopus lanceolatus",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/5680075",
+    "group": "gbif:8208358",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-199",
+    "query": "Lagopus timbali",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/5680074",
+    "group": "gbif:8208358",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-200",
+    "query": "Plantago abyssinica",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/4155808",
+    "group": "gbif:8208358",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-201",
+    "query": "buckhorn",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200",
+    "group": "gbif:8208358",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-203",
+    "query": "English plantai",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200",
+    "group": "gbif:8208358",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-209",
+    "query": "Urtica dioica eudioica",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/5670524",
+    "group": "gbif:7960979",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-210",
+    "query": "Urtica dioica intermediate",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11293121",
+    "group": "gbif:7960979",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-211",
+    "query": "Urtica dioica narrow-leaved",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11328837",
+    "group": "gbif:7960979",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-212",
+    "query": "Urtica eckloniana flavovirens",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11307232",
+    "group": "gbif:7960979",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-213",
+    "query": "California nettle",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200",
+    "group": "gbif:7960979",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-214",
+    "query": "common nettle",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200",
+    "group": "gbif:7960979",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-215",
+    "query": "European nettle",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200",
+    "group": "gbif:7960979",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-221",
+    "query": "Rosmarinus officinalis",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SILVER",
+    "category": "INPUT_SYNONYM_MATCH",
+    "source_url": "https://api.gbif.org/v1/species/match?name=Rosmarinus+officinalis&kingdom=Plantae&verbose=true",
+    "group": "gbif:10902460",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-222",
+    "query": "Rosmarinus angustifolius",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3887884",
+    "group": "gbif:10902460",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-223",
+    "query": "Rosmarinus aunieri",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3887878",
+    "group": "gbif:10902460",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-224",
+    "query": "Rosmarinus communis",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3887858",
+    "group": "gbif:10902460",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-225",
+    "query": "Rosmarinus cyanocalyx",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3887852",
+    "group": "gbif:10902460",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-226",
+    "query": "Rosmarinus flexuosus",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3887817",
+    "group": "gbif:10902460",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-227",
+    "query": "Rosmarinus latifolius",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3887809",
+    "group": "gbif:10902460",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-228",
+    "query": "Rosemary",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/10902460/vernacularNames?limit=200",
+    "group": "gbif:10902460",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-234",
+    "query": "Origanum thymus",
+    "expected": [
+      "gbif:5341442"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3893742",
+    "group": "gbif:5341442",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-235",
+    "query": "Thymus collinus",
+    "expected": [
+      "gbif:5341442"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7915881",
+    "group": "gbif:5341442",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-236",
+    "query": "Common Thyme",
+    "expected": [
+      "gbif:5341442"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5341442/vernacularNames?limit=200",
+    "group": "gbif:5341442",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-237",
+    "query": "English Thyme",
+    "expected": [
+      "gbif:5341442"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5341442/vernacularNames?limit=200",
+    "group": "gbif:5341442",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-238",
+    "query": "Garden Thyme",
+    "expected": [
+      "gbif:5341442"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5341442/vernacularNames?limit=200",
+    "group": "gbif:5341442",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-244",
+    "query": "Sambucus alba",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3857069",
+    "group": "gbif:2888728",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-245",
+    "query": "Sambucus arborescens",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7793007",
+    "group": "gbif:2888728",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-246",
+    "query": "Sambucus aurea",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3857400",
+    "group": "gbif:2888728",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-247",
+    "query": "Sambucus columnaris",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3856812",
+    "group": "gbif:2888728",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-248",
+    "query": "Sambucus dissecta",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3856733",
+    "group": "gbif:2888728",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-249",
+    "query": "Sambucus elegans",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3856618",
+    "group": "gbif:2888728",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-250",
+    "query": "Sambucus floribunda",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7393240",
+    "group": "gbif:2888728",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-251",
+    "query": "elder",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200",
+    "group": "gbif:2888728",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-252",
+    "query": "elderberry",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200",
+    "group": "gbif:2888728",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-253",
+    "query": "European black elder",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200",
+    "group": "gbif:2888728",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-259",
+    "query": "Faucibarba officinalis",
+    "expected": [
+      "gbif:5341501"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3896524",
+    "group": "gbif:5341501",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-260",
+    "query": "Mutelia officinalis",
+    "expected": [
+      "gbif:5341501"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3904891",
+    "group": "gbif:5341501",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-261",
+    "query": "Thymus melissa",
+    "expected": [
+      "gbif:5341501"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/5606321",
+    "group": "gbif:5341501",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-262",
+    "query": "balm",
+    "expected": [
+      "gbif:5341501"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200",
+    "group": "gbif:5341501",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-263",
+    "query": "beebalm",
+    "expected": [
+      "gbif:5341501"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200",
+    "group": "gbif:5341501",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-264",
+    "query": "common balm",
+    "expected": [
+      "gbif:5341501"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200",
+    "group": "gbif:5341501",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-270",
+    "query": "Lavandula angustfolia",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11307828",
+    "group": "gbif:2927305",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-271",
+    "query": "Lavandula delphinensis",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8255519",
+    "group": "gbif:2927305",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-272",
+    "query": "Lavandula fragrans",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/7758631",
+    "group": "gbif:2927305",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-273",
+    "query": "Lavandula vera ligustica",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11240955",
+    "group": "gbif:2927305",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-274",
+    "query": "English lavender",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927305/vernacularNames?limit=200",
+    "group": "gbif:2927305",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-275",
+    "query": "Garden Lavender",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927305/vernacularNames?limit=200",
+    "group": "gbif:2927305",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-276",
+    "query": "lavender",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2927305/vernacularNames?limit=200",
+    "group": "gbif:2927305",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-282",
+    "query": "Glycyrrhiza alalensis",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3965432",
+    "group": "gbif:2965732",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-283",
+    "query": "Glycyrrhiza alaschanica",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3979436",
+    "group": "gbif:2965732",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-284",
+    "query": "Glycyrrhiza brachycarpa",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3979421",
+    "group": "gbif:2965732",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-285",
+    "query": "Glycyrrhiza echinata",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/8976344",
+    "group": "gbif:2965732",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-286",
+    "query": "Glycyrrhiza glabra glandulifera",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/2965736",
+    "group": "gbif:2965732",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-287",
+    "query": "Glycyrrhiza glabra asperula",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11383646",
+    "group": "gbif:2965732",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-288",
+    "query": "Glycyrrhiza glabra brachycarpa",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11380347",
+    "group": "gbif:2965732",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-289",
+    "query": "cultivated licorice",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2965732/vernacularNames?limit=200",
+    "group": "gbif:2965732",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-290",
+    "query": "Drop",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2965732/vernacularNames?limit=200",
+    "group": "gbif:2965732",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-291",
+    "query": "Liquorice",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/2965732/vernacularNames?limit=200",
+    "group": "gbif:2965732",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-297",
+    "query": "Digitalis purpurea alba",
+    "expected": [
+      "gbif:5414995"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11227640",
+    "group": "gbif:5414995",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-298",
+    "query": "Digitalis purpurea gloxiniiflora",
+    "expected": [
+      "gbif:5414995"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/9461137",
+    "group": "gbif:5414995",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-299",
+    "query": "Digitalis purpurea toletana",
+    "expected": [
+      "gbif:5414995"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11238769",
+    "group": "gbif:5414995",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-300",
+    "query": "Common foxglove",
+    "expected": [
+      "gbif:5414995"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5414995/vernacularNames?limit=200",
+    "group": "gbif:5414995",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-301",
+    "query": "digitalis",
+    "expected": [
+      "gbif:5414995"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5414995/vernacularNames?limit=200",
+    "group": "gbif:5414995",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-302",
+    "query": "foxglove",
+    "expected": [
+      "gbif:5414995"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/5414995/vernacularNames?limit=200",
+    "group": "gbif:5414995",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-308",
+    "query": "Absinthium bipedale",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3121322",
+    "group": "gbif:3121319",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-309",
+    "query": "Absinthium majus",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3121328",
+    "group": "gbif:3121319",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-310",
+    "query": "Absinthium officinale",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3121330",
+    "group": "gbif:3121319",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-311",
+    "query": "Absinthium vulgare",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3121326",
+    "group": "gbif:3121319",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-312",
+    "query": "Artemisia absinthia",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/3121324",
+    "group": "gbif:3121319",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-313",
+    "query": "Artemisia absinthium argentea",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/12318464",
+    "group": "gbif:3121319",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-314",
+    "query": "Artemisia absinthium contracta",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SILVER",
+    "category": "SYNONYM",
+    "source_url": "https://www.gbif.org/species/11974864",
+    "group": "gbif:3121319",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-315",
+    "query": "absinth sagewort",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200",
+    "group": "gbif:3121319",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-316",
+    "query": "absinth wormwood",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200",
+    "group": "gbif:3121319",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  },
+  {
+    "id": "taxonomy-317",
+    "query": "absinthe",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SILVER",
+    "category": "VERNACULAR",
+    "source_url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200",
+    "group": "gbif:3121319",
+    "evaluation_scope": "LOOKUP_NOT_ML_GENERALIZATION"
+  }
+]

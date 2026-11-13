@@ -1,0 +1,224 @@
+{
+  "tier": "BLIND_FREE_TEXT_ROUND_9",
+  "written_at": "2026-11-03",
+  "rule": "Twelve short texts in languages round 8 did not cover (Macedonian, Slovenian, Italian, French, Polish, Hungarian, Greek, Czech, Dutch, Serbian in Latin script), Albanian local names inside English field notes, and 1597 English. Written after the round 8 fixes and before any run on them; the expected genus and use per plant are not edited after the run. A name counts when the expected genus leads its candidates; a use counts when any statement carries the expected use.",
+  "caveat": "The first run is the blind figure for the build after the round 8 fixes. A current figure that differs from it follows later fixes, so it is a development figure.",
+  "texts": {
+    "macedonian": "Пелинот се пие против болки во стомакот и за апетит. Од цветот на бозелот се прави чај за треска. Нане се пие кога има гадење.",
+    "slovenian": "Čaj iz rmana pomaga pri menstrualnih bolečinah. Ognjič v mazilu se uporablja za rane in opekline. Brinove jagode žvečijo za prebavo.",
+    "italian": "Il decotto di malva si usa per la tosse e per le infiammazioni della gola. Le foglie di ortica fresche si mangiano in primavera per purificare il sangue. La camomilla si beve la sera per dormire.",
+    "french": "On boit une tisane de tilleul pour calmer les nerfs et mieux dormir. Les feuilles de plantain écrasées soulagent les piqûres d'ortie et d'insectes. La sauge en gargarisme pour les maux de gorge.",
+    "polish": "Napar z rumianku stosuje się do przemywania oczu. Liście babki przykłada się na rany. Kora dębu w odwarze pomaga przy biegunce.",
+    "hungarian": "A kamillatea gyomorfájásra jó. A cickafark a vérzést állítja el. A csipkebogyó tea megfázás ellen.",
+    "greek": "Το τσάι του βουνού πίνεται για το κρυολόγημα. Το φασκόμηλο βοηθά στον πονόλαιμο. Η ρίγανη χρησιμοποιείται για τον πόνο στα δόντια.",
+    "czech": "Heřmánek se používá na záněty a k výplachům úst. Lipový čaj se pije při nachlazení a horečce. Třezalka se užívá na nervy a deprese.",
+    "dutch": "Valeriaan helpt bij slapeloosheid en onrust. Een aftreksel van paardenstaart wordt gedronken voor de nieren. Brandnetelthee bij reuma.",
+    "serbian_latin": "Majčina dušica se pije protiv kašlja. Šipak se kuva kao čaj za prehladu. Od lista oraha se pravi kupka za kožne bolesti.",
+    "albanian_alps_fieldnotes": "In the Albanian Alps, women collect çaj mali on the high pastures and drink it for colds. Shepherds chew the root of sanëz against stomach ache, and the berries of dëllinjë are taken for the kidneys.",
+    "english_1597": "The decoction of Horehound drunke is good for them that have the cough. Agrimonie is good for them that have naughty livers. Fennell seede drunke asswageth the paines of the stomacke."
+  },
+  "expected": {
+    "macedonian": [
+      {
+        "genus": "Artemisia",
+        "use": "digestive symptoms"
+      },
+      {
+        "genus": "Sambucus",
+        "use": "fever"
+      },
+      {
+        "genus": "Mentha",
+        "use": "nausea vomiting"
+      }
+    ],
+    "slovenian": [
+      {
+        "genus": "Achillea",
+        "use": "menstrual"
+      },
+      {
+        "genus": "Calendula",
+        "use": "wounds|burns"
+      },
+      {
+        "genus": "Juniperus",
+        "use": "digestive symptoms"
+      }
+    ],
+    "italian": [
+      {
+        "genus": "Malva",
+        "use": "cough|oral throat care|inflammation"
+      },
+      {
+        "genus": "Urtica",
+        "use": null
+      },
+      {
+        "genus": "Matricaria",
+        "use": "sleep"
+      }
+    ],
+    "french": [
+      {
+        "genus": "Tilia",
+        "use": "sleep|nervous|anxiety"
+      },
+      {
+        "genus": "Plantago",
+        "use": "poison bites|skin"
+      },
+      {
+        "genus": "Salvia",
+        "use": "oral throat care"
+      }
+    ],
+    "polish": [
+      {
+        "genus": "Matricaria",
+        "use": "eye"
+      },
+      {
+        "genus": "Plantago",
+        "use": "wounds"
+      },
+      {
+        "genus": "Quercus",
+        "use": "diarrhoea"
+      }
+    ],
+    "hungarian": [
+      {
+        "genus": "Matricaria",
+        "use": "digestive symptoms"
+      },
+      {
+        "genus": "Achillea",
+        "use": "bleeding"
+      },
+      {
+        "genus": "Rosa",
+        "use": "respiratory|cough"
+      }
+    ],
+    "greek": [
+      {
+        "genus": "Sideritis",
+        "use": "respiratory|cough"
+      },
+      {
+        "genus": "Salvia",
+        "use": "oral throat care"
+      },
+      {
+        "genus": "Origanum",
+        "use": "toothache|pain"
+      }
+    ],
+    "czech": [
+      {
+        "genus": "Matricaria",
+        "use": "inflammation|oral throat care"
+      },
+      {
+        "genus": "Tilia",
+        "use": "respiratory|fever"
+      },
+      {
+        "genus": "Hypericum",
+        "use": "nervous|depression"
+      }
+    ],
+    "dutch": [
+      {
+        "genus": "Valeriana",
+        "use": "sleep|anxiety|nervous"
+      },
+      {
+        "genus": "Equisetum",
+        "use": "urinary|kidney stones"
+      },
+      {
+        "genus": "Urtica",
+        "use": "joint gout|pain"
+      }
+    ],
+    "serbian_latin": [
+      {
+        "genus": "Thymus",
+        "use": "cough"
+      },
+      {
+        "genus": "Rosa",
+        "use": "respiratory"
+      },
+      {
+        "genus": "Juglans",
+        "use": "skin"
+      }
+    ],
+    "albanian_alps_fieldnotes": [
+      {
+        "genus": "Sideritis",
+        "use": "respiratory"
+      },
+      {
+        "genus": "Gentiana",
+        "use": "digestive symptoms"
+      },
+      {
+        "genus": "Juniperus",
+        "use": "urinary|kidney stones"
+      }
+    ],
+    "english_1597": [
+      {
+        "genus": "Marrubium",
+        "use": "cough"
+      },
+      {
+        "genus": "Agrimonia",
+        "use": "liver jaundice"
+      },
+      {
+        "genus": "Foeniculum",
+        "use": "digestive symptoms|pain"
+      }
+    ]
+  },
+  "first_run": {
+    "run_at": "2026-11-03T10:28:40.515571+00:00",
+    "names_leading": [
+      12,
+      36
+    ],
+    "uses": [
+      8,
+      35
+    ],
+    "other_leading_names": [
+      [
+        "slovenian",
+        "jagode",
+        "Fragaria vesca"
+      ],
+      [
+        "french",
+        "feuilles",
+        "Albizia julibrissin"
+      ],
+      [
+        "french",
+        "ortie",
+        "Urtica dioica"
+      ],
+      [
+        "serbian_latin",
+        "Šipak",
+        "Punica granatum"
+      ]
+    ]
+  },
+  "script_sha256_at_first_run": "b625c390ce8683344d963a9a856431eb7962e366b3fb659a626d617486eaf1f8"
+}

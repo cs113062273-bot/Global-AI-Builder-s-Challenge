@@ -1,0 +1,4 @@
+{
+  "withdrawn_source_ids": [],
+  "policy": "Active-view suppression by exact source ID; rebuild hosted snapshots after any withdrawal. Git history and already downloaded copies cannot be revoked automatically."
+}

@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-11-02T03:56:09.659434+00:00",
+  "source": "https://archive.org/download/adictionaryplan00merrgoog/adictionaryplan00merrgoog_djvu.txt",
+  "source_sha256": "87300ea868540d9ce561306ce6ae29c0515a252d06c804b3b192ab7f75192dbd",
+  "file": "data/demo/merrill_1903_names.json",
+  "sha256": "8431b58073df1d1985072950def302fdbde1c3ce4dc8bd4e9a5c3060857cbb46",
+  "entries_parsed": 3614,
+  "entries_kept": 2846,
+  "plants_parsed": 1683,
+  "plants_reconciled": 1131
+}

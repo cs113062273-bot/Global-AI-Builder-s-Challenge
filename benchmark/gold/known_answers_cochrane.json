@@ -1,0 +1,231 @@
+{
+ "tier": "COCHRANE_AUTHOR_CONCLUSIONS_TRANSCRIBED_BY_AI",
+ "rule": "Every non-withdrawn Cochrane review on one named plant and one topic this product reads, with included trials, whose pair is absent from known_answers.json. Labels were written from the authors' conclusions before any system output was seen. Insufficient or uncertain conclusions are MIXED. The review itself and its earlier editions are hidden during scoring.",
+ "drawn": "PubMed 2026-11-02",
+ "pairs": [
+  {
+   "species": "Eleutherococcus senticosus",
+   "condition_id": "condition:nervous",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 19588417: Acanthopanax for acute ischaemic stroke",
+   "excluded_pmid": "19588417",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Aloe vera",
+   "condition_id": "condition:wounds",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 22336851: Aloe vera for treating acute and chronic wounds",
+   "excluded_pmid": "22336851",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Cinnamomum verum",
+   "condition_id": "condition:diabetes",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 22972104: Cinnamon for diabetes mellitus",
+   "excluded_pmid": "22972104",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Vaccinium macrocarpon",
+   "condition_id": "condition:urinary",
+   "expected": "BENEFIT",
+   "basis": "Cochrane Database Syst Rev, PMID 37947276: Cranberries for preventing urinary tract infections",
+   "excluded_pmid": "37947276",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Allium sativum",
+   "condition_id": "condition:hypertension",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 22895963: Garlic in hypertensive patients",
+   "excluded_pmid": "22895963",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Ginkgo biloba",
+   "condition_id": "condition:ear",
+   "expected": "NO_BENEFIT",
+   "basis": "Cochrane Database Syst Rev, PMID 23543524: Ginkgo biloba for tinnitus",
+   "excluded_pmid": "23543524",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Ginkgo biloba",
+   "condition_id": "condition:memory_cognition",
+   "expected": "NO_BENEFIT",
+   "basis": "Cochrane Database Syst Rev, PMID 41641880: Ginkgo biloba for cognitive impairment and dementia",
+   "excluded_pmid": "41641880",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Ginkgo biloba",
+   "condition_id": "condition:nervous",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 16235335: Ginkgo biloba for acute ischaemic stroke",
+   "excluded_pmid": "16235335",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Panax ginseng",
+   "condition_id": "condition:memory_cognition",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 21154383: Ginseng for cognition",
+   "excluded_pmid": "21154383",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Crataegus monogyna",
+   "condition_id": "condition:heart",
+   "expected": "BENEFIT",
+   "basis": "Cochrane Database Syst Rev, PMID 18254076: Hawthorn extract for chronic heart failure",
+   "excluded_pmid": "18254076",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Piper methysticum",
+   "condition_id": "condition:anxiety",
+   "expected": "BENEFIT",
+   "basis": "Cochrane Database Syst Rev, PMID 12535473: Kava extract for treating anxiety",
+   "excluded_pmid": "12535473",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Silybum marianum",
+   "condition_id": "condition:liver_jaundice",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 17943794: Milk thistle for alcoholic and/or viral liver diseases",
+   "excluded_pmid": "17943794",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Momordica charantia",
+   "condition_id": "condition:diabetes",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 22895968: Momordica charantia for type 2 diabetes",
+   "excluded_pmid": "22895968",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Passiflora incarnata",
+   "condition_id": "condition:anxiety",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 17253512: Passiflora for anxiety disorder",
+   "excluded_pmid": "17253512",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Prunus africana",
+   "condition_id": "condition:urinary",
+   "expected": "BENEFIT",
+   "basis": "Cochrane Database Syst Rev, PMID 11869585: Pygeum africanum for benign prostatic hyperplasia",
+   "excluded_pmid": "11869585",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Hibiscus sabdariffa",
+   "condition_id": "condition:hypertension",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 20091658: Roselle for hypertension in adults",
+   "excluded_pmid": "20091658",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Valeriana officinalis",
+   "condition_id": "condition:anxiety",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 17054208: Valerian for anxiety disorders",
+   "excluded_pmid": "17054208",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Ipomoea batatas",
+   "condition_id": "condition:diabetes",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 24000051: Sweet potato for type 2 diabetes",
+   "excluded_pmid": "24000051",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Oenothera biennis",
+   "condition_id": "condition:skin",
+   "expected": "NO_BENEFIT",
+   "basis": "Cochrane Database Syst Rev, PMID 23633319: Oral evening primrose oil and borage oil for eczema",
+   "excluded_pmid": "23633319",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Camellia sinensis",
+   "condition_id": "condition:cancer",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 32118296: Green tea for the prevention of cancer",
+   "excluded_pmid": "32118296",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Ricinus communis",
+   "condition_id": "condition:childbirth_lactation",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 23881775: Castor oil for induction of labour",
+   "excluded_pmid": "23881775",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Melaleuca alternifolia",
+   "condition_id": "condition:eye",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 32589270: Tea tree oil for Demodex blepharitis",
+   "excluded_pmid": "32589270",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Cyclamen purpurascens",
+   "condition_id": "condition:respiratory",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 29750825: Cyclamen europaeum extract for acute sinusitis",
+   "excluded_pmid": "29750825",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Phyllanthus amarus",
+   "condition_id": "condition:liver_jaundice",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 21491412: Phyllanthus species for chronic hepatitis B",
+   "excluded_pmid": "21491412",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Astragalus membranaceus",
+   "condition_id": "condition:respiratory",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 27905672: Oral Astragalus for acute respiratory infections in children",
+   "excluded_pmid": "27905672",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Panax notoginseng",
+   "condition_id": "condition:nervous",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 18843711: Sanchi for acute ischaemic stroke",
+   "excluded_pmid": "18843711",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Salvia miltiorrhiza",
+   "condition_id": "condition:heart",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 18425903: Danshen for acute myocardial infarction",
+   "excluded_pmid": "18425903",
+   "split": "blind_cochrane"
+  },
+  {
+   "species": "Sophora flavescens",
+   "condition_id": "condition:liver_jaundice",
+   "expected": "MIXED",
+   "basis": "Cochrane Database Syst Rev, PMID 30941748: Radix Sophorae flavescentis for chronic hepatitis B",
+   "excluded_pmid": "30941748",
+   "split": "blind_cochrane"
+  }
+ ]
+}

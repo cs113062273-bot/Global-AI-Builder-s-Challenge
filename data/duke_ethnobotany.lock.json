@@ -1,0 +1,15 @@
+{
+  "created_at": "2026-11-02T10:51:42.113095+00:00",
+  "source": "https://doi.org/10.15482/USDA.ADC/1239279",
+  "archive": "https://ndownloader.figshare.com/files/43363335",
+  "archive_sha256": "ff325bc477c355799d12194e2d172c9e181ba44e59056c5ca97f41db595b7d19",
+  "file": "data/demo/duke_ethnobotany.json",
+  "sha256": "8757c4dd1c36653301f7e900a0ab1a006bbc3982ded348e9f5827f29f77c82e7",
+  "licence": "CC0-1.0",
+  "records_published": 82873,
+  "records_kept": 77621,
+  "binomials": 12855,
+  "not_a_gbif_plant_species": 1331,
+  "lookup_failures": 0,
+  "accepted_species": 10070
+}

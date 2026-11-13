@@ -1,0 +1,1191 @@
+{
+  "scope": "Everyday names of widely used medicinal plants, added where Wikidata labels miss them or spell another form. Compiled with AI assistance; names are retrieval hypotheses, not identifications.",
+  "names": {
+    "Matricaria chamomilla": {
+      "en": [
+        "camomile",
+        "german chamomile"
+      ],
+      "el": [
+        "χαμομήλι"
+      ],
+      "it": [
+        "camomilla"
+      ],
+      "de": [
+        "kamille"
+      ],
+      "fr": [
+        "camomille"
+      ],
+      "es": [
+        "manzanilla"
+      ],
+      "pt": [
+        "camomila"
+      ],
+      "sq": [
+        "kamomil",
+        "kamomili"
+      ],
+      "hr": [
+        "kamilica"
+      ],
+      "ro": [
+        "mușețel"
+      ],
+      "tr": [
+        "papatya"
+      ],
+      "bg": [
+        "лайка"
+      ],
+      "ru": [
+        "ромашка"
+      ],
+      "zh": [
+        "洋甘菊"
+      ],
+      "nl": [
+        "kamille"
+      ],
+      "pl": [
+        "rumianek"
+      ]
+    },
+    "Mentha piperita": {
+      "en": [
+        "peppermint"
+      ],
+      "el": [
+        "μέντα",
+        "δυόσμος"
+      ],
+      "it": [
+        "menta",
+        "menta piperita"
+      ],
+      "de": [
+        "pfefferminze",
+        "minze"
+      ],
+      "fr": [
+        "menthe",
+        "menthe poivrée"
+      ],
+      "es": [
+        "menta",
+        "hierbabuena"
+      ],
+      "pt": [
+        "hortelã",
+        "menta"
+      ],
+      "sq": [
+        "mente",
+        "nenexhik"
+      ],
+      "hr": [
+        "metvica",
+        "paprena metvica",
+        "nana",
+        "nane"
+      ],
+      "ro": [
+        "mentă"
+      ],
+      "tr": [
+        "nane"
+      ],
+      "bg": [
+        "мента"
+      ],
+      "ru": [
+        "мята"
+      ],
+      "zh": [
+        "薄荷"
+      ]
+    },
+    "Salvia officinalis": {
+      "el": [
+        "φασκόμηλο",
+        "φασκομηλιά"
+      ],
+      "it": [
+        "salvia"
+      ],
+      "de": [
+        "salbei"
+      ],
+      "fr": [
+        "sauge"
+      ],
+      "es": [
+        "salvia"
+      ],
+      "pt": [
+        "sálvia"
+      ],
+      "sq": [
+        "sherebelë",
+        "sherbelë"
+      ],
+      "hr": [
+        "kadulja",
+        "žalfija"
+      ],
+      "ro": [
+        "salvie"
+      ],
+      "tr": [
+        "adaçayı"
+      ],
+      "bg": [
+        "градински чай"
+      ],
+      "ru": [
+        "шалфей"
+      ]
+    },
+    "Thymus vulgaris": {
+      "el": [
+        "θυμάρι"
+      ],
+      "it": [
+        "timo"
+      ],
+      "de": [
+        "thymian"
+      ],
+      "fr": [
+        "thym"
+      ],
+      "es": [
+        "tomillo"
+      ],
+      "pt": [
+        "tomilho"
+      ],
+      "sq": [
+        "trumzë",
+        "trumëz"
+      ],
+      "hr": [
+        "majčina dušica",
+        "timijan"
+      ],
+      "ro": [
+        "cimbru"
+      ],
+      "tr": [
+        "kekik"
+      ],
+      "bg": [
+        "мащерка"
+      ],
+      "ru": [
+        "тимьян"
+      ]
+    },
+    "Origanum vulgare": {
+      "el": [
+        "ρίγανη"
+      ],
+      "it": [
+        "origano"
+      ],
+      "de": [
+        "oregano",
+        "dost"
+      ],
+      "fr": [
+        "origan"
+      ],
+      "es": [
+        "orégano"
+      ],
+      "pt": [
+        "orégão"
+      ],
+      "sq": [
+        "rigon",
+        "rigoni"
+      ],
+      "hr": [
+        "origano",
+        "mravinac"
+      ],
+      "ro": [
+        "oregano",
+        "sovârf"
+      ],
+      "tr": [
+        "mercanköşk"
+      ],
+      "bg": [
+        "риган"
+      ],
+      "ru": [
+        "душица"
+      ]
+    },
+    "Lavandula angustifolia": {
+      "el": [
+        "λεβάντα"
+      ],
+      "it": [
+        "lavanda"
+      ],
+      "de": [
+        "lavendel"
+      ],
+      "fr": [
+        "lavande"
+      ],
+      "es": [
+        "lavanda",
+        "espliego"
+      ],
+      "pt": [
+        "alfazema",
+        "lavanda"
+      ],
+      "sq": [
+        "livando",
+        "lavandë"
+      ],
+      "hr": [
+        "lavanda"
+      ],
+      "ro": [
+        "lavandă"
+      ],
+      "tr": [
+        "lavanta"
+      ],
+      "bg": [
+        "лавандула"
+      ],
+      "ru": [
+        "лаванда"
+      ]
+    },
+    "Salvia rosmarinus": {
+      "el": [
+        "δεντρολίβανο"
+      ],
+      "it": [
+        "rosmarino"
+      ],
+      "de": [
+        "rosmarin"
+      ],
+      "fr": [
+        "romarin"
+      ],
+      "es": [
+        "romero"
+      ],
+      "pt": [
+        "alecrim"
+      ],
+      "sq": [
+        "rozmarinë"
+      ],
+      "hr": [
+        "ružmarin"
+      ],
+      "ro": [
+        "rozmarin"
+      ],
+      "tr": [
+        "biberiye"
+      ],
+      "bg": [
+        "розмарин"
+      ],
+      "ru": [
+        "розмарин"
+      ]
+    },
+    "Valeriana officinalis": {
+      "el": [
+        "βαλεριάνα"
+      ],
+      "it": [
+        "valeriana"
+      ],
+      "de": [
+        "baldrian"
+      ],
+      "fr": [
+        "valériane"
+      ],
+      "es": [
+        "valeriana"
+      ],
+      "pt": [
+        "valeriana"
+      ],
+      "sq": [
+        "valerianë"
+      ],
+      "hr": [
+        "valerijana",
+        "odoljen"
+      ],
+      "ro": [
+        "valeriană"
+      ],
+      "tr": [
+        "kediotu"
+      ],
+      "bg": [
+        "валериана"
+      ],
+      "ru": [
+        "валериана"
+      ]
+    },
+    "Allium sativum": {
+      "el": [
+        "σκόρδο"
+      ],
+      "it": [
+        "aglio"
+      ],
+      "de": [
+        "knoblauch"
+      ],
+      "fr": [
+        "ail"
+      ],
+      "es": [
+        "ajo"
+      ],
+      "pt": [
+        "alho"
+      ],
+      "sq": [
+        "hudhër",
+        "hudhra"
+      ],
+      "hr": [
+        "češnjak",
+        "bijeli luk"
+      ],
+      "ro": [
+        "usturoi"
+      ],
+      "tr": [
+        "sarımsak"
+      ],
+      "bg": [
+        "чесън"
+      ],
+      "ru": [
+        "чеснок"
+      ]
+    },
+    "Allium cepa": {
+      "el": [
+        "κρεμμύδι"
+      ],
+      "it": [
+        "cipolla"
+      ],
+      "de": [
+        "zwiebel"
+      ],
+      "fr": [
+        "oignon"
+      ],
+      "es": [
+        "cebolla"
+      ],
+      "pt": [
+        "cebola"
+      ],
+      "sq": [
+        "qepë"
+      ],
+      "hr": [
+        "crveni luk"
+      ],
+      "ro": [
+        "ceapă"
+      ],
+      "tr": [
+        "soğan"
+      ],
+      "bg": [
+        "лук"
+      ],
+      "ru": [
+        "лук"
+      ]
+    },
+    "Olea europaea": {
+      "el": [
+        "ελιά",
+        "ελαιόλαδο"
+      ],
+      "it": [
+        "olivo",
+        "olio d'oliva"
+      ],
+      "de": [
+        "olivenöl"
+      ],
+      "fr": [
+        "olivier",
+        "huile d'olive"
+      ],
+      "es": [
+        "aceite de oliva",
+        "olivo"
+      ],
+      "pt": [
+        "azeite"
+      ],
+      "sq": [
+        "ulli",
+        "vaj ulliri"
+      ],
+      "hr": [
+        "maslina",
+        "maslinovo ulje"
+      ],
+      "ro": [
+        "ulei de măsline"
+      ],
+      "tr": [
+        "zeytin"
+      ]
+    },
+    "Urtica dioica": {
+      "el": [
+        "τσουκνίδα"
+      ],
+      "it": [
+        "ortica"
+      ],
+      "de": [
+        "brennnessel"
+      ],
+      "fr": [
+        "ortie"
+      ],
+      "es": [
+        "ortiga"
+      ],
+      "pt": [
+        "urtiga"
+      ],
+      "sq": [
+        "hithër",
+        "hithra"
+      ],
+      "hr": [
+        "kopriva"
+      ],
+      "ro": [
+        "urzică"
+      ],
+      "tr": [
+        "ısırgan"
+      ],
+      "bg": [
+        "коприва"
+      ],
+      "ru": [
+        "крапива"
+      ]
+    },
+    "Calendula officinalis": {
+      "el": [
+        "καλέντουλα"
+      ],
+      "it": [
+        "calendula"
+      ],
+      "de": [
+        "ringelblume"
+      ],
+      "fr": [
+        "souci"
+      ],
+      "es": [
+        "caléndula"
+      ],
+      "pt": [
+        "calêndula"
+      ],
+      "sq": [
+        "kalendula"
+      ],
+      "hr": [
+        "neven"
+      ],
+      "ro": [
+        "gălbenele"
+      ],
+      "tr": [
+        "aynısefa"
+      ],
+      "bg": [
+        "невен"
+      ],
+      "ru": [
+        "календула"
+      ]
+    },
+    "Hypericum perforatum": {
+      "el": [
+        "βαλσαμόχορτο",
+        "σπαθόχορτο"
+      ],
+      "it": [
+        "iperico"
+      ],
+      "de": [
+        "johanniskraut"
+      ],
+      "fr": [
+        "millepertuis"
+      ],
+      "es": [
+        "hipérico"
+      ],
+      "pt": [
+        "hipericão"
+      ],
+      "sq": [
+        "kantarion",
+        "lulebasan"
+      ],
+      "hr": [
+        "gospina trava"
+      ],
+      "ro": [
+        "sunătoare"
+      ],
+      "tr": [
+        "sarı kantaron"
+      ],
+      "bg": [
+        "жълт кантарион"
+      ],
+      "ru": [
+        "зверобой"
+      ]
+    },
+    "Sideritis scardica": {
+      "en": [
+        "mountain tea",
+        "greek mountain tea"
+      ],
+      "el": [
+        "τσάι του βουνού",
+        "τσάι βουνού",
+        "σιδερίτης"
+      ],
+      "it": [
+        "tè di montagna"
+      ],
+      "de": [
+        "griechischer bergtee",
+        "bergtee"
+      ],
+      "sq": [
+        "çaj mali",
+        "çaji i malit"
+      ],
+      "hr": [
+        "ljutika"
+      ],
+      "bg": [
+        "мурсалски чай"
+      ]
+    },
+    "Foeniculum vulgare": {
+      "el": [
+        "μάραθο"
+      ],
+      "it": [
+        "finocchio"
+      ],
+      "de": [
+        "fenchel"
+      ],
+      "fr": [
+        "fenouil"
+      ],
+      "es": [
+        "hinojo"
+      ],
+      "pt": [
+        "funcho"
+      ],
+      "sq": [
+        "maraj",
+        "koper"
+      ],
+      "hr": [
+        "komorač"
+      ],
+      "ro": [
+        "fenicul"
+      ],
+      "tr": [
+        "rezene"
+      ]
+    },
+    "Melissa officinalis": {
+      "el": [
+        "μελισσόχορτο"
+      ],
+      "it": [
+        "melissa"
+      ],
+      "de": [
+        "zitronenmelisse",
+        "melisse"
+      ],
+      "fr": [
+        "mélisse"
+      ],
+      "es": [
+        "melisa",
+        "toronjil"
+      ],
+      "pt": [
+        "erva-cidreira"
+      ],
+      "sq": [
+        "bari i bletës"
+      ],
+      "hr": [
+        "matičnjak"
+      ],
+      "ro": [
+        "roiniță"
+      ],
+      "tr": [
+        "melisa"
+      ]
+    },
+    "Tilia cordata": {
+      "el": [
+        "φλαμούρι"
+      ],
+      "it": [
+        "tiglio"
+      ],
+      "de": [
+        "linde",
+        "lindenblüten"
+      ],
+      "fr": [
+        "tilleul"
+      ],
+      "es": [
+        "tila"
+      ],
+      "pt": [
+        "tília"
+      ],
+      "sq": [
+        "bli"
+      ],
+      "hr": [
+        "lipa"
+      ],
+      "ro": [
+        "tei"
+      ],
+      "tr": [
+        "ıhlamur"
+      ]
+    },
+    "Sambucus nigra": {
+      "en": [
+        "elderflower",
+        "elderberry"
+      ],
+      "el": [
+        "σαμπούκος"
+      ],
+      "it": [
+        "sambuco"
+      ],
+      "de": [
+        "holunder"
+      ],
+      "fr": [
+        "sureau"
+      ],
+      "es": [
+        "saúco"
+      ],
+      "pt": [
+        "sabugueiro"
+      ],
+      "sq": [
+        "shtog"
+      ],
+      "hr": [
+        "bazga",
+        "zova"
+      ],
+      "ro": [
+        "soc"
+      ],
+      "tr": [
+        "mürver"
+      ]
+    },
+    "Crataegus monogyna": {
+      "el": [
+        "κράταιγος"
+      ],
+      "it": [
+        "biancospino"
+      ],
+      "de": [
+        "weißdorn"
+      ],
+      "fr": [
+        "aubépine"
+      ],
+      "es": [
+        "espino blanco"
+      ],
+      "pt": [
+        "pilriteiro"
+      ],
+      "sq": [
+        "murriz"
+      ],
+      "hr": [
+        "glog"
+      ],
+      "ro": [
+        "păducel"
+      ],
+      "tr": [
+        "alıç"
+      ]
+    },
+    "Achillea millefolium": {
+      "el": [
+        "αχίλλεια"
+      ],
+      "it": [
+        "millefoglio"
+      ],
+      "de": [
+        "schafgarbe"
+      ],
+      "fr": [
+        "achillée millefeuille"
+      ],
+      "es": [
+        "milenrama"
+      ],
+      "pt": [
+        "mil-folhas"
+      ],
+      "sq": [
+        "bari i gjakut"
+      ],
+      "hr": [
+        "stolisnik"
+      ],
+      "ro": [
+        "coada șoricelului"
+      ],
+      "tr": [
+        "civanperçemi"
+      ]
+    },
+    "Taraxacum officinale": {
+      "el": [
+        "ταραξάκο",
+        "πικραλίδα"
+      ],
+      "it": [
+        "tarassaco"
+      ],
+      "de": [
+        "löwenzahn"
+      ],
+      "fr": [
+        "pissenlit"
+      ],
+      "es": [
+        "diente de león"
+      ],
+      "pt": [
+        "dente-de-leão"
+      ],
+      "sq": [
+        "luleshqerrë"
+      ],
+      "hr": [
+        "maslačak"
+      ],
+      "ro": [
+        "păpădie"
+      ],
+      "tr": [
+        "karahindiba"
+      ]
+    },
+    "Malva sylvestris": {
+      "el": [
+        "μολόχα"
+      ],
+      "it": [
+        "malva"
+      ],
+      "de": [
+        "malve"
+      ],
+      "fr": [
+        "mauve"
+      ],
+      "es": [
+        "malva"
+      ],
+      "pt": [
+        "malva"
+      ],
+      "sq": [
+        "mullagë"
+      ],
+      "hr": [
+        "sljez"
+      ],
+      "ro": [
+        "nalbă"
+      ],
+      "tr": [
+        "ebegümeci"
+      ]
+    },
+    "Plantago lanceolata": {
+      "el": [
+        "πεντάνευρο"
+      ],
+      "it": [
+        "piantaggine"
+      ],
+      "de": [
+        "spitzwegerich"
+      ],
+      "fr": [
+        "plantain lancéolé"
+      ],
+      "es": [
+        "llantén"
+      ],
+      "pt": [
+        "tanchagem"
+      ],
+      "sq": [
+        "dejza"
+      ],
+      "hr": [
+        "trputac"
+      ],
+      "ro": [
+        "pătlagină"
+      ],
+      "tr": [
+        "sinirli ot"
+      ]
+    },
+    "Zingiber officinale": {
+      "el": [
+        "πιπερόριζα",
+        "τζίντζερ"
+      ],
+      "it": [
+        "zenzero"
+      ],
+      "de": [
+        "ingwer"
+      ],
+      "fr": [
+        "gingembre"
+      ],
+      "es": [
+        "jengibre"
+      ],
+      "pt": [
+        "gengibre"
+      ],
+      "sq": [
+        "xhenxhefil"
+      ],
+      "hr": [
+        "đumbir"
+      ],
+      "ro": [
+        "ghimbir"
+      ],
+      "tr": [
+        "zencefil"
+      ],
+      "zh": [
+        "生姜"
+      ]
+    },
+    "Curcuma longa": {
+      "el": [
+        "κουρκουμάς"
+      ],
+      "it": [
+        "curcuma"
+      ],
+      "de": [
+        "kurkuma"
+      ],
+      "fr": [
+        "curcuma"
+      ],
+      "es": [
+        "cúrcuma"
+      ],
+      "pt": [
+        "açafrão-da-terra"
+      ],
+      "sq": [
+        "kurkuma"
+      ],
+      "hr": [
+        "kurkuma"
+      ],
+      "ro": [
+        "turmeric"
+      ],
+      "tr": [
+        "zerdeçal"
+      ],
+      "hi": [
+        "हल्दी"
+      ],
+      "zh": [
+        "姜黄"
+      ]
+    },
+    "Withania somnifera": {
+      "en": [
+        "ashwagandha",
+        "indian ginseng"
+      ],
+      "hi": [
+        "अश्वगंधा"
+      ]
+    },
+    "Ocimum tenuiflorum": {
+      "en": [
+        "tulsi",
+        "holy basil"
+      ],
+      "hi": [
+        "तुलसी"
+      ]
+    },
+    "Azadirachta indica": {
+      "en": [
+        "neem"
+      ],
+      "hi": [
+        "नीम"
+      ]
+    },
+    "Panax ginseng": {
+      "en": [
+        "ginseng",
+        "korean ginseng"
+      ],
+      "zh": [
+        "人参"
+      ]
+    },
+    "Vitis vinifera": {
+      "el": [
+        "αμπέλι"
+      ],
+      "it": [
+        "vite"
+      ],
+      "de": [
+        "weinrebe"
+      ],
+      "fr": [
+        "vigne"
+      ],
+      "es": [
+        "vid"
+      ],
+      "sq": [
+        "hardhi"
+      ],
+      "hr": [
+        "vinova loza"
+      ],
+      "tr": [
+        "üzüm"
+      ]
+    },
+    "Juglans regia": {
+      "el": [
+        "καρυδιά"
+      ],
+      "it": [
+        "noce"
+      ],
+      "de": [
+        "walnuss"
+      ],
+      "fr": [
+        "noyer"
+      ],
+      "es": [
+        "nogal"
+      ],
+      "sq": [
+        "arrë"
+      ],
+      "hr": [
+        "orah"
+      ],
+      "ro": [
+        "nuc"
+      ],
+      "tr": [
+        "ceviz"
+      ]
+    },
+    "Ruta graveolens": {
+      "en": [
+        "herb of grace"
+      ],
+      "el": [
+        "απήγανος"
+      ],
+      "it": [
+        "ruta"
+      ],
+      "de": [
+        "weinraute"
+      ],
+      "fr": [
+        "rue fétide"
+      ],
+      "es": [
+        "ruda"
+      ],
+      "sq": [
+        "ruta"
+      ],
+      "hr": [
+        "rutvica"
+      ],
+      "tr": [
+        "sedefotu"
+      ]
+    },
+    "Artemisia absinthium": {
+      "el": [
+        "αψιθιά"
+      ],
+      "it": [
+        "assenzio"
+      ],
+      "de": [
+        "wermut"
+      ],
+      "fr": [
+        "absinthe"
+      ],
+      "es": [
+        "ajenjo"
+      ],
+      "pt": [
+        "losna"
+      ],
+      "sq": [
+        "pelin"
+      ],
+      "hr": [
+        "pelin"
+      ],
+      "ro": [
+        "pelin"
+      ],
+      "tr": [
+        "pelin"
+      ]
+    },
+    "Phyllanthus emblica": {
+      "en": [
+        "amla",
+        "amalaki"
+      ]
+    },
+    "Terminalia chebula": {
+      "en": [
+        "haritaki"
+      ]
+    },
+    "Terminalia bellirica": {
+      "en": [
+        "bibhitaki"
+      ]
+    },
+    "Piper methysticum": {
+      "en": [
+        "kava",
+        "kava kava"
+      ]
+    },
+    "Myrica gale": {
+      "en": [
+        "bog myrtle",
+        "sweet gale"
+      ]
+    },
+    "Calluna vulgaris": {
+      "en": [
+        "heather",
+        "ling heather"
+      ]
+    },
+    "Morinda citrifolia": {
+      "en": [
+        "noni"
+      ]
+    },
+    "Uncaria tomentosa": {
+      "en": [
+        "cat's claw"
+      ],
+      "es": [
+        "uña de gato"
+      ]
+    }
+  },
+  "gbif_keys": {
+    "Sideritis scardica": 7307419,
+    "Withania somnifera": 2928840,
+    "Piper methysticum": 4187154,
+    "Myrica gale": 5414202,
+    "Calluna vulgaris": 2882482,
+    "Uncaria tomentosa": 5338267
+  }
+}

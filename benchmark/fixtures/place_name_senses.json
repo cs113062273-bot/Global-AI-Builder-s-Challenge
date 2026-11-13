@@ -1,0 +1,22 @@
+{
+  "tier": "AI_AUTHORED_MECHANISM_CASES_NOT_EXPERT_GOLD",
+  "scope": "Geographic role versus botanical use; authored before the first run of this repair. Counts are mechanism diagnostics, not arbitrary-source accuracy.",
+  "cases": [
+    {"text":"In Orange County, people drink chamomile tea.","mentions":["chamomile"]},
+    {"text":"The herb was collected near Sage Hill.","mentions":[]},
+    {"text":"The researchers travelled to Rose Valley.","mentions":[]},
+    {"text":"The village lies on Olive Island.","mentions":[]},
+    {"text":"The clinic is on Rosemary Street.","mentions":[]},
+    {"text":"The sample came from the county of Orange.","mentions":[]},
+    {"text":"Orange trees grow in Orange County.","mentions":["Orange"]},
+    {"text":"Rose flowers are collected beside Rose Valley.","mentions":["Rose"]},
+    {"text":"Orange peel is infused for indigestion.","mentions":["Orange"]},
+    {"text":"Sage leaves are boiled for a gargle.","mentions":["Sage leaves"]},
+    {"text":"Rose petals are used in an infusion.","mentions":["Rose"]},
+    {"text":"Olive oil is applied to the skin.","mentions":["Olive"]},
+    {"text":"Rosemary tea is used for indigestion.","mentions":["Rosemary"]},
+    {"text":"Basil was prescribed for nausea.","mentions":["Basil"]},
+    {"text":"The leaves of sage are used for sore throats.","mentions":["sage"]},
+    {"text":"The healer grows rosemary beside the river.","mentions":["rosemary"]}
+  ]
+}

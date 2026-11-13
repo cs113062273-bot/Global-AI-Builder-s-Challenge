@@ -1,0 +1,620 @@
+{
+ "tier": "SINGLE_AI_ANNOTATOR",
+ "annotator": "Claude (AI model) reading each statement. Not a human domain expert.",
+ "seed": 20261120,
+ "n": 60,
+ "predicted_use": 45,
+ "predicted_not_use": 15,
+ "population": {
+  "read_as_use": 467,
+  "read_otherwise": 137
+ },
+ "precision": 0.933,
+ "recall_estimated": 0.905,
+ "plant_name_correct": 0.889,
+ "topic_correct": 1.0,
+ "note": "Drawn after the 2026-11-02 rule changes, which voided the earlier audits. A bare effect does not count as a use.",
+ "items": [
+  {
+   "n": 1,
+   "book": "pardo",
+   "entry": "Trichosanthes palmata",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The tender stems and the dry capsules, both bitter and purgative, are given in infusion and in a sweetened solution, as an aid to digestion."
+  },
+  {
+   "n": 2,
+   "book": "pardo",
+   "entry": "Eugenia Jambolana",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The syrup of the fruit juice, and the decoction of the trunk bark are both very efficacious in the treatment of diarrhoea and dysentery."
+  },
+  {
+   "n": 3,
+   "book": "romero",
+   "entry": "RUBUS VILLOSUS",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": true,
+   "topic_error": false,
+   "text": "Boiled into a tea it is a certain cure for even severe cases of dysentery."
+  },
+  {
+   "n": 4,
+   "book": "pardo",
+   "entry": "Momordica operculata",
+   "predicted_use": true,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Uses.--The root is a hydragogue cathartic even in minute doses."
+  },
+  {
+   "n": 5,
+   "book": "pardo",
+   "entry": "Nerium odorum",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": true,
+   "topic_error": false,
+   "text": "The bark and the leaves of both the red-flowered and white-flowered varieties are boiled in cocoanut oil and the product is used for inunction in itch and other skin diseases."
+  },
+  {
+   "n": 6,
+   "book": "pardo",
+   "entry": "Murraya exotica",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Uses.--The leaves are stimulant and astringent, and are used in infusion (15 grams, to water one liter) to treat diarrhea and dysentery."
+  },
+  {
+   "n": 7,
+   "book": "pardo",
+   "entry": "Cissampelos Pareira",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "It is also used there as an emmenagogue and diuretic, in intermittent fevers, dropsy and suppression of the lochia in women recently confined."
+  },
+  {
+   "n": 8,
+   "book": "pardo",
+   "entry": "Portulaca oleracea",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The bruised leaves are used as a poultice for abscesses, contusions and on the temples for headache."
+  },
+  {
+   "n": 9,
+   "book": "romero",
+   "entry": "PELLAEA ATROPURPUREA",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": true,
+   "topic_error": false,
+   "text": "Like _Ephedra_ it makes a delicious tea, which is used more or less for the same purpose, to flush the kidneys and to tone and thin the blood in severely hot summer weather as a preventative against sunstroke."
+  },
+  {
+   "n": 10,
+   "book": "pardo",
+   "entry": "Tectona grandis",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Rumphius is authority for the statement that the infusion of the leaves is used in cholera."
+  },
+  {
+   "n": 11,
+   "book": "pardo",
+   "entry": "Kalanchoe laciniata",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Applied to the temples they relieve headache."
+  },
+  {
+   "n": 12,
+   "book": "pardo",
+   "entry": "Cissampelos Pareira",
+   "predicted_use": true,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "It is diuretic and tonic and apparently exercises an astringent and sedative action upon the mucous membrane of the genito-urinary organs."
+  },
+  {
+   "n": 13,
+   "book": "pardo",
+   "entry": "Psidium pomiferum",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "A decoction of the shoots is very useful in stomatitis, cutaneous eruptions and ulcers."
+  },
+  {
+   "n": 14,
+   "book": "henkel",
+   "entry": "HOARHOUND",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Hoarhound is well known as a remedy for colds, and is also used in dyspepsia and for expelling worms."
+  },
+  {
+   "n": 15,
+   "book": "pardo",
+   "entry": "Hibiscus Rosa-Sinensis",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The decoction is much used internally in bronchial catarrh for its sudorific effect."
+  },
+  {
+   "n": 16,
+   "book": "pardo",
+   "entry": "Mangifera Indica",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The same preparation is used in the Philippines in the treatment of dysentery and diarrhoea and its effect is doubtless due to the large quantity of tannin it contains."
+  },
+  {
+   "n": 17,
+   "book": "romero",
+   "entry": "HEDEOMA PULEGIOIDES",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "As a curative agent in severe cases of dysentery it ranks next to _Capsella bursa-pastoris_."
+  },
+  {
+   "n": 18,
+   "book": "pardo",
+   "entry": "Anona squamosa",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The large proportion of tannin which both species contain in their unripe state, makes them very useful in treating diarrhoea and dysentery."
+  },
+  {
+   "n": 19,
+   "book": "pardo",
+   "entry": "Gossypium herbaceum",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Uses.--The root bark is antiasthmatic, emmenagogue, and according to Daruty [4] is a substitute for ergot in uterine hemorrhage."
+  },
+  {
+   "n": 20,
+   "book": "pardo",
+   "entry": "Mesua ferrea",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "In northern Canara it is used locally in rheumatism."
+  },
+  {
+   "n": 21,
+   "book": "harding",
+   "entry": "Hydrangea",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Hydrangea has diuretic properties and is said to have been much used by the Cherokees and early settlers in calculous complaints."
+  },
+  {
+   "n": 22,
+   "book": "pardo",
+   "entry": "Psidium pomiferum",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Dr. Waitz has successfully used the following formula in treating the chronic diarrhoea of children:"
+  },
+  {
+   "n": 23,
+   "book": "pardo",
+   "entry": "Ixora coccinea",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The plant has been used in intermittent fevers and various skin diseases."
+  },
+  {
+   "n": 24,
+   "book": "pardo",
+   "entry": "Cassia occidentalis",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "This treatment of fevers is more common in that country than that by quinine and they claim that it has the advantage over the latter of acting as a stomachic tonic."
+  },
+  {
+   "n": 25,
+   "book": "romero",
+   "entry": "SOLIDAGO NEMORALIS",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "while the pulp, as a poultice, is to be placed upon the burns and ulcers to promote disinfection and to hasten a rapid growth of new healthy flesh."
+  },
+  {
+   "n": 26,
+   "book": "romero",
+   "entry": "CROTON CORYMBOSUS",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The infusion made from the leaves and blossoms was taken internally for pleurisy of the kidneys."
+  },
+  {
+   "n": 27,
+   "book": "pardo",
+   "entry": "Casuarina Sumatrana",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "In Mauritius the fruit is used for dysentery, and the flowers, together with an equal quantity of those of _Spilanthes Acmella_, are made into a decoction and prescribed for dropsy."
+  },
+  {
+   "n": 28,
+   "book": "pardo",
+   "entry": "Punica Granatum",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": true,
+   "topic_error": false,
+   "text": "Ainslie states that the decoction is employed as a vermifuge and purgative."
+  },
+  {
+   "n": 29,
+   "book": "pardo",
+   "entry": "Calophyllum Inophyllum",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "It has been mistaken for the _tacamahaca_ of India, which, however, is a product of the _C. calaba_, L. Mixed with equal parts of pitch and wax it is applied to the chest as a plaster in bronchitis."
+  },
+  {
+   "n": 30,
+   "book": "pardo",
+   "entry": "Alangium Lamarkii",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The bruised leaves are applied to the joints of rheumatic patients."
+  },
+  {
+   "n": 31,
+   "book": "pardo",
+   "entry": "Chloranthus officinalis",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The infusion seems to be efficacious in fevers accompanied by debility and suppression of the function of the skin."
+  },
+  {
+   "n": 32,
+   "book": "pardo",
+   "entry": "Calophyllum Inophyllum",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The bark of the tree when incised exudes a green resin of a very agreeable odor, which is used as an application to wounds and old sores."
+  },
+  {
+   "n": 33,
+   "book": "pardo",
+   "entry": "Citrus acida",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "In some forms of malarial fever it seems to have given satisfactory results, administered internally."
+  },
+  {
+   "n": 34,
+   "book": "harding",
+   "entry": "Queen-of-the-Meadow",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Collection, Prices and Uses--The root is collected in autumn and is used for its astringent and diuretic properties."
+  },
+  {
+   "n": 35,
+   "book": "pardo",
+   "entry": "Ruta graveolens",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "It is also used as an antihemorrhagic after childbirth, but its action is slow, not being felt for several hours after the administration of the drug;"
+  },
+  {
+   "n": 36,
+   "book": "pardo",
+   "entry": "Argemone Mexicana",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The seeds yield a fixed oil on expression, which is laxative and relieves the pains of colic, probably by virtue of its narcotic properties."
+  },
+  {
+   "n": 37,
+   "book": "pardo",
+   "entry": "Oldenlandia corymbosa",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Dymock observed in Goa that this plant could be gotten in all the shops of the herb-venders, and that it was widely used as an alterative in mild fevers in combination with _\"Hydrocotyle Asiatica_ and _Adiantum lunulatum_."
+  },
+  {
+   "n": 38,
+   "book": "pardo",
+   "entry": "Artabotrys odoratissimus",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Uses.--A decoction of the leaves of this species is used to treat cholera in some of the islands of the Malay group;"
+  },
+  {
+   "n": 39,
+   "book": "pardo",
+   "entry": "Erythrina Indica",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "In Brazil the bark is given in small repeated doses as a hypnotic and in the Philippines as a diuretic and purgative;"
+  },
+  {
+   "n": 40,
+   "book": "pardo",
+   "entry": "Carapa Moluccensis",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "In decoction they are used for diarrhoea and dysentery, on account, doubtless, of the tannin they contain."
+  },
+  {
+   "n": 41,
+   "book": "pardo",
+   "entry": "Piper nigrum",
+   "predicted_use": true,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Its abuse may lead to serious consequences, such as inflammation of the gastro-intestinal mucous membrane, of the portal system and the liver itself."
+  },
+  {
+   "n": 42,
+   "book": "pardo",
+   "entry": "Acanthus ilicifolius",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Rheede mentions as useful the application of the bruised sprouts to snake bites."
+  },
+  {
+   "n": 43,
+   "book": "pardo",
+   "entry": "Piper Betle",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "In bronchitis and laryngitis the heated leaves are applied over the chest or neck after rubbing the parts with oil."
+  },
+  {
+   "n": 44,
+   "book": "romero",
+   "entry": "GRINDELIA SQUARROSA",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The infusion was also administered in cases of childbirth as a preventative of blood poisoning and gangrene with _Ramona polystachya_."
+  },
+  {
+   "n": 45,
+   "book": "harding",
+   "entry": "Wild Yam",
+   "predicted_use": true,
+   "annotated_use": true,
+   "plant_error": true,
+   "topic_error": false,
+   "text": "Skunk-Cabbage, official from 1820 to 1880, is used in affections of the respiratory organs, in nervous disorders, rheumatism, and dropsical complaints."
+  },
+  {
+   "n": 46,
+   "book": "romero",
+   "entry": "DENNSTAEDTIA PUNCTILOBUL",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "We are now coming to the tuberculosis line."
+  },
+  {
+   "n": 47,
+   "book": "pardo",
+   "entry": "Nipa fruticans",
+   "predicted_use": false,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The weak alcohol distilled from it has some repute in the treatment of conjunctivitis, for which purpose a few drops are mixed with a small quantity of water and the eyes are washed with it several times a day."
+  },
+  {
+   "n": 48,
+   "book": "harding",
+   "entry": "Bloodroot",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Other Common Names--Redroot, red puccoon, red Indian-paint, puccoon-root, coonroot, white puccoon, pauson, snakebite, sweet-slumber, tetterwort, tumeric."
+  },
+  {
+   "n": 49,
+   "book": "harding",
+   "entry": "Blue Flag",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Other Common Names--Iris, flag-lily, liver-lily, snake-lily, poison-flag, water-flag, American fleur-de-lis or flower-deluce."
+  },
+  {
+   "n": 50,
+   "book": "romero",
+   "entry": "ACHILLEA MILLEFOLIUM",
+   "predicted_use": false,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Persons suffering from a severe toothache can cut the tips of the leaves of _Achillea millefolium_, roll them into a small pellet and insert it into the cavity of the aching tooth."
+  },
+  {
+   "n": 51,
+   "book": "henkel",
+   "entry": "BONESET",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "In large doses it is an emetic and cathartic."
+  },
+  {
+   "n": 52,
+   "book": "henkel",
+   "entry": "BONESET",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "—Thoroughwort, crosswort, wood boneset, teasel, ague-weed, feverwort, thorough-stem or thorough-wax, vegetable antimony, sweating plant, Indian sage, wild sage, tearal, wild Isaac."
+  },
+  {
+   "n": 53,
+   "book": "romero",
+   "entry": "PHYTOLACCA DECANDRA",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Diseases of the liver."
+  },
+  {
+   "n": 54,
+   "book": "pardo",
+   "entry": "Oxalis corniculata",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "When a patient is poisoned by a concentrated solution, the stomach-pump is contraindicated, because the mucous membrane of the organ is corroded and ulcerated;"
+  },
+  {
+   "n": 55,
+   "book": "pardo",
+   "entry": "Entada scandens",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The maceration of gogo is emetic and purgative;"
+  },
+  {
+   "n": 56,
+   "book": "pardo",
+   "entry": "Entada scandens",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Five centigrams of this substance administered to a guinea-pig causes paralysis of the hind quarters without any apparent inflammation."
+  },
+  {
+   "n": 57,
+   "book": "pardo",
+   "entry": "Dysoxylum Blancoi",
+   "predicted_use": false,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "\" He also states that it yields marvelous results in malarial fevers, given during the cold stage in doses of 4-8 grams in water or wine in which it has macerated 12 hours."
+  },
+  {
+   "n": 58,
+   "book": "romero",
+   "entry": "SOLIDAGO NEMORALIS",
+   "predicted_use": false,
+   "annotated_use": false,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "Fistulas and running sores."
+  },
+  {
+   "n": 59,
+   "book": "romero",
+   "entry": "MICROMERIA DOUGLASII",
+   "predicted_use": false,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "The infusion was taken to soothe the nervous system in cases of insomnia."
+  },
+  {
+   "n": 60,
+   "book": "romero",
+   "entry": "NICOTIANA GLAUCA",
+   "predicted_use": false,
+   "annotated_use": true,
+   "plant_error": false,
+   "topic_error": false,
+   "text": "It was also steamed into the body of those suffering from rheumatism and proved there also its value to many human beings."
+  }
+ ],
+ "protocol": "Fixed seed draw from rules frozen for this audit; items read one by one."
+}

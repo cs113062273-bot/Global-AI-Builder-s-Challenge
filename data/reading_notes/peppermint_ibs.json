@@ -1,0 +1,60 @@
+{
+  "id": "reading-set:peppermint-ibs-trials",
+  "title": "Why do controlled peppermint-oil trials report different findings?",
+  "taxon_ids": ["gbif:8707933"],
+  "condition_ids": ["condition:digestive_symptoms"],
+  "subject": "Peppermint-oil formulations in irritable bowel syndrome",
+  "link_basis": "Topical reading set for a candidate branch; not verification of a study organism or the historical plant identity.",
+  "selection": "Three purposively selected primary trials illustrate a favorable finding, different primary and secondary findings, and a non-significant between-group finding. This is not a systematic review or a representative sample of all trials.",
+  "takeaway": "Compare the release formulation, symptom definition and follow-up before comparing conclusions. Improvement from baseline is different from an advantage over placebo; lack of statistical significance does not establish equivalence.",
+  "annotation": {
+    "method": "Codex AI-assisted factual reading of indexed original-study abstracts; not automated extraction, expert annotation or risk-of-bias appraisal.",
+    "date": "2026-10-21",
+    "licence": "CC0-1.0 for the FoliaTrace factual reading notes only",
+    "rights_scope": "Original article abstracts and full texts are not redistributed by this reading set. Bibliographic metadata and links retain their source attribution. Article rights remain with the original rightsholders."
+  },
+  "studies": [
+    {
+      "pmid": "26319955",
+      "expected_doi": "10.1007/s10620-015-3858-7",
+      "label": "Cash et al. · 2016",
+      "population": "72 randomized adults; Rome III IBS with diarrhea or a mixed bowel pattern.",
+      "design": "Randomized, blinded comparison at multiple centers.",
+      "intervention": "Peppermint-oil formulation designed for sustained small-intestinal delivery, taken three times daily.",
+      "comparator": "Matching placebo.",
+      "follow_up": "4 weeks.",
+      "primary_outcome": "Change in the Total IBS Symptom Score (TISS).",
+      "primary_result": "TISS decreased by 40.0% with the oil formulation and 24.3% with placebo; the between-group comparison was statistically significant (P = 0.0246).",
+      "other_results": "Some individual symptoms also improved. This result concerns the tested delivery formulation and Rome III population.",
+      "reading_question": "Is the formulation and symptom score comparable with the other trial, or only the common ingredient name?"
+    },
+    {
+      "pmid": "31470006",
+      "expected_doi": "10.1053/j.gastro.2019.08.026",
+      "label": "Weerts et al. · 2020",
+      "population": "190 randomized patients with Rome IV IBS; 189 in the intention-to-treat analysis.",
+      "design": "Randomized, blinded comparison across four Dutch hospitals.",
+      "intervention": "182 mg peppermint oil using either small-intestinal or ileocolonic release.",
+      "comparator": "Placebo.",
+      "follow_up": "8 weeks.",
+      "primary_outcome": "Abdominal-pain responder status using the FDA definition, plus overall symptom relief using the EMA definition.",
+      "primary_result": "Neither release formulation differed significantly from placebo on either primary endpoint. Pain response: small-intestinal 46.8% versus placebo 34.4% (P = 0.170); ileocolonic 41.3% (P = 0.385 versus placebo).",
+      "other_results": "Small-intestinal release improved some secondary pain, discomfort and severity measures. Mild adverse events occurred more often in both oil groups.",
+      "reading_question": "Would a summary change if it reported a secondary symptom measure while omitting the non-significant primary endpoints?"
+    },
+    {
+      "pmid": "34319275",
+      "expected_doi": "10.14309/ajg.0000000000001395",
+      "label": "Nee et al. · 2021",
+      "population": "Rome IV IBS with at least moderate severity on IBS-SSS at a US academic center.",
+      "design": "Randomized, blinded comparison; one oil assignment for every two placebo assignments.",
+      "intervention": "Enteric-coated peppermint oil, 180 mg three times daily.",
+      "comparator": "Placebo.",
+      "follow_up": "6 weeks.",
+      "primary_outcome": "Change in the IBS Severity Scoring System (IBS-SSS).",
+      "primary_result": "Both groups improved from baseline. Mean improvement was 90.8 points with oil and 100.3 with placebo; the between-group difference was not statistically significant (P = 0.97).",
+      "other_results": "The secondary measures likewise did not show statistically significant between-group differences. This does not establish that the treatments are equivalent.",
+      "reading_question": "Does the claim describe improvement over time, or an effect beyond the placebo comparison?"
+    }
+  ]
+}

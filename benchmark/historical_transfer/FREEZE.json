@@ -1,0 +1,15 @@
+{
+  "frozen_at": "2026-10-20T12:22:45.677533+00:00",
+  "files": {
+    "benchmark/historical_transfer/fernie_reference.json": "fd8ea74b84c32ba1d76fa02db63028077906cf6e82a782227219743f35117802",
+    "benchmark/historical_transfer/fernie_ai_audit.json": "5048b7be7b6e6ee5df252bae77028b78682995e2ce21afc481dbdf0a0e38383b"
+  },
+  "records": 59,
+  "in_snapshot": 5,
+  "rule_version": "fernie-heading-binomial-0.1",
+  "taxa_snapshot_sha256": "62b99686a0fc8fcaf556825d834e8297816e7994ced56d78bfa0aa5ae0b8eaa0",
+  "resolver_version_at_freeze": "candidate-ranker-0.2",
+  "evaluated_before_freeze": false,
+  "disclosure": "While inspecting the source text before freezing, the author's THYME = Thymus serpyllum was noticed. No resolver output on this set had been computed at freeze time.",
+  "policy": "Do not edit labels or audit verdicts after evaluation. A changed rule needs a new version and a new frozen file; earlier results stay archived."
+}

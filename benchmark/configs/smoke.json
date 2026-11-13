@@ -1,0 +1,21 @@
+{
+  "status": "IMPLEMENTED_LIMITED_SCOPE",
+  "protocol": "benchmark/PROTOCOL.md",
+  "seed": 20261102,
+  "network_allowed": false,
+  "allow_synthetic_as_scientific_metrics": false,
+  "gold_cases": 52,
+  "historical_human_gold_cases": 0,
+  "silver_cases": 200,
+  "synthetic_taxonomy_cases": 101,
+  "runtime_command_implemented": true,
+  "runtime_command": "python -m benchmark.run --fast",
+  "outputs": [
+    "metrics.json",
+    "predictions.jsonl",
+    "errors.csv",
+    "report.md",
+    "ablations.json"
+  ],
+  "gold_scope": "Externally human-labelled clinical-direction development 15 + article-disjoint transfer 37; not historical identity gold"
+}

@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "path": "data/demo/trial_readings.json",
+  "sha256": "b0f09a250ac41d2ea026fb2ceb5d03960b03592513ac8ccb7be2d8a2b33450c7",
+  "scope": "Selected AI-assisted factual trial-reading notes plus verified bibliographic metadata; no source prose, independent labels or systematic review."
+}

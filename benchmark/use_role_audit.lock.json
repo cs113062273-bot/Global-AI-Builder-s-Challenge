@@ -1,0 +1,8 @@
+{
+  "created_at": "2026-10-21T03:54:46.122544+00:00",
+  "sha256": "8bbfb9ef2c7026d21bbb05db8ce83d3a9b7ce7784379d7cf195eaa61762ba7a2",
+  "n": 60,
+  "method": "Hash-ordered topic-lexicon-enriched historical clauses; 30 development and 30 source-disjoint challenge rows. Labels assigned by Codex from displayed source before prediction evaluation. Same developer authored rules, so this is an AI-authored challenge audit, not blind external human gold or exhaustive precision/recall. All challenge text was visible to the developer.",
+  "source_snapshot_sha256": "6fb5bc1cbea04cea8eb4c4082027928f6eb0f71c3f68617ed0529e1543264169",
+  "post_evaluation_use": "This audit was subsequently used diagnostically to refine discourse cues and disease-versus-drug causal attribution. Neither split is an independent performance estimate; no expert extraction precision is claimed."
+}

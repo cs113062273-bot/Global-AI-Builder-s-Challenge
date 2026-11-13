@@ -1,0 +1,157 @@
+{
+  "tier": "AI_WRITTEN_DEVELOPMENT_PANEL",
+  "not": "Used to find and fix failures, so it is a development set. Short passages written in the style of each source type; not quotations and not expert gold.",
+  "passages": [
+    {
+      "id": "ethnobotany-italy",
+      "kind": "ethnobotanical study",
+      "text": "In the Lucanian villages, elderly informants reported that a decoction of Malva sylvestris leaves was drunk for constipation. Leaves of Urtica dioica were boiled and eaten as a spring tonic, and Parietaria judaica was pounded and applied to burns. Infusions of Foeniculum vulgare fruits were given to infants with colic.",
+      "plants": [
+        "Malva sylvestris",
+        "Urtica dioica",
+        "Parietaria judaica",
+        "Foeniculum vulgare"
+      ]
+    },
+    {
+      "id": "ethnobotany-kosovo",
+      "kind": "ethnobotanical study",
+      "text": "Gorani shepherds in southern Kosovo collect Thymus serpyllum for coughs and Origanum vulgare for stomach pain. Fruits of Crataegus monogyna are taken as a heart remedy. The roots of Gentiana lutea are macerated in brandy and drunk for poor digestion. Sempervivum tectorum juice is dropped into the ear for earache.",
+      "plants": [
+        "Thymus serpyllum",
+        "Origanum vulgare",
+        "Crataegus monogyna",
+        "Gentiana lutea",
+        "Sempervivum tectorum"
+      ]
+    },
+    {
+      "id": "africa-ethnobotany",
+      "kind": "ethnobotanical study",
+      "text": "Traditional healers in northern Ghana use a decoction of Azadirachta indica bark for malaria. The leaves of Moringa oleifera are eaten to treat high blood pressure, and Vernonia amygdalina leaf juice is taken for stomach upset.",
+      "plants": [
+        "Azadirachta indica",
+        "Moringa oleifera",
+        "Gymnanthemum amygdalinum"
+      ]
+    },
+    {
+      "id": "ayurveda-english",
+      "kind": "traditional medicine",
+      "text": "Ashwagandha root powder is given with milk for weakness and poor sleep. Turmeric paste is applied to wounds, and holy basil tea is taken for cough and fever. Neem leaves are used for skin complaints.",
+      "plants": [
+        "Withania somnifera",
+        "Curcuma longa",
+        "Ocimum tenuiflorum",
+        "Azadirachta indica"
+      ]
+    },
+    {
+      "id": "tcm-english",
+      "kind": "traditional medicine",
+      "text": "Ginseng root is decocted to restore energy after long illness. Licorice is added to many formulas to soothe cough. Ginger is taken for nausea and vomiting, and Astragalus root is used for fatigue.",
+      "plants": [
+        "Panax ginseng",
+        "Glycyrrhiza glabra",
+        "Zingiber officinale",
+        "Astragalus mongholicus"
+      ]
+    },
+    {
+      "id": "folk-england",
+      "kind": "folklore",
+      "text": "Old Mrs Hart kept dried yarrow in the rafters and swore by it for a nosebleed. Dock leaves were rubbed on nettle stings, and goose grass was boiled for the gravel. Cottagers drank elderflower tea against a cold, and comfrey was bound on sprains.",
+      "plants": [
+        "Achillea millefolium",
+        "Rumex obtusifolius",
+        "Galium aparine",
+        "Sambucus nigra",
+        "Symphytum officinale"
+      ]
+    },
+    {
+      "id": "gerard-style",
+      "kind": "early modern herbal",
+      "text": "The decoction of Hore-hound is good for them that have the cough. Rue boiled in oile is good against the paine of the sides. The leaves of Betony, dried and made into powder, are good for the head-ach. Vervain helpeth the stone.",
+      "plants": [
+        "Marrubium vulgare",
+        "Ruta graveolens",
+        "Betonica officinalis",
+        "Verbena officinalis"
+      ]
+    },
+    {
+      "id": "dioscorides-style",
+      "kind": "classical herbal",
+      "text": "Absinthium: it warms and is astringent, and taken in drink it helps the stomach and expels worms. Glycyrrhiza: the juice is good for roughness of the throat and for the cough. Hypericum: the seed taken in wine expels urine, and it heals burns when applied.",
+      "plants": [
+        "Artemisia absinthium",
+        "Glycyrrhiza glabra",
+        "Hypericum perforatum"
+      ]
+    },
+    {
+      "id": "greek",
+      "kind": "non-English",
+      "text": "Η μέντα χρησιμοποιείται για τον στομάχι. Το χαμομήλι πίνεται ως αφέψημα για τον πόνο. Η ρίγανη δίνεται για τον βήχα.",
+      "plants": [
+        "Mentha piperita",
+        "Matricaria chamomilla",
+        "Origanum vulgare"
+      ]
+    },
+    {
+      "id": "italian",
+      "kind": "non-English",
+      "text": "Il decotto di camomilla si usa per il mal di stomaco. L'infuso di salvia viene usato per il mal di gola. La tisana di valeriana è usata contro l'insonnia e per la tosse si usa il timo.",
+      "plants": [
+        "Matricaria chamomilla",
+        "Salvia officinalis",
+        "Valeriana officinalis",
+        "Thymus vulgaris"
+      ]
+    },
+    {
+      "id": "german",
+      "kind": "non-English",
+      "text": "Der Tee aus Pfefferminze wird bei Magen Beschwerden getrunken und Kamille gegen Bauchschmerzen. Die Salbe aus Ringelblume wird für Wunden verwendet und Baldrian ist ein Mittel gegen Schlaflosigkeit.",
+      "plants": [
+        "Mentha piperita",
+        "Matricaria chamomilla",
+        "Calendula officinalis",
+        "Valeriana officinalis"
+      ]
+    },
+    {
+      "id": "french",
+      "kind": "non-English",
+      "text": "La tisane de thym est utilisée contre la toux et la décoction de sauge pour le mal de gorge. L'huile de lavande est employée pour les plaies et les brûlures.",
+      "plants": [
+        "Thymus vulgaris",
+        "Salvia officinalis",
+        "Lavandula angustifolia"
+      ]
+    },
+    {
+      "id": "spanish",
+      "kind": "non-English",
+      "text": "La infusión de manzanilla se usa para el dolor de estómago y el romero para el dolor. El aceite de oliva con ajo se aplica en las heridas.",
+      "plants": [
+        "Matricaria chamomilla",
+        "Salvia rosmarinus",
+        "Olea europaea",
+        "Allium sativum"
+      ]
+    },
+    {
+      "id": "albanian",
+      "kind": "non-English",
+      "text": "Çaji i malit përdoret për kollë dhe për ftohje. Hudhra përdoret për plagë dhe sherebela për dhimbje fyti.",
+      "plants": [
+        "Sideritis scardica",
+        "Allium sativum",
+        "Salvia officinalis"
+      ]
+    }
+  ]
+}

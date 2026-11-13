@@ -1,0 +1,18 @@
+{
+  "label_tier": "AI_AUTHORED_ENGINEERING_REQUIREMENTS_NOT_EXPERT_GOLD",
+  "created_date_taipei": "2026-11-13",
+  "scope": "One compound functional case, fixed before its first execution. Tests literal source assertion boundaries, multiple identity hypotheses, real local ranking and record continuity. Does not validate historical identity or clinical conclusions.",
+  "text": "Camomile flowers were infused as tea for digestion. Camomile was not used for sleep. Was Camomile used for headache? Mentha piperita leaves were infused for digestion. The text does not establish that either plant cures disease.",
+  "assertions": [
+    {"contains": "Camomile flowers", "state": "AFFIRMED_USE_WORDING"},
+    {"contains": "not used for sleep", "state": "NEGATED_USE"},
+    {"contains": "used for headache?", "state": "QUESTION_NOT_ATTESTATION"},
+    {"contains": "Mentha piperita leaves", "state": "AFFIRMED_USE_WORDING"}
+  ],
+  "candidate_names": ["Matricaria chamomilla", "Chamaemelum nobile"],
+  "question": "Do the two plants sold under this common name contain the same chemicals?",
+  "seed_taxon": "Matricaria chamomilla",
+  "seed_publication": "PMC13363751",
+  "expected_seed_rank": 1,
+  "expected_evidence_topic": "condition:digestive_symptoms"
+}

@@ -1,0 +1,61 @@
+{
+  "sources": [],
+  "taxonomy_datasets": [
+    {
+      "id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+      "title": "GBIF Backbone Taxonomy",
+      "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+      "citation": {
+        "text": "GBIF Secretariat (2023). GBIF Backbone Taxonomy. Checklist dataset https://doi.org/10.15468/39omei accessed via GBIF.org on 2026-10-20.",
+        "citationProvidedBySource": false
+      },
+      "url": "https://api.gbif.org/v1/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+      "retrieved_at": "2026-10-20T06:49:37.738641+00:00",
+      "sha256": "9df2e8ab524adb35dca3014d1f06563f6133e3c1293fc95dbe07f422d54750dc",
+      "bytes": 12987
+    }
+  ],
+  "updated_at": "2026-10-20T10:59:26.847449+00:00",
+  "client_stats": {
+    "hits": 104,
+    "requests": 3,
+    "errors": 0
+  },
+  "files": {
+    "compounds.json": {
+      "sha256": "a38bd076c40489540a6846f9a640bfd28361eff790a100c47ccb49f6e61fb516",
+      "bytes": 3340
+    },
+    "papers.json": {
+      "sha256": "3e8c1c43115aa4709446e280f47f97295b0053f957463685e7f0e980c2741de3",
+      "bytes": 657033
+    },
+    "passages.json": {
+      "sha256": "eb82ff1989e75da851abf87d35b68bd1a965b0de4e10b02f80d6c2f6d39af7c0",
+      "bytes": 103838
+    },
+    "taxa.json": {
+      "sha256": "62b99686a0fc8fcaf556825d834e8297816e7994ced56d78bfa0aa5ae0b8eaa0",
+      "bytes": 190613
+    },
+    "vernacular_congeners.json": {
+      "sha256": "92cee81aacacffde992f9ccb804d0d2d1ad2f0890b6510d34b93ac3ce3c91c7f",
+      "bytes": 109030
+    }
+  },
+  "historical": {
+    "id": "culpeper-49513",
+    "title": "The Complete Herbal — Thomas Kelly, London, MDCCCL (1850); Gutenberg ebook 49513",
+    "owner": "Nicholas Culpeper; compiled edition/transcription credited at source",
+    "url": "https://www.gutenberg.org/files/49513/49513-h/49513-h.htm",
+    "licence": "PUBLIC_DOMAIN_HISTORICAL_TEXT",
+    "rights_note": "Historical authored prose only; no modern transcriber notes or images. Gutenberg identifies the ebook as public domain in the USA; preserve edition context and applicable local rules for reuse.",
+    "edition_date": 1850,
+    "edition_support": "LONDON: THOMAS KELLY, 17, PATERNOSTER ROW. MDCCCL.",
+    "attribution": "Nicholas Culpeper; transcription produced by Chris Curnow, Emmy and Distributed Proofreaders; source images Internet Archive.",
+    "selected_sections": 28,
+    "retrieved_at": "2026-10-20T07:04:13.099607+00:00",
+    "sha256": "9f9c2cfdf99ea72c646587fcabcafbaac2e5058d745f77a7f244a98d3ce25884",
+    "bytes": 1713294
+  }
+}

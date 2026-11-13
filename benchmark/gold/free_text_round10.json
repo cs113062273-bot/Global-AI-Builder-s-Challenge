@@ -1,0 +1,233 @@
+{
+  "tier": "BLIND_FREE_TEXT_ROUND_10",
+  "written_at": "2026-11-03",
+  "rule": "Fourteen short texts written after blind round 9 and before any of its fixes were tested on them: Kosovo Albanian, Macedonian, Serbian Cyrillic, Slovene, Polish, Hungarian, modern German, Italian, Spanish, Turkish, Greek, Romanian, English field notes and 1700s English. The expected genus and use per plant are fixed here and not edited after the run. A name counts when the expected genus leads its candidates; a use counts when any statement carries the expected use. The same author wrote these texts and the vocabulary the product reads, so this is a held-out test of one author, not an independent panel.",
+  "caveat": "The first run is the blind figure for the build after the round 9 fixes. A current figure that differs from it follows later fixes, so it is a development figure.",
+  "texts": {
+    "albanian_kosovo": "Kantarionin e përdorin për plagë dhe djegie. Gjethet e arrës zihen për sëmundjet e lëkurës. Çaji i bliut pihet për ftohje.",
+    "macedonian": "Чај од липа се пие за настинка. Коприва се јаде за малокрвност. Од шипинка се прави чај за грип.",
+    "serbian_cyrillic": "Кантарион се користи за ране и опекотине. Чај од нане пије се против мучнине. Боквица се ставља на ране.",
+    "slovenian": "Lipov čaj pijemo pri prehladu. Kamilični čaj pomaga pri želodčnih težavah. Žajbelj uporabljamo za grgranje pri vnetju grla.",
+    "polish": "Napar z mięty pomaga na ból brzucha. Szałwia jest dobra na ból gardła. Lipa na przeziębienie.",
+    "hungarian": "A borsmenta tea hasfájásra jó. A zsályát torokfájásra használják. A hársfavirág tea megfázásra való.",
+    "german_modern": "Johanniskraut wird bei leichten Depressionen eingenommen. Ringelblumensalbe hilft bei Wunden. Fencheltee gegen Blähungen.",
+    "italian": "L'iperico in olio si usa per le scottature. Il finocchio aiuta la digestione. Con la salvia si fanno gargarismi per il mal di gola.",
+    "english_fieldnotes": "Elderflower tea is drunk for fevers. Yarrow is applied to stop bleeding from cuts. Comfrey poultices are used on sprains and bruises.",
+    "english_1700s": "Rue is good against poison and the biting of serpents. Tansy kills the worms in children. Sage is singular good for the head and brain.",
+    "spanish": "El té de tila calma los nervios. La manzanilla se usa para el dolor de estómago. El orégano para la tos.",
+    "turkish": "Papatya çayı mide ağrısına iyi gelir. Kuşburnu çayı soğuk algınlığında içilir. Isırgan otu romatizma için kullanılır.",
+    "greek": "Το χαμομήλι πίνεται για τον πόνο στο στομάχι. Η τσουκνίδα για την αναιμία. Ο δυόσμος για τη ναυτία.",
+    "romanian": "Ceaiul de tei se bea pentru răceală. Sunătoarea se folosește la arsuri. Frunzele de nuc pentru bolile de piele."
+  },
+  "expected": {
+    "albanian_kosovo": [
+      {
+        "genus": "Hypericum",
+        "use": "wounds|burns"
+      },
+      {
+        "genus": "Juglans",
+        "use": "skin"
+      },
+      {
+        "genus": "Tilia",
+        "use": "respiratory"
+      }
+    ],
+    "macedonian": [
+      {
+        "genus": "Tilia",
+        "use": "respiratory"
+      },
+      {
+        "genus": "Urtica",
+        "use": "anaemia"
+      },
+      {
+        "genus": "Rosa",
+        "use": "respiratory"
+      }
+    ],
+    "serbian_cyrillic": [
+      {
+        "genus": "Hypericum",
+        "use": "wounds|burns"
+      },
+      {
+        "genus": "Mentha",
+        "use": "nausea vomiting"
+      },
+      {
+        "genus": "Plantago",
+        "use": "wounds"
+      }
+    ],
+    "slovenian": [
+      {
+        "genus": "Tilia",
+        "use": "respiratory"
+      },
+      {
+        "genus": "Matricaria",
+        "use": "digestive symptoms"
+      },
+      {
+        "genus": "Salvia",
+        "use": "oral throat care|inflammation"
+      }
+    ],
+    "polish": [
+      {
+        "genus": "Mentha",
+        "use": "digestive symptoms|pain"
+      },
+      {
+        "genus": "Salvia",
+        "use": "oral throat care|pain"
+      },
+      {
+        "genus": "Tilia",
+        "use": "respiratory"
+      }
+    ],
+    "hungarian": [
+      {
+        "genus": "Mentha",
+        "use": "digestive symptoms"
+      },
+      {
+        "genus": "Salvia",
+        "use": "oral throat care"
+      },
+      {
+        "genus": "Tilia",
+        "use": "respiratory"
+      }
+    ],
+    "german_modern": [
+      {
+        "genus": "Hypericum",
+        "use": "depression"
+      },
+      {
+        "genus": "Calendula",
+        "use": "wounds"
+      },
+      {
+        "genus": "Foeniculum",
+        "use": "digestive symptoms"
+      }
+    ],
+    "italian": [
+      {
+        "genus": "Hypericum",
+        "use": "burns"
+      },
+      {
+        "genus": "Foeniculum",
+        "use": "digestive symptoms"
+      },
+      {
+        "genus": "Salvia",
+        "use": "oral throat care"
+      }
+    ],
+    "english_fieldnotes": [
+      {
+        "genus": "Sambucus",
+        "use": "fever"
+      },
+      {
+        "genus": "Achillea",
+        "use": "bleeding|wounds"
+      },
+      {
+        "genus": "Symphytum",
+        "use": "pain|inflammation|wounds|joint gout"
+      }
+    ],
+    "english_1700s": [
+      {
+        "genus": "Ruta",
+        "use": "poison bites"
+      },
+      {
+        "genus": "Tanacetum",
+        "use": "parasites"
+      },
+      {
+        "genus": "Salvia",
+        "use": null
+      }
+    ],
+    "spanish": [
+      {
+        "genus": "Tilia",
+        "use": "anxiety|nervous|sleep"
+      },
+      {
+        "genus": "Matricaria|Chamaemelum",
+        "use": "digestive symptoms|pain"
+      },
+      {
+        "genus": "Origanum",
+        "use": "cough"
+      }
+    ],
+    "turkish": [
+      {
+        "genus": "Matricaria",
+        "use": "digestive symptoms|pain"
+      },
+      {
+        "genus": "Rosa",
+        "use": "respiratory"
+      },
+      {
+        "genus": "Urtica",
+        "use": "joint gout|pain"
+      }
+    ],
+    "greek": [
+      {
+        "genus": "Matricaria",
+        "use": "digestive symptoms|pain"
+      },
+      {
+        "genus": "Urtica",
+        "use": "anaemia"
+      },
+      {
+        "genus": "Mentha",
+        "use": "nausea vomiting"
+      }
+    ],
+    "romanian": [
+      {
+        "genus": "Tilia",
+        "use": "respiratory"
+      },
+      {
+        "genus": "Hypericum",
+        "use": "burns"
+      },
+      {
+        "genus": "Juglans",
+        "use": "skin"
+      }
+    ]
+  },
+  "first_run": {
+    "run_at": "2026-11-03T17:54:37.575405+00:00",
+    "names_leading": [
+      33,
+      42
+    ],
+    "uses": [
+      35,
+      41
+    ],
+    "other_leading_names": []
+  },
+  "script_sha256_at_first_run": "b625c390ce8683344d963a9a856431eb7962e366b3fb659a626d617486eaf1f8"
+}

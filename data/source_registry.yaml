@@ -1,0 +1,486 @@
+{
+  "schema_version": "0.1.0",
+  "review_date": "2026-10-23",
+  "format_note": "JSON is a YAML 1.2 subset. This registry uses JSON syntax for deterministic parsing without a YAML dependency.",
+  "sources": [
+    {
+      "source_id": "gbif",
+      "source_name": "GBIF-mediated taxonomy and biodiversity",
+      "owner": "GBIF Secretariat and individual data publishers",
+      "url": "https://www.gbif.org/",
+      "access_method": "Public API; dataset-specific downloads later",
+      "licence": "PER_DATASET",
+      "terms": "https://www.gbif.org/terms/data-user",
+      "retrieval_date": "2026-10-20",
+      "redistribution_allowed": "CONDITIONAL",
+      "commercial_restrictions": "CC BY-NC records excluded from default public bundle",
+      "citation_requirement": "Preserve publisher, dataset identifiers, licence and recommended DOI citation",
+      "data_categories_used": [
+        "accepted/synonym/English vernacular names"
+      ],
+      "planned_categories": [
+        "accepted names",
+        "synonyms",
+        "taxon keys"
+      ],
+      "cache_policy": "API exploration private only; release selected records only after source-dataset licence review",
+      "notes": "Taxonomy match is modern name-service output, not proof of historical identity. Terms checked; no scientific corpus ingested. Selected-release scope and rights evidence are in data/releases.json. No blanket rights approval is implied.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "wfo",
+      "source_name": "World Flora Online",
+      "owner": "WFO Consortium and contributors",
+      "url": "https://www.worldfloraonline.org/",
+      "access_method": "Versioned plant-list download, if approved",
+      "licence": "CC0_BACKBONE_ONLY_VERIFY_SELECTED_RELEASE",
+      "terms": "https://about.worldfloraonline.org/images/uploads/documents/WFOGeneralGuidelinesForDataContributorsV2.07.pdf",
+      "retrieval_date": null,
+      "redistribution_allowed": "CONDITIONAL",
+      "commercial_restrictions": "Backbone CC0; other floristic content has separate rights",
+      "citation_requirement": "Release DOI and contributor attribution to be confirmed",
+      "data_categories_used": [],
+      "planned_categories": [
+        "taxonomy cross-check"
+      ],
+      "cache_policy": "No public data until exact release rights verified",
+      "notes": "Official guidance states backbone CC0. Verify exact release/version; this does not cover every portal text or image.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "kew_powo",
+      "source_name": "Plants of the World Online",
+      "owner": "Royal Botanic Gardens Kew and contributors",
+      "url": "https://powo.science.kew.org/",
+      "access_method": "Manual reference initially",
+      "licence": "PER_DATASET_AND_COMPONENT",
+      "terms": "https://www.kew.org/science/collections-and-resources/data-and-digital/terms-of-use",
+      "retrieval_date": null,
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "UNKNOWN",
+      "citation_requirement": "Retain record and contributor attribution",
+      "data_categories_used": [],
+      "planned_categories": [
+        "taxonomy verification"
+      ],
+      "cache_policy": "Links only pending review",
+      "notes": "Kew terms reviewed: dataset metadata CC BY; data and multimedia component rights vary. No scraping or bundled data approved.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "ipni",
+      "source_name": "International Plant Names Index",
+      "owner": "IPNI partners",
+      "url": "https://www.ipni.org/",
+      "access_method": "Identifier/reference lookup if terms verified",
+      "licence": "PER_DATASET_AND_COMPONENT",
+      "terms": "https://www.kew.org/science/collections-and-resources/data-and-digital/terms-of-use",
+      "retrieval_date": null,
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "UNKNOWN",
+      "citation_requirement": "Nomenclatural identifiers and record citation",
+      "data_categories_used": [],
+      "planned_categories": [
+        "name authorship"
+      ],
+      "cache_policy": "No redistribution approved",
+      "notes": "Kew terms and IPNI citation guidance reviewed; selected export rights still needed. Name registration does not assert accepted taxon identity.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "ncbi_taxonomy",
+      "source_name": "NCBI Taxonomy",
+      "owner": "NCBI and source contributors",
+      "url": "https://www.ncbi.nlm.nih.gov/taxonomy",
+      "access_method": "E-utilities or taxdump after terms review",
+      "licence": "REVIEW_REQUIRED",
+      "terms": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "retrieval_date": null,
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "Review upstream content",
+      "citation_requirement": "NCBI Taxonomy citation and stable TaxID",
+      "data_categories_used": [],
+      "planned_categories": [
+        "identifier bridging"
+      ],
+      "cache_policy": "Identifiers only until verified",
+      "notes": "NCBI general policies reviewed; contributed data rights remain distinct. Not a historical identification authority.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "wikidata",
+      "source_name": "Wikidata structured data",
+      "owner": "Wikidata contributors",
+      "url": "https://www.wikidata.org/",
+      "access_method": "Small identifier lookups, no public endpoint heavy queries",
+      "licence": "CC0_STRUCTURED_NAMESPACES_ONLY",
+      "terms": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "retrieval_date": null,
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "Text/media have distinct terms",
+      "citation_requirement": "Retain item, revision and original scientific references",
+      "data_categories_used": [],
+      "planned_categories": [
+        "identifier bridging"
+      ],
+      "cache_policy": "No evidence claims from unreferenced statements",
+      "notes": "Official copyright policy checked; secondary bridge only. Other namespaces/media differ; verify scientific claims separately.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "europe_pmc",
+      "source_name": "Europe PMC",
+      "owner": "Europe PMC partners and individual rights holders",
+      "url": "https://europepmc.org/",
+      "access_method": "Documented REST API and open-access services only",
+      "licence": "PER_ARTICLE",
+      "terms": "https://europepmc.org/Copyright",
+      "retrieval_date": "2026-10-20",
+      "redistribution_allowed": "CONDITIONAL",
+      "commercial_restrictions": "Review each article licence; do not infer rights from free access",
+      "citation_requirement": "PMID/PMCID/DOI, authors, publication and per-article licence",
+      "data_categories_used": [
+        "227 article-level licensed abstracts and metadata"
+      ],
+      "planned_categories": [
+        "publication identifiers",
+        "licensed supporting spans"
+      ],
+      "cache_policy": "Local private metadata probes; publish text only from approved article licences",
+      "notes": "No web-site bulk scraping. Missing explicit rights means no text redistribution. Selected-release scope and rights evidence are in data/releases.json. No blanket rights approval is implied.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "pubmed_pmc",
+      "source_name": "PubMed and PMC OA",
+      "owner": "NCBI and publication rights holders",
+      "url": "https://pmc.ncbi.nlm.nih.gov/tools/openftlist/",
+      "access_method": "E-utilities / PMC OA mechanisms",
+      "licence": "PER_ARTICLE",
+      "terms": "https://pmc.ncbi.nlm.nih.gov/tools/textmining/",
+      "retrieval_date": null,
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "Article-level review required",
+      "citation_requirement": "Original publication identifiers, not only database URL",
+      "data_categories_used": [],
+      "planned_categories": [
+        "citation verification"
+      ],
+      "cache_policy": "No full-text bundle approved",
+      "notes": "NCBI policy checked: contributed abstracts/full text may retain rights. PMC presence alone is not an open licence.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "crossref",
+      "source_name": "Crossref",
+      "owner": "Crossref members and contributors",
+      "url": "https://api.crossref.org/",
+      "access_method": "Public metadata REST API",
+      "licence": "BIBLIOGRAPHIC_METADATA_BROAD_REUSE_ABSTRACTS_SEPARATE",
+      "terms": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "retrieval_date": null,
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "Abstracts may retain copyright",
+      "citation_requirement": "DOI and original source",
+      "data_categories_used": [],
+      "planned_categories": [
+        "DOI title verification"
+      ],
+      "cache_policy": "Private probes; no abstracts redistributed",
+      "notes": "Official REST guidance checked: almost all metadata broadly reusable; abstracts may retain copyright. DOI resolution does not verify a claim.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "openalex",
+      "source_name": "OpenAlex",
+      "owner": "OurResearch and contributors",
+      "url": "https://openalex.org/",
+      "access_method": "Optional; verify current free access requirements",
+      "licence": "REVIEW_REQUIRED",
+      "terms": "https://docs.openalex.org/",
+      "retrieval_date": null,
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "UNKNOWN for selected fields",
+      "citation_requirement": "Original works and OpenAlex snapshot",
+      "data_categories_used": [],
+      "planned_categories": [
+        "citation metadata"
+      ],
+      "cache_policy": "Excluded from core dependency",
+      "notes": "Docs entry now redirects to help.openalex.org. Current access/key details not fully reviewed. Excluded from core dependency.",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "source_id": "pubchem",
+      "source_name": "PubChem",
+      "owner": "NCBI and depositing sources",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/",
+      "access_method": "PUG REST; conservative throttling",
+      "licence": "SOURCE_DEPENDENT",
+      "terms": "https://pubchem.ncbi.nlm.nih.gov/docs/dynamic-request-throttling",
+      "retrieval_date": "2026-10-20",
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "Depositor rights must be checked",
+      "citation_requirement": "CID plus original depositor/evidence",
+      "data_categories_used": [
+        "compound identifiers and molecular formula facts"
+      ],
+      "planned_categories": [
+        "compound identifiers"
+      ],
+      "cache_policy": "No plant-compound relation inferred from identifier lookup",
+      "notes": "NCBI contributed-content rights and current PubChem dynamic throttling reviewed; low-rate identifier probe only. Selected-release scope and rights evidence are in data/releases.json. No blanket rights approval is implied.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "chembl",
+      "source_name": "ChEMBL",
+      "owner": "EMBL-EBI and contributors",
+      "url": "https://www.ebi.ac.uk/chembl/",
+      "access_method": "Optional REST or release subset",
+      "licence": "CC-BY-SA-3.0",
+      "terms": "https://chembl.gitbook.io/chembl-interface-documentation/frequently-asked-questions/general-questions",
+      "retrieval_date": "2026-10-21",
+      "redistribution_allowed": "YES",
+      "commercial_restrictions": "Share-alike and attribution; source components reviewed separately",
+      "citation_requirement": "Release, ChEMBL identifiers and primary publications",
+      "data_categories_used": [
+        "35 selected assay measurements; five exact InChIKey mappings; target identifiers"
+      ],
+      "planned_categories": [
+        "assays",
+        "targets"
+      ],
+      "cache_policy": "Attributed selected snapshot; API response cache private/ignored; derived data stays CC BY-SA 3.0",
+      "notes": "Selected ChEMBL_37 derived data retains CC BY-SA 3.0 separately from MIT code. No plant-constituent assertion or clinical efficacy claim. Six requested compounds; hypericin had no unique exact-structure mapping and was not guessed.",
+      "status": "APPROVED"
+    },
+    {
+      "source_id": "clinicaltrials",
+      "source_name": "ClinicalTrials.gov",
+      "owner": "NLM and study record submitters",
+      "url": "https://clinicaltrials.gov/",
+      "access_method": "API v2 if needed",
+      "licence": "REVIEW_REQUIRED",
+      "terms": "https://clinicaltrials.gov/data-api/about-api",
+      "retrieval_date": null,
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "Review record/document terms",
+      "citation_requirement": "NCT number, version and study source",
+      "data_categories_used": [],
+      "planned_categories": [
+        "trial registration status"
+      ],
+      "cache_policy": "No registry entry treated as trial result",
+      "notes": "Terms page returned only a minimal JS shell to web reader; rights unresolved. Registry status does not demonstrate efficacy.",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "source_id": "culpeper",
+      "source_name": "The Complete Herbal, Gutenberg 49513",
+      "owner": "Historical author; edition/transcription contributors separately credited",
+      "url": "https://www.gutenberg.org/ebooks/49513",
+      "access_method": "Edition-level download after jurisdiction and licence review",
+      "licence": "US_PUBLIC_DOMAIN_NOTICE_WITH_GUTENBERG_TERMS",
+      "terms": "https://www.gutenberg.org/policy/license.html",
+      "retrieval_date": "2026-10-20",
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "Jurisdiction and Gutenberg trademark conditions need review",
+      "citation_requirement": "Author, exact edition, section/page, transcribers and source images where used",
+      "data_categories_used": [
+        "28 selected historical prose sections"
+      ],
+      "planned_categories": [
+        "English historical passages"
+      ],
+      "cache_policy": "No full text bundled; exact selected edition and rights must be settled",
+      "notes": "Do not date a later edited compilation as unmodified seventeenth-century evidence. Historical recipes are not advice. Selected-release scope and rights evidence are in data/releases.json. No blanket rights approval is implied.",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "source_id": "lotus",
+      "source_name": "LOTUS natural products occurrences",
+      "owner": "LOTUS contributors and upstream sources",
+      "url": "https://elifesciences.org/articles/70780",
+      "access_method": "Optional versioned dataset after release-specific review",
+      "licence": "VERIFY_SELECTED_RELEASE",
+      "terms": "https://lotus.naturalproducts.net/",
+      "retrieval_date": null,
+      "redistribution_allowed": "UNKNOWN",
+      "commercial_restrictions": "UNKNOWN for selected release",
+      "citation_requirement": "LOTUS paper/release and original occurrence reference",
+      "data_categories_used": [],
+      "planned_categories": [
+        "plant-compound occurrences"
+      ],
+      "cache_policy": "No public bundle approved",
+      "notes": "Species occurrence of a compound does not establish its historical preparation contained that compound.",
+      "status": "PENDING_REVIEW"
+    },
+    {
+      "source_id": "imppat",
+      "source_name": "IMPPAT 3.0",
+      "owner": "Areejit Samal group, IMSc and source contributors",
+      "url": "https://cb.imsc.res.in/imppat/",
+      "access_method": "Related-work inspection only",
+      "licence": "CC-BY-NC-ND-4.0",
+      "terms": "https://cb.imsc.res.in/imppat/",
+      "retrieval_date": null,
+      "redistribution_allowed": "NO",
+      "commercial_restrictions": "Noncommercial and no-derivatives; do not assume transformed public data permitted",
+      "citation_requirement": "Original database and cited publications",
+      "data_categories_used": [],
+      "planned_categories": [],
+      "cache_policy": "Excluded from ingestion and public derived corpus",
+      "notes": "Useful related work; excluded from default data pipeline because intended transformation/export needs clearer permission.",
+      "status": "EXCLUDED"
+    },
+    {
+      "source_id": "evidence_inference_annotations",
+      "source_name": "Evidence Inference selected external human annotations",
+      "owner": "Eric Lehman, Jay DeYoung, Regina Barzilay, Byron C. Wallace; article rights holders separately",
+      "url": "https://github.com/jayded/evidence-inference",
+      "access_method": "Public repository CSV, local filtering, article-level Europe PMC rights check",
+      "licence": "REPOSITORY_MIT; ARTICLE_SPANS_CC_BY_OR_CC0",
+      "terms": "https://github.com/jayded/evidence-inference/blob/master/LICENSE",
+      "retrieval_date": "2026-10-20",
+      "redistribution_allowed": "CONDITIONAL",
+      "commercial_restrictions": "Retain upstream MIT notice and per-article attribution/licence; no blanket rights to raw full texts",
+      "citation_requirement": "Lehman et al. NAACL 2019 and DeYoung et al. BioNLP 2020; each original article",
+      "data_categories_used": [
+        "52 earlier external audit cases",
+        "1907 licensed annotation examples in article-disjoint training/validation/test splits"
+      ],
+      "planned_categories": [],
+      "cache_policy": "Full CSV private/ignored; selected attributed cases public",
+      "notes": "External gold tests clinical outcome direction, not historical identity or newly performed human review. Per-article rights evidence in data/releases.json.",
+      "status": "REVIEWED_CONDITIONAL"
+    },
+    {
+      "source_id": "fernie",
+      "source_name": "Fernie Herbal Simples, second edition 1897",
+      "owner": "William Thomas Fernie; Project Gutenberg transcription contributors",
+      "url": "https://www.gutenberg.org/ebooks/19352",
+      "access_method": "Public historical HTML; selected chapter prose",
+      "licence": "PUBLIC_DOMAIN_HISTORICAL_TEXT",
+      "terms": "https://www.gutenberg.org/policy/license.html",
+      "retrieval_date": "2026-10-21",
+      "redistribution_allowed": "YES",
+      "commercial_restrictions": "Historical public-domain authored text; local law applies",
+      "citation_requirement": "Author, edition, year, Gutenberg source and transcribers",
+      "data_categories_used": [
+        "176 separately delimited historical chapters",
+        "source-asserted botanical wording, not expert gold"
+      ],
+      "planned_categories": [],
+      "cache_policy": "Selected attributed historical prose",
+      "notes": "No modern notes or images. Source statements are not medical advice or validated botanical identities.",
+      "status": "APPROVED"
+    },
+    {
+      "source_id": "scifact",
+      "source_name": "SciFact, Fact or Fiction: Verifying Scientific Claims",
+      "owner": "David Wadden, Shanchuan Lin, Kyle Lo, Lucy Lu Wang, Madeleine van Zuylen, Arman Cohan, Hannaneh Hajishirzi",
+      "url": "https://github.com/allenai/scifact",
+      "access_method": "Official versioned archive with SHA-256",
+      "licence": "CC-BY-4.0 claims/annotations; ODC-By-1.0 corpus database",
+      "terms": "https://github.com/allenai/scifact/blob/master/LICENSE.md",
+      "retrieval_date": "2026-10-21",
+      "redistribution_allowed": "YES",
+      "commercial_restrictions": "Follow source-specific attribution and database rights",
+      "citation_requirement": "Fact or Fiction: Verifying Scientific Claims, EMNLP 2020; Wadden et al., EMNLP 2020",
+      "data_categories_used": [
+        "5183 abstract database",
+        "published claim/evidence relevance labels"
+      ],
+      "planned_categories": [],
+      "cache_policy": "Checksum-pinned attributed benchmark snapshot; no model-generated labels",
+      "notes": "External biomedical retrieval component only; not traditional-use extraction gold or clinical efficacy.",
+      "status": "APPROVED"
+    },
+    {
+      "source_id": "europepmc-selected-methods",
+      "source_name": "Selected licensed JATS Methods and abstract Results paragraphs",
+      "owner": "Original article authors; Europe PMC distribution",
+      "url": "https://europepmc.org/articles/PMC13013221",
+      "access_method": "Europe PMC fullTextXML via bounded scientific client",
+      "licence": "CC BY 4.0, explicitly verified in original JATS",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieval_date": "2026-10-21",
+      "redistribution_allowed": "YES",
+      "commercial_restrictions": "None under the selected CC BY licence",
+      "citation_requirement": "Linas et al., DOI 10.1007/s10354-025-01119-2; retain section sources and CC BY attribution",
+      "data_categories_used": [
+        "Methods text for study-species and comparator interpretation",
+        "Explicitly headed abstract Results for the study's own intervention and population"
+      ],
+      "planned_categories": [],
+      "cache_policy": "Raw XML cached privately; attributed paragraphs and a checksum lock are bundled",
+      "notes": "Selected article context only; no systematic full-text coverage or clinical validation claimed.",
+      "status": "APPROVED"
+    },
+    {
+      "source_id": "selected-mouthwash-methods-results",
+      "source_name": "Selected licensed mouthwash Methods, formulation table and explicit Results",
+      "owner": "Lile IE and coauthors; Europe PMC distribution",
+      "url": "https://europepmc.org/articles/PMC13203699",
+      "access_method": "Europe PMC fullTextXML via bounded scientific client",
+      "licence": "CC BY 4.0, explicitly verified in original JATS",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieval_date": "2026-10-21",
+      "redistribution_allowed": "YES",
+      "commercial_restrictions": "None under the selected CC BY licence",
+      "citation_requirement": "Retain Lile et al. article authorship, original section/table anchors and CC BY attribution",
+      "data_categories_used": [
+        "25 selected Methods paragraphs",
+        "One Methods-referenced formulation table, with labelled cell transcription",
+        "Explicitly numbered abstract Results segment"
+      ],
+      "planned_categories": [],
+      "cache_policy": "Raw XML remains private; selected attributed excerpts and hashes are bundled",
+      "notes": "The three herbal trial arms are separate. Formulation reading does not validate a historical identity or the effect of a historical preparation.",
+      "status": "APPROVED"
+    },
+    {
+      "source_id": "selected-controlled-trial-readings",
+      "source_name": "Selected bibliographic facts and FoliaTrace trial-reading notes",
+      "owner": "Original authors for study metadata; FoliaTrace for its AI-assisted factual notes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31470006/",
+      "access_method": "Bounded Europe PMC core metadata query; direct reading of indexed original-study abstracts",
+      "licence": "CC0-1.0 for FoliaTrace factual notes only; original article rights remain separate",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "retrieval_date": "2026-10-21",
+      "redistribution_allowed": "Bibliographic facts and project-authored factual notes only; no source article prose included",
+      "commercial_restrictions": "Source article licences do not transfer to the code or grant redistribution of article prose",
+      "citation_requirement": "Retain each original study's authors, PMID, DOI and source URL; retain the AI-assisted annotation method",
+      "data_categories_used": [
+        "Bibliographic metadata",
+        "Explicitly AI-assisted factual study-reading notes"
+      ],
+      "planned_categories": [],
+      "cache_policy": "Source API responses stay in the private scientific cache; only selected metadata and project notes are bundled",
+      "notes": "Three purposively chosen trials, not a systematic review, expert annotation, automatic relation label or historical identity decision",
+      "status": "APPROVED"
+    },
+    {
+      "source_id": "selected-hydrolate-skin-methods",
+      "source_name": "Selected Roman chamomile hydrolate/apple-extract split-face Methods",
+      "owner": "Szymczak K and coauthors; Europe PMC distribution",
+      "url": "https://europepmc.org/articles/PMC13024467",
+      "access_method": "Europe PMC fullTextXML; explicit Skin Biophysical Parameters section selection",
+      "licence": "CC BY 4.0, explicitly verified in original JATS",
+      "terms": "https://creativecommons.org/licenses/by/4.0/",
+      "retrieval_date": "2026-10-23",
+      "redistribution_allowed": "YES",
+      "commercial_restrictions": "None under the selected CC BY licence",
+      "citation_requirement": "Retain original authorship, section anchors and CC BY attribution",
+      "data_categories_used": [
+        "Four Methods paragraphs on participants, fixed-side allocation, application and skin measurements"
+      ],
+      "planned_categories": [],
+      "cache_policy": "Raw XML remains private; attributed selected paragraphs and hashes are bundled",
+      "notes": "Laboratory work and a split-face study coexist in this article. Allocation was fixed; randomization and ingredient-specific clinical effects are not inferred. No additional Results excerpt imported.",
+      "status": "APPROVED"
+    }
+  ]
+}

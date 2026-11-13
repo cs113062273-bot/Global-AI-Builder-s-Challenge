@@ -1,0 +1,1204 @@
+[
+  {
+    "id": "taxonomy-6",
+    "query": "salvia officinalis",
+    "expected": [
+      "gbif:2927004"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927004",
+    "group": "gbif:2927004",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-7",
+    "query": "Salvia  officinalis",
+    "expected": [
+      "gbif:2927004"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927004",
+    "group": "gbif:2927004",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-8",
+    "query": "Salvia officinals",
+    "expected": [
+      "gbif:2927004"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927004",
+    "group": "gbif:2927004",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-9",
+    "query": "S. officinalis",
+    "expected": [
+      "gbif:2927004"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927004",
+    "group": "gbif:2927004",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-21",
+    "query": "matricaria chamomilla",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8370958",
+    "group": "gbif:8370958",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-22",
+    "query": "Matricaria  chamomilla",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8370958",
+    "group": "gbif:8370958",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-23",
+    "query": "Matricaria chamomila",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8370958",
+    "group": "gbif:8370958",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-24",
+    "query": "M. chamomilla",
+    "expected": [
+      "gbif:8370958"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8370958",
+    "group": "gbif:8370958",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-36",
+    "query": "chamaemelum nobile",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5391599",
+    "group": "gbif:5391599",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-37",
+    "query": "Chamaemelum  nobile",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5391599",
+    "group": "gbif:5391599",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-38",
+    "query": "Chamaemelum nobie",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5391599",
+    "group": "gbif:5391599",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-39",
+    "query": "C. nobile",
+    "expected": [
+      "gbif:5391599"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5391599",
+    "group": "gbif:5391599",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-48",
+    "query": "salix alba",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5372513",
+    "group": "gbif:5372513",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-49",
+    "query": "Salix  alba",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5372513",
+    "group": "gbif:5372513",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-50",
+    "query": "Salix ala",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5372513",
+    "group": "gbif:5372513",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-51",
+    "query": "S. alba",
+    "expected": [
+      "gbif:5372513"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5372513",
+    "group": "gbif:5372513",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-63",
+    "query": "salix fragilis",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5372829",
+    "group": "gbif:5372829",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-64",
+    "query": "Salix  fragilis",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5372829",
+    "group": "gbif:5372829",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-65",
+    "query": "Salix fragils",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5372829",
+    "group": "gbif:5372829",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-66",
+    "query": "S. fragilis",
+    "expected": [
+      "gbif:5372829"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5372829",
+    "group": "gbif:5372829",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-72",
+    "query": "hypericum perforatum",
+    "expected": [
+      "gbif:3189486"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3189486",
+    "group": "gbif:3189486",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-73",
+    "query": "Hypericum  perforatum",
+    "expected": [
+      "gbif:3189486"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3189486",
+    "group": "gbif:3189486",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-74",
+    "query": "Hypericum perforatm",
+    "expected": [
+      "gbif:3189486"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3189486",
+    "group": "gbif:3189486",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-75",
+    "query": "H. perforatum",
+    "expected": [
+      "gbif:3189486"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3189486",
+    "group": "gbif:3189486",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-87",
+    "query": "valeriana officinalis",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2888763",
+    "group": "gbif:2888763",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-88",
+    "query": "Valeriana  officinalis",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2888763",
+    "group": "gbif:2888763",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-89",
+    "query": "Valeriana officinals",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2888763",
+    "group": "gbif:2888763",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-90",
+    "query": "V. officinalis",
+    "expected": [
+      "gbif:2888763"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2888763",
+    "group": "gbif:2888763",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-102",
+    "query": "tanacetum parthenium",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3118430",
+    "group": "gbif:3118430",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-103",
+    "query": "Tanacetum  parthenium",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3118430",
+    "group": "gbif:3118430",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-104",
+    "query": "Tanacetum parthenim",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3118430",
+    "group": "gbif:3118430",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-105",
+    "query": "T. parthenium",
+    "expected": [
+      "gbif:3118430"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3118430",
+    "group": "gbif:3118430",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-117",
+    "query": "mentha piperita",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8707933",
+    "group": "gbif:8707933",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-118",
+    "query": "Mentha  piperita",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8707933",
+    "group": "gbif:8707933",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-119",
+    "query": "Mentha piperia",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8707933",
+    "group": "gbif:8707933",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-120",
+    "query": "M. piperita",
+    "expected": [
+      "gbif:8707933"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8707933",
+    "group": "gbif:8707933",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-129",
+    "query": "mentha spicata",
+    "expected": [
+      "gbif:2927175"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927175",
+    "group": "gbif:2927175",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-130",
+    "query": "Mentha  spicata",
+    "expected": [
+      "gbif:2927175"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927175",
+    "group": "gbif:2927175",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-131",
+    "query": "Mentha spicaa",
+    "expected": [
+      "gbif:2927175"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927175",
+    "group": "gbif:2927175",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-132",
+    "query": "M. spicata",
+    "expected": [
+      "gbif:2927175"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927175",
+    "group": "gbif:2927175",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-144",
+    "query": "mentha aquatica",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927208",
+    "group": "gbif:2927208",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-145",
+    "query": "Mentha  aquatica",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927208",
+    "group": "gbif:2927208",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-146",
+    "query": "Mentha aquatia",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927208",
+    "group": "gbif:2927208",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-147",
+    "query": "M. aquatica",
+    "expected": [
+      "gbif:2927208"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927208",
+    "group": "gbif:2927208",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-159",
+    "query": "achillea millefolium",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3120060",
+    "group": "gbif:3120060",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-160",
+    "query": "Achillea  millefolium",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3120060",
+    "group": "gbif:3120060",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-161",
+    "query": "Achillea millefolim",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3120060",
+    "group": "gbif:3120060",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-162",
+    "query": "A. millefolium",
+    "expected": [
+      "gbif:3120060"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3120060",
+    "group": "gbif:3120060",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-174",
+    "query": "althaea officinalis",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3152520",
+    "group": "gbif:3152520",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-175",
+    "query": "Althaea  officinalis",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3152520",
+    "group": "gbif:3152520",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-176",
+    "query": "Althaea officinals",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3152520",
+    "group": "gbif:3152520",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-177",
+    "query": "A. officinalis",
+    "expected": [
+      "gbif:3152520"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3152520",
+    "group": "gbif:3152520",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-189",
+    "query": "plantago major",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3189767",
+    "group": "gbif:3189767",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-190",
+    "query": "Plantago  major",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3189767",
+    "group": "gbif:3189767",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-191",
+    "query": "Plantago majr",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3189767",
+    "group": "gbif:3189767",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-192",
+    "query": "P. major",
+    "expected": [
+      "gbif:3189767"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3189767",
+    "group": "gbif:3189767",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-204",
+    "query": "plantago lanceolata",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8208358",
+    "group": "gbif:8208358",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-205",
+    "query": "Plantago  lanceolata",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8208358",
+    "group": "gbif:8208358",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-206",
+    "query": "Plantago lanceolaa",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8208358",
+    "group": "gbif:8208358",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-207",
+    "query": "P. lanceolata",
+    "expected": [
+      "gbif:8208358"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/8208358",
+    "group": "gbif:8208358",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-216",
+    "query": "urtica dioica",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/7960979",
+    "group": "gbif:7960979",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-217",
+    "query": "Urtica  dioica",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/7960979",
+    "group": "gbif:7960979",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-218",
+    "query": "Urtica dioia",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/7960979",
+    "group": "gbif:7960979",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-219",
+    "query": "U. dioica",
+    "expected": [
+      "gbif:7960979"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/7960979",
+    "group": "gbif:7960979",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-229",
+    "query": "salvia rosmarinus",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/10902460",
+    "group": "gbif:10902460",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-230",
+    "query": "Salvia  rosmarinus",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/10902460",
+    "group": "gbif:10902460",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-231",
+    "query": "Salvia rosmarins",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/10902460",
+    "group": "gbif:10902460",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-232",
+    "query": "S. rosmarinus",
+    "expected": [
+      "gbif:10902460"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/10902460",
+    "group": "gbif:10902460",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-239",
+    "query": "thymus vulgaris",
+    "expected": [
+      "gbif:5341442"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5341442",
+    "group": "gbif:5341442",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-240",
+    "query": "Thymus  vulgaris",
+    "expected": [
+      "gbif:5341442"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5341442",
+    "group": "gbif:5341442",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-241",
+    "query": "Thymus vulgars",
+    "expected": [
+      "gbif:5341442"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5341442",
+    "group": "gbif:5341442",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-242",
+    "query": "T. vulgaris",
+    "expected": [
+      "gbif:5341442"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5341442",
+    "group": "gbif:5341442",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-254",
+    "query": "sambucus nigra",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2888728",
+    "group": "gbif:2888728",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-255",
+    "query": "Sambucus  nigra",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2888728",
+    "group": "gbif:2888728",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-256",
+    "query": "Sambucus niga",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2888728",
+    "group": "gbif:2888728",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-257",
+    "query": "S. nigra",
+    "expected": [
+      "gbif:2888728"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2888728",
+    "group": "gbif:2888728",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-265",
+    "query": "melissa officinalis",
+    "expected": [
+      "gbif:5341501"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5341501",
+    "group": "gbif:5341501",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-266",
+    "query": "Melissa  officinalis",
+    "expected": [
+      "gbif:5341501"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5341501",
+    "group": "gbif:5341501",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-267",
+    "query": "Melissa officinals",
+    "expected": [
+      "gbif:5341501"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5341501",
+    "group": "gbif:5341501",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-268",
+    "query": "M. officinalis",
+    "expected": [
+      "gbif:5341501"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5341501",
+    "group": "gbif:5341501",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-277",
+    "query": "lavandula angustifolia",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927305",
+    "group": "gbif:2927305",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-278",
+    "query": "Lavandula  angustifolia",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927305",
+    "group": "gbif:2927305",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-279",
+    "query": "Lavandula angustifola",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927305",
+    "group": "gbif:2927305",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-280",
+    "query": "L. angustifolia",
+    "expected": [
+      "gbif:2927305"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2927305",
+    "group": "gbif:2927305",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-292",
+    "query": "glycyrrhiza glabra",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2965732",
+    "group": "gbif:2965732",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-293",
+    "query": "Glycyrrhiza  glabra",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2965732",
+    "group": "gbif:2965732",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-294",
+    "query": "Glycyrrhiza glaba",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2965732",
+    "group": "gbif:2965732",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-295",
+    "query": "G. glabra",
+    "expected": [
+      "gbif:2965732"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/2965732",
+    "group": "gbif:2965732",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-303",
+    "query": "digitalis purpurea",
+    "expected": [
+      "gbif:5414995"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5414995",
+    "group": "gbif:5414995",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-304",
+    "query": "Digitalis  purpurea",
+    "expected": [
+      "gbif:5414995"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5414995",
+    "group": "gbif:5414995",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-305",
+    "query": "Digitalis purpura",
+    "expected": [
+      "gbif:5414995"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5414995",
+    "group": "gbif:5414995",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-306",
+    "query": "D. purpurea",
+    "expected": [
+      "gbif:5414995"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/5414995",
+    "group": "gbif:5414995",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-318",
+    "query": "artemisia absinthium",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3121319",
+    "group": "gbif:3121319",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-319",
+    "query": "Artemisia  absinthium",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3121319",
+    "group": "gbif:3121319",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-320",
+    "query": "Artemisia absinthim",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3121319",
+    "group": "gbif:3121319",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-321",
+    "query": "A. absinthium",
+    "expected": [
+      "gbif:3121319"
+    ],
+    "tier": "SYNTHETIC",
+    "category": "SPELLING_OR_ABBREVIATION",
+    "source_url": "https://api.gbif.org/v1/species/3121319",
+    "group": "gbif:3121319",
+    "evaluation_scope": "CONTROLLED_PERTURBATION_NOT_HISTORICAL_GOLD"
+  },
+  {
+    "id": "taxonomy-322",
+    "query": "zzzyyxx unknown specimen",
+    "expected": [],
+    "tier": "SYNTHETIC",
+    "category": "UNRESOLVABLE_NEGATIVE",
+    "source_url": null,
+    "group": "negative",
+    "evaluation_scope": "SYNTHETIC_ABSTENTION"
+  },
+  {
+    "id": "taxonomy-323",
+    "query": "Unregistered plant 000",
+    "expected": [],
+    "tier": "SYNTHETIC",
+    "category": "UNRESOLVABLE_NEGATIVE",
+    "source_url": null,
+    "group": "negative",
+    "evaluation_scope": "SYNTHETIC_ABSTENTION"
+  },
+  {
+    "id": "taxonomy-324",
+    "query": "London bridge",
+    "expected": [],
+    "tier": "SYNTHETIC",
+    "category": "UNRESOLVABLE_NEGATIVE",
+    "source_url": null,
+    "group": "negative",
+    "evaluation_scope": "SYNTHETIC_ABSTENTION"
+  },
+  {
+    "id": "taxonomy-325",
+    "query": "Patient John",
+    "expected": [],
+    "tier": "SYNTHETIC",
+    "category": "UNRESOLVABLE_NEGATIVE",
+    "source_url": null,
+    "group": "negative",
+    "evaluation_scope": "SYNTHETIC_ABSTENTION"
+  },
+  {
+    "id": "taxonomy-326",
+    "query": "quux not a species",
+    "expected": [],
+    "tier": "SYNTHETIC",
+    "category": "UNRESOLVABLE_NEGATIVE",
+    "source_url": null,
+    "group": "negative",
+    "evaluation_scope": "SYNTHETIC_ABSTENTION"
+  }
+]

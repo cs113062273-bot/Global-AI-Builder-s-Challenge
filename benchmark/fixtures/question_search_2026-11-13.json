@@ -1,0 +1,20 @@
+{
+  "created_date_taipei": "2026-11-13",
+  "status": "Frozen before the first model run; AI-authored task controls, not expert relevance labels or a blind benchmark.",
+  "metric": "Rank of one prespecified source per question. Other relevant sources are unlabelled; this is seed recovery, not precision or complete recall.",
+  "corpus": "415 distributable abstracts in data/demo/papers.json and papers_extended.json; exact scientific name/synonym scope; identical pools for keyword and cross-encoder ranking.",
+  "cases": [
+    {"id":"Q01","taxon":"Chamaemelum nobile","question":"Could waste from making the plant extract be reused in skin care?","seed":"PMC13024467"},
+    {"id":"Q02","taxon":"Matricaria chamomilla","question":"Do the two plants sold under this common name contain the same chemicals?","seed":"PMC13363751"},
+    {"id":"Q03","taxon":"Matricaria chamomilla","question":"Has a mouth rinse made from this plant been tested for swollen gums?","seed":"PMC13203699"},
+    {"id":"Q04","taxon":"Matricaria chamomilla","question":"Does the plant affect the enzymes that break down medicines in the liver?","seed":"PMC13388513"},
+    {"id":"Q05","taxon":"Mentha piperita","question":"Has drinking this as tea been tested for attention and blood flow in the brain?","seed":"PMC11973245"},
+    {"id":"Q06","taxon":"Mentha piperita","question":"Was the oil compared with placebo in people whose blood pressure was slightly high?","seed":"PMC13105356"},
+    {"id":"Q07","taxon":"Mentha piperita","question":"Can breathing the aroma reduce feeling sick and throwing up?","seed":"PMC12294836"},
+    {"id":"Q08","taxon":"Tanacetum parthenium","question":"Does the colour of growing lights change the chemicals produced by the plant?","seed":"PMC13602796"},
+    {"id":"Q09","taxon":"Tanacetum parthenium","question":"Can cyclodextrin help extract and protect parthenolide?","seed":"PMC13516332"},
+    {"id":"Q10","taxon":"Thymus vulgaris","question":"Can the essential oil protect mango flowers from insect pests?","seed":"PMC12470590"},
+    {"id":"Q11","taxon":"Valeriana officinalis","question":"Has a combination with hops been tested for how long people sleep?","seed":"PMC12134488"},
+    {"id":"Q12","taxon":"Melissa officinalis","question":"What does a review say about remembering things and getting better sleep?","seed":"PMC12610505"}
+  ]
+}

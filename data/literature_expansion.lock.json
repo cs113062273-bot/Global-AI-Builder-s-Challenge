@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-10-21T04:03:55.970856+00:00",
+  "file": "data/demo/papers_extended.json",
+  "sha256": "bd90c283038b4ef165c24ab1f7300ced85f733e4d133e4d4568349590c3bdf44",
+  "additional_papers": 188,
+  "taxa_searched": 119,
+  "licence": "PER_ARTICLE_CC_BY_OR_CC0",
+  "transform": "Strip XML title/abstract markup; retain source identifiers and article rights; reject retractions; max three per taxon in API relevance order."
+}

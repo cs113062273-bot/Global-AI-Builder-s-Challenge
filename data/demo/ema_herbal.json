@@ -1,0 +1,3245 @@
+{
+  "scope": "EMA Committee on Herbal Medicinal Products, EU herbal monographs: indication class and wording. Traditional use is a regulatory class resting on long use, not a finding of no effect.",
+  "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-herbal_medicines-report_en.xlsx",
+  "plants": [
+    {
+      "latin": "Fragariae folium",
+      "common": "Wild Strawberry Leaf",
+      "botanical": "Fragaria vescaL.;Fragaria moschataWeston;Fragaria viridisWeston;Fragaria x ananassa (Weston) Duchesne ex Rozier",
+      "species": [
+        {
+          "id": "gbif:3029817",
+          "name": "Fragaria vesca",
+          "family": "Rosaceae"
+        },
+        {
+          "id": "gbif:8350369",
+          "name": "Fragaria moschata",
+          "family": "Rosaceae"
+        },
+        {
+          "id": "gbif:8400458",
+          "name": "Fragaria viridis",
+          "family": "Rosaceae"
+        },
+        {
+          "id": "gbif:3029912",
+          "name": "Fragaria ananassa",
+          "family": "Rosaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/fragariae-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-fragaria-vesca-l-fragaria-moschata-weston-fragaria-viridis-weston-fragaria-x-ananassa-weston-duchesne-ex-rozier-folium-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms associated with minor urinary tract complaints in addition to the general recommendation of a sufficient fluid intake to increase the amount of urine"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild diarrhoea"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Liquiritiae radix",
+      "common": "Liquorice Root",
+      "botanical": "Glycyrrhiza glabra L.; Glycyrrhiza inflata Bat.; Glycyrrhiza uralensis Fisch.",
+      "species": [
+        {
+          "id": "gbif:2965732",
+          "name": "Glycyrrhiza glabra",
+          "family": "Fabaceae"
+        },
+        {
+          "id": "gbif:2965745",
+          "name": "Glycyrrhiza inflata",
+          "family": "Fabaceae"
+        },
+        {
+          "id": "gbif:7861283",
+          "name": "Glycyrrhiza uralensis",
+          "family": "Fabaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/liquiritiae-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-glycyrrhiza-glabra-l-glycyrrhiza-inflata-bat-glycyrrhiza-uralensis-fisch-radix-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of digestive symptoms including burning sensation and dyspepsia"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Hamamelidis cortex",
+      "common": "Hamamelis Bark",
+      "botanical": "Hamamelis virginiana L.",
+      "species": [
+        {
+          "id": "gbif:3152827",
+          "name": "Hamamelis virginiana",
+          "family": "Hamamelidaceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds",
+        "Circulatory disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-cortex",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-hamamelis-virginiana-l-cortex_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of minor skin inflammation and dryness of the skin"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic relief of itching and burning associated with haemorrhoids"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Hamamelidis folium",
+      "common": "Hamamelis Leaf",
+      "botanical": "Hamamelis virginiana L.",
+      "species": [
+        {
+          "id": "gbif:3152827",
+          "name": "Hamamelis virginiana",
+          "family": "Hamamelidaceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds",
+        "Circulatory disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-hamamelis-virginiana-l-folium_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of minor skin inflammation and dryness of the skin"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic relief of itching and burning associated with haemorrhoids"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Hamamelidis folium et cortex aut ramunculus destillatum",
+      "common": "Hamamelis Distillate",
+      "botanical": "Hamamelis virginiana L.",
+      "species": [
+        {
+          "id": "gbif:3152827",
+          "name": "Hamamelis virginiana",
+          "family": "Hamamelidaceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds",
+        "Eye discomfort"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/hamamelidis-folium-et-cortex-aut-ramunculus-destillatum",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-hamamelis-virginiana-l-folium-cortex-aut-ramunculus-destillatum_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of minor skin inflammation and dryness of the skin"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "be used for the temporary relief of eye discomfort due to dryness of the eye or to exposure to wind or sun"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Zingiberis rhizoma",
+      "common": "Ginger",
+      "botanical": "Zingiber officinaleRoscoe",
+      "species": [
+        {
+          "id": "gbif:2757280",
+          "name": "Zingiber officinale",
+          "family": "Zingiberaceae"
+        }
+      ],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/zingiberis-rhizoma",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "the prevention of nausea and vomiting in motion sickness"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic relief of motion sickness"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild, spasmodic gastrointestinal complaints including bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "temporary loss of appetite"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of minor articular pain"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms of common cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Trigonellae foenugraeci semen",
+      "common": "Fenugreek seed",
+      "botanical": "Trigonella foenum-graecum L.",
+      "species": [],
+      "areas": [
+        "Loss of appetite",
+        "Skin disorders and minor wounds"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/trigonellae-foenugraeci-semen",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-trigonella-foenum-graecum-l-semen-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "temporary loss of appetite"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic treatment of minor inflammations of the skin"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Rosmarini folium",
+      "common": "Rosemary leaf",
+      "botanical": "Rosmarinus officinalisL.",
+      "species": [
+        {
+          "id": "gbif:10902460",
+          "name": "Salvia rosmarinus",
+          "family": "Lamiaceae"
+        }
+      ],
+      "areas": [
+        "Circulatory disorders",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-rosmarinus-officinalis-l-folium-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic relief of dyspepsia and mild spasmodic disorders of the gastrointestinal tract"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of minor muscular and articular pain and in minor peripheral circulatory disorders"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Rosmarini aetheroleum",
+      "common": "Rosemary oil",
+      "botanical": "Rosmarinus officinalisL.",
+      "species": [
+        {
+          "id": "gbif:10902460",
+          "name": "Salvia rosmarinus",
+          "family": "Lamiaceae"
+        }
+      ],
+      "areas": [
+        "Circulatory disorders",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/rosmarini-aetheroleum",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-rosmarinus-officinalis-l-aetheroleum-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of minor muscular and articular pain and in minor peripheral circulatory disorders"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        }
+      ]
+    },
+    {
+      "latin": "Pilosellae herba cum radice",
+      "common": "Mouse-ear hawkweed",
+      "botanical": "Hieracium pilosella L.",
+      "species": [
+        {
+          "id": "gbif:9458333",
+          "name": "Pilosella officinarum",
+          "family": "Asteraceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/pilosellae-herba-cum-radice",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-pilosella-officinarum-vall-syn-hieracium-pilosella-l-herba-cum-radice-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms associated with minor urinary tract complaints in addition to the general 2 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Ginseng radix",
+      "common": "Ginseng",
+      "botanical": "Panax ginseng C.A.Mey.",
+      "species": [],
+      "areas": [
+        "Fatigue and weakness"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/ginseng-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-panax-ginseng-camey-radix-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptoms of asthenia such as fatigue and weakness"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Curcumae longae rhizoma",
+      "common": "Turmeric",
+      "botanical": "Curcuma longaL.",
+      "species": [
+        {
+          "id": "gbif:2757624",
+          "name": "Curcuma longa",
+          "family": "Zingiberaceae"
+        }
+      ],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/curcumae-longae-rhizoma",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-curcuma-longa-l-rhizoma-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of digestive disturbances, such as feelings of fullness, slow digestion and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Carvi fructus",
+      "common": "Caraway fruit",
+      "botanical": "Carum carviL.",
+      "species": [
+        {
+          "id": "gbif:3034714",
+          "name": "Carum carvi",
+          "family": "Apiaceae"
+        }
+      ],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/carvi-fructus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-carum-carvi-l-fructus_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic relief of digestive disorders such as bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Carvi aetheroleum",
+      "common": "Caraway oil",
+      "botanical": "Carum carviL.",
+      "species": [
+        {
+          "id": "gbif:3034714",
+          "name": "Carum carvi",
+          "family": "Apiaceae"
+        }
+      ],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/carvi-aetheroleum",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-carum-carvi-l-aetheroleum_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic relief of digestive disorders such as bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Althaeae radix",
+      "common": "Marshmallow Root",
+      "botanical": "Althaea officinalisL.",
+      "species": [
+        {
+          "id": "gbif:3152520",
+          "name": "Althaea officinalis",
+          "family": "Malvaceae"
+        }
+      ],
+      "areas": [
+        "Mouth and throat disorders",
+        "Cough and cold",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-althaea-officinalis-l-radix_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Primulae radix",
+      "common": "Primula root",
+      "botanical": "Primula verisL.;Primula elatior(L.) Hill",
+      "species": [
+        {
+          "id": "gbif:8377689",
+          "name": "Primula veris",
+          "family": "Primulaceae"
+        },
+        {
+          "id": "gbif:5414326",
+          "name": "Primula elatior",
+          "family": "Primulaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/primulae-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-primula-veris-l-and-or-primula-elatior-l-hill-radix_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Primulae flos",
+      "common": "Primula flower",
+      "botanical": "Primula verisL.;Primula elatior(L.) Hill",
+      "species": [
+        {
+          "id": "gbif:8377689",
+          "name": "Primula veris",
+          "family": "Primulaceae"
+        },
+        {
+          "id": "gbif:5414326",
+          "name": "Primula elatior",
+          "family": "Primulaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/primulae-flos",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-primula-veris-l-and-or-primula-elatior-l-hill-flos_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Plantaginis lanceolatae folium",
+      "common": "Ribwort Plantain",
+      "botanical": "Plantago lanceolata L.",
+      "species": [
+        {
+          "id": "gbif:8208358",
+          "name": "Plantago lanceolata",
+          "family": "Plantaginaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-lanceolatae-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-plantaginis-lanceolatae-folium-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of cough associated with cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the treatment of minor inflammation of the skin"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Combination: Species pectorales",
+      "common": "Herbal tea combinations for use in cough and cold",
+      "botanical": "",
+      "species": [],
+      "areas": [
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/combination-species-pectorales",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-species-pectorales-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relieve cough and symptoms associated with common cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Ononidis radix",
+      "common": "Restharrow root",
+      "botanical": "Ononis spinosa L.",
+      "species": [
+        {
+          "id": "gbif:2977149",
+          "name": "Ononis spinosa",
+          "family": "Fabaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/ononidis-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-ononis-spinosa-l-radix_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Cisti cretici herba",
+      "common": "Pink rock-rose",
+      "botanical": "Cistus creticus L.",
+      "species": [
+        {
+          "id": "gbif:6438085",
+          "name": "Cistus creticus",
+          "family": "Cistaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/cisti-cretici-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-cisti-cretici-herba-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of cough associated with cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Allii sativi bulbus",
+      "common": "Garlic",
+      "botanical": "Allium sativumL.",
+      "species": [
+        {
+          "id": "gbif:2856681",
+          "name": "Allium sativum",
+          "family": "Amaryllidaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold",
+        "Circulatory disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/allii-sativi-bulbus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-allium-sativum-l-bulbus_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of the symptoms of common cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Arnicae flos",
+      "common": "Arnica flower",
+      "botanical": "Arnica montanaL.",
+      "species": [
+        {
+          "id": "gbif:5405976",
+          "name": "Arnica montana",
+          "family": "Asteraceae"
+        }
+      ],
+      "areas": [
+        "Pain and inflammation"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/arnicae-flos",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-arnica-montana-l-flos_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of bruises, sprains and localised muscular pain"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Crataegi folium cum flore",
+      "common": "Hawthorn Leaf and Flower",
+      "botanical": "Crataegus monogyna Jacq. (Lindm.);C. laevigata(Poir.) DC.;C. pentagyna Waldst. et Kit. ex Willd.;C. azarolusL.",
+      "species": [
+        {
+          "id": "gbif:9220780",
+          "name": "Crataegus monogyna",
+          "family": "Rosaceae"
+        }
+      ],
+      "areas": [
+        "Circulatory disorders",
+        "Mental stress and mood disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/crataegi-folium-cum-flore",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-crataegus-spp-folium-cum-flore_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relieve symptoms of temporary nervous cardiac complaints (e"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of mild symptoms of mental stress and to aid sleep"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Salicis cortex",
+      "common": "Willow Bark",
+      "botanical": "Salix [various species including S. purpurea L.; S. daphnoides Vill.; S. fragilis L.]",
+      "species": [],
+      "areas": [
+        "Pain and inflammation",
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-salix-various-species-including-s-purpurea-l-s-daphnoides-vill-s-fragilis-l-cortex_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "the short-term treatment of low back pain"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of minor articular pain"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of fever associated with common cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Psyllii semen",
+      "common": "Psyllium seed",
+      "botanical": "Plantago afraL.;Plantago indicaL.",
+      "species": [
+        {
+          "id": "gbif:7303104",
+          "name": "Plantago afra",
+          "family": "Plantaginaceae"
+        },
+        {
+          "id": "gbif:7303015",
+          "name": "Plantago arenaria",
+          "family": "Plantaginaceae"
+        }
+      ],
+      "areas": [
+        "Constipation"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/psyllii-semen",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-plantago-afra-l-et-plantago-indica-l-semen_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "the treatment of habitual constipation"
+        },
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "conditions in which 1 The material complies with the Eur"
+        }
+      ]
+    },
+    {
+      "latin": "Harpagophyti radix",
+      "common": "Devil’s Claw Root",
+      "botanical": "Harpagophytum procumbens DC.; Harpagophytum zeyheri Decne",
+      "species": [
+        {
+          "id": "gbif:3585335",
+          "name": "Harpagophytum procumbens",
+          "family": "Pedaliaceae"
+        },
+        {
+          "id": "gbif:3585330",
+          "name": "Harpagophytum zeyheri",
+          "family": "Pedaliaceae"
+        }
+      ],
+      "areas": [
+        "Loss of appetite",
+        "Pain and inflammation",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/harpagophyti-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-harpagophytum-procumbens-dc-andor-harpagophytum-zeyheri-decne-radix_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of minor articular pain"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of mild digestive disorders such as bloating and flatulence and where there is temporary loss of appetite"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Equiseti herba",
+      "common": "Horsetail herb",
+      "botanical": "Equisetum arvenseL.",
+      "species": [
+        {
+          "id": "gbif:7924597",
+          "name": "Equisetum arvense",
+          "family": "Equisetaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/equiseti-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-equisetum-arvense-l-herba_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "supportive treatment of superficial wounds"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Urticae radix",
+      "common": "Nettle root",
+      "botanical": "Urtica dioicaL.;Urtica urensL.",
+      "species": [
+        {
+          "id": "gbif:7960979",
+          "name": "Urtica dioica",
+          "family": "Urticaceae"
+        },
+        {
+          "id": "gbif:5361815",
+          "name": "Urtica urens",
+          "family": "Urticaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/urticae-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-urtica-dioica-l-urtica-urens-l-radix-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of lower urinary tract symptoms related to benign prostatic hyperplasia after serious conditions have been excluded by a medical doctor"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Urticae herba",
+      "common": "Nettle Herb",
+      "botanical": "Urtica dioicaL.;Urtica urensL.",
+      "species": [
+        {
+          "id": "gbif:7960979",
+          "name": "Urtica dioica",
+          "family": "Urticaceae"
+        },
+        {
+          "id": "gbif:5361815",
+          "name": "Urtica urens",
+          "family": "Urticaceae"
+        }
+      ],
+      "areas": [
+        "Pain and inflammation",
+        "Skin disorders and minor wounds",
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/urticae-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-urtica-dioica-l-urtica-urens-l-herba-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms associated with minor urinary complaints in addition to the general recommendation of a sufficient fluid intake to increase the amount of urine"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of minor articular pain"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "seborrhoeic skin conditions"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Eucalypti aetheroleum",
+      "common": "Eucalyptus Oil",
+      "botanical": "Eucalyptus globulusLabill.;Eucalyptus polybractea R.T. Baker;Eucalyptus smithii R.T. Baker",
+      "species": [
+        {
+          "id": "gbif:3176787",
+          "name": "Eucalyptus globulus",
+          "family": "Myrtaceae"
+        }
+      ],
+      "areas": [
+        "Pain and inflammation",
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/eucalypti-aetheroleum",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-eucalyptus-globulus-labill-eucalyptus-polybractea-rt-baker-eucalyptus-smithii-rt-baker-aetheroleum-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of cough associated with cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic relief of localised muscle pain"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Betulae folium",
+      "common": "Birch Leaf",
+      "botanical": "Betula pendula Roth;Betula pubescens Ehrh.",
+      "species": [
+        {
+          "id": "gbif:5331916",
+          "name": "Betula pendula",
+          "family": "Betulaceae"
+        },
+        {
+          "id": "gbif:9118014",
+          "name": "Betula pubescens",
+          "family": "Betulaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/betulae-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-betula-pendula-roth-betula-pubescens-ehrh-folium_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Eleutherococci radix",
+      "common": "Eleutherococcus",
+      "botanical": "Eleutherococcus senticosus (Rupr. et Maxim.) Maxim.",
+      "species": [
+        {
+          "id": "gbif:3035369",
+          "name": "Eleutherococcus senticosus",
+          "family": "Araliaceae"
+        }
+      ],
+      "areas": [
+        "Fatigue and weakness"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/eleutherococci-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-eleutherococcus-senticosus-rupr-et-maxim-maxim-radix_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptoms of asthenia such as fatigue and weakness"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Passiflorae herba",
+      "common": "Passion Flower",
+      "botanical": "Passiflora incarnata L.",
+      "species": [
+        {
+          "id": "gbif:2874218",
+          "name": "Passiflora incarnata",
+          "family": "Passifloraceae"
+        }
+      ],
+      "areas": [
+        "Sleep disorders and temporary insomnia",
+        "Mental stress and mood disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/passiflorae-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-passiflora-incarnata-l-herba_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of mild symptoms of mental stress and to aid sleep"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Prunus avium peduncle",
+      "common": "Cherry stalks",
+      "botanical": "Prunus aviumL.;Prunus cerasusL.",
+      "species": [
+        {
+          "id": "gbif:3020791",
+          "name": "Prunus avium",
+          "family": "Rosaceae"
+        },
+        {
+          "id": "gbif:3021922",
+          "name": "Prunus cerasus",
+          "family": "Rosaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/prunus-avium-peduncle",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-prunus-avium-l-prunus-cerasus-l-peduncle_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms associated with minor urinary tract complaints in addition to the general recommendation of a sufficient fluid intake to increase the amount of urine"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Pelargonii radix",
+      "common": "Pelargonium root",
+      "botanical": "Pelargonium sidoides DC;Pelargonium reniforme Curt.",
+      "species": [
+        {
+          "id": "gbif:3827581",
+          "name": "Pelargonium sidoides",
+          "family": "Geraniaceae"
+        },
+        {
+          "id": "gbif:7268592",
+          "name": "Pelargonium reniforme",
+          "family": "Geraniaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/pelargonii-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-pelargonium-sidoides-dc-pelargonium-reniforme-curt-radix-revision-2_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Rhodiolae roseae rhizoma et radix",
+      "common": "Arctic root",
+      "botanical": "Rhodiola roseaL.",
+      "species": [
+        {
+          "id": "gbif:2985688",
+          "name": "Rhodiola rosea",
+          "family": "Crassulaceae"
+        }
+      ],
+      "areas": [
+        "Fatigue and weakness",
+        "Mental stress and mood disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/rhodiolae-roseae-rhizoma-et-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-rhodiola-rosea-l-rhizoma-et-radix-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms of stress, such as fatigue and exhaustion"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Hippocastani cortex",
+      "common": "Horse-chestnut bark",
+      "botanical": "Aesculus hippocastanumL.",
+      "species": [
+        {
+          "id": "gbif:3189815",
+          "name": "Aesculus hippocastanum",
+          "family": "Sapindaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/hippocastani-cortex",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aesculus-hippocastanum-l-cortex-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of symptoms of discomfort and heaviness of legs 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic relief of itching and burning associated with haemorrhoids, after serious conditions have been excluded by a medical doctor"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Malvae sylvestris flos",
+      "common": "Mallow flower",
+      "botanical": "Malva sylvestrisL.",
+      "species": [
+        {
+          "id": "gbif:3152374",
+          "name": "Malva sylvestris",
+          "family": "Malvaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/malvae-sylvestris-flos",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-malva-sylvestris-l-flos-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Malvae folium",
+      "common": "Mallow leaf",
+      "botanical": "Malva sylvestrisL.;Malva neglectaWallr.",
+      "species": [
+        {
+          "id": "gbif:3152374",
+          "name": "Malva sylvestris",
+          "family": "Malvaceae"
+        },
+        {
+          "id": "gbif:3152373",
+          "name": "Malva neglecta",
+          "family": "Malvaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/malvae-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-malva-sylvestris-l-andor-malva-neglecta-wallr-folium-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Symphyti radix",
+      "common": "Comfrey Root",
+      "botanical": "Symphytum officinaleL.",
+      "species": [
+        {
+          "id": "gbif:7558421",
+          "name": "Symphytum officinale",
+          "family": "Boraginaceae"
+        }
+      ],
+      "areas": [
+        "Pain and inflammation"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/symphyti-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-symphytum-officinale-l-radix_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic relief of minor sprains and bruises"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Silybi mariani fructus",
+      "common": "Milkthistle Fruit",
+      "botanical": "Silybum marianum L. Gaertn.",
+      "species": [
+        {
+          "id": "gbif:3145214",
+          "name": "Silybum marianum",
+          "family": "Asteraceae"
+        }
+      ],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/silybi-mariani-fructus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-silybum-marianum-l-gaertn-fructus_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic relief of digestive disorders, sensation of fullness and indigestion and to support the liver function, after serious conditions have been excluded by a medical doctor"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Foeniculi amari fructus",
+      "common": "Bitter Fennel",
+      "botanical": "Foeniculum vulgare Miller subsp. vulgare var. vulgare",
+      "species": [
+        {
+          "id": "gbif:3034922",
+          "name": "Foeniculum vulgare",
+          "family": "Apiaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders",
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/foeniculi-amari-fructus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-fructus-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild, spasmodic gastro- intestinal complaints including bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of minor spasm associated with menstrual periods"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Foeniculi dulcis fructus",
+      "common": "Sweet Fennel",
+      "botanical": "Foeniculum vulgare Miller subsp. vulgare var. dulce (Mill.) Batt. &amp; Trab.",
+      "species": [
+        {
+          "id": "gbif:3034922",
+          "name": "Foeniculum vulgare",
+          "family": "Apiaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders",
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/foeniculi-dulcis-fructus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-dulce-mill-batt-trab-fructus-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild, spasmodic gastro-intestinal complaints including bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of minor spasm associated with menstrual periods"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Fumariae herba",
+      "common": "Fumitory",
+      "botanical": "Fumaria officinalisL.",
+      "species": [
+        {
+          "id": "gbif:5334217",
+          "name": "Fumaria officinalis",
+          "family": "Papaveraceae"
+        }
+      ],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/fumariae-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-fumaria-officinalis-l-herba-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of digestive disturbances, such as feelings of fullness, slow digestion and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Matricariae aetheroleum",
+      "common": "Matricaria Oil",
+      "botanical": "Matricaria recutitaL.",
+      "species": [
+        {
+          "id": "gbif:8370958",
+          "name": "Matricaria chamomilla",
+          "family": "Asteraceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/matricariae-aetheroleum",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-matricaria-recutita-l-aetheroleum-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "adjuvant therapy of irritations of skin and mucosae in the anal and genital region, after serious conditions have been excluded by a medical doctor"
+        }
+      ]
+    },
+    {
+      "latin": "Rosae flos",
+      "common": "Rose flower",
+      "botanical": "Rosa centifoliaL.;Rosa gallica L.;Rosa damascena Mill.",
+      "species": [
+        {
+          "id": "gbif:3002410",
+          "name": "Rosa centifolia",
+          "family": "Rosaceae"
+        },
+        {
+          "id": "gbif:3002530",
+          "name": "Rosa gallica",
+          "family": "Rosaceae"
+        },
+        {
+          "id": "gbif:7390572",
+          "name": "Rosa damascena",
+          "family": "Rosaceae"
+        }
+      ],
+      "areas": [
+        "Mouth and throat disorders",
+        "Skin disorders and minor wounds"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/rosae-flos",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-rosa-gallica-l-rosa-centifolia-l-rosa-damascena-mill-flos_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "mild inflammations of the oral and pharyngeal mucosa"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of minor skin inflammation"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Origani majoranae herba",
+      "common": "Majoram",
+      "botanical": "Origanum majoranaL.",
+      "species": [
+        {
+          "id": "gbif:2926615",
+          "name": "Origanum majorana",
+          "family": "Lamiaceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/origani-majoranae-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-origanum-majorana-l-herba_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic relief of mild spasmodic gastro- intestinal complaints such as bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of irritated skin around the nostrils"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Melaleucae aetheroleum",
+      "common": "Tea-tree oil",
+      "botanical": "Melaleuca alternifolia(Maiden and Betche) Cheel",
+      "species": [
+        {
+          "id": "gbif:5416091",
+          "name": "Melaleuca alternifolia",
+          "family": "Myrtaceae"
+        }
+      ],
+      "areas": [
+        "Mouth and throat disorders",
+        "Skin disorders and minor wounds"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/melaleucae-aetheroleum",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-melaleuca-alternifolia-maiden-and-betch-cheel-m-linariifolia-smith-m-dissitiflora-f-mueller-and-or-other-species-melaleuca-aetheroleum-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "treatment of small superficial wounds and insect bites"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "treatment of small boils (furuncles and mild acne)"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of itching and irritation in cases of mild athlete´s foot"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of minor inflammation of the oral mucosa"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Capsici fructus",
+      "common": "Capsicum",
+      "botanical": "Capsicum annuum L. var. minimum (Miller) Heiser",
+      "species": [
+        {
+          "id": "gbif:2932944",
+          "name": "Capsicum annuum",
+          "family": "Solanaceae"
+        }
+      ],
+      "areas": [
+        "Pain and inflammation"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/capsici-fructus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-capsicum-annuum-l-var-minimum-miller-heiser-and-small-fruited-varieties-capsicum-frutescens-l-fructus_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "the relief of muscle pain such as low back pain"
+        }
+      ]
+    },
+    {
+      "latin": "Rubi idaei folium",
+      "common": "Raspberry leaf",
+      "botanical": "Rubus idaeusL.",
+      "species": [
+        {
+          "id": "gbif:2993094",
+          "name": "Rubus idaeus",
+          "family": "Rosaceae"
+        }
+      ],
+      "areas": [
+        "Mouth and throat disorders",
+        "Pain and inflammation",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/rubi-idaei-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-rubus-idaeus-l-folium_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic relief of minor spasm associated with 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic treatment of mild inflammation in the mouth or throat"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic treatment of mild diarrhoea"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Myrtilli fructus siccus",
+      "common": "Dried Bilberry fruit",
+      "botanical": "Vaccinium myrtillusL.",
+      "species": [
+        {
+          "id": "gbif:2882833",
+          "name": "Vaccinium myrtillus",
+          "family": "Ericaceae"
+        }
+      ],
+      "areas": [
+        "Mouth and throat disorders",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/myrtilli-fructus-siccus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-vaccinium-myrtillus-l-fructus-siccus_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild diarrhoea"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of minor inflammations of the oral mucosa"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Myrtilli fructus recens",
+      "common": "Fresh Bilberry fruit",
+      "botanical": "Vaccinium myrtillusL.",
+      "species": [
+        {
+          "id": "gbif:2882833",
+          "name": "Vaccinium myrtillus",
+          "family": "Ericaceae"
+        }
+      ],
+      "areas": [
+        "Circulatory disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/myrtilli-fructus-recens",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-vaccinium-myrtillus-l-fructus-recens_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relieve symptoms of discomfort and heaviness of legs related to minor venous circulatory disturbances"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "relieve symptoms of cutaneous capillary fragility"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Sisymbrii officinalis herba",
+      "common": "Hedge mustard",
+      "botanical": "Sisymbrium officinale (L.) Scop.",
+      "species": [
+        {
+          "id": "gbif:3046890",
+          "name": "Sisymbrium officinale",
+          "family": "Brassicaceae"
+        }
+      ],
+      "areas": [
+        "Mouth and throat disorders",
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/sisymbrii-officinalis-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-sisymbrium-officinale-l-scop-herba_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief the symptoms of throat irritation such as hoarseness and dry cough"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Juniperi galbulus (pseudo-fructus)",
+      "common": "Juniper cone berry",
+      "botanical": "Juniperus communisL.",
+      "species": [
+        {
+          "id": "gbif:2684709",
+          "name": "Juniperus communis",
+          "family": "Cupressaceae"
+        }
+      ],
+      "areas": [
+        "Digestive disorder",
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/juniperi-galbulus-pseudo-fructus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-juniperus-communis-l-pseudo-fructus-galbulus-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract in minor urinary tract complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic relief of digestive disorders such as dyspepsia and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Helichrysi flos",
+      "common": "Sandy everlasting",
+      "botanical": "Helichrysum arenarium (L.) Moench",
+      "species": [
+        {
+          "id": "gbif:3131809",
+          "name": "Helichrysum arenarium",
+          "family": "Asteraceae"
+        }
+      ],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/helichrysi-flos",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-helichrysum-arenarium-l-moench-flos_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "digestive disorders with a feeling of fullness and bloating"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Hyperici herba",
+      "common": "St. John's Wort",
+      "botanical": "Hypericum perforatumL.",
+      "species": [
+        {
+          "id": "gbif:3189486",
+          "name": "Hypericum perforatum",
+          "family": "Hypericaceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds",
+        "Mental stress and mood disorders",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/hyperici-herba-0",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "the treatment of mild to moderate depressive episodes"
+        },
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "the short-term treatment of symptoms in mild depressive disorders"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of temporary mental exhaustion"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic treatment of minor inflammations of the skin (such as sunburn) and as an aid in healing of minor wounds"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the European Union herbal monograph on Hypericum perforatum L"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the supportive treatment of nervous restlessness and associated with difficulties in falling asleep"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Vaccinii macrocarpi fructus",
+      "common": "Cranberry",
+      "botanical": "Vaccinium macrocarpon Aiton",
+      "species": [
+        {
+          "id": "gbif:2882841",
+          "name": "Vaccinium macrocarpon",
+          "family": "Ericaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/vaccinii-macrocarpi-fructus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-vaccinium-macrocarpon-aiton-fructus_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "prevention of recurrent u ncomplicated lower urinary tract infections in women, after serious conditions have been excluded by a medical doctor"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Agrimoniae herba",
+      "common": "Agrimony",
+      "botanical": "Agrimonia eupatoria L.",
+      "species": [
+        {
+          "id": "gbif:3001956",
+          "name": "Agrimonia eupatoria",
+          "family": "Rosaceae"
+        }
+      ],
+      "areas": [
+        "Mouth and throat disorders",
+        "Skin disorders and minor wounds",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/agrimoniae-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-agrimonia-eupatoria-l-herba-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic treatment of mild diarrhoea"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use as a gargle for the symptomatic relief of minor inflammations of the mouth and throat"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of minor skin inflammation and small, superficial wounds"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Tiliae flos",
+      "common": "Lime flower",
+      "botanical": "Tilia cordata Miller;Tilia platyphyllosScop.;Tilia x vulgaris Heyne",
+      "species": [
+        {
+          "id": "gbif:3152047",
+          "name": "Tilia cordata",
+          "family": "Malvaceae"
+        },
+        {
+          "id": "gbif:3152048",
+          "name": "Tilia platyphyllos",
+          "family": "Malvaceae"
+        },
+        {
+          "id": "gbif:3152046",
+          "name": "Tilia europaea",
+          "family": "Malvaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold",
+        "Mental stress and mood disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/tiliae-flos",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-tilia-cordata-miller-tilia-platyphyllos-scop-tilia-x-vulgaris-heyne-or-their-mixtures-flos-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms of common cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of mild symptoms of mental stress"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Paulliniae semen",
+      "common": "Guarana",
+      "botanical": "Paullinia cupana Kunth;syn. Paullinia sorbilisMart",
+      "species": [
+        {
+          "id": "gbif:3189949",
+          "name": "Paullinia cupana",
+          "family": "Sapindaceae"
+        },
+        {
+          "id": "gbif:3784890",
+          "name": "Paullinia cupana",
+          "family": "Sapindaceae"
+        }
+      ],
+      "areas": [
+        "Fatigue and weakness"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/paulliniae-semen",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-paullinia-cupana-kunth-ex-hbk-var-sorbilis-mart-ducke-semen-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptoms of fatigue and sensation of weakness"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Eschscholziae herba",
+      "common": "California poppy",
+      "botanical": "Eschscholzia california Cham.",
+      "species": [
+        {
+          "id": "gbif:2888380",
+          "name": "Eschscholzia californica",
+          "family": "Papaveraceae"
+        }
+      ],
+      "areas": [
+        "Sleep disorders and temporary insomnia",
+        "Mental stress and mood disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/eschscholziae-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-eschscholzia-californica-cham-herba_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of mild symptoms of mental stress"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        }
+      ]
+    },
+    {
+      "latin": "Epilobii herba",
+      "common": "Willow herb",
+      "botanical": "Epilobium angustifoliumL.;Epilobium parviflorumSchreb.",
+      "species": [
+        {
+          "id": "gbif:7322650",
+          "name": "Chamaenerion angustifolium",
+          "family": "Onagraceae"
+        },
+        {
+          "id": "gbif:3189157",
+          "name": "Epilobium parviflorum",
+          "family": "Onagraceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/epilobii-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-epilobium-angustifolium-l-andor-epilobium-parviflorum-schreb-herba_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of lower urinary tract symptoms related to benign prostatic hyperplasia after serious conditions have been excluded by a medical doctor"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Juglandis folium",
+      "common": "Walnut leaf",
+      "botanical": "Juglans regiaL.",
+      "species": [
+        {
+          "id": "gbif:3054368",
+          "name": "Juglans regia",
+          "family": "Juglandaceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/juglandis-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-juglans-regia-l-folium_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of minor inflammatory conditions of the skin"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "excessive perspiration of hands and feet"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Curcumae xanthorrhizae rhizoma",
+      "common": "Javanese turmeric",
+      "botanical": "Curcuma xanthorrhizaRoxb.;C. xanthorrhiza D. Dietrich",
+      "species": [
+        {
+          "id": "gbif:3990387",
+          "name": "Curcuma xanthorrhiza",
+          "family": "Zingiberaceae"
+        }
+      ],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/curcumae-xanthorrhizae-rhizoma",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-curcuma-xanthorrhiza-roxb-c-xanthorrhiza-d-dietrich-rhizoma_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of digestive disturbances, such as feelings of fullness, slow digestion and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Agropyri repentis rhizoma",
+      "common": "Couch grass rhizome",
+      "botanical": "Agropyron repens (L.) P. Beauv.",
+      "species": [
+        {
+          "id": "gbif:5290299",
+          "name": "Elymus repens",
+          "family": "Poaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/agropyri-repentis-rhizoma",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-agropyron-repens-l-p-beauv-rhizoma-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Camelliae sinensis non fermentatum folium",
+      "common": "Green tea",
+      "botanical": "Camellia sinensis (L.) Kuntze",
+      "species": [
+        {
+          "id": "gbif:3189635",
+          "name": "Camellia sinensis",
+          "family": "Theaceae"
+        }
+      ],
+      "areas": [
+        "Fatigue and weakness"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/camelliae-sinensis-non-fermentatum-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-camellia-sinensis-l-kuntze-non-fermentatum-folium_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of fatigue and sensation of weakness"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Centellae asiaticae herba",
+      "common": "Centella",
+      "botanical": "Centella asiatica (L.) Urb.",
+      "species": [
+        {
+          "id": "gbif:3034128",
+          "name": "Centella asiatica",
+          "family": "Apiaceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/centellae-asiaticae-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-centella-asiatica-l-urb-herba-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "aid in healing of minor wounds"
+        }
+      ]
+    },
+    {
+      "latin": "Origani dictamni herba",
+      "common": "Dittany of Crete herb",
+      "botanical": "Origanum dictamnus L.",
+      "species": [
+        {
+          "id": "gbif:3894972",
+          "name": "Origanum dictamnus",
+          "family": "Lamiaceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds",
+        "Cough and cold",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/origani-dictamni-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-origanum-dictamnus-l-herba-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the 3 Detailed specifications for the herbal substance shall be given by references to bibliographic sources in absence of a monograph in the European Pharmacopoeia, a national pharmacopoeia or national codex currently used officially in a Member State"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of mild gastrointestinal disorders"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of minor skin inflammations and bruises"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Marrubii herba",
+      "common": "White horehound",
+      "botanical": "Marrubium vulgare L.",
+      "species": [
+        {
+          "id": "gbif:2927069",
+          "name": "Marrubium vulgare",
+          "family": "Lamiaceae"
+        }
+      ],
+      "areas": [
+        "Loss of appetite",
+        "Cough and cold",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/marrubii-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-marrubium-vulgare-l-herba-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild dyspeptic complaints such as bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "temporary loss of appetite"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Lichen islandicus",
+      "common": "Iceland moss",
+      "botanical": "Cetraria islandica (L.) Acharius s.l.",
+      "species": [],
+      "areas": [
+        "Loss of appetite",
+        "Mouth and throat disorders",
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/lichen-islandicus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-cetraria-islandica-l-acharius-sl-thallus-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "temporary loss of appetite"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Taraxaci officinalis radix",
+      "common": "Dandelion root",
+      "botanical": "Taraxacum officinale F.H. Wigg.",
+      "species": [
+        {
+          "id": "gbif:5394163",
+          "name": "Taraxacum officinale",
+          "family": "Asteraceae"
+        }
+      ],
+      "areas": [
+        "Loss of appetite",
+        "Urinary tract and genital disorders",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/taraxaci-officinalis-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-taraxacum-officinale-fh-wigg-radix_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms related to mild digestive disorders (such as feeling of abdominal fullness, flatulence, and slow digestion)"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "temporary loss of appetite"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Sennae folium",
+      "common": "Senna leaf",
+      "botanical": "Cassia senna L.;Cassia angustifolia Vahl",
+      "species": [
+        {
+          "id": "gbif:2958032",
+          "name": "Senna alexandrina",
+          "family": "Fabaceae"
+        },
+        {
+          "id": "gbif:7302622",
+          "name": "Senna alexandrina",
+          "family": "Fabaceae"
+        }
+      ],
+      "areas": [
+        "Constipation"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/sennae-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-senna-alexandrina-mill-cassia-senna-l-cassia-angustifolia-vahl-folium-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "short-term use in 2 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        }
+      ]
+    },
+    {
+      "latin": "Rhamni purshianae cortex",
+      "common": "Cascara",
+      "botanical": "Rhamnus purshianusD.C.",
+      "species": [
+        {
+          "id": "gbif:6371409",
+          "name": "Frangula purshiana",
+          "family": "Rhamnaceae"
+        }
+      ],
+      "areas": [
+        "Constipation"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/rhamni-purshianae-cortex",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-rhamnus-purshiana-dc-cortex-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "short-term use in cases of occasional constipation"
+        }
+      ]
+    },
+    {
+      "latin": "Sennae fructus",
+      "common": "Senna pods",
+      "botanical": "Cassia senna L.; L.;Cassia angustifolia Vahl",
+      "species": [
+        {
+          "id": "gbif:2958032",
+          "name": "Senna alexandrina",
+          "family": "Fabaceae"
+        },
+        {
+          "id": "gbif:7302622",
+          "name": "Senna alexandrina",
+          "family": "Fabaceae"
+        }
+      ],
+      "areas": [
+        "Constipation"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/sennae-fructus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-senna-alexandrina-mill-cassia-senna-l-cassia-angustifolia-vahl-fructus-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "short-term use in cases of occasional constipation"
+        },
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "bowel cleansing prior to clinical procedures requiring bowel preparation"
+        }
+      ]
+    },
+    {
+      "latin": "Rhei radix",
+      "common": "Rhubarb",
+      "botanical": "Rheum palmatumL.;Rheum officinale Baillon",
+      "species": [
+        {
+          "id": "gbif:2888864",
+          "name": "Rheum palmatum",
+          "family": "Polygonaceae"
+        },
+        {
+          "id": "gbif:2888865",
+          "name": "Rheum officinale",
+          "family": "Polygonaceae"
+        }
+      ],
+      "areas": [
+        "Constipation"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/rhei-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-rheum-palmatum-l-and-rheum-officinale-baillon-radix-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "short-term use in cases of occasional constipation"
+        }
+      ]
+    },
+    {
+      "latin": "Aloes folii succus siccatus",
+      "common": "Dried juice of Aloes leaves",
+      "botanical": "Aloe barbadensis Mill. and Aloe (various species)",
+      "species": [
+        {
+          "id": "gbif:2777724",
+          "name": "Aloe vera",
+          "family": "Asphodelaceae"
+        }
+      ],
+      "areas": [
+        "Constipation"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/aloes-folii-succus-siccatus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aloe-barbadensis-mill-and-aloe-various-species-mainly-aloe-ferox-mill-and-its-hybrids-folii-succus-siccatus_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "short-term use in cases of occasional constipation"
+        }
+      ]
+    },
+    {
+      "latin": "Frangulae cortex",
+      "common": "Frangula bark",
+      "botanical": "Rhamnus frangulaL.",
+      "species": [
+        {
+          "id": "gbif:7273688",
+          "name": "Frangula alnus",
+          "family": "Rhamnaceae"
+        }
+      ],
+      "areas": [
+        "Constipation"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/frangulae-cortex",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-rhamnus-frangula-l-cortex-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "short-term use in 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        }
+      ]
+    },
+    {
+      "latin": "Urticae folium",
+      "common": "Nettle Leaf",
+      "botanical": "Urtica dioicaL.;Urtica urensL.",
+      "species": [
+        {
+          "id": "gbif:7960979",
+          "name": "Urtica dioica",
+          "family": "Urticaceae"
+        },
+        {
+          "id": "gbif:5361815",
+          "name": "Urtica urens",
+          "family": "Urticaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/urticae-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of minor articular pain"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Cichorii intybi radix",
+      "common": "Chicory root",
+      "botanical": "Cichorium intybusL.",
+      "species": [
+        {
+          "id": "gbif:5392252",
+          "name": "Cichorium intybus",
+          "family": "Asteraceae"
+        }
+      ],
+      "areas": [
+        "Loss of appetite",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/cichorii-intybi-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-cichorium-intybus-l-radix_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms related to mild digestive disorders (such as feeling of abdominal fullness, flatulence and slow digestion) and temporary loss of appetite"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Fucus",
+      "common": "Bladderwrack",
+      "botanical": "Fucus vesiculosusL.",
+      "species": [],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/fucus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-fucus-vesiculosus-l-thallus_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        }
+      ]
+    },
+    {
+      "latin": "Cucurbitae semen",
+      "common": "Pumpkin seed",
+      "botanical": "Cucurbita pepoL.",
+      "species": [
+        {
+          "id": "gbif:2874508",
+          "name": "Cucurbita pepo",
+          "family": "Cucurbitaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/cucurbitae-semen",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-cucurbita-pepo-l-semen_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of lower urinary tract symptoms related to benign 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Fraxini folium",
+      "common": "Ash Leaf",
+      "botanical": "Fraxinus excelsiorL.;Fraxinus angustifoliaVahl",
+      "species": [
+        {
+          "id": "gbif:3172358",
+          "name": "Fraxinus excelsior",
+          "family": "Oleaceae"
+        },
+        {
+          "id": "gbif:7325877",
+          "name": "Fraxinus angustifolia",
+          "family": "Oleaceae"
+        }
+      ],
+      "areas": [
+        "Pain and inflammation",
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/fraxini-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-fraxinus-excelsior-l-or-fraxinus-angustifolia-vahl-folium_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of minor articular pain"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Eucalypti folium",
+      "common": "Eucalyptus leaf",
+      "botanical": "Eucalyptus globulus Labill.",
+      "species": [
+        {
+          "id": "gbif:3176787",
+          "name": "Eucalyptus globulus",
+          "family": "Myrtaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/eucalypti-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-eucalyptus-globulus-labill-folium_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of cough associated with cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Grindeliae herba",
+      "common": "Gumweed herb",
+      "botanical": "Grindelia robusta Nutt., Grindelia squarrosa (Pursh) Dunal, Grindelia humilis Hook. et Arn., Grindelia camporum Greene",
+      "species": [
+        {
+          "id": "gbif:3146233",
+          "name": "Grindelia hirsutula",
+          "family": "Asteraceae"
+        },
+        {
+          "id": "gbif:3146219",
+          "name": "Grindelia squarrosa",
+          "family": "Asteraceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/grindeliae-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-grindelia-robusta-nutt-grindelia-squarrosa-pursh-dunal-grindelia-humilis-hook-et-arn-grindelia-camporum-greene-herba_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of cough associated with cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Polygoni avicularis herba",
+      "common": "Knotgrass herb",
+      "botanical": "Polygonum aviculare L.",
+      "species": [
+        {
+          "id": "gbif:7821030",
+          "name": "Polygonum aviculare",
+          "family": "Polygonaceae"
+        }
+      ],
+      "areas": [
+        "Mouth and throat disorders",
+        "Urinary tract and genital disorders",
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/polygoni-avicularis-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-polygonum-aviculare-l-herba_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms of common cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of minor inflammations in the mouth or the throat"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Matricariae flos",
+      "common": "Matricaria Flower",
+      "botanical": "Matricaria recutita L.",
+      "species": [
+        {
+          "id": "gbif:8370958",
+          "name": "Matricaria chamomilla",
+          "family": "Asteraceae"
+        }
+      ],
+      "areas": [
+        "Mouth and throat disorders",
+        "Skin disorders and minor wounds",
+        "Cough and cold",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/matricariae-flos",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-matricaria-recutita-l-flos-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic treatment of minor gastro-intestinal complaints such as bloating and minor spasms"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of symptoms of common cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the treatment of minor ulcers and inflammations of the mouth and throat"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "adjuvant therapy of irritations of skin and mucosae in the anal and genital region, after serious conditions have been excluded by a medical doctor"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the treatment of minor inflammation of the skin (sunburn), superficial wounds and small boils (furuncles)"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Orthosiphonis folium",
+      "common": "Java Tea",
+      "botanical": "Orthosiphon aristatus (Blume) Miq. var. aristatus",
+      "species": [
+        {
+          "id": "gbif:7308026",
+          "name": "Orthosiphon aristatus",
+          "family": "Lamiaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/orthosiphonis-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-orthosiphon-aristatus-blume-miq-var-aristatus-folium-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary tract complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Mate folium",
+      "common": "Maté Leaf",
+      "botanical": "Ilex paraguariensis A.St.-Hil.,",
+      "species": [
+        {
+          "id": "gbif:5414252",
+          "name": "Ilex paraguariensis",
+          "family": "Aquifoliaceae"
+        }
+      ],
+      "areas": [
+        "Fatigue and weakness",
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/mate-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-ilex-paraguariensis-st-hil-folium-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptoms of fatigue and sensation of weakness"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the 1 The material complies with DAC 2004 M- 066 and with Pharmacopée française, 10ème édition MATE VERT, janvier 1994"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Violae herba cum flore",
+      "common": "Wild Pansy",
+      "botanical": "Viola tricolor L.L.;Viola arvensis Murray (Gaud);Viola vulgaris Koch (Oborny)",
+      "species": [
+        {
+          "id": "gbif:5331347",
+          "name": "Viola tricolor",
+          "family": "Violaceae"
+        },
+        {
+          "id": "gbif:5331235",
+          "name": "Viola arvensis",
+          "family": "Violaceae"
+        },
+        {
+          "id": "gbif:5663962",
+          "name": "Viola reichenbachiana",
+          "family": "Violaceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/violae-herba-cum-flore",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-viola-tricolor-l_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild seborrhoeic skin conditions"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Sabalis serrulatae fructus",
+      "common": "Saw Palmetto Fruit",
+      "botanical": "Serenoa repens (W.Bartram) Small (syn. Sabal serrulata (Michx.) Schult.f.)",
+      "species": [
+        {
+          "id": "gbif:2735055",
+          "name": "Serenoa repens",
+          "family": "Arecaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/sabalis-serrulatae-fructus",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-serenoa-repens-w-bartram-small-fructus_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "the symptomatic treatment of benign prostatic hyperplasia"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of lower urinary tract symptoms related to benign prostatic hyperplasia, after serious conditions have been excluded by a doctor"
+        }
+      ]
+    },
+    {
+      "latin": "Caryophylli floris aetheroleum",
+      "common": "Clove oil",
+      "botanical": "Syzygium aromaticum (L.) Merr. et L.M. Perry (syn. Eugenia caryophyllus (Spreng.) Bullock et S.G. Harrison)",
+      "species": [
+        {
+          "id": "gbif:3183002",
+          "name": "Syzygium aromaticum",
+          "family": "Myrtaceae"
+        }
+      ],
+      "areas": [
+        "Mouth and throat disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/caryophylli-floris-aetheroleum",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-syzygium-aromaticum-l-merill-et-l-m-perry-floris-aetheroleum_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic treatment of minor inflammations in 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the temporary relief of toothache due to a dental cavity"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Levistici radix",
+      "common": "Lovage root",
+      "botanical": "Levisticum officinale W.D.J.Koch",
+      "species": [
+        {
+          "id": "gbif:5371772",
+          "name": "Levisticum officinale",
+          "family": "Apiaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/levistici-radix",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-levisticum-officinale-koch-radix_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary complaints"
+        }
+      ]
+    },
+    {
+      "latin": "Verbenae citriodorae folium",
+      "common": "Lemon verbena leaf",
+      "botanical": "Aloysia citrodora Paláu (syn. Aloysia triphylla (L’Hér.) Kuntze;Verbena triphylla L’Hér.;Lippia citriodora Kunth",
+      "species": [
+        {
+          "id": "gbif:5667503",
+          "name": "Aloysia citrodora",
+          "family": "Verbenaceae"
+        }
+      ],
+      "areas": [
+        "Sleep disorders and temporary insomnia",
+        "Mental stress and mood disorders",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/verbenae-citriodorae-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-aloysia-citrodora-palau-syn-aloysia-triphylla-lher-kuntze-verbena-triphylla-lher-lippia-citriodora-kunth-folium_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of mild symptoms of mental stress and to aid 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild gastrointestinal complaints including bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indications exclusively based upon long -standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Menyanthidis trifoliatae folium",
+      "common": "Bogbean leaf",
+      "botanical": "Menyanthes trifoliata L.",
+      "species": [
+        {
+          "id": "gbif:5341511",
+          "name": "Menyanthes trifoliata",
+          "family": "Menyanthaceae"
+        }
+      ],
+      "areas": [
+        "Loss of appetite",
+        "Pain and inflammation",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/menyanthidis-trifoliatae-folium",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-menyanthes-trifoliata-l-folium_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "temporary loss of appetite"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "the relief of mild digestive disorders such as bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of minor articular and muscular pain"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Colae semen",
+      "common": "Cola",
+      "botanical": "Cola nitida (Vent.) Schott et Endl. (C. vera K. Schum.); Cola acuminata (P. Beauv.) Schott et Endl. (Sterculia acuminata P. Beauv.)",
+      "species": [
+        {
+          "id": "gbif:5406687",
+          "name": "Cola nitida",
+          "family": "Malvaceae"
+        },
+        {
+          "id": "gbif:5406685",
+          "name": "Cola acuminata",
+          "family": "Malvaceae"
+        }
+      ],
+      "areas": [
+        "Fatigue and weakness"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/colae-semen",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-cola-nitida-vent-schott-et-endl-and-its-varieties-and-cola-acuminata-p-beauv-schott-et-endl-semen_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptoms of temporary fatigue and sensation of weakness"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Cinnamomi corticis aetheroleum",
+      "common": "Cinnamon Bark Oil",
+      "botanical": "Cinnamomum verum J. S. Presl;Cinnamomum zeylanicum Nees",
+      "species": [
+        {
+          "id": "gbif:3033987",
+          "name": "Cinnamomum verum",
+          "family": "Lauraceae"
+        }
+      ],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/cinnamomi-corticis-aetheroleum",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/community-herbal-monograph-cinnamomum-verum-js-presl-corticis-aetheroleum_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild, spasmodic gastro- intestinal complaints including bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in a specified indication 1 The declaration of the active substance(s) for an individual finished product should be in accordance with relevant herbal quality guidance"
+        }
+      ]
+    },
+    {
+      "latin": "Cinnamomi cortex",
+      "common": "Cinnamon",
+      "botanical": "Cinnamomum verum J. S. Presl",
+      "species": [
+        {
+          "id": "gbif:3033987",
+          "name": "Cinnamomum verum",
+          "family": "Lauraceae"
+        }
+      ],
+      "areas": [
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/cinnamomi-cortex",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/community-herbal-monograph-cinnamomum-verum-js-presl-cortex_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild, spasmodic gastro- intestinal complaints including bloating and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic treatment of mild diarrhoea"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in a specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Lavandulae flos",
+      "common": "Lavender",
+      "botanical": "Lavandula angustifolia Mill. (L. officinalis Chaix)",
+      "species": [
+        {
+          "id": "gbif:2927305",
+          "name": "Lavandula angustifolia",
+          "family": "Lamiaceae"
+        }
+      ],
+      "areas": [
+        "Sleep disorders and temporary insomnia",
+        "Mental stress and mood disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/lavandulae-flos",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-lavandula-angustifolia-p-mill-flos_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of mild symptoms of mental stress and exhaustion and to aid sleep"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Solani dulcamarae stipites",
+      "common": "Woody nightshade stem",
+      "botanical": "Solanum dulcamaraL.",
+      "species": [
+        {
+          "id": "gbif:2932737",
+          "name": "Solanum dulcamara",
+          "family": "Solanaceae"
+        }
+      ],
+      "areas": [
+        "Skin disorders and minor wounds"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/solani-dulcamarae-stipites",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-solanum-dulcamara-l-stipites_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the symptomatic relief of mild recurrent eczema"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Solidaginis virgaureae herba",
+      "common": "European Goldenrod",
+      "botanical": "Solidago virgaureaL.",
+      "species": [
+        {
+          "id": "gbif:6446462",
+          "name": "Solidago virgaurea",
+          "family": "Asteraceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/solidaginis-virgaureae-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-solidago-virgaurea-l-herba_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine - as adjuvant in treatment of minor urinary complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Juniperi aetheroleum",
+      "common": "Juniper Oil",
+      "botanical": "Juniperus communis L.",
+      "species": [
+        {
+          "id": "gbif:2684709",
+          "name": "Juniperus communis",
+          "family": "Cupressaceae"
+        }
+      ],
+      "areas": [
+        "Pain and inflammation",
+        "Urinary tract and genital disorders",
+        "Gastrointestinal disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/juniperi-aetheroleum",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-juniperus-communis-l-aetheroleum_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "increase the amount of urine to achieve flushing of the urinary tract as an adjuvant in minor urinary tract complaints"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "symptomatic relief of digestive disorders such as dyspepsia and flatulence"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Hippocastani semen",
+      "common": "Horse-Chestnut Seed",
+      "botanical": "Aesculus hippocastanum L.",
+      "species": [
+        {
+          "id": "gbif:3189815",
+          "name": "Aesculus hippocastanum",
+          "family": "Sapindaceae"
+        }
+      ],
+      "areas": [
+        "Circulatory disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/hippocastani-semen",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-aesculus-hippocastanum-l-semen-final-revision-1_en.pdf",
+      "indications": [
+        {
+          "class": "WELL_ESTABLISHED",
+          "indication": "treatment of chronic venous insufficiency, which is characterised by swollen legs, varicose veins, a feeling of heaviness, pain, tiredness, itching, tension and cramps in the calves"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "relieve symptoms of discomfort and heaviness of legs related to minor venous circulatory disturbances"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of signs of bruises, such as local oedema and haematoma"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in specified indications exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Bursae pastoris herba",
+      "common": "Shepherds Purse",
+      "botanical": "Capsella bursa-pastoris (L.) Medik.",
+      "species": [
+        {
+          "id": "gbif:5375388",
+          "name": "Capsella bursa-pastoris",
+          "family": "Brassicaceae"
+        }
+      ],
+      "areas": [
+        "Urinary tract and genital disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/bursae-pastoris-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-capsella-bursa-pastoris-l-medikus-herba-first-version_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "the reduction of heavy menstrual bleeding in women with regular menstrual cycles, after serious 1 The material complies with Ph"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Thymi herba",
+      "common": "Thyme",
+      "botanical": "Thymus vulgarisL.;Thymus zygisL.",
+      "species": [
+        {
+          "id": "gbif:5341442",
+          "name": "Thymus vulgaris",
+          "family": "Lamiaceae"
+        },
+        {
+          "id": "gbif:7793938",
+          "name": "Thymus zygis",
+          "family": "Lamiaceae"
+        }
+      ],
+      "areas": [
+        "Cough and cold"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/thymi-herba",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-thymus-vulgaris-l-and-thymus-zygis-l-herba_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "productive cough associated with cold"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication exclusively based upon long-standing use"
+        }
+      ]
+    },
+    {
+      "latin": "Lavandulae aetheroleum",
+      "common": "Lavender Oil",
+      "botanical": "Lavandula angustifolia Mill. (L. officinalis Chaix)",
+      "species": [
+        {
+          "id": "gbif:2927305",
+          "name": "Lavandula angustifolia",
+          "family": "Lamiaceae"
+        }
+      ],
+      "areas": [
+        "Sleep disorders and temporary insomnia",
+        "Mental stress and mood disorders"
+      ],
+      "url": "https://www.ema.europa.eu/en/medicines/herbal/lavandulae-aetheroleum",
+      "monograph": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-lavandula-angustifolia-miller-aetheroleum_en.pdf",
+      "indications": [
+        {
+          "class": "TRADITIONAL",
+          "indication": "relief of mild symptoms of mental stress and exhaustion and to aid sleep"
+        },
+        {
+          "class": "TRADITIONAL",
+          "indication": "use in the specified indication 1 The material complies with the Ph"
+        }
+      ]
+    }
+  ]
+}

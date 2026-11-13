@@ -1,0 +1,6058 @@
+[
+  {
+    "id": "gbif:2927004",
+    "name": "Salvia officinalis",
+    "scientific_name": "Salvia officinalis L.",
+    "rank": "SPECIES",
+    "family": "Lamiaceae",
+    "genus": "Salvia",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Salvia officinalis",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/2927004"
+      },
+      {
+        "name": "Betonica brachyodonta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8073738"
+      },
+      {
+        "name": "Salvia officinalis lavandulifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7875715"
+      },
+      {
+        "name": "Common Sage",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927004/vernacularNames?limit=200"
+      },
+      {
+        "name": "Culinary Sage",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927004/vernacularNames?limit=200"
+      },
+      {
+        "name": "Golden Sage",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927004/vernacularNames?limit=200"
+      },
+      {
+        "name": "kitchen sage",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927004/vernacularNames?limit=200"
+      },
+      {
+        "name": "sage",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927004/vernacularNames?limit=200"
+      },
+      {
+        "name": "garden sage",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927004/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/2927004",
+      "retrieved_at": "2026-10-20T06:49:34.610968+00:00",
+      "sha256": "4952cfcb28f6167bbe5a1f8405076ce98c62f3fcc276da6650ba924236fdc2ce",
+      "bytes": 909
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Salvia+officinalis&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T06:49:32.354525+00:00",
+      "sha256": "a818bb5115645b2edb0a5af413e3f7f1c8b304a3420844dd6187c46838ce13f4",
+      "bytes": 1121
+    }
+  },
+  {
+    "id": "gbif:8370958",
+    "name": "Matricaria chamomilla",
+    "scientific_name": "Matricaria chamomilla L.",
+    "rank": "SPECIES",
+    "family": "Asteraceae",
+    "genus": "Matricaria",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Matricaria chamomilla",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/8370958"
+      },
+      {
+        "name": "Anthemis vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4239741"
+      },
+      {
+        "name": "Camomilla patens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103779"
+      },
+      {
+        "name": "Chamaemelum chamomilla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5701904"
+      },
+      {
+        "name": "Chamaemelum suaveolens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5391089"
+      },
+      {
+        "name": "Chamaemelum vulgare",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5391083"
+      },
+      {
+        "name": "Chamomilla chamomilla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8058861"
+      },
+      {
+        "name": "Chamomilla chamomilla courrantiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6291913"
+      },
+      {
+        "name": "Chamomilla chamomilla kochiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6291905"
+      },
+      {
+        "name": "Chamomilla chamomilla pusilla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6291914"
+      },
+      {
+        "name": "Chamomilla chamomilla suaveolens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6291908"
+      },
+      {
+        "name": "Chamomilla chamomilla coronata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6291909"
+      },
+      {
+        "name": "Chamomilla chamomilla pappulosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6291916"
+      },
+      {
+        "name": "Chamomilla chamomilla recutita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6291907"
+      },
+      {
+        "name": "Chamomilla courrantiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5391088"
+      },
+      {
+        "name": "Chamomilla meridionalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5701730"
+      },
+      {
+        "name": "Chamomilla officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5391085"
+      },
+      {
+        "name": "Chamomilla patens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5391087"
+      },
+      {
+        "name": "Chamomilla recutita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5391086"
+      },
+      {
+        "name": "Chamomilla recutita bayeri",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5701722"
+      },
+      {
+        "name": "Chamomilla recutita recutita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6291915"
+      },
+      {
+        "name": "Chamomilla unilateralis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5701716"
+      },
+      {
+        "name": "Chamomilla vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5391084"
+      },
+      {
+        "name": "Chrysanthemum chamomilla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103769"
+      },
+      {
+        "name": "Chrysanthemum suaveolens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103773"
+      },
+      {
+        "name": "Courrantia chamomilloides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103767"
+      },
+      {
+        "name": "Leucanthemum chamaemelum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5703339"
+      },
+      {
+        "name": "Matricaria bayeri",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103768"
+      },
+      {
+        "name": "Matricaria capitellata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103785"
+      },
+      {
+        "name": "Matricaria chamaemilla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12273495"
+      },
+      {
+        "name": "Matricaria chamomilla courrantiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11093635"
+      },
+      {
+        "name": "Matricaria chamomilla kochiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4233436"
+      },
+      {
+        "name": "Matricaria chamomilla pusilla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6445077"
+      },
+      {
+        "name": "Matricaria chamomilla suaveolens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12151529"
+      },
+      {
+        "name": "Matricaria chamomilla bayeri",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9636834"
+      },
+      {
+        "name": "Matricaria chamomilla bipontina",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12054727"
+      },
+      {
+        "name": "Matricaria chamomilla coronata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8688031"
+      },
+      {
+        "name": "Matricaria chamomilla minuta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12124648"
+      },
+      {
+        "name": "Matricaria chamomilla pappulosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4233432"
+      },
+      {
+        "name": "Matricaria chamomilla pygmaea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12004654"
+      },
+      {
+        "name": "Matricaria chamomilla recutita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4233413"
+      },
+      {
+        "name": "Matricaria chamomilla tenuis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12300025"
+      },
+      {
+        "name": "Matricaria coronata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4233367"
+      },
+      {
+        "name": "Matricaria courrantiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103775"
+      },
+      {
+        "name": "Matricaria exigua",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103764"
+      },
+      {
+        "name": "Matricaria inodora suaveolens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12063408"
+      },
+      {
+        "name": "Matricaria kochiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103782"
+      },
+      {
+        "name": "Matricaria littoralis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4233011"
+      },
+      {
+        "name": "Matricaria obliqua",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232826"
+      },
+      {
+        "name": "Matricaria officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12038352"
+      },
+      {
+        "name": "Matricaria patens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232764"
+      },
+      {
+        "name": "Matricaria pusilla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103783"
+      },
+      {
+        "name": "Matricaria pyrethroides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232661"
+      },
+      {
+        "name": "Matricaria recutia kochiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232644"
+      },
+      {
+        "name": "Matricaria recutia pappulosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232639"
+      },
+      {
+        "name": "Matricaria recutita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103774"
+      },
+      {
+        "name": "Matricaria recutita kochiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232623"
+      },
+      {
+        "name": "Matricaria recutita coronata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8258539"
+      },
+      {
+        "name": "Matricaria recutita pappulosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232616"
+      },
+      {
+        "name": "Matricaria recutita recutita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6291917"
+      },
+      {
+        "name": "Matricaria salina",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103780"
+      },
+      {
+        "name": "Matricaria suaveolens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3103784"
+      },
+      {
+        "name": "Matricaria suaveolens macrocephala",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232532"
+      },
+      {
+        "name": "Matricaria tenuifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7692672"
+      },
+      {
+        "name": "Matricaria tenuifolia nikolicii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232468"
+      },
+      {
+        "name": "Pyrethrum chamomilla coronatum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12091447"
+      },
+      {
+        "name": "Pyrethrum hispanicum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7496515"
+      },
+      {
+        "name": "Annual Chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "crown mayweed",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "German camomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "German chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "German mayweed",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "Hungarian chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "scented mayweed",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "blue chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "common chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "false chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "fragrant chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "Matricaria",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "scented chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "Sweet False Chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "sweet-false chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "True Chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      },
+      {
+        "name": "Wild Chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8370958/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/8370958",
+      "retrieved_at": "2026-10-20T06:49:49.583743+00:00",
+      "sha256": "fc7be93101d1af11e94d00f80bff17324109765c3d3c2709777fa5828c35871b",
+      "bytes": 949
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Matricaria+chamomilla&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T06:49:47.315228+00:00",
+      "sha256": "44ce47dcf9d675bf49699043508288a3345d383a7b6eb535bb1a688efa86f306",
+      "bytes": 2333
+    }
+  },
+  {
+    "id": "gbif:5391599",
+    "name": "Chamaemelum nobile",
+    "scientific_name": "Chamaemelum nobile (L.) All.",
+    "rank": "SPECIES",
+    "family": "Asteraceae",
+    "genus": "Chamaemelum",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Chamaemelum nobile",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/5391599"
+      },
+      {
+        "name": "? parthenioides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11317700"
+      },
+      {
+        "name": "Anacyclus aureus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7356685"
+      },
+      {
+        "name": "Anacyclus nobilis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3105280"
+      },
+      {
+        "name": "Anthemis apiifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3122613"
+      },
+      {
+        "name": "Anthemis aurea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8250967"
+      },
+      {
+        "name": "Anthemis chamomilla-romana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3105268"
+      },
+      {
+        "name": "Anthemis nobilis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3105279"
+      },
+      {
+        "name": "Anthemis nobilis aurea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10919925"
+      },
+      {
+        "name": "Anthemis nobilis discoidea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11080121"
+      },
+      {
+        "name": "Anthemis nobilis multiplex",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9386378"
+      },
+      {
+        "name": "Anthemis odorata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3089098"
+      },
+      {
+        "name": "Anthemis parthenioides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3122671"
+      },
+      {
+        "name": "Anthemis santolinoides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3105281"
+      },
+      {
+        "name": "Chamaemelum nobile discoideum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6296478"
+      },
+      {
+        "name": "Chamaemelum nobile duplicatum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6445773"
+      },
+      {
+        "name": "Chamaemelum nobile nobile",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6296479"
+      },
+      {
+        "name": "Chamaemelum nobile nudum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6445771"
+      },
+      {
+        "name": "Chamaemelum nobile aureum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8714586"
+      },
+      {
+        "name": "Chamaemelum romanum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5391600"
+      },
+      {
+        "name": "Chamomilla aurea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5391099"
+      },
+      {
+        "name": "Chamomilla nobilis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5391602"
+      },
+      {
+        "name": "Chrysanthemum partheniodes",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3122672"
+      },
+      {
+        "name": "Chrysanthemum parthenioides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11343612"
+      },
+      {
+        "name": "Dendranthema parthenioides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11231575"
+      },
+      {
+        "name": "Lyonnetia abrotanifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5696135"
+      },
+      {
+        "name": "Marcelia aurea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12387564"
+      },
+      {
+        "name": "Matricaria nobilis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232830"
+      },
+      {
+        "name": "Matricaria parthenioides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11014427"
+      },
+      {
+        "name": "Ormenis aurea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7485834"
+      },
+      {
+        "name": "Ormenis nobilis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7410973"
+      },
+      {
+        "name": "Ormenis nobilis aurea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6077560"
+      },
+      {
+        "name": "Ormenis nobilis discoidea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9507501"
+      },
+      {
+        "name": "Ormenis nobilis nobilis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7682704"
+      },
+      {
+        "name": "Ormenis santolinoides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5704903"
+      },
+      {
+        "name": "Chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200"
+      },
+      {
+        "name": "Common Chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200"
+      },
+      {
+        "name": "English Chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200"
+      },
+      {
+        "name": "Roman Chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200"
+      },
+      {
+        "name": "Russian chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200"
+      },
+      {
+        "name": "corn chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200"
+      },
+      {
+        "name": "Garden chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200"
+      },
+      {
+        "name": "noble chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200"
+      },
+      {
+        "name": "sweet chamomile",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5391599/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/5391599",
+      "retrieved_at": "2026-10-20T06:50:12.995300+00:00",
+      "sha256": "7036a75a43b2435f33189e5adf600b7eb714d67e31e4a7f317fbe382c8bf49c9",
+      "bytes": 1010
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Chamaemelum+nobile&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T06:50:09.690703+00:00",
+      "sha256": "b5b933ee3a1745da5d89da8d595f1368f491f019d045ae210c65fe13d032871f",
+      "bytes": 1706
+    }
+  },
+  {
+    "id": "gbif:5372513",
+    "name": "Salix alba",
+    "scientific_name": "Salix alba L.",
+    "rank": "SPECIES",
+    "family": "Salicaceae",
+    "genus": "Salix",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Salix alba",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/5372513"
+      },
+      {
+        "name": "Argorips cerulea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3804713"
+      },
+      {
+        "name": "Salix alba sericea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7696323"
+      },
+      {
+        "name": "Salix alba argentea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7657572"
+      },
+      {
+        "name": "Salix alba ovalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7482407"
+      },
+      {
+        "name": "Cricket-bat Willow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5372513/vernacularNames?limit=200"
+      },
+      {
+        "name": "European willow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5372513/vernacularNames?limit=200"
+      },
+      {
+        "name": "white willow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5372513/vernacularNames?limit=200"
+      },
+      {
+        "name": "golden willow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5372513/vernacularNames?limit=200"
+      },
+      {
+        "name": "white-willow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5372513/vernacularNames?limit=200"
+      },
+      {
+        "name": "Sallow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willows",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willows",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willows",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Sallow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Sallow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Sallow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willows",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/5372513",
+      "retrieved_at": "2026-10-20T06:50:25.707890+00:00",
+      "sha256": "ba2ff10b95ba495b3bc37ece2594b30dc272b6dec6d09be8bd1a744dd10678c9",
+      "bytes": 899
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Salix+alba&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T06:50:24.449716+00:00",
+      "sha256": "ddb96a6a6f4cbf6e6b9e010ebeb2a74128a7bee2007a7d5536fa5171c1587880",
+      "bytes": 2216
+    }
+  },
+  {
+    "id": "gbif:5372829",
+    "name": "Salix fragilis",
+    "scientific_name": "Salix fragilis L.",
+    "rank": "SPECIES",
+    "family": "Salicaceae",
+    "genus": "Salix",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Salix fragilis",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/5372829"
+      },
+      {
+        "name": "Psatherips fragilis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3804007"
+      },
+      {
+        "name": "Salix fragilis bullata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12284544"
+      },
+      {
+        "name": "Salix fragilis comosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10896707"
+      },
+      {
+        "name": "Salix fragilis subglabrisquamis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10794427"
+      },
+      {
+        "name": "Salix fragilis sublaxiflora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10829711"
+      },
+      {
+        "name": "Salix fragilis fragilis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7266385"
+      },
+      {
+        "name": "Salix fragilis angustifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11996469"
+      },
+      {
+        "name": "Salix fragilis capitata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7847899"
+      },
+      {
+        "name": "Salix fragilis concolor",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12046711"
+      },
+      {
+        "name": "Salix fragilis decipiens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6711165"
+      },
+      {
+        "name": "Salix fragilis discolor",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11936589"
+      },
+      {
+        "name": "Salix fragilis furcata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7610746"
+      },
+      {
+        "name": "Salix fragilis glauca",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7492789"
+      },
+      {
+        "name": "Salix fragilis multistipulata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12313563"
+      },
+      {
+        "name": "Salix fragilis proteifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5581872"
+      },
+      {
+        "name": "Salix fragilis putata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12292168"
+      },
+      {
+        "name": "Salix fragilis russelliana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7577905"
+      },
+      {
+        "name": "Salix fragilis sphaerica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7651075"
+      },
+      {
+        "name": "Salix fragilis viridis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8163346"
+      },
+      {
+        "name": "Salix fragilis vitellina",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12038785"
+      },
+      {
+        "name": "Salix fragilis vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10813722"
+      },
+      {
+        "name": "Salix fragilis wargiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12143426"
+      },
+      {
+        "name": "Salix sanguinea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7923201"
+      },
+      {
+        "name": "Salix wargiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5583488"
+      },
+      {
+        "name": "Salix xfragilis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8861627"
+      },
+      {
+        "name": "Salix xrubens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8481245"
+      },
+      {
+        "name": "Salix fragilis polyandra",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7696751"
+      },
+      {
+        "name": "crack willow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5372829/vernacularNames?limit=200"
+      },
+      {
+        "name": "Crack-willow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5372829/vernacularNames?limit=200"
+      },
+      {
+        "name": "brittle willow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5372829/vernacularNames?limit=200"
+      },
+      {
+        "name": "hybrid crack willow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5372829/vernacularNames?limit=200"
+      },
+      {
+        "name": "Hybrid White Willow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5372829/vernacularNames?limit=200"
+      },
+      {
+        "name": "Sallow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willows",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willows",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willows",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Sallow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Sallow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Sallow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "Willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willow",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      },
+      {
+        "name": "willows",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3039576",
+        "url": "https://api.gbif.org/v1/species/3039576/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/5372829",
+      "retrieved_at": "2026-10-20T06:59:39.837044+00:00",
+      "sha256": "774d85f5867f5320b086a3aa059035c88bad8678673b970840a83a5af2ce72a9",
+      "bytes": 918
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Salix+fragilis&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T06:59:38.808749+00:00",
+      "sha256": "55d8d23f7dcea4c2f60ea64477f7c7473bfd49744ef88855215955658e344c81",
+      "bytes": 4505
+    }
+  },
+  {
+    "id": "gbif:3189486",
+    "name": "Hypericum perforatum",
+    "scientific_name": "Hypericum perforatum L.",
+    "rank": "SPECIES",
+    "family": "Hypericaceae",
+    "genus": "Hypericum",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Hypericum perforatum",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/3189486"
+      },
+      {
+        "name": "Hypericum perforatum floribundum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12291232"
+      },
+      {
+        "name": "common St. John's wort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "common St. Johnswort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Gammock",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "goatweed",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Herb-John",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Klamath weed",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Klamathweed",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Penny-John",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Perforate St John's-wort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Racecourseweed",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Rosin-Rose",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Saint John's wort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "St. John's Grass",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "St. John's wort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "St. John's-wort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "St. Johnswort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "St. John’s-wort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Tiptonweed",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "Touch-And-Heal",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "common St. John's-wort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "goatsbeard",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      },
+      {
+        "name": "perforate St. John's-wort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189486/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/3189486",
+      "retrieved_at": "2026-10-20T06:59:52.691402+00:00",
+      "sha256": "10d189e4b7f92e7d01d838614b08de53b80b6b569fc832b133ddd93213c8b884",
+      "bytes": 951
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Hypericum+perforatum&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T06:59:48.201686+00:00",
+      "sha256": "58d07f4c27947a75647401a0c28c2ba12a54e14f0589df7455dc759ab683079b",
+      "bytes": 2320
+    }
+  },
+  {
+    "id": "gbif:2888763",
+    "name": "Valeriana officinalis",
+    "scientific_name": "Valeriana officinalis L.",
+    "rank": "SPECIES",
+    "family": "Caprifoliaceae",
+    "genus": "Valeriana",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Valeriana officinalis",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/2888763"
+      },
+      {
+        "name": "Valeriana exaltata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8063531"
+      },
+      {
+        "name": "Valeriana nipponica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7558199"
+      },
+      {
+        "name": "Valeriana officinalis exaltata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7943703"
+      },
+      {
+        "name": "Valeriana officinalis sarkayi",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8223326"
+      },
+      {
+        "name": "Valeriana officinalis angustifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8066048"
+      },
+      {
+        "name": "Valeriana officinalis latifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8267929"
+      },
+      {
+        "name": "Valeriana officinalis officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7298818"
+      },
+      {
+        "name": "Valeriana officinalis simplicifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7897255"
+      },
+      {
+        "name": "Valeriana sambucifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7298979"
+      },
+      {
+        "name": "Veronica officinalis altissima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12057510"
+      },
+      {
+        "name": "common valerian",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200"
+      },
+      {
+        "name": "European valerian",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200"
+      },
+      {
+        "name": "garden heliotrope",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200"
+      },
+      {
+        "name": "garden valerian",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200"
+      },
+      {
+        "name": "Garðabrúða",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200"
+      },
+      {
+        "name": "valerian",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200"
+      },
+      {
+        "name": "Allheal",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200"
+      },
+      {
+        "name": "cat's valerian",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200"
+      },
+      {
+        "name": "garden-heliotrope",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888763/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/2888763",
+      "retrieved_at": "2026-10-20T06:59:59.250380+00:00",
+      "sha256": "f508958e6ccab3c37a9eb9a7110ed0742c78bf35d53c9b11e09dd1a3209d32fc",
+      "bytes": 941
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Valeriana+officinalis&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T06:59:58.175493+00:00",
+      "sha256": "2a0c76129826e7e914b00bd8c378bc2a50a7021a2b7eba3ac1f3750c3215d2b2",
+      "bytes": 575
+    }
+  },
+  {
+    "id": "gbif:3118430",
+    "name": "Tanacetum parthenium",
+    "scientific_name": "Tanacetum parthenium (L.) Sch.Bip.",
+    "rank": "SPECIES",
+    "family": "Asteraceae",
+    "genus": "Tanacetum",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Tanacetum parthenium",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/3118430"
+      },
+      {
+        "name": "Chamaemelum parthenium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5395321"
+      },
+      {
+        "name": "Chrysanthemum parthenium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3118436"
+      },
+      {
+        "name": "Chrysanthemum parthenium brachyglossum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11970365"
+      },
+      {
+        "name": "Chrysanthemum parthenium macroglossum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12143646"
+      },
+      {
+        "name": "Chrysanthemum parthenium discoideum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12381333"
+      },
+      {
+        "name": "Chrysanthemum persicum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4234970"
+      },
+      {
+        "name": "Chrysanthemum praealtum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3118438"
+      },
+      {
+        "name": "Dendranthema parthenium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11319988"
+      },
+      {
+        "name": "Leucanthemum odoratum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5395325"
+      },
+      {
+        "name": "Leucanthemum parthenium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5395316"
+      },
+      {
+        "name": "Leucanthemum parthenium flosculosum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9637308"
+      },
+      {
+        "name": "Matricaria alba",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12362730"
+      },
+      {
+        "name": "Matricaria eximia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9435745"
+      },
+      {
+        "name": "Matricaria florida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4233278"
+      },
+      {
+        "name": "Matricaria latifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3118448"
+      },
+      {
+        "name": "Matricaria odorata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232812"
+      },
+      {
+        "name": "Matricaria parthenium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3118441"
+      },
+      {
+        "name": "Matricaria praealta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232720"
+      },
+      {
+        "name": "Matricaria vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4232412"
+      },
+      {
+        "name": "Parthenium matricaria",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3118445"
+      },
+      {
+        "name": "Parthenium matricaria gesn",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11345852"
+      },
+      {
+        "name": "Pontia matricaria",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5395322"
+      },
+      {
+        "name": "Pyrethrum demetrii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5395315"
+      },
+      {
+        "name": "Pyrethrum eximium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12319316"
+      },
+      {
+        "name": "Pyrethrum glanduliferum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5395317"
+      },
+      {
+        "name": "Pyrethrum grossheimii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5395319"
+      },
+      {
+        "name": "Pyrethrum matricaria",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7491178"
+      },
+      {
+        "name": "Pyrethrum matricaria gesn",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11233668"
+      },
+      {
+        "name": "Pyrethrum niveum divaricatum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10928314"
+      },
+      {
+        "name": "Pyrethrum partheniifolium aureum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12353036"
+      },
+      {
+        "name": "Pyrethrum partheniifolium canescens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7698411"
+      },
+      {
+        "name": "Pyrethrum parthenium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5395314"
+      },
+      {
+        "name": "Pyrethrum parthenium eximium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12272069"
+      },
+      {
+        "name": "Pyrethrum parthenium discoideum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11996260"
+      },
+      {
+        "name": "Pyrethrum parthenium multiplex",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9515333"
+      },
+      {
+        "name": "Pyrethrum persicum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5395345"
+      },
+      {
+        "name": "Pyrethrum praealtum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5692674"
+      },
+      {
+        "name": "Pyrethrum sericeum divaricatum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6077390"
+      },
+      {
+        "name": "Pyrethrum sevanense",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5395318"
+      },
+      {
+        "name": "Tanacetum demetrii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4234421"
+      },
+      {
+        "name": "Tanacetum glanduliferum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4234179"
+      },
+      {
+        "name": "Tanacetum grossheimii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3118440"
+      },
+      {
+        "name": "Tanacetum parthenium breviradiatum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12124880"
+      },
+      {
+        "name": "Tanacetum parthenium discoideum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12048707"
+      },
+      {
+        "name": "Tanacetum parthenium longiradiatum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12073322"
+      },
+      {
+        "name": "Tanacetum parthenium praealtum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7800160"
+      },
+      {
+        "name": "Tanacetum pathenium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4273869"
+      },
+      {
+        "name": "Tanacetum persicum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4233461"
+      },
+      {
+        "name": "Tanacetum sevanense",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4233165"
+      },
+      {
+        "name": "Feverfew",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3118430/vernacularNames?limit=200"
+      },
+      {
+        "name": "feather-leaved tansy",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3118430/vernacularNames?limit=200"
+      },
+      {
+        "name": "featherfew",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3118430/vernacularNames?limit=200"
+      },
+      {
+        "name": "Common Feverfew",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3118430/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/3118430",
+      "retrieved_at": "2026-10-20T07:00:04.334544+00:00",
+      "sha256": "d8911fa0d08d61d20dc809d652b27ff084d9e451b18ef72796add01bf5d34477",
+      "bytes": 1024
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Tanacetum+parthenium&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:03.592354+00:00",
+      "sha256": "1a729ccb21588be3230ddbc366509fceb0ef749eef5b445c5f9f61c0531d54d3",
+      "bytes": 1177
+    }
+  },
+  {
+    "id": "gbif:8707933",
+    "name": "Mentha piperita",
+    "scientific_name": "Mentha ×piperita L.",
+    "rank": "SPECIES",
+    "family": "Lamiaceae",
+    "genus": "Mentha",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Mentha piperita",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/8707933"
+      },
+      {
+        "name": "Mentha x piperita",
+        "kind": "INPUT_SYNONYM_MATCH",
+        "url": "https://api.gbif.org/v1/species/match?name=Mentha+x+piperita&kingdom=Plantae&verbose=true"
+      },
+      {
+        "name": "Mentha aquatica piperita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7993346"
+      },
+      {
+        "name": "Mentha aquatica langii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7946986"
+      },
+      {
+        "name": "Mentha canescens schultzii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7872064"
+      },
+      {
+        "name": "Mentha glomerata piperita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11304759"
+      },
+      {
+        "name": "Mentha hortensis citrata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3900061"
+      },
+      {
+        "name": "Mentha lavanduliodora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4931107"
+      },
+      {
+        "name": "Mentha officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3897831"
+      },
+      {
+        "name": "Mentha xpiperita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8512398"
+      },
+      {
+        "name": "Mentha atrata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7419673"
+      },
+      {
+        "name": "Mentha balsamea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3903281"
+      },
+      {
+        "name": "Mentha banatica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3903264"
+      },
+      {
+        "name": "Mentha braousiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7940751"
+      },
+      {
+        "name": "Mentha concinna",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3902162"
+      },
+      {
+        "name": "Mentha crispula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3901986"
+      },
+      {
+        "name": "Mentha durandoana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3901398"
+      },
+      {
+        "name": "Mentha exaltata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3901249"
+      },
+      {
+        "name": "Mentha fraseri",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3900933"
+      },
+      {
+        "name": "Mentha glabrata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3900665"
+      },
+      {
+        "name": "Mentha hercynica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7797936"
+      },
+      {
+        "name": "Mentha heuffelii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3900186"
+      },
+      {
+        "name": "Mentha hircina",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3900156"
+      },
+      {
+        "name": "Mentha hirtescens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3900131"
+      },
+      {
+        "name": "Mentha hortensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8339876"
+      },
+      {
+        "name": "Mentha hudsoniana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3900039"
+      },
+      {
+        "name": "Mentha kahirina",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3899611"
+      },
+      {
+        "name": "Mentha langii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3899352"
+      },
+      {
+        "name": "Mentha maximilianea schultzii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8298236"
+      },
+      {
+        "name": "Mentha napolitana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3898254"
+      },
+      {
+        "name": "Mentha nigricans",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3898096"
+      },
+      {
+        "name": "Mentha odora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3897866"
+      },
+      {
+        "name": "Mentha pimentum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3897170"
+      },
+      {
+        "name": "Mentha piperata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8076432"
+      },
+      {
+        "name": "Mentha piperita puberula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8192042"
+      },
+      {
+        "name": "Mentha piperita rotundella",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7394413"
+      },
+      {
+        "name": "Mentha piperita balsamea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7411360"
+      },
+      {
+        "name": "Mentha piperita beckeri",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7717958"
+      },
+      {
+        "name": "Mentha piperita braousiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8068907"
+      },
+      {
+        "name": "Mentha piperita calophylla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7605865"
+      },
+      {
+        "name": "Mentha piperita calvifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8214917"
+      },
+      {
+        "name": "Mentha piperita crispula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7819929"
+      },
+      {
+        "name": "Mentha piperita durandoana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7561053"
+      },
+      {
+        "name": "Mentha piperita globosiceps",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7444514"
+      },
+      {
+        "name": "Mentha piperita hercynica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7780214"
+      },
+      {
+        "name": "Mentha piperita heuffelii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7826173"
+      },
+      {
+        "name": "Mentha piperita hircina",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9602467"
+      },
+      {
+        "name": "Mentha piperita hispidula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3897128"
+      },
+      {
+        "name": "Mentha piperita hudsoniana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8339653"
+      },
+      {
+        "name": "Mentha piperita langii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8115727"
+      },
+      {
+        "name": "Mentha piperita officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7745926"
+      },
+      {
+        "name": "Mentha piperita ouweneelii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3897123"
+      },
+      {
+        "name": "Mentha piperita pennsylvanica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3897117"
+      },
+      {
+        "name": "Mentha piperita pimentum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8233193"
+      },
+      {
+        "name": "Mentha piperita piperita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6411645"
+      },
+      {
+        "name": "Mentha piperita piperoides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7627563"
+      },
+      {
+        "name": "Mentha piperita poicila",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8346231"
+      },
+      {
+        "name": "Mentha piperita subhirsuta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8138580"
+      },
+      {
+        "name": "Mentha piperita sylvestris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9516385"
+      },
+      {
+        "name": "Mentha piperita vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9459853"
+      },
+      {
+        "name": "Mentha piperoides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7894378"
+      },
+      {
+        "name": "Mentha schultzii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3895937"
+      },
+      {
+        "name": "Mentha suavis schultzii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7672630"
+      },
+      {
+        "name": "Mentha tenuis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7472119"
+      },
+      {
+        "name": "Mentha viridis piperita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12275756"
+      },
+      {
+        "name": "peppermint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8707933/vernacularNames?limit=200"
+      },
+      {
+        "name": "black peppermint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8707933/vernacularNames?limit=200"
+      },
+      {
+        "name": "curly mint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8707933/vernacularNames?limit=200"
+      },
+      {
+        "name": "hairy peppermint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8707933/vernacularNames?limit=200"
+      },
+      {
+        "name": "white peppermint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8707933/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/8707933",
+      "retrieved_at": "2026-10-20T07:00:08.186727+00:00",
+      "sha256": "5988ec9d92904e61e0ae620e6a1c2d69de81963fa0b6537bb453f9c76c085eef",
+      "bytes": 907
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Mentha+x+piperita&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:07.435948+00:00",
+      "sha256": "58471a9bd8d344e1dc0a13ded8328285e9515582c49db47c3a87fef344f2d00b",
+      "bytes": 3382
+    }
+  },
+  {
+    "id": "gbif:2927175",
+    "name": "Mentha spicata",
+    "scientific_name": "Mentha spicata L.",
+    "rank": "SPECIES",
+    "family": "Lamiaceae",
+    "genus": "Mentha",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Mentha spicata",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/2927175"
+      },
+      {
+        "name": "Mentha crispata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8514831"
+      },
+      {
+        "name": "Mentha rubicunda",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3896169"
+      },
+      {
+        "name": "Mentha spicata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11096294"
+      },
+      {
+        "name": "Mentha viridis angustifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7386417"
+      },
+      {
+        "name": "bush mint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927175/vernacularNames?limit=200"
+      },
+      {
+        "name": "Spear Mint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927175/vernacularNames?limit=200"
+      },
+      {
+        "name": "spearmint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927175/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/2927175",
+      "retrieved_at": "2026-10-20T07:00:11.946987+00:00",
+      "sha256": "be5d815c31cabb7af78c0ba37755dc5ab7ef16e656159b9629d181c4210aa7b1",
+      "bytes": 902
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Mentha+spicata&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:11.182161+00:00",
+      "sha256": "c0e34fb9335487aab95af8f2ce79a8f65acb80e83a7832d21f0d68158bfd8555",
+      "bytes": 3886
+    }
+  },
+  {
+    "id": "gbif:2927208",
+    "name": "Mentha aquatica",
+    "scientific_name": "Mentha aquatica L.",
+    "rank": "SPECIES",
+    "family": "Lamiaceae",
+    "genus": "Mentha",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Mentha aquatica",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/2927208"
+      },
+      {
+        "name": "Marrubium aquaticum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3882130"
+      },
+      {
+        "name": "Mentha acuta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8194625"
+      },
+      {
+        "name": "Mentha acutata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3904158"
+      },
+      {
+        "name": "Mentha adspersa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3904132"
+      },
+      {
+        "name": "Mentha affinis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8390502"
+      },
+      {
+        "name": "Mentha aquatica ambigua",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7458087"
+      },
+      {
+        "name": "Mentha aquatica aquatica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7309327"
+      },
+      {
+        "name": "Mentha aquatica aradensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8419650"
+      },
+      {
+        "name": "Mentha aquatica brachiata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8816004"
+      },
+      {
+        "name": "Mentha aquatica cana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8313970"
+      },
+      {
+        "name": "Mentha aquatica caput-medusae",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7813416"
+      },
+      {
+        "name": "Mentha aquatica citrata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11051632"
+      },
+      {
+        "name": "Mentha aquatica citriodora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7630064"
+      },
+      {
+        "name": "Mentha aquatica cuneiformis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7732129"
+      },
+      {
+        "name": "Mentha aquatica dubia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7903196"
+      },
+      {
+        "name": "Mentha aquatica elegans",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8766724"
+      },
+      {
+        "name": "Mentha aquatica elongata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7984623"
+      },
+      {
+        "name": "Mentha aquatica glabrata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8106758"
+      },
+      {
+        "name": "Mentha aquatica glabrescens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7730617"
+      },
+      {
+        "name": "Mentha aquatica gnaphalifrons",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7811849"
+      },
+      {
+        "name": "Mentha aquatica hirsuta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7932417"
+      },
+      {
+        "name": "Mentha aquatica hirta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7423684"
+      },
+      {
+        "name": "Mentha aquatica icmadogena",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8325296"
+      },
+      {
+        "name": "Mentha aquatica illensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8112102"
+      },
+      {
+        "name": "Mentha aquatica lasiotricha",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7502430"
+      },
+      {
+        "name": "Mentha aquatica latiovalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7470158"
+      },
+      {
+        "name": "Mentha aquatica limosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8208054"
+      },
+      {
+        "name": "Mentha aquatica lloydii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7398299"
+      },
+      {
+        "name": "Mentha aquatica lobeliana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8271395"
+      },
+      {
+        "name": "Mentha aquatica luxurians",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7512249"
+      },
+      {
+        "name": "Mentha aquatica macrocephalota",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7603976"
+      },
+      {
+        "name": "Mentha aquatica macrophylla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7496918"
+      },
+      {
+        "name": "Mentha aquatica maculosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7869454"
+      },
+      {
+        "name": "Mentha aquatica madaquensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11321653"
+      },
+      {
+        "name": "Mentha aquatica maxima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8314574"
+      },
+      {
+        "name": "Mentha aquatica medaquensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7778257"
+      },
+      {
+        "name": "Mentha aquatica minor",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8408916"
+      },
+      {
+        "name": "Mentha aquatica obscura",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8844259"
+      },
+      {
+        "name": "Mentha aquatica opaca",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9109080"
+      },
+      {
+        "name": "Mentha aquatica paniculata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7468070"
+      },
+      {
+        "name": "Mentha aquatica pedunculata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7425216"
+      },
+      {
+        "name": "Mentha aquatica perlata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7692411"
+      },
+      {
+        "name": "Mentha aquatica plicata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8886700"
+      },
+      {
+        "name": "Mentha aquatica pontica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8307568"
+      },
+      {
+        "name": "Mentha aquatica pseudopiperita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7370496"
+      },
+      {
+        "name": "Mentha aquatica purpurea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7613986"
+      },
+      {
+        "name": "Mentha aquatica pusilla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7886036"
+      },
+      {
+        "name": "Mentha aquatica riparia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8235255"
+      },
+      {
+        "name": "Mentha aquatica rubescens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8037846"
+      },
+      {
+        "name": "Mentha aquatica schlinseana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7602379"
+      },
+      {
+        "name": "Mentha aquatica serratula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7584537"
+      },
+      {
+        "name": "Mentha aquatica silesiaca",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7447012"
+      },
+      {
+        "name": "Mentha aquatica slavonica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8217002"
+      },
+      {
+        "name": "Mentha aquatica solida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7484982"
+      },
+      {
+        "name": "Mentha aquatica stoderiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7991341"
+      },
+      {
+        "name": "Mentha aquatica subcordata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7909554"
+      },
+      {
+        "name": "Mentha aquatica subhirsuta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8113698"
+      },
+      {
+        "name": "Mentha aquatica subriparia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8060057"
+      },
+      {
+        "name": "Mentha aquatica subsessilifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7897955"
+      },
+      {
+        "name": "Mentha aquatica tiroliensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7452611"
+      },
+      {
+        "name": "Mentha aquatica trichophylla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7397760"
+      },
+      {
+        "name": "Mentha aquatica uberrima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8253818"
+      },
+      {
+        "name": "Mentha aquatica udicola",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8283303"
+      },
+      {
+        "name": "Mentha aquatica valdelata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7513820"
+      },
+      {
+        "name": "Mentha aquatica virgata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8724661"
+      },
+      {
+        "name": "Mentha aquatica bakeri",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7806147"
+      },
+      {
+        "name": "Mentha aquatica capitata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8354879"
+      },
+      {
+        "name": "Mentha aquatica divaricata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9192054"
+      },
+      {
+        "name": "Mentha aquatica lanigera",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8024627"
+      },
+      {
+        "name": "Mentha aquatica litoralis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7648774"
+      },
+      {
+        "name": "Mentha aquatica odorata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10295722"
+      },
+      {
+        "name": "Mentha aquatica ortmanniana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9302847"
+      },
+      {
+        "name": "Mentha aquatica simpliciuscula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8953127"
+      },
+      {
+        "name": "Mentha aquatica acuta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7943187"
+      },
+      {
+        "name": "Mentha aquatica acutifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7486488"
+      },
+      {
+        "name": "Mentha aquatica aequalifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7558506"
+      },
+      {
+        "name": "Mentha aquatica affinis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7396266"
+      },
+      {
+        "name": "Mentha aquatica agenensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7794304"
+      },
+      {
+        "name": "Mentha aquatica arguta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7795927"
+      },
+      {
+        "name": "Mentha aquatica attenuata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8259753"
+      },
+      {
+        "name": "Mentha aquatica barbigera",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7386398"
+      },
+      {
+        "name": "Mentha aquatica bicknellii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7569062"
+      },
+      {
+        "name": "Mentha aquatica briquetiana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7789106"
+      },
+      {
+        "name": "Mentha aquatica calaminthaefolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11338673"
+      },
+      {
+        "name": "Aromatic Thyme",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927208/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927208/vernacularNames?limit=200"
+      },
+      {
+        "name": "water mint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927208/vernacularNames?limit=200"
+      },
+      {
+        "name": "bergamot mint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927208/vernacularNames?limit=200"
+      },
+      {
+        "name": "lemon mint",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927208/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "Mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mint",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      },
+      {
+        "name": "mints",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:2927173",
+        "url": "https://api.gbif.org/v1/species/2927173/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/2927208",
+      "retrieved_at": "2026-10-20T07:00:15.246718+00:00",
+      "sha256": "c206fa355245bb3d8e6ac017c1868bc623eb34cf50250091859530be3f1a31b2",
+      "bytes": 905
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Mentha+aquatica&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:14.512709+00:00",
+      "sha256": "2d2d96f6b440d81bf7c547cbd883fe05b527913f1826bc5fbd7b30245ed73292",
+      "bytes": 3387
+    }
+  },
+  {
+    "id": "gbif:3120060",
+    "name": "Achillea millefolium",
+    "scientific_name": "Achillea millefolium L.",
+    "rank": "SPECIES",
+    "family": "Asteraceae",
+    "genus": "Achillea",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Achillea millefolium",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/3120060"
+      },
+      {
+        "name": "Achillea borealis arenicola",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11252401"
+      },
+      {
+        "name": "Achillea ceretanica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3120097"
+      },
+      {
+        "name": "Achillea intermedia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8348293"
+      },
+      {
+        "name": "Achillea lanulosa alpicola",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11222540"
+      },
+      {
+        "name": "Achillea lanulosa arachnoidea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11288427"
+      },
+      {
+        "name": "Achillea lanulosa eradiata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11333721"
+      },
+      {
+        "name": "Achillea lanulosa peroutkyi",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11264011"
+      },
+      {
+        "name": "Achillea lanulosa rubicunda",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11359629"
+      },
+      {
+        "name": "Achillea laxiflora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8131511"
+      },
+      {
+        "name": "Achillea millefolium millefolium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6303243"
+      },
+      {
+        "name": "Achillea millefolium albiflora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11368026"
+      },
+      {
+        "name": "Achillea millefolium alpicola",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11348995"
+      },
+      {
+        "name": "Achillea millefolium asplenifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6303263"
+      },
+      {
+        "name": "Achillea millefolium borealis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10910351"
+      },
+      {
+        "name": "Achillea millefolium colliniformis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11262307"
+      },
+      {
+        "name": "Achillea millefolium dipetala",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11321449"
+      },
+      {
+        "name": "Achillea millefolium discolor",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11331922"
+      },
+      {
+        "name": "Achillea millefolium dissecta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11361453"
+      },
+      {
+        "name": "Achillea millefolium fulva",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11298368"
+      },
+      {
+        "name": "Achillea millefolium iserana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11290166"
+      },
+      {
+        "name": "Achillea millefolium litoralis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11256169"
+      },
+      {
+        "name": "Achillea millefolium lobata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11248074"
+      },
+      {
+        "name": "Achillea millefolium maritima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11272093"
+      },
+      {
+        "name": "Achillea millefolium megacephala",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10933729"
+      },
+      {
+        "name": "Achillea millefolium nigrescens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11306397"
+      },
+      {
+        "name": "Achillea millefolium pacifica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11230514"
+      },
+      {
+        "name": "Achillea millefolium parviligula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11325482"
+      },
+      {
+        "name": "Achillea millefolium parvula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11304588"
+      },
+      {
+        "name": "Achillea millefolium puberula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11254152"
+      },
+      {
+        "name": "Achillea millefolium rhodantha",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11238331"
+      },
+      {
+        "name": "Achillea millefolium rosea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11315051"
+      },
+      {
+        "name": "Achillea millefolium roseiflora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11316899"
+      },
+      {
+        "name": "Achillea millefolium roseoides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11232310"
+      },
+      {
+        "name": "Achillea millefolium rubicunda",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11236607"
+      },
+      {
+        "name": "Achillea millefolium russeolata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11273844"
+      },
+      {
+        "name": "Achillea millefolium sordida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11323279"
+      },
+      {
+        "name": "Achillea millefolium spathulata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11280069"
+      },
+      {
+        "name": "Achillea millefolium occidentale",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6711003"
+      },
+      {
+        "name": "Achillea nabalekii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7385746"
+      },
+      {
+        "name": "Achillea pseudotanitifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11246369"
+      },
+      {
+        "name": "Achillea rosea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3120115"
+      },
+      {
+        "name": "Achillea serpentini",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7960385"
+      },
+      {
+        "name": "Achillea setacea setacea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6303207"
+      },
+      {
+        "name": "Achillea stricta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8405916"
+      },
+      {
+        "name": "Anthemis millefolium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8049002"
+      },
+      {
+        "name": "bloodwort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "carpenter's weed",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "common yarrow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "milenrama",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "milfoil",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "Western Yarrow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "Yarrow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "Yarrow, Milfoil",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "arrowroot",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "bad man's plaything",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "death flower",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "devil's nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "devil's plaything",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "dog daisy",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "dog fennel",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "eerie",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "field hop",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "gordaldo",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "hundred leaved grass",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "knight's milfoil",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "knyghten",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "northern yarrow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "nosebleed plant",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "old man's mustard",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "old man's pepper",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      },
+      {
+        "name": "plumajillo",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3120060/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/3120060",
+      "retrieved_at": "2026-10-20T07:00:22.466993+00:00",
+      "sha256": "19ab292feea75b690b24e5af1aae020f0cdfd8336670784ac57b402d65dc802b",
+      "bytes": 922
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Achillea+millefolium&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:21.745719+00:00",
+      "sha256": "4e4a53b7bcf6472f9d52c980969406f15a8a98ee7f6cd3c00bb3fa7113766d58",
+      "bytes": 2307
+    }
+  },
+  {
+    "id": "gbif:3152520",
+    "name": "Althaea officinalis",
+    "scientific_name": "Althaea officinalis L.",
+    "rank": "SPECIES",
+    "family": "Malvaceae",
+    "genus": "Althaea",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Althaea officinalis",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/3152520"
+      },
+      {
+        "name": "Althaea balearica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3933819"
+      },
+      {
+        "name": "Althaea kragujevacensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8018280"
+      },
+      {
+        "name": "Althaea multiflora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3933360"
+      },
+      {
+        "name": "Althaea officinalis indica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12305656"
+      },
+      {
+        "name": "Althaea officinalis laciniata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12118144"
+      },
+      {
+        "name": "Althaea officinalis obtusifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12354210"
+      },
+      {
+        "name": "Althaea officinalis obtusiuscula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12348914"
+      },
+      {
+        "name": "Althaea officinalis pallida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12367604"
+      },
+      {
+        "name": "Althaea officinalis rotundifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12270957"
+      },
+      {
+        "name": "Althaea officinalis thirkeana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12297521"
+      },
+      {
+        "name": "Althaea officinalis vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12293173"
+      },
+      {
+        "name": "Althaea pulchra",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3933227"
+      },
+      {
+        "name": "Althaea sublobata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3933123"
+      },
+      {
+        "name": "Althaea villosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3941070"
+      },
+      {
+        "name": "Althaea villosoides",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3941065"
+      },
+      {
+        "name": "Althaea vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7486650"
+      },
+      {
+        "name": "Malva althaea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12010877"
+      },
+      {
+        "name": "Malva maritima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3933623"
+      },
+      {
+        "name": "Malva officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3933296"
+      },
+      {
+        "name": "common marshmallow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3152520/vernacularNames?limit=200"
+      },
+      {
+        "name": "European marsh-mallow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3152520/vernacularNames?limit=200"
+      },
+      {
+        "name": "marsh-mallow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3152520/vernacularNames?limit=200"
+      },
+      {
+        "name": "common marsh-mallow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3152520/vernacularNames?limit=200"
+      },
+      {
+        "name": "marshmallow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3152520/vernacularNames?limit=200"
+      },
+      {
+        "name": "White-mallow",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3152520/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/3152520",
+      "retrieved_at": "2026-10-20T07:00:26.164718+00:00",
+      "sha256": "a610900bc49e8d970f533216b2aefbeedbdf60b7915b7e38f373fcbb103ac530",
+      "bytes": 929
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Althaea+officinalis&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:25.412769+00:00",
+      "sha256": "4858bbc889a2c33e09c6587c685d0be973aafeb6ceafacfe5a0e60268e7524e4",
+      "bytes": 560
+    }
+  },
+  {
+    "id": "gbif:3189767",
+    "name": "Plantago major",
+    "scientific_name": "Plantago major L.",
+    "rank": "SPECIES",
+    "family": "Plantaginaceae",
+    "genus": "Plantago",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Plantago major",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/3189767"
+      },
+      {
+        "name": "Plantago adriatica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156076"
+      },
+      {
+        "name": "Plantago altissima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9033518"
+      },
+      {
+        "name": "Plantago angustata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155730"
+      },
+      {
+        "name": "Plantago borysthenica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155962"
+      },
+      {
+        "name": "Plantago bracteata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155916"
+      },
+      {
+        "name": "Plantago compressiscapa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10941229"
+      },
+      {
+        "name": "Plantago crenata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156132"
+      },
+      {
+        "name": "Plantago dentata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8250276"
+      },
+      {
+        "name": "Plantago dilatata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10933252"
+      },
+      {
+        "name": "Plantago dostalii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155721"
+      },
+      {
+        "name": "Plantago dregeana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7548616"
+      },
+      {
+        "name": "Plantago exaltata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155303"
+      },
+      {
+        "name": "Plantago fonticola",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156383"
+      },
+      {
+        "name": "Plantago gigas",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156197"
+      },
+      {
+        "name": "Plantago gouanii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156054"
+      },
+      {
+        "name": "Plantago gracilis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156038"
+      },
+      {
+        "name": "Plantago humifusa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155490"
+      },
+      {
+        "name": "Plantago jehohlensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156422"
+      },
+      {
+        "name": "Plantago jepohlensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156413"
+      },
+      {
+        "name": "Plantago laciniosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156178"
+      },
+      {
+        "name": "Plantago latifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8406541"
+      },
+      {
+        "name": "Plantago limosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155787"
+      },
+      {
+        "name": "Plantago longiscapa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155575"
+      },
+      {
+        "name": "Plantago loureiroi",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155531"
+      },
+      {
+        "name": "Plantago majo fma",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10966104"
+      },
+      {
+        "name": "Plantago major",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8883237"
+      },
+      {
+        "name": "Plantago major bifida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12284148"
+      },
+      {
+        "name": "Plantago major bracteata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12139004"
+      },
+      {
+        "name": "Plantago major brevipedicellata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156514"
+      },
+      {
+        "name": "Plantago major crispa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11000851"
+      },
+      {
+        "name": "Plantago major dilatata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10932833"
+      },
+      {
+        "name": "Plantago major dostalii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11938436"
+      },
+      {
+        "name": "Plantago major dura",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10907924"
+      },
+      {
+        "name": "Plantago major erecta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6405849"
+      },
+      {
+        "name": "Plantago major lancifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156460"
+      },
+      {
+        "name": "Plantago major latissima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156453"
+      },
+      {
+        "name": "Plantago major major",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8363190"
+      },
+      {
+        "name": "Plantago major maxima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11086654"
+      },
+      {
+        "name": "Plantago major megasperma",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12162157"
+      },
+      {
+        "name": "Plantago major megastachya",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11106765"
+      },
+      {
+        "name": "Plantago major minima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12068808"
+      },
+      {
+        "name": "Plantago major minor",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156436"
+      },
+      {
+        "name": "Plantago major nervata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156429"
+      },
+      {
+        "name": "Plantago major ovata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6405840"
+      },
+      {
+        "name": "Plantago major pleiosperma",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10955404"
+      },
+      {
+        "name": "Plantago major pygmaea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12032259"
+      },
+      {
+        "name": "Plantago major rocae",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156364"
+      },
+      {
+        "name": "Plantago major rotundata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11039230"
+      },
+      {
+        "name": "Plantago major scopulorum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11055638"
+      },
+      {
+        "name": "Plantago major sinuata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156330"
+      },
+      {
+        "name": "Plantago major vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156300"
+      },
+      {
+        "name": "Plantago major asiatica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11257062"
+      },
+      {
+        "name": "Plantago major gigas",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7384196"
+      },
+      {
+        "name": "Plantago major kimurae",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8204029"
+      },
+      {
+        "name": "Plantago major pachyphylla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11367038"
+      },
+      {
+        "name": "Plantago major pachystachya",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10996760"
+      },
+      {
+        "name": "Plantago major pilgeri",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11253233"
+      },
+      {
+        "name": "Plantago major rigidifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9248401"
+      },
+      {
+        "name": "Plantago major agrestis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12370695"
+      },
+      {
+        "name": "Plantago major altissima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12325288"
+      },
+      {
+        "name": "Plantago major angustata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10920904"
+      },
+      {
+        "name": "Plantago major angustifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12320860"
+      },
+      {
+        "name": "Plantago major angustissima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12351018"
+      },
+      {
+        "name": "Plantago major borysthenica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8280939"
+      },
+      {
+        "name": "Plantago major brasiliensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156522"
+      },
+      {
+        "name": "Plantago major compressiscapa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10977544"
+      },
+      {
+        "name": "Plantago major dentata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12334397"
+      },
+      {
+        "name": "Plantago major desertica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12286141"
+      },
+      {
+        "name": "Plantago major dumanii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156496"
+      },
+      {
+        "name": "Plantago major elatior",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11968706"
+      },
+      {
+        "name": "Plantago major fastigiata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12150036"
+      },
+      {
+        "name": "Plantago major flavovirens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156483"
+      },
+      {
+        "name": "Plantago major glaberrima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12384210"
+      },
+      {
+        "name": "Plantago major glabra",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12315896"
+      },
+      {
+        "name": "Plantago major intermedia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6290001"
+      },
+      {
+        "name": "Plantago major japonica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10925161"
+      },
+      {
+        "name": "Plantago major jehohlensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156469"
+      },
+      {
+        "name": "Plantago major lanceolata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12357393"
+      },
+      {
+        "name": "Plantago major latifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12145376"
+      },
+      {
+        "name": "Plantago major luxuriosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156445"
+      },
+      {
+        "name": "Plantago major macropoda",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12289430"
+      },
+      {
+        "name": "broadleaf plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "buckhorn plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "common plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "great plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "greater plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "Large Plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "Plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "Ratstail Plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "Rippleseed Plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "broad-leaved plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "Grand Plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "Nipple-seed Plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "Ripple-seed Plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "Whiteman's-foot",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3189767/vernacularNames?limit=200"
+      },
+      {
+        "name": "Indianwheat",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "Indianwheat",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "Plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "Plantains",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantains",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantains",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "Indianwheat",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "Plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantains",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/3189767",
+      "retrieved_at": "2026-10-20T07:00:29.664945+00:00",
+      "sha256": "508bd8bf2fe7d8ce7ffa5d957b462396c8dd1eba724d55a2a089b26187991d63",
+      "bytes": 926
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Plantago+major&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:28.942470+00:00",
+      "sha256": "d064758e41b9cee8911b49bf969ff43eed23171544eceb7ec6fcc863552303fc",
+      "bytes": 5629
+    }
+  },
+  {
+    "id": "gbif:8208358",
+    "name": "Plantago lanceolata",
+    "scientific_name": "Plantago lanceolata L.",
+    "rank": "SPECIES",
+    "family": "Plantaginaceae",
+    "genus": "Plantago",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Plantago lanceolata",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/8208358"
+      },
+      {
+        "name": "Arnoglossum lanceolatum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5680082"
+      },
+      {
+        "name": "Arnoglossum lanceolatum ramosum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12377331"
+      },
+      {
+        "name": "Arnoglossum lanceolatum roseum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12269522"
+      },
+      {
+        "name": "Arnoglossum lanceolatum trinervium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12337146"
+      },
+      {
+        "name": "Lagopus lanceolatus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5680075"
+      },
+      {
+        "name": "Lagopus timbali",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5680074"
+      },
+      {
+        "name": "Plantago abyssinica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155808"
+      },
+      {
+        "name": "Plantago ambigua",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155796"
+      },
+      {
+        "name": "Plantago argentea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8190291"
+      },
+      {
+        "name": "Plantago attenuata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156517"
+      },
+      {
+        "name": "Plantago azorica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156342"
+      },
+      {
+        "name": "Plantago byzantina",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155671"
+      },
+      {
+        "name": "Plantago capensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8293614"
+      },
+      {
+        "name": "Plantago capitata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155462"
+      },
+      {
+        "name": "Plantago contorta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156335"
+      },
+      {
+        "name": "Plantago dalmatica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155998"
+      },
+      {
+        "name": "Plantago decumbens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7396031"
+      },
+      {
+        "name": "Plantago dubia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155682"
+      },
+      {
+        "name": "Plantago elata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7445963"
+      },
+      {
+        "name": "Plantago eriophora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155447"
+      },
+      {
+        "name": "Plantago eriopoda",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8073774"
+      },
+      {
+        "name": "Plantago flexuosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156412"
+      },
+      {
+        "name": "Plantago fontis-curvae",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156377"
+      },
+      {
+        "name": "Plantago fontiscurva",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9414413"
+      },
+      {
+        "name": "Plantago glabriflora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7594974"
+      },
+      {
+        "name": "Plantago glareosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156126"
+      },
+      {
+        "name": "Plantago glauca",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156117"
+      },
+      {
+        "name": "Plantago hirsuta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7629228"
+      },
+      {
+        "name": "Plantago hungarica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155425"
+      },
+      {
+        "name": "Plantago intermedia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7410858"
+      },
+      {
+        "name": "Plantago irrigua",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156459"
+      },
+      {
+        "name": "Plantago japonica yezomaritima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7604224"
+      },
+      {
+        "name": "Plantago kurdica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4156218"
+      },
+      {
+        "name": "Plantago lanata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8169494"
+      },
+      {
+        "name": "Plantago lanceifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7657050"
+      },
+      {
+        "name": "Plantago lanceolata bifurca",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12354432"
+      },
+      {
+        "name": "Plantago lanceolata coarctata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12350670"
+      },
+      {
+        "name": "Plantago lanceolata composita",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155980"
+      },
+      {
+        "name": "Plantago lanceolata dubia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155974"
+      },
+      {
+        "name": "Plantago lanceolata eriophora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12114636"
+      },
+      {
+        "name": "Plantago lanceolata lanceolata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7303099"
+      },
+      {
+        "name": "Plantago lanceolata lanuginosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7576429"
+      },
+      {
+        "name": "Plantago lanceolata macrostachya",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12348678"
+      },
+      {
+        "name": "Plantago lanceolata minor",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12120445"
+      },
+      {
+        "name": "Plantago lanceolata pleiocephala",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12327043"
+      },
+      {
+        "name": "Plantago lanceolata altissima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12066989"
+      },
+      {
+        "name": "Plantago lanceolata capitata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8362716"
+      },
+      {
+        "name": "Plantago lanceolata communis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7482275"
+      },
+      {
+        "name": "Plantago lanceolata elata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12104477"
+      },
+      {
+        "name": "Plantago lanceolata glareosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12077621"
+      },
+      {
+        "name": "Plantago lanceolata sphaerocephala",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11336181"
+      },
+      {
+        "name": "Plantago lanceolata sphaerostachya",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11016833"
+      },
+      {
+        "name": "Plantago lanceolata alpina",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12332616"
+      },
+      {
+        "name": "Plantago lanceolata angustifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9459838"
+      },
+      {
+        "name": "Plantago lanceolata bakeri",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12335226"
+      },
+      {
+        "name": "Plantago lanceolata capitellata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9308354"
+      },
+      {
+        "name": "Plantago lanceolata contigua",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7371307"
+      },
+      {
+        "name": "Plantago lanceolata erecta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10935090"
+      },
+      {
+        "name": "Plantago lanceolata eriophylla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4155964"
+      },
+      {
+        "name": "Plantago lanceolata graminifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12312399"
+      },
+      {
+        "name": "Plantago lanceolata humifusa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12087906"
+      },
+      {
+        "name": "Plantago lanceolata latifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12114049"
+      },
+      {
+        "name": "Plantago lanceolata major",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11934395"
+      },
+      {
+        "name": "Plantago lanceolata maritima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9620415"
+      },
+      {
+        "name": "Plantago lanceolata media",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12154339"
+      },
+      {
+        "name": "Plantago lanceolata mediterranea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7559337"
+      },
+      {
+        "name": "Plantago lanceolata minima",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11985799"
+      },
+      {
+        "name": "Plantago lanceolata montana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12320687"
+      },
+      {
+        "name": "buckhorn",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "buckhorn plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "English plantai",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "English plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "German Psyllium",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "Lamb's Tongue",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "lanceleaf Indianwheat",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "lanceleaf plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "Narrow -Eaved Plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "Narrow-Leaved Ribwort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "narrow-leaf plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "narrowleaf plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "ribgrass",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "ribwort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "Ribwort Plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "Ripplegrass",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "Small Plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "Wild Sago",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "lance-leaved plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "narrow leaf plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "narrow leaved plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "narrow-leaved plantain",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "rib-grass",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "ribleaf",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/8208358/vernacularNames?limit=200"
+      },
+      {
+        "name": "Indianwheat",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "Indianwheat",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "Plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "Plantains",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantains",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantains",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "Indianwheat",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "Plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantain",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      },
+      {
+        "name": "plantains",
+        "kind": "GENUS_VERNACULAR",
+        "genus_id": "gbif:3189695",
+        "url": "https://api.gbif.org/v1/species/3189695/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/8208358",
+      "retrieved_at": "2026-10-20T07:00:33.611671+00:00",
+      "sha256": "8dc10a561ee9b8bcd5b8a3a581c28eb4ae63cefd9e228b50270661bed8ab6b09",
+      "bytes": 941
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Plantago+lanceolata&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:32.841799+00:00",
+      "sha256": "e5cc5555728806b49d4ab0076d18b22ab48ff2f96f4a4a17c38ad4c752f0f249",
+      "bytes": 1141
+    }
+  },
+  {
+    "id": "gbif:7960979",
+    "name": "Urtica dioica",
+    "scientific_name": "Urtica dioica L.",
+    "rank": "SPECIES",
+    "family": "Urticaceae",
+    "genus": "Urtica",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Urtica dioica",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/7960979"
+      },
+      {
+        "name": "Urtica dioica eudioica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5670524"
+      },
+      {
+        "name": "Urtica dioica intermediate",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11293121"
+      },
+      {
+        "name": "Urtica dioica narrow-leaved",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11328837"
+      },
+      {
+        "name": "Urtica eckloniana flavovirens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11307232"
+      },
+      {
+        "name": "California nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      },
+      {
+        "name": "common nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      },
+      {
+        "name": "European nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      },
+      {
+        "name": "giant nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      },
+      {
+        "name": "nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      },
+      {
+        "name": "slender nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      },
+      {
+        "name": "stinging nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      },
+      {
+        "name": "tall nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      },
+      {
+        "name": "Big-sting Nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      },
+      {
+        "name": "Common Stinging Nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      },
+      {
+        "name": "Wild Nettle",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/7960979/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/7960979",
+      "retrieved_at": "2026-10-20T07:00:37.533915+00:00",
+      "sha256": "b2259567b2244eff2183cbddc26f722833046f5aa980fd3b0047a46b8dcfa276",
+      "bytes": 904
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Urtica+dioica&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:36.779959+00:00",
+      "sha256": "a9f9b835ce549251da2252adcc75a31d6afabd8c3ef15bea35ee60555fa299cb",
+      "bytes": 2230
+    }
+  },
+  {
+    "id": "gbif:10902460",
+    "name": "Salvia rosmarinus",
+    "scientific_name": "Salvia rosmarinus Spenn.",
+    "rank": "SPECIES",
+    "family": "Lamiaceae",
+    "genus": "Salvia",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Salvia rosmarinus",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/10902460"
+      },
+      {
+        "name": "Rosmarinus officinalis",
+        "kind": "INPUT_SYNONYM_MATCH",
+        "url": "https://api.gbif.org/v1/species/match?name=Rosmarinus+officinalis&kingdom=Plantae&verbose=true"
+      },
+      {
+        "name": "Rosmarinus angustifolius",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887884"
+      },
+      {
+        "name": "Rosmarinus aunieri",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887878"
+      },
+      {
+        "name": "Rosmarinus communis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887858"
+      },
+      {
+        "name": "Rosmarinus cyanocalyx",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887852"
+      },
+      {
+        "name": "Rosmarinus flexuosus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887817"
+      },
+      {
+        "name": "Rosmarinus latifolius",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887809"
+      },
+      {
+        "name": "Rosmarinus lavandulaceus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7307229"
+      },
+      {
+        "name": "Rosmarinus laxiflorus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8214655"
+      },
+      {
+        "name": "Rosmarinus laxiflorus reptans",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12341918"
+      },
+      {
+        "name": "Rosmarinus ligusticus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8348803"
+      },
+      {
+        "name": "Rosmarinus massiliensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887746"
+      },
+      {
+        "name": "Rosmarinus officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/2926634"
+      },
+      {
+        "name": "Rosmarinus officinalis laxiflorus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7561320"
+      },
+      {
+        "name": "Rosmarinus officinalis palaui",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7489250"
+      },
+      {
+        "name": "Rosmarinus officinalis valentinus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9614446"
+      },
+      {
+        "name": "Rosmarinus officinalis angustifolius",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7894119"
+      },
+      {
+        "name": "Rosmarinus officinalis angustissimus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7373237"
+      },
+      {
+        "name": "Rosmarinus officinalis argentatus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7752357"
+      },
+      {
+        "name": "Rosmarinus officinalis auratus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7940489"
+      },
+      {
+        "name": "Rosmarinus officinalis flexuosus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9461766"
+      },
+      {
+        "name": "Rosmarinus officinalis latifolius",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9496984"
+      },
+      {
+        "name": "Rosmarinus officinalis nutans",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8269051"
+      },
+      {
+        "name": "Rosmarinus officinalis prostratus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7700346"
+      },
+      {
+        "name": "Rosmarinus officinalis rigidus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8316933"
+      },
+      {
+        "name": "Rosmarinus officinalis serotinus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11051984"
+      },
+      {
+        "name": "Rosmarinus officinalis trogloditarum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8015638"
+      },
+      {
+        "name": "Rosmarinus officinalis vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7606119"
+      },
+      {
+        "name": "Rosmarinus palaui",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887680"
+      },
+      {
+        "name": "Rosmarinus perrietii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7518735"
+      },
+      {
+        "name": "Rosmarinus platyphyllus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887665"
+      },
+      {
+        "name": "Rosmarinus prostratus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12384764"
+      },
+      {
+        "name": "Rosmarinus rigidus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887647"
+      },
+      {
+        "name": "Rosmarinus serotinus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7819870"
+      },
+      {
+        "name": "Rosmarinus tenuifolius",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887636"
+      },
+      {
+        "name": "Rosmarinus lavandulaceus trogloditarum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3887761"
+      },
+      {
+        "name": "Salvia fasciculata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3902591"
+      },
+      {
+        "name": "Salvia rosmarinus palaui",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12332996"
+      },
+      {
+        "name": "Salvia rosmarinus valentina",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12326679"
+      },
+      {
+        "name": "Rosemary",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/10902460/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/10902460",
+      "retrieved_at": "2026-10-20T07:00:40.862006+00:00",
+      "sha256": "846135105ed12bcb1f80df794b581ec4047948427c535661e819e00a4b9976fd",
+      "bytes": 935
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Rosmarinus+officinalis&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:40.122381+00:00",
+      "sha256": "b3ed8f68f39303bbbd78507822bbb5b7c7ec6caa1ec536c6f249fdc0d74b6ee3",
+      "bytes": 591
+    }
+  },
+  {
+    "id": "gbif:5341442",
+    "name": "Thymus vulgaris",
+    "scientific_name": "Thymus vulgaris L.",
+    "rank": "SPECIES",
+    "family": "Lamiaceae",
+    "genus": "Thymus",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Thymus vulgaris",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/5341442"
+      },
+      {
+        "name": "Origanum thymus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3893742"
+      },
+      {
+        "name": "Thymus collinus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7915881"
+      },
+      {
+        "name": "Common Thyme",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341442/vernacularNames?limit=200"
+      },
+      {
+        "name": "English Thyme",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341442/vernacularNames?limit=200"
+      },
+      {
+        "name": "Garden Thyme",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341442/vernacularNames?limit=200"
+      },
+      {
+        "name": "Thyme",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341442/vernacularNames?limit=200"
+      },
+      {
+        "name": "common-thyme",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341442/vernacularNames?limit=200"
+      },
+      {
+        "name": "garden-thyme",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341442/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/5341442",
+      "retrieved_at": "2026-10-20T07:00:44.365863+00:00",
+      "sha256": "ea276fc532081841f886ebe35f731d53a0e58b38f62f6436402e5bd5ea1bbd7f",
+      "bytes": 908
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Thymus+vulgaris&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:43.592579+00:00",
+      "sha256": "5ef55bf14610c616ec4d5b20e8b2076d9dc1d48f11338b7f5c0f80757d648615",
+      "bytes": 2704
+    }
+  },
+  {
+    "id": "gbif:2888728",
+    "name": "Sambucus nigra",
+    "scientific_name": "Sambucus nigra L.",
+    "rank": "SPECIES",
+    "family": "Viburnaceae",
+    "genus": "Sambucus",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Sambucus nigra",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/2888728"
+      },
+      {
+        "name": "Sambucus alba",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3857069"
+      },
+      {
+        "name": "Sambucus arborescens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7793007"
+      },
+      {
+        "name": "Sambucus aurea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3857400"
+      },
+      {
+        "name": "Sambucus columnaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856812"
+      },
+      {
+        "name": "Sambucus dissecta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856733"
+      },
+      {
+        "name": "Sambucus elegans",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856618"
+      },
+      {
+        "name": "Sambucus floribunda",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7393240"
+      },
+      {
+        "name": "Sambucus florida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856562"
+      },
+      {
+        "name": "Sambucus graveolens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7543329"
+      },
+      {
+        "name": "Sambucus hirta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856355"
+      },
+      {
+        "name": "Sambucus leucocarpa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856134"
+      },
+      {
+        "name": "Sambucus linearis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856122"
+      },
+      {
+        "name": "Sambucus lucida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856092"
+      },
+      {
+        "name": "Sambucus medullosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856006"
+      },
+      {
+        "name": "Sambucus mexicana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8150423"
+      },
+      {
+        "name": "Sambucus monstrosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3855711"
+      },
+      {
+        "name": "Sambucus nigra alba",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11052565"
+      },
+      {
+        "name": "Sambucus nigra albomarmorata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3855612"
+      },
+      {
+        "name": "Sambucus nigra albovariegata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12105897"
+      },
+      {
+        "name": "Sambucus nigra aurea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12378025"
+      },
+      {
+        "name": "Sambucus nigra chlorocarpa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12342798"
+      },
+      {
+        "name": "Sambucus nigra dissecta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12310895"
+      },
+      {
+        "name": "Sambucus nigra heterophylla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12386218"
+      },
+      {
+        "name": "Sambucus nigra leucocarpa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12102483"
+      },
+      {
+        "name": "Sambucus nigra linearis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12355122"
+      },
+      {
+        "name": "Sambucus nigra luteomarmorata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3855495"
+      },
+      {
+        "name": "Sambucus nigra luteovariegata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12282103"
+      },
+      {
+        "name": "Sambucus nigra pendula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12337590"
+      },
+      {
+        "name": "Sambucus nigra porphyrophylla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3855427"
+      },
+      {
+        "name": "Sambucus nigra pyramidalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12308621"
+      },
+      {
+        "name": "Sambucus nigra pyramidata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12378839"
+      },
+      {
+        "name": "Sambucus nigra rotundifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10970919"
+      },
+      {
+        "name": "Sambucus nigra virescens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10952707"
+      },
+      {
+        "name": "Sambucus nigra viridis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/10994070"
+      },
+      {
+        "name": "Sambucus nigra fastigiata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12284444"
+      },
+      {
+        "name": "Sambucus nigra filifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12376072"
+      },
+      {
+        "name": "Sambucus nigra pendula-nova",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12305478"
+      },
+      {
+        "name": "Sambucus nigra vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12149421"
+      },
+      {
+        "name": "Sambucus nigra albida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12295408"
+      },
+      {
+        "name": "Sambucus nigra aureovariegata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12289559"
+      },
+      {
+        "name": "Sambucus nigra cannabinifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12330220"
+      },
+      {
+        "name": "Sambucus nigra decussata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9481601"
+      },
+      {
+        "name": "Sambucus nigra dimorphophylla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9477078"
+      },
+      {
+        "name": "Sambucus nigra mileri",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12294602"
+      },
+      {
+        "name": "Sambucus nigra nigra",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8077193"
+      },
+      {
+        "name": "Sambucus nigra pulla",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12298487"
+      },
+      {
+        "name": "Sambucus nigra variegata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12351961"
+      },
+      {
+        "name": "Sambucus nigra virens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11942210"
+      },
+      {
+        "name": "Sambucus pulverulenta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3857147"
+      },
+      {
+        "name": "Sambucus pyramidata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3857137"
+      },
+      {
+        "name": "Sambucus rotundifolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856514"
+      },
+      {
+        "name": "Sambucus virescens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856188"
+      },
+      {
+        "name": "Sambucus vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3856167"
+      },
+      {
+        "name": "elder",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200"
+      },
+      {
+        "name": "elderberry",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200"
+      },
+      {
+        "name": "European black elder",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200"
+      },
+      {
+        "name": "European black elderberry",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200"
+      },
+      {
+        "name": "European elderberry",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200"
+      },
+      {
+        "name": "Europen elder",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200"
+      },
+      {
+        "name": "black elderberry",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200"
+      },
+      {
+        "name": "common elderberry",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200"
+      },
+      {
+        "name": "Black Elder",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200"
+      },
+      {
+        "name": "West Indian elder",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2888728/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/2888728",
+      "retrieved_at": "2026-10-20T07:00:47.626541+00:00",
+      "sha256": "284dcdc2f1ad4e2b64ce5cec5f9b4c4b933c051929a979aa0fb1dd964d871d6d",
+      "bytes": 918
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Sambucus+nigra&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:46.884140+00:00",
+      "sha256": "028560b36677ecdc6a9010a673d99c13c512200c25e64ca8e32bc8589d615d08",
+      "bytes": 1686
+    }
+  },
+  {
+    "id": "gbif:5341501",
+    "name": "Melissa officinalis",
+    "scientific_name": "Melissa officinalis L.",
+    "rank": "SPECIES",
+    "family": "Lamiaceae",
+    "genus": "Melissa",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Melissa officinalis",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/5341501"
+      },
+      {
+        "name": "Faucibarba officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3896524"
+      },
+      {
+        "name": "Mutelia officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3904891"
+      },
+      {
+        "name": "Thymus melissa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/5606321"
+      },
+      {
+        "name": "balm",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200"
+      },
+      {
+        "name": "beebalm",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200"
+      },
+      {
+        "name": "common balm",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200"
+      },
+      {
+        "name": "lemonbalm",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200"
+      },
+      {
+        "name": "Melissa",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200"
+      },
+      {
+        "name": "garden balm",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200"
+      },
+      {
+        "name": "lemon balm",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200"
+      },
+      {
+        "name": "sweet balm",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200"
+      },
+      {
+        "name": "tea balm",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200"
+      },
+      {
+        "name": "bee herb",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5341501/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/5341501",
+      "retrieved_at": "2026-10-20T07:00:51.452555+00:00",
+      "sha256": "2dde40542b8b3c44af79039b9e08ab48afe028f1ae612852ca86777dfcb373c4",
+      "bytes": 913
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Melissa+officinalis&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:50.678893+00:00",
+      "sha256": "d7444e90a28579030458ad6befe4958247a0994691802d1abcc5fa350817a2c6",
+      "bytes": 560
+    }
+  },
+  {
+    "id": "gbif:2927305",
+    "name": "Lavandula angustifolia",
+    "scientific_name": "Lavandula angustifolia Mill.",
+    "rank": "SPECIES",
+    "family": "Lamiaceae",
+    "genus": "Lavandula",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Lavandula angustifolia",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/2927305"
+      },
+      {
+        "name": "Lavandula angustfolia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11307828"
+      },
+      {
+        "name": "Lavandula delphinensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8255519"
+      },
+      {
+        "name": "Lavandula fragrans",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7758631"
+      },
+      {
+        "name": "Lavandula vera ligustica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11240955"
+      },
+      {
+        "name": "English lavender",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927305/vernacularNames?limit=200"
+      },
+      {
+        "name": "Garden Lavender",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927305/vernacularNames?limit=200"
+      },
+      {
+        "name": "lavender",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927305/vernacularNames?limit=200"
+      },
+      {
+        "name": "Common Lavender",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927305/vernacularNames?limit=200"
+      },
+      {
+        "name": "English Lavendar",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2927305/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/2927305",
+      "retrieved_at": "2026-10-20T07:00:54.755728+00:00",
+      "sha256": "3e5775e563434f79aa4a412e5f64e18ddf08b41cc85f3eb689088a37f29576b8",
+      "bytes": 957
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Lavandula+angustifolia&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:53.994612+00:00",
+      "sha256": "8f8559ce8a9876d11b12198a2614ac2a60e3411dacb82caf3a45bd23748cc32f",
+      "bytes": 2315
+    }
+  },
+  {
+    "id": "gbif:2965732",
+    "name": "Glycyrrhiza glabra",
+    "scientific_name": "Glycyrrhiza glabra L.",
+    "rank": "SPECIES",
+    "family": "Fabaceae",
+    "genus": "Glycyrrhiza",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Glycyrrhiza glabra",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/2965732"
+      },
+      {
+        "name": "Glycyrrhiza alalensis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3965432"
+      },
+      {
+        "name": "Glycyrrhiza alaschanica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3979436"
+      },
+      {
+        "name": "Glycyrrhiza brachycarpa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3979421"
+      },
+      {
+        "name": "Glycyrrhiza echinata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8976344"
+      },
+      {
+        "name": "Glycyrrhiza glabra glandulifera",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/2965736"
+      },
+      {
+        "name": "Glycyrrhiza glabra asperula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11383646"
+      },
+      {
+        "name": "Glycyrrhiza glabra brachycarpa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11380347"
+      },
+      {
+        "name": "Glycyrrhiza glabra caduca",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3979365"
+      },
+      {
+        "name": "Glycyrrhiza glabra echinata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11385546"
+      },
+      {
+        "name": "Glycyrrhiza glabra glabra",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/2965740"
+      },
+      {
+        "name": "Glycyrrhiza glabra glandulosa",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3979357"
+      },
+      {
+        "name": "Glycyrrhiza glabra hispidula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11399210"
+      },
+      {
+        "name": "Glycyrrhiza glabra laxifoliolata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3979354"
+      },
+      {
+        "name": "Glycyrrhiza glabra pubescens",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9204628"
+      },
+      {
+        "name": "Glycyrrhiza glabra typica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/2965739"
+      },
+      {
+        "name": "Glycyrrhiza glabra violacea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/2965734"
+      },
+      {
+        "name": "Glycyrrhiza glandulifera",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/8004570"
+      },
+      {
+        "name": "Glycyrrhiza glandulifera parviflora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11386415"
+      },
+      {
+        "name": "Glycyrrhiza hirsuta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/2965738"
+      },
+      {
+        "name": "Glycyrrhiza hirsuta echinata",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11396737"
+      },
+      {
+        "name": "Glycyrrhiza hirsuta glandulifera",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11400213"
+      },
+      {
+        "name": "Glycyrrhiza laevis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3979294"
+      },
+      {
+        "name": "Glycyrrhiza michajloviana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3979264"
+      },
+      {
+        "name": "Glycyrrhiza nadezhinae",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3979255"
+      },
+      {
+        "name": "Glycyrrhiza officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3979245"
+      },
+      {
+        "name": "Glycyrrhiza pallida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/2965733"
+      },
+      {
+        "name": "Glycyrrhiza violacea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/2965737"
+      },
+      {
+        "name": "Glycyrrhiza vulgaris",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3979175"
+      },
+      {
+        "name": "Liquirita officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12112581"
+      },
+      {
+        "name": "Liquirita officinarum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12042418"
+      },
+      {
+        "name": "Liquiritia officinalis",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3977766"
+      },
+      {
+        "name": "Liquiritia officinarum",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3977761"
+      },
+      {
+        "name": "cultivated licorice",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2965732/vernacularNames?limit=200"
+      },
+      {
+        "name": "Drop",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2965732/vernacularNames?limit=200"
+      },
+      {
+        "name": "Liquorice",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2965732/vernacularNames?limit=200"
+      },
+      {
+        "name": "Liquorice Root",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2965732/vernacularNames?limit=200"
+      },
+      {
+        "name": "Sweetwood",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2965732/vernacularNames?limit=200"
+      },
+      {
+        "name": "licorice",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2965732/vernacularNames?limit=200"
+      },
+      {
+        "name": "licorice-root",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/2965732/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/2965732",
+      "retrieved_at": "2026-10-20T07:00:57.836537+00:00",
+      "sha256": "57e505b351e62a0e4a647d6aa09229e03ef2bf8844db0b56cdd3d7fbf0e2d93a",
+      "bytes": 922
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Glycyrrhiza+glabra&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:00:57.079952+00:00",
+      "sha256": "5185d5f32c924b2cb87ecf51af8660c2d5b6b013efcff2fa3250e228375707d9",
+      "bytes": 1123
+    }
+  },
+  {
+    "id": "gbif:5414995",
+    "name": "Digitalis purpurea",
+    "scientific_name": "Digitalis purpurea L.",
+    "rank": "SPECIES",
+    "family": "Plantaginaceae",
+    "genus": "Digitalis",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Digitalis purpurea",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/5414995"
+      },
+      {
+        "name": "Digitalis purpurea alba",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11227640"
+      },
+      {
+        "name": "Digitalis purpurea gloxiniiflora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/9461137"
+      },
+      {
+        "name": "Digitalis purpurea toletana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11238769"
+      },
+      {
+        "name": "Common foxglove",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5414995/vernacularNames?limit=200"
+      },
+      {
+        "name": "digitalis",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5414995/vernacularNames?limit=200"
+      },
+      {
+        "name": "foxglove",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5414995/vernacularNames?limit=200"
+      },
+      {
+        "name": "Purple foxglove",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5414995/vernacularNames?limit=200"
+      },
+      {
+        "name": "Fairy Cap",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/5414995/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/5414995",
+      "retrieved_at": "2026-10-20T07:01:01.379951+00:00",
+      "sha256": "b408fd2888603c2a692d0c79b7445c8d173243d68880a418160f9f3b919e92bf",
+      "bytes": 923
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Digitalis+purpurea&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:01:00.625091+00:00",
+      "sha256": "c070fd2d7c5a34b09179b198331cc395049bee9f4337e5740de19e7dbc18756f",
+      "bytes": 1120
+    }
+  },
+  {
+    "id": "gbif:3121319",
+    "name": "Artemisia absinthium",
+    "scientific_name": "Artemisia absinthium L.",
+    "rank": "SPECIES",
+    "family": "Asteraceae",
+    "genus": "Artemisia",
+    "status": "ACCEPTED",
+    "aliases": [
+      {
+        "name": "Artemisia absinthium",
+        "kind": "ACCEPTED_NAME",
+        "url": "https://www.gbif.org/species/3121319"
+      },
+      {
+        "name": "Absinthium bipedale",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121322"
+      },
+      {
+        "name": "Absinthium majus",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121328"
+      },
+      {
+        "name": "Absinthium officinale",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121330"
+      },
+      {
+        "name": "Absinthium vulgare",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121326"
+      },
+      {
+        "name": "Artemisia absinthia",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121324"
+      },
+      {
+        "name": "Artemisia absinthium argentea",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/12318464"
+      },
+      {
+        "name": "Artemisia absinthium contracta",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/11974864"
+      },
+      {
+        "name": "Artemisia absinthium absinthium",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4273886"
+      },
+      {
+        "name": "Artemisia absinthium insipida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4273883"
+      },
+      {
+        "name": "Artemisia absinthium inspida",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/4926258"
+      },
+      {
+        "name": "Artemisia arborescens rehan",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6292304"
+      },
+      {
+        "name": "Artemisia arborescens cupaniana",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/6292305"
+      },
+      {
+        "name": "Artemisia baldaccii",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121327"
+      },
+      {
+        "name": "Artemisia doonense",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121325"
+      },
+      {
+        "name": "Artemisia inodora",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121321"
+      },
+      {
+        "name": "Artemisia kulbadica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121644"
+      },
+      {
+        "name": "Artemisia pendula",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121320"
+      },
+      {
+        "name": "Artemisia rehan",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/3121323"
+      },
+      {
+        "name": "Artemisia rhaetica",
+        "kind": "SYNONYM",
+        "url": "https://www.gbif.org/species/7771226"
+      },
+      {
+        "name": "absinth sagewort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "absinth wormwood",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "absinthe",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "absinthe wormwood",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "absinthium",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "Common Sagewort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "Common wormwood",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "Wormwood",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "Wormwood [plant]",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "absinthe sagewort",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "common-wormwood",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "Lad's love",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      },
+      {
+        "name": "Old man",
+        "kind": "VERNACULAR",
+        "url": "https://api.gbif.org/v1/species/3121319/vernacularNames?limit=200"
+      }
+    ],
+    "dataset_id": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
+    "licence": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "provenance": {
+      "url": "https://api.gbif.org/v1/species/3121319",
+      "retrieved_at": "2026-10-20T07:01:04.665047+00:00",
+      "sha256": "fbf73df49c754199b9d41aef60351bda2a0076a66398c3d158d3dda31af7f1ad",
+      "bytes": 941
+    },
+    "match_provenance": {
+      "url": "https://api.gbif.org/v1/species/match?name=Artemisia+absinthium&kingdom=Plantae&verbose=true",
+      "retrieved_at": "2026-10-20T07:01:03.897437+00:00",
+      "sha256": "caaa5471a995efe3513b5001dcd7a82f92cd7beb60963fc331118cf3f2313610",
+      "bytes": 2331
+    }
+  }
+]

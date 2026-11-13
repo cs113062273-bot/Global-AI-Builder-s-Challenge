@@ -1,0 +1,427 @@
+{
+ "tier": "AI_ASSEMBLED_FROM_PUBLISHED_REVIEWS",
+ "frozen": "2026-11-02",
+ "rule": "Pairs and expected directions were written before any rule was tuned against them; the split is a fixed hash. Tune on dev only. Expected reflects the cited evidence synthesis or landmark trial; not expert-adjudicated.",
+ "pairs": [
+  {
+   "species": "Hypericum perforatum",
+   "condition_id": "condition:depression",
+   "expected": "BENEFIT",
+   "basis": "Linde 2008 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Tanacetum parthenium",
+   "condition_id": "condition:headache",
+   "expected": "MIXED",
+   "basis": "Wider 2015 Cochrane",
+   "split": "held_out"
+  },
+  {
+   "species": "Mentha piperita",
+   "condition_id": "condition:digestive_symptoms",
+   "expected": "BENEFIT",
+   "basis": "Ford 2008 BMJ; irritable bowel",
+   "split": "held_out"
+  },
+  {
+   "species": "Zingiber officinale",
+   "condition_id": "condition:nausea_vomiting",
+   "expected": "BENEFIT",
+   "basis": "Viljoen 2014 Nutr J",
+   "split": "held_out"
+  },
+  {
+   "species": "Valeriana officinalis",
+   "condition_id": "condition:sleep",
+   "expected": "MIXED",
+   "basis": "Fernandez-San-Martin 2010 Sleep Med",
+   "split": "dev"
+  },
+  {
+   "species": "Allium sativum",
+   "condition_id": "condition:heart",
+   "expected": "BENEFIT",
+   "basis": "Ried 2008 BMC Cardiovasc Disord; blood pressure",
+   "split": "dev"
+  },
+  {
+   "species": "Salvia officinalis",
+   "condition_id": "condition:oral_throat_care",
+   "expected": "BENEFIT",
+   "basis": "Hubbert 2006 Eur J Med Res; acute pharyngitis",
+   "split": "held_out"
+  },
+  {
+   "species": "Salvia officinalis",
+   "condition_id": "condition:menstrual",
+   "expected": "BENEFIT",
+   "basis": "Bommer 2011 Adv Ther; hot flushes",
+   "split": "held_out"
+  },
+  {
+   "species": "Salvia officinalis",
+   "condition_id": "condition:memory_cognition",
+   "expected": "BENEFIT",
+   "basis": "Akhondzadeh 2003 J Clin Pharm Ther",
+   "split": "dev"
+  },
+  {
+   "species": "Thymus vulgaris",
+   "condition_id": "condition:cough",
+   "expected": "BENEFIT",
+   "basis": "Kemmerich 2006 Arzneimittelforschung",
+   "split": "dev"
+  },
+  {
+   "species": "Matricaria chamomilla",
+   "condition_id": "condition:anxiety",
+   "expected": "BENEFIT",
+   "basis": "Amsterdam 2009 J Clin Psychopharmacol",
+   "split": "dev"
+  },
+  {
+   "species": "Lavandula angustifolia",
+   "condition_id": "condition:anxiety",
+   "expected": "BENEFIT",
+   "basis": "Kasper 2010 Int Clin Psychopharmacol",
+   "split": "dev"
+  },
+  {
+   "species": "Vaccinium macrocarpon",
+   "condition_id": "condition:urinary",
+   "expected": "BENEFIT",
+   "basis": "Williams 2023 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Serenoa repens",
+   "condition_id": "condition:urinary",
+   "expected": "NO_BENEFIT",
+   "basis": "Tacklind 2012 Cochrane",
+   "split": "held_out"
+  },
+  {
+   "species": "Aesculus hippocastanum",
+   "condition_id": "condition:dropsy_oedema",
+   "expected": "BENEFIT",
+   "basis": "Pittler 2012 Cochrane",
+   "split": "held_out"
+  },
+  {
+   "species": "Petasites hybridus",
+   "condition_id": "condition:headache",
+   "expected": "BENEFIT",
+   "basis": "Lipton 2004 Neurology",
+   "split": "dev"
+  },
+  {
+   "species": "Crataegus monogyna",
+   "condition_id": "condition:heart",
+   "expected": "BENEFIT",
+   "basis": "Pittler 2008 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Ginkgo biloba",
+   "condition_id": "condition:memory_cognition",
+   "expected": "MIXED",
+   "basis": "Birks 2009 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Actaea racemosa",
+   "condition_id": "condition:menstrual",
+   "expected": "MIXED",
+   "basis": "Leach 2012 Cochrane",
+   "split": "held_out"
+  },
+  {
+   "species": "Silybum marianum",
+   "condition_id": "condition:liver_jaundice",
+   "expected": "MIXED",
+   "basis": "Rambaldi 2007 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Aloe vera",
+   "condition_id": "condition:burns",
+   "expected": "MIXED",
+   "basis": "Dat 2012 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Curcuma longa",
+   "condition_id": "condition:joint_gout",
+   "expected": "BENEFIT",
+   "basis": "Daily 2016 J Med Food",
+   "split": "held_out"
+  },
+  {
+   "species": "Harpagophytum procumbens",
+   "condition_id": "condition:joint_gout",
+   "expected": "BENEFIT",
+   "basis": "Gagnier 2016 Spine",
+   "split": "dev"
+  },
+  {
+   "species": "Salix alba",
+   "condition_id": "condition:joint_gout",
+   "expected": "BENEFIT",
+   "basis": "Chrubasik 2000 Am J Med",
+   "split": "held_out"
+  },
+  {
+   "species": "Arnica montana",
+   "condition_id": "condition:joint_gout",
+   "expected": "MIXED",
+   "basis": "Widrig 2007 Rheumatol Int",
+   "split": "held_out"
+  },
+  {
+   "species": "Symphytum officinale",
+   "condition_id": "condition:pain",
+   "expected": "BENEFIT",
+   "basis": "Giannetti 2010 Br J Sports Med",
+   "split": "dev"
+  },
+  {
+   "species": "Pelargonium sidoides",
+   "condition_id": "condition:respiratory",
+   "expected": "BENEFIT",
+   "basis": "Timmer 2013 Cochrane",
+   "split": "held_out"
+  },
+  {
+   "species": "Hedera helix",
+   "condition_id": "condition:cough",
+   "expected": "BENEFIT",
+   "basis": "Holzinger 2011 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Senna alexandrina",
+   "condition_id": "condition:constipation",
+   "expected": "BENEFIT",
+   "basis": "Kinnunen 1993 Pharmacology",
+   "split": "held_out"
+  },
+  {
+   "species": "Plantago ovata",
+   "condition_id": "condition:constipation",
+   "expected": "BENEFIT",
+   "basis": "McRorie 1998 Aliment Pharmacol Ther",
+   "split": "held_out"
+  },
+  {
+   "species": "Capsicum annuum",
+   "condition_id": "condition:pain",
+   "expected": "BENEFIT",
+   "basis": "Derry 2017 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Melissa officinalis",
+   "condition_id": "condition:anxiety",
+   "expected": "BENEFIT",
+   "basis": "Ghazizadeh 2021 Phytother Res",
+   "split": "dev"
+  },
+  {
+   "species": "Urtica dioica",
+   "condition_id": "condition:urinary",
+   "expected": "BENEFIT",
+   "basis": "Safarinejad 2005 J Herb Pharmacother",
+   "split": "dev"
+  },
+  {
+   "species": "Viscum album",
+   "condition_id": "condition:cancer",
+   "expected": "MIXED",
+   "basis": "Horneber 2008 Cochrane",
+   "split": "held_out"
+  },
+  {
+   "species": "Oenothera biennis",
+   "condition_id": "condition:skin",
+   "expected": "NO_BENEFIT",
+   "basis": "Bamford 2013 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Vitex agnus-castus",
+   "condition_id": "condition:menstrual",
+   "expected": "BENEFIT",
+   "basis": "Schellenberg 2001 BMJ",
+   "split": "held_out"
+  },
+  {
+   "species": "Echinacea purpurea",
+   "condition_id": "condition:respiratory",
+   "expected": "MIXED",
+   "basis": "Karsch-Volk 2014 Cochrane",
+   "split": "held_out"
+  },
+  {
+   "species": "Piper methysticum",
+   "condition_id": "condition:anxiety",
+   "expected": "BENEFIT",
+   "basis": "Pittler 2003 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Cynara scolymus",
+   "condition_id": "condition:digestive_symptoms",
+   "expected": "BENEFIT",
+   "basis": "Holtmann 2003 Aliment Pharmacol Ther",
+   "split": "held_out"
+  },
+  {
+   "species": "Trigonella foenum-graecum",
+   "condition_id": "condition:diabetes",
+   "expected": "BENEFIT",
+   "basis": "Neelakantan 2014 Nutr J",
+   "split": "held_out"
+  },
+  {
+   "species": "Cinnamomum verum",
+   "condition_id": "condition:diabetes",
+   "expected": "MIXED",
+   "basis": "Leach 2012 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Panax ginseng",
+   "condition_id": "condition:memory_cognition",
+   "expected": "MIXED",
+   "basis": "Geng 2010 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Allium sativum",
+   "condition_id": "condition:respiratory",
+   "expected": "MIXED",
+   "basis": "Lissiman 2014 Cochrane",
+   "split": "held_out"
+  },
+  {
+   "species": "Melaleuca alternifolia",
+   "condition_id": "condition:skin",
+   "expected": "BENEFIT",
+   "basis": "Enshaieh 2007 Indian J Dermatol Venereol Leprol",
+   "split": "dev"
+  },
+  {
+   "species": "Calendula officinalis",
+   "condition_id": "condition:skin",
+   "expected": "BENEFIT",
+   "basis": "Pommier 2004 J Clin Oncol",
+   "split": "dev"
+  },
+  {
+   "species": "Foeniculum vulgare",
+   "condition_id": "condition:digestive_symptoms",
+   "expected": "BENEFIT",
+   "basis": "Alexandrovich 2003 Altern Ther Health Med",
+   "split": "dev"
+  },
+  {
+   "species": "Foeniculum vulgare",
+   "condition_id": "condition:menstrual",
+   "expected": "BENEFIT",
+   "basis": "Omidvar 2012 J Ayurveda Integr Med",
+   "split": "held_out"
+  },
+  {
+   "species": "Nigella sativa",
+   "condition_id": "condition:respiratory",
+   "expected": "BENEFIT",
+   "basis": "Koshak 2017 Phytother Res",
+   "split": "dev"
+  },
+  {
+   "species": "Crocus sativus",
+   "condition_id": "condition:depression",
+   "expected": "BENEFIT",
+   "basis": "Lopresti 2014 Hum Psychopharmacol",
+   "split": "dev"
+  },
+  {
+   "species": "Rosmarinus officinalis",
+   "condition_id": "condition:memory_cognition",
+   "expected": "BENEFIT",
+   "basis": "Pengelly 2012 J Med Food",
+   "split": "held_out"
+  },
+  {
+   "species": "Achillea millefolium",
+   "condition_id": "condition:wounds",
+   "expected": "BENEFIT",
+   "basis": "Hajhashemi 2018 Avicenna J Phytomed",
+   "split": "dev"
+  },
+  {
+   "species": "Glycyrrhiza glabra",
+   "condition_id": "condition:digestive_symptoms",
+   "expected": "BENEFIT",
+   "basis": "Raveendra 2012 Evid Based Complement Alternat Med",
+   "split": "held_out"
+  },
+  {
+   "species": "Cannabis sativa",
+   "condition_id": "condition:pain",
+   "expected": "MIXED",
+   "basis": "Mucke 2018 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Ginkgo biloba",
+   "condition_id": "condition:ear",
+   "expected": "NO_BENEFIT",
+   "basis": "Hilton 2013 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Vaccinium myrtillus",
+   "condition_id": "condition:eye",
+   "expected": "MIXED",
+   "basis": "Canter 2004 Surv Ophthalmol",
+   "split": "held_out"
+  },
+  {
+   "species": "Hypericum perforatum",
+   "condition_id": "condition:wounds",
+   "expected": "BENEFIT",
+   "basis": "Samadi 2010 Phytomedicine",
+   "split": "dev"
+  },
+  {
+   "species": "Linum usitatissimum",
+   "condition_id": "condition:heart",
+   "expected": "BENEFIT",
+   "basis": "Khalesi 2015 Eur J Nutr",
+   "split": "held_out"
+  },
+  {
+   "species": "Ricinus communis",
+   "condition_id": "condition:childbirth_lactation",
+   "expected": "MIXED",
+   "basis": "Kelly 2013 Cochrane",
+   "split": "dev"
+  },
+  {
+   "species": "Rubus idaeus",
+   "condition_id": "condition:childbirth_lactation",
+   "expected": "NO_BENEFIT",
+   "basis": "Simpson 2001 J Midwifery Womens Health",
+   "split": "held_out"
+  },
+  {
+   "species": "Trifolium pratense",
+   "condition_id": "condition:menstrual",
+   "expected": "MIXED",
+   "basis": "Lethaby 2013 Cochrane",
+   "split": "dev"
+  }
+ ]
+}

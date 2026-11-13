@@ -1,0 +1,714 @@
+{
+  "created_at": "2026-10-20T12:25:18.095848+00:00",
+  "service": "GBIF species search, backbone dataset, qField=VERNACULAR, kingdom Plantae, ACCEPTED species",
+  "selection": "First result with an English (or unlabelled) vernacular equal to the heading after normalization, or its singular",
+  "responses": {
+    "fernie-3": {
+      "query": "ANISEED",
+      "count": 8,
+      "top_result": "Boronia crenulata",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=aniseed&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:23:58.819546+00:00"
+    },
+    "fernie-8": {
+      "query": "BARBERRY",
+      "count": 53,
+      "top_result": "Berberis manipurana",
+      "exact_vernacular_species": {
+        "key": 3981866,
+        "canonicalName": "Berberis baluchistanica",
+        "genus": "Berberis",
+        "family": "Berberidaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=barberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:00.338919+00:00"
+    },
+    "fernie-10": {
+      "query": "BASIL",
+      "count": 38,
+      "top_result": "Ocimum basilicum",
+      "exact_vernacular_species": {
+        "key": 2927096,
+        "canonicalName": "Ocimum basilicum",
+        "genus": "Ocimum",
+        "family": "Lamiaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=basil&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:01.921723+00:00"
+    },
+    "fernie-12": {
+      "query": "BLACKBERRY",
+      "count": 127,
+      "top_result": "Rubus audax",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=blackberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:03.205900+00:00"
+    },
+    "fernie-14": {
+      "query": "BROOM",
+      "count": 176,
+      "top_result": "Lepidospartum squamatum",
+      "exact_vernacular_species": {
+        "key": 5354656,
+        "canonicalName": "Cytisus scoparius",
+        "genus": "Cytisus",
+        "family": "Fabaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=broom&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:04.625615+00:00"
+    },
+    "fernie-17": {
+      "query": "BUTTERCUP",
+      "count": 250,
+      "top_result": "Ranunculus hispidus",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=buttercup&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:05.843446+00:00"
+    },
+    "fernie-25": {
+      "query": "CHERRY",
+      "count": 194,
+      "top_result": "Quercus pagoda",
+      "exact_vernacular_species": {
+        "key": 3764285,
+        "canonicalName": "Pseudolmedia glabrata",
+        "genus": "Pseudolmedia",
+        "family": "Moraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=cherry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:07.112325+00:00"
+    },
+    "fernie-28": {
+      "query": "CLOVER",
+      "count": 382,
+      "top_result": "Goodia lotifolia",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=clover&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:08.520036+00:00"
+    },
+    "fernie-35": {
+      "query": "CUMIN",
+      "count": 14,
+      "top_result": "Lagoecia cuminoides",
+      "exact_vernacular_species": {
+        "key": 3034775,
+        "canonicalName": "Cuminum cyminum",
+        "genus": "Cuminum",
+        "family": "Apiaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=cumin&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:09.785221+00:00"
+    },
+    "fernie-40": {
+      "query": "DATE",
+      "count": 21,
+      "top_result": "Fadogia homblei",
+      "exact_vernacular_species": {
+        "key": 6109699,
+        "canonicalName": "Phoenix dactylifera",
+        "genus": "Phoenix",
+        "family": "Arecaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=date&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:11.182071+00:00"
+    },
+    "fernie-41": {
+      "query": "DILL",
+      "count": 6,
+      "top_result": "Argyranthemum foeniculum",
+      "exact_vernacular_species": {
+        "key": 3034646,
+        "canonicalName": "Anethum graveolens",
+        "genus": "Anethum",
+        "family": "Apiaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=dill&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:12.327366+00:00"
+    },
+    "fernie-44": {
+      "query": "ELECAMPANE",
+      "count": 4,
+      "top_result": "Inula racemosa",
+      "exact_vernacular_species": {
+        "key": 8661547,
+        "canonicalName": "Duhaldea cappa",
+        "genus": "Duhaldea",
+        "family": "Asteraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=elecampane&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:13.435272+00:00"
+    },
+    "fernie-48": {
+      "query": "FEVERFEW",
+      "count": 8,
+      "top_result": "Parthenium alpinum",
+      "exact_vernacular_species": {
+        "key": 3118430,
+        "canonicalName": "Tanacetum parthenium",
+        "genus": "Tanacetum",
+        "family": "Asteraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=feverfew&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:14.656001+00:00"
+    },
+    "fernie-50": {
+      "query": "FLAX",
+      "count": 121,
+      "top_result": "Leptosiphon liniflorus",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=flax&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:16.110412+00:00"
+    },
+    "fernie-51": {
+      "query": "FOXGLOVE",
+      "count": 76,
+      "top_result": "Digitalis ferruginea",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=foxglove&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:17.366388+00:00"
+    },
+    "fernie-52": {
+      "query": "FUMITORY",
+      "count": 24,
+      "top_result": "Fumaria reuteri",
+      "exact_vernacular_species": {
+        "key": 5530883,
+        "canonicalName": "Fumaria densiflora",
+        "genus": "Fumaria",
+        "family": "Papaveraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=fumitory&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:18.670617+00:00"
+    },
+    "fernie-53": {
+      "query": "GOOSEBERRY",
+      "count": 62,
+      "top_result": "Heuchera grossulariifolia",
+      "exact_vernacular_species": {
+        "key": 5381567,
+        "canonicalName": "Phyllanthus acidus",
+        "genus": "Phyllanthus",
+        "family": "Phyllanthaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=gooseberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:20.142865+00:00"
+    },
+    "fernie-55": {
+      "query": "GOOSEGRASS",
+      "count": 9,
+      "top_result": "Acrachne racemosa",
+      "exact_vernacular_species": {
+        "key": 2703234,
+        "canonicalName": "Acrachne racemosa",
+        "genus": "Acrachne",
+        "family": "Poaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=goosegrass&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:21.331525+00:00"
+    },
+    "fernie-60": {
+      "query": "HOP",
+      "count": 56,
+      "top_result": "Dodonaea stenozyga",
+      "exact_vernacular_species": {
+        "key": 2984535,
+        "canonicalName": "Humulus lupulus",
+        "genus": "Humulus",
+        "family": "Cannabaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=hop&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:22.921378+00:00"
+    },
+    "fernie-62": {
+      "query": "JOHN'S WORT",
+      "count": 95,
+      "top_result": "Hypericum theodori",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=john%27s+wort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:24.755742+00:00"
+    },
+    "fernie-65": {
+      "query": "LEMON",
+      "count": 89,
+      "top_result": "Madia citriodora",
+      "exact_vernacular_species": {
+        "key": 7647136,
+        "canonicalName": "Citrus limon",
+        "genus": "Citrus",
+        "family": "Rutaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=lemon&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:26.027571+00:00"
+    },
+    "fernie-67": {
+      "query": "LETTUCE",
+      "count": 91,
+      "top_result": "Micranthes micranthidifolia",
+      "exact_vernacular_species": {
+        "key": 7403263,
+        "canonicalName": "Lactuca sativa",
+        "genus": "Lactuca",
+        "family": "Asteraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=lettuce&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:27.545691+00:00"
+    },
+    "fernie-70": {
+      "query": "MARIGOLD",
+      "count": 66,
+      "top_result": "Navarretia tagetina",
+      "exact_vernacular_species": {
+        "key": 3088488,
+        "canonicalName": "Tagetes erecta",
+        "genus": "Tagetes",
+        "family": "Asteraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=marigold&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:29.180859+00:00"
+    },
+    "fernie-71": {
+      "query": "MARJORAM",
+      "count": 10,
+      "top_result": "Origanum majoricum",
+      "exact_vernacular_species": {
+        "key": 2926615,
+        "canonicalName": "Origanum majorana",
+        "genus": "Origanum",
+        "family": "Lamiaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=marjoram&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:30.748159+00:00"
+    },
+    "fernie-74": {
+      "query": "MULBERRY",
+      "count": 37,
+      "top_result": "Morus microphylla",
+      "exact_vernacular_species": {
+        "key": 5569978,
+        "canonicalName": "Morus indica",
+        "genus": "Morus",
+        "family": "Moraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=mulberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:32.231789+00:00"
+    },
+    "fernie-75": {
+      "query": "MULLEIN",
+      "count": 40,
+      "top_result": "Verbascum spurium",
+      "exact_vernacular_species": {
+        "key": 11973719,
+        "canonicalName": "Verbascum spurium",
+        "genus": "Verbascum",
+        "family": "Scrophulariaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=mullein&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:33.712241+00:00"
+    },
+    "fernie-77": {
+      "query": "MUSTARD",
+      "count": 112,
+      "top_result": "Athysanus unilateralis",
+      "exact_vernacular_species": {
+        "key": 3042837,
+        "canonicalName": "Brassica cretica",
+        "genus": "Brassica",
+        "family": "Brassicaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=mustard&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:35.207183+00:00"
+    },
+    "fernie-83": {
+      "query": "PARSNIP",
+      "count": 40,
+      "top_result": "Eriogonum heracleoides",
+      "exact_vernacular_species": {
+        "key": 8262702,
+        "canonicalName": "Pastinaca sativa",
+        "genus": "Pastinaca",
+        "family": "Apiaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=parsnip&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:36.704486+00:00"
+    },
+    "fernie-84": {
+      "query": "PEA AND BEAN",
+      "count": 0,
+      "top_result": null,
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=pea+and+bean&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:37.483829+00:00"
+    },
+    "fernie-85": {
+      "query": "PEACH",
+      "count": 34,
+      "top_result": "Salix amygdaloides",
+      "exact_vernacular_species": {
+        "key": 8149923,
+        "canonicalName": "Prunus persica",
+        "genus": "Prunus",
+        "family": "Rosaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=peach&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:38.952655+00:00"
+    },
+    "fernie-92": {
+      "query": "POPPY",
+      "count": 127,
+      "top_result": "Callirhoe scabriuscula",
+      "exact_vernacular_species": {
+        "key": 2888461,
+        "canonicalName": "Papaver strigosum",
+        "genus": "Papaver",
+        "family": "Papaveraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=poppy&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:40.435584+00:00"
+    },
+    "fernie-94": {
+      "query": "PRIMROSE",
+      "count": 221,
+      "top_result": "Ludwigia linearis",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=primrose&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:41.725919+00:00"
+    },
+    "fernie-95": {
+      "query": "QUINCE",
+      "count": 18,
+      "top_result": "Dahlgrenodendron natalense",
+      "exact_vernacular_species": {
+        "key": 5362215,
+        "canonicalName": "Cydonia oblonga",
+        "genus": "Cydonia",
+        "family": "Rosaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=quince&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:42.977861+00:00"
+    },
+    "fernie-96": {
+      "query": "RADISH",
+      "count": 6,
+      "top_result": "Raphanus sativus",
+      "exact_vernacular_species": {
+        "key": 7678610,
+        "canonicalName": "Raphanus sativus",
+        "genus": "Raphanus",
+        "family": "Brassicaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=radish&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:44.223703+00:00"
+    },
+    "fernie-97": {
+      "query": "RAGWORT",
+      "count": 209,
+      "top_result": "Packera crocata",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=ragwort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:45.455008+00:00"
+    },
+    "fernie-98": {
+      "query": "RASPBERRY",
+      "count": 54,
+      "top_result": "Rubus aliceae",
+      "exact_vernacular_species": {
+        "key": 2993094,
+        "canonicalName": "Rubus idaeus",
+        "genus": "Rubus",
+        "family": "Rosaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=raspberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:47.085186+00:00"
+    },
+    "fernie-101": {
+      "query": "ROSEMARY",
+      "count": 40,
+      "top_result": "Poliomintha incana",
+      "exact_vernacular_species": {
+        "key": 3875106,
+        "canonicalName": "Phylica polifolia",
+        "genus": "Phylica",
+        "family": "Rhamnaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=rosemary&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:48.316673+00:00"
+    },
+    "fernie-105": {
+      "query": "SAVIN",
+      "count": 4,
+      "top_result": "Diphasiastrum sabinifolium",
+      "exact_vernacular_species": {
+        "key": 7963890,
+        "canonicalName": "Juniperus sabina",
+        "genus": "Juniperus",
+        "family": "Cupressaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=savin&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:49.302706+00:00"
+    },
+    "fernie-110": {
+      "query": "SKULLCAP",
+      "count": 82,
+      "top_result": "Scutellaria glabriuscula",
+      "exact_vernacular_species": {
+        "key": 5341369,
+        "canonicalName": "Scutellaria wrightii",
+        "genus": "Scutellaria",
+        "family": "Lamiaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=skullcap&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:50.496735+00:00"
+    },
+    "fernie-112": {
+      "query": "SOAPWORT",
+      "count": 14,
+      "top_result": "Saponaria jagelii",
+      "exact_vernacular_species": {
+        "key": 3812436,
+        "canonicalName": "Saponaria jagelii",
+        "genus": "Saponaria",
+        "family": "Caryophyllaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=soapwort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:51.852809+00:00"
+    },
+    "fernie-113": {
+      "query": "SOLOMON'S SEAL",
+      "count": 32,
+      "top_result": "Drymophila cyanocarpa",
+      "exact_vernacular_species": {
+        "key": 2770039,
+        "canonicalName": "Polygonatum biflorum",
+        "genus": "Polygonatum",
+        "family": "Asparagaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=solomon%27s+seal&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:53.269297+00:00"
+    },
+    "fernie-116": {
+      "query": "SPINACH",
+      "count": 36,
+      "top_result": "Trianthema triquetrum",
+      "exact_vernacular_species": {
+        "key": 3083504,
+        "canonicalName": "Basella alba",
+        "genus": "Basella",
+        "family": "Basellaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=spinach&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:54.898350+00:00"
+    },
+    "fernie-118": {
+      "query": "STITCHWORT",
+      "count": 47,
+      "top_result": "Mononeuria muscorum",
+      "exact_vernacular_species": {
+        "key": 5384604,
+        "canonicalName": "Stellaria media",
+        "genus": "Stellaria",
+        "family": "Caryophyllaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=stitchwort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:56.353347+00:00"
+    },
+    "fernie-119": {
+      "query": "STRAWBERRY",
+      "count": 75,
+      "top_result": "Rubus pedatus",
+      "exact_vernacular_species": {
+        "key": 3029912,
+        "canonicalName": "Fragaria ananassa",
+        "genus": "Fragaria",
+        "family": "Rosaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=strawberry&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:57.924939+00:00"
+    },
+    "fernie-120": {
+      "query": "SUCCORY",
+      "count": 4,
+      "top_result": "Arnoseris minima",
+      "exact_vernacular_species": {
+        "key": 5392252,
+        "canonicalName": "Cichorium intybus",
+        "genus": "Cichorium",
+        "family": "Asteraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=succory&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:24:59.180703+00:00"
+    },
+    "fernie-122": {
+      "query": "SUNFLOWER",
+      "count": 114,
+      "top_result": "Tithonia thurberi",
+      "exact_vernacular_species": {
+        "key": 7793397,
+        "canonicalName": "Osteospermum spinescens",
+        "genus": "Osteospermum",
+        "family": "Asteraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=sunflower&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:00.407660+00:00"
+    },
+    "fernie-124": {
+      "query": "TARRAGON",
+      "count": 2,
+      "top_result": "Artemisia dracunculus",
+      "exact_vernacular_species": {
+        "key": 3121581,
+        "canonicalName": "Artemisia dracunculus",
+        "genus": "Artemisia",
+        "family": "Asteraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=tarragon&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:01.361070+00:00"
+    },
+    "fernie-126": {
+      "query": "THYME",
+      "count": 90,
+      "top_result": "Lechea minor",
+      "exact_vernacular_species": {
+        "key": 5341442,
+        "canonicalName": "Thymus vulgaris",
+        "genus": "Thymus",
+        "family": "Lamiaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=thyme&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:02.873606+00:00"
+    },
+    "fernie-127": {
+      "query": "TOADFLAX",
+      "count": 54,
+      "top_result": "Nuttallanthus canadensis",
+      "exact_vernacular_species": {
+        "key": 3172134,
+        "canonicalName": "Nuttallanthus canadensis",
+        "genus": "Nuttallanthus",
+        "family": "Plantaginaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=toadflax&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:04.380239+00:00"
+    },
+    "fernie-128": {
+      "query": "TORMENTIL",
+      "count": 4,
+      "top_result": "Potentilla erecta",
+      "exact_vernacular_species": {
+        "key": 5365576,
+        "canonicalName": "Potentilla erecta",
+        "genus": "Potentilla",
+        "family": "Rosaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=tormentil&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:05.530255+00:00"
+    },
+    "fernie-129": {
+      "query": "TURNIP",
+      "count": 18,
+      "top_result": "Mesembryanthemum rapaceum",
+      "exact_vernacular_species": {
+        "key": 7903057,
+        "canonicalName": "Brassica rapa",
+        "genus": "Brassica",
+        "family": "Brassicaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=turnip&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:06.944723+00:00"
+    },
+    "fernie-133": {
+      "query": "VINE",
+      "count": 311,
+      "top_result": "Selenicereus spinulosus",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=vine&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:08.317540+00:00"
+    },
+    "fernie-134": {
+      "query": "VIOLET",
+      "count": 374,
+      "top_result": "Petunia integrifolia",
+      "exact_vernacular_species": {
+        "key": 5331266,
+        "canonicalName": "Viola malteana",
+        "genus": "Viola",
+        "family": "Violaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=violet&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:09.781494+00:00"
+    },
+    "fernie-135": {
+      "query": "VIPER'S BUGLOSS",
+      "count": 10,
+      "top_result": "Echium lusitanicum",
+      "exact_vernacular_species": {
+        "key": 2925895,
+        "canonicalName": "Echium plantagineum",
+        "genus": "Echium",
+        "family": "Boraginaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=viper%27s+bugloss&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:10.938679+00:00"
+    },
+    "fernie-136": {
+      "query": "WALLFLOWER",
+      "count": 40,
+      "top_result": "Erysimum occidentale",
+      "exact_vernacular_species": {
+        "key": 3048203,
+        "canonicalName": "Erysimum cheiri",
+        "genus": "Erysimum",
+        "family": "Brassicaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=wallflower&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:12.329177+00:00"
+    },
+    "fernie-139": {
+      "query": "WOODRUFF",
+      "count": 16,
+      "top_result": "Asperula virgata",
+      "exact_vernacular_species": {
+        "key": 2914642,
+        "canonicalName": "Galium odoratum",
+        "genus": "Galium",
+        "family": "Rubiaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=woodruff&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:13.663202+00:00"
+    },
+    "fernie-140": {
+      "query": "WORMWOOD",
+      "count": 97,
+      "top_result": "Artemisia argentea",
+      "exact_vernacular_species": null,
+      "url": "https://api.gbif.org/v1/species/search?q=wormwood&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:14.914813+00:00"
+    },
+    "fernie-141": {
+      "query": "WOUNDWORT",
+      "count": 41,
+      "top_result": "Stachys talyschensis",
+      "exact_vernacular_species": {
+        "key": 2927278,
+        "canonicalName": "Stachys pilosa",
+        "genus": "Stachys",
+        "family": "Lamiaceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=woundwort&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:16.582835+00:00"
+    },
+    "fernie-142": {
+      "query": "YARROW",
+      "count": 25,
+      "top_result": "Eriophyllum confertiflorum",
+      "exact_vernacular_species": {
+        "key": 3120060,
+        "canonicalName": "Achillea millefolium",
+        "genus": "Achillea",
+        "family": "Asteraceae"
+      },
+      "url": "https://api.gbif.org/v1/species/search?q=yarrow&qField=VERNACULAR&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&highertaxonKey=6&status=ACCEPTED&rank=SPECIES&limit=50",
+      "retrieved_at": "2026-10-20T12:25:18.083100+00:00"
+    }
+  }
+}

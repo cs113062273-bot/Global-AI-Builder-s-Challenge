@@ -1,0 +1,656 @@
+{
+  "schema_version": "1.0",
+  "papers": {
+    "PMC13013221": {
+      "paper_id": "PMC13013221",
+      "title": "Treatment of disorders of gut–brain interaction with peppermint oil and caraway oil combination Menthacarin",
+      "provenance": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13013221/fullTextXML",
+        "retrieved_at": "2026-10-21T06:29:37.841838+00:00",
+        "sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7",
+        "bytes": 90809
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "extraction": "JATS_METHODS_AND_HEADED_ABSTRACT_RESULTS_WHITESPACE_NORMALIZED; offsets in each stored paragraph",
+      "contexts": [
+        {
+          "id": "fulltext:PMC13013221:methods:0",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Overview and ethical conduct",
+          "text": "This multicenter, uncontrolled, phase IV clinical trial was a low-intervention trial, as defined by the European Union Clinical trials Regulation (EU 536/2024). Patients received 1 capsule Menthacarin twice a day for 8 weeks, preceded by a 7-day, medication-free screening period. Visits were scheduled at start of screening, at end of screening (baseline), as well as after 28 and 56 days of treatment.",
+          "text_sha256": "184588d44660da4b1ac33cc99164a6469c609cd7f5216c77b22ee7d87b15d45e",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec3",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:1",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Overview and ethical conduct",
+          "text": "The protocol was reviewed and approved by the competent authorities and the competent independent Ethics Committees. The principles of Good Clinical Practice and the Declaration of Helsinki, as amended in October 2013, were adhered to. The study was registered in the European Union Clinical Trials Register, EU CT no. 2022-501800-92-00, and in the Registry of all Projects in Switzerland (RAPS), BASEC-ID 2023-00383. All participants provided written informed consent.",
+          "text_sha256": "e4fab420c984e50aa37a934d270ba1bef573e76658555ae9b4f9a066f218cf6c",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec3",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:2",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Participants",
+          "text": "The trial was performed in private practices and medical institutions in Germany and Switzerland between June 2023 and January 2024. Investigators had to be general practitioners, specialists in internal medicine, or gastroenterologists experienced in the treatment of DGBI.",
+          "text_sha256": "73dbaab1d92ce2583f9385dee317f2e48b773ff9a5d5a338820674e029306276",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec4",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:3",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Participants",
+          "text": "The symptom picture of the complaints defined by the inclusion and exclusion criteria ensured that the use of the investigational medicinal product followed the terms of the authorization: patients had to be suffering from abdominal pain/cramps and/or a sensation of being bloated on at least 1 day per week for at least 3 months. Moreover, at least 1 of the following 3 functional symptoms had to be present on at least 1 day during the last week before the first screening visit (retrospective assessment), with an intensity of ≥ 4 points (numerical rating scale ranging from 0–10): abdominal pain/cramps, sensation of being bloated, or postprandial fullness. Subsequently, at least 1 of the functional abdominal symptoms for which an intensity of ≥ 4 points had been observed prior to the start of screening had to be present again with an intensity of ≥ 4 points on at least 1 day during the last week prior to the end-of-screening visit (prospective assessment by daily diary) to confirm eligibility.",
+          "text_sha256": "12ac28d72b66b9257041153023c7d09eed112d7e3a13d571237bad075d540504",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec4",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:4",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Participants",
+          "text": "Specific exclusion criteria were abdominal symptoms attributable to an organic cause, constipation, structural gastrointestinal (GI) tract abnormalities or diseases affecting bowel transit, bloody diarrhea, achlorhydria, and diseases of the biliary system or liver. Patients with known hypersensitivity to peppermint, menthol, caraway, or other ingredients of the investigational product were also excluded. Concomitant use of any treatments for DGBI other than the investigational product, including herbal preparations, was not allowed.",
+          "text_sha256": "edcd3f3021364950be19b48727bd28b3e48793f25cf6f11436ced34e16f29980",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec4",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:5",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Intervention",
+          "text": "Menthacarin was provided in gastro-resistant soft capsules for oral intake. One gastro-resistant soft capsule contained 90 mg Mentha × piperita L., aetheroleum (peppermint oil) and 50 mg Carum carvi L., aetheroleum (caraway oil). One capsule twice a day was to be taken unchewed 30 min before breakfast and lunch, respectively, with an interval of at least 1 h to the intake of other medicinal products administered to decrease stomach acid, such as antacids, proton pump inhibitors, or histamine‑2 blockers. The first capsule was to be taken in the morning on the day following the baseline visit.",
+          "text_sha256": "14ff623217991c51d07f6b1a3ec9a54f92d8658bd6792b801e2b0c0ae3701d18",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec5",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:6",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Assessments",
+          "text": "Between screening and end of treatment, patients had to record the maximum intensity of the following symptoms experienced during the last 24 h in a diary on a daily basis, using numerical rating scales ranging from 0 (absent) to 10 (maximum intensity): “abdominal pain/cramps”, “sensation of being bloated (i.e., feeling pressure or fullness)”, “bloated appearance (i.e., belly swollen)”, “flatulence (i.e., passing gas)”, “abdominal sounds (i.e., gurgling or rumbling)”, and “postprandial fullness”. A total score was calculated by summing up the individual symptom scores during statistical analysis. Moreover, participants had to identify which of the three given abdominal symptoms (abdominal pain/cramps, sensation of being bloated, or postprandial fullness) was the most bothersome. The diary also included daily assessments of the total number of spontaneous bowel movements (SBM) as well as the number of incomplete SBM, of stool consistency (using the Bristol Stool Form Scale [26]), and a global question about the impact of the symptoms (“Do you feel affected by your abdominal symptoms?” [yes/no]). Furthermore, the dates of the first and last intake of the investigational product were recorded.",
+          "text_sha256": "00963f075075a2ad3fb19b7131dac46740512d48dd969308b442b9688393243c",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec6",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:7",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Assessments",
+          "text": "Patients had to identify the most bothersome abdominal symptom at each site visit. During post-baseline visits, patients were asked about their satisfaction with changes in bowel habits. They were also asked to provide separate, global assessments of the effectiveness and tolerability of treatment, and to complete the Integrative Medicine Patient Satisfaction Scale (IMPSS) [27]. Health-related quality of life (QoL) was assessed at both baseline and the end of treatment using the Short Form 12 Health Survey (SF-12 version 2.0; German version) [28, 29]. SF-12 is a self-reported survey of patient health and well-being, which consists of 12 questions divided in eight sections (vitality, physical functioning, bodily pain, general health perceptions, physical role functioning, emotional role functioning, social role functioning, and mental health). The results are represented by two scores: one for the physical component and one for the psychological component, each ranging between 0 and 100 points. The SF-12 uses a norm-based rating system, where, for each component, the mean ± standard deviation for the general population is 50 ± 10 points, indicating average QoL [29]. Scores higher than this indicate a better QoL, while lower scores are indicative of a poorer QoL. Global assessments of effectiveness and tolerability were also obtained from the investigators at both post-baseline visits. Moreover, the investigators had to question the patients about any adverse events.",
+          "text_sha256": "503f0ec98b4c2252e1a75f30bea12070d0b8d8271f7205ea793381062e3678a3",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec6",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:8",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Statistics",
+          "text": "In accordance with the single-arm design of the study, a descriptive statistical concept was applied. Outcomes rated daily in the patient diary were analyzed based on weekly averages, which were also used to compute the change from baseline. In this context, the baseline values were determined as the mean values of the daily ratings from the week before the start of treatment, and the values for week 8 were computed as the averages of the ratings obtained during the week before the scheduled treatment end. Analyses of change between baseline and week 8 (scheduled end of treatment) were based on 95% confidence intervals (CI) and t‑test statistics, including descriptive p-values for the null hypothesis predicting no change from baseline. Standardized effect size estimates were computed by dividing the means for intraindividual change between baseline and week 8 by the corresponding standard deviations. Additionally, responder analyses were performed, considering a symptom decrease of at least 30% of the baseline value as a clinically meaningful change, as per applicable regulatory guidance [30, 31]. All data were analyzed descriptively.",
+          "text_sha256": "b42591fda59a3f89820adf8e47cf0738dcb8823777a2a88d4f85eb64554eae33",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec7",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:9",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Statistics",
+          "text": "Patients who terminated their participation in the study before week 8 and patients without valid diary data for week 8 were excluded from the analysis of change between baseline and week 8. Thus, sensitivity analyses were performed for the same endpoints, based on change between baseline and the last individual post-baseline visit.",
+          "text_sha256": "55debcb3970022e3296fd7c6bed61d9ed1a30a058bfe1f6a2901c4a03e061345",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec7",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:10",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Statistics",
+          "text": "All patients who had received at least one dose of the investigational product were assessed for safety. All patients from the safety set who provided baseline data and any post-baseline data for at least one outcome measure were analyzed for effectiveness (full analysis set). Analyses were based on observed data, i.e., no missing data imputation was performed.",
+          "text_sha256": "864039a0c5ca8e1827932be4086838d3062f7d47cd3be354649d8c587ccf6d1b",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec7",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        },
+        {
+          "id": "fulltext:PMC13013221:methods:11",
+          "paper_id": "PMC13013221",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "Methods / Statistics",
+          "text": "The sample size estimation was based on an average 1‑point difference between baseline and end of treatment, with a standard deviation of 3.3 points (i.e., a standardized effect size of 0.3) on the 11-point numerical rating scales. Assuming a correlation of 0.4 between the values at baseline and end of treatment, a sample size of at least 107 patients was expected to be required to ensure at least 80% power.",
+          "text_sha256": "1e70e7ae22ce5d321120017fa583db5e342971ec64d3fcb05cb5cffb7bcf693c",
+          "url": "https://europepmc.org/articles/PMC13013221#Sec7",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7"
+        }
+      ],
+      "reported_results": [
+        {
+          "id": "fulltext:PMC13013221:abstract-results:0",
+          "paper_id": "PMC13013221",
+          "source_kind": "JATS_ABSTRACT_RESULTS",
+          "section": "Abstract / Results",
+          "text": "During treatment, all assessed abdominal symptoms showed significant (p < 0.001), clinically meaningful improvements, with standardized effect sizes of 0.83–1.05 for change from baseline. The number of days/week with symptom impact or incomplete spontaneous bowel movements almost halved, while days/week with normal stool consistency increased (all p < 0.001). Health-related quality of life significantly improved (p < 0.001) and Menthacarin was well tolerated.",
+          "text_sha256": "a724a9720da3ce998b415c0498adb1dbc01be9f11ae23e83ae0d9c967629435b",
+          "url": "https://europepmc.org/articles/PMC13013221#sec3",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "f640daf963d1456f0750b0e3531a7b45a26984f1e50764a8bf82939c0326b0d7",
+          "scope": "Author-reported Results paragraph for the study intervention and population; no inferred condition-specific direction or causal effect."
+        }
+      ]
+    },
+    "PMC13203699": {
+      "paper_id": "PMC13203699",
+      "title": "Comparative Clinical Evaluation of Chamomile, Sage, and Ginger Mouthwashes in Reducing Plaque and Gingival Inflammation",
+      "provenance": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13203699/fullTextXML",
+        "retrieved_at": "2026-10-21T10:14:24.539767+00:00",
+        "sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225",
+        "bytes": 186016
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "extraction": "JATS_METHODS_PARAGRAPHS_REFERENCED_FORMULATION_TABLES_AND_EXPLICIT_ABSTRACT_RESULTS; source-local offsets",
+      "contexts": [
+        {
+          "id": "fulltext:PMC13203699:methods:0",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods",
+          "text": "This study complied with the ethical principles for research involving human participants and received approval from the Institutional Ethics Committee of “Vasile Goldiș” Western University of Arad (Approval No. 27/October 2025). Participant recruitment was conducted immediately thereafter, between October and November 2025, followed by a 12-week follow-up period completed in January 2026. Data analysis and manuscript preparation were performed subsequently. All participants were informed about the purpose, methodology, potential benefits, and risks of the research, and provided written informed consent prior to inclusion. The study adhered to the ethical principles of the Declaration of Helsinki (2013), ensuring respect for persons, beneficence, and the confidentiality of personal data. Participants were informed that they could withdraw at any time without any consequences.",
+          "text_sha256": "47a4198a7542aee3e7a253eef364407566a08ef16e215ffb11197e2cc05c4a62",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:1",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.1. Study Design and Objectives",
+          "text": "This clinical, randomized, controlled study aimed to investigate the short-term effects of three herbal mouthwashes—prepared from Matricaria chamomilla (chamomile), Salvia officinalis (sage), and Zingiber officinale (ginger)—in reducing dental plaque and gingival inflammation among young adults. The study follows a twelve-week protocol with systematic rinse intervals and repeated clinical evaluations at baseline (T0), week 1 (T1), week 5 (T2), and week 9 (T3). The study has been registered in the ISRCTN registry under the number ISRCTN10078236.",
+          "text_sha256": "4f0ef8c07a2ae43f321152a2c8c7448e370c495421b2cda544d48d46d2fb521b",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot1-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:2",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.1. Study Design and Objectives",
+          "text": "In order to contextualize the clinical performance of the herbal formulations, two additional control groups were included, a placebo mouthwash and a chlorhexidine-based mouthwash, serving as negative and positive controls, respectively. Randomization was performed using a computer-generated allocation sequence. The randomization list was created by an independent investigator not involved in participant recruitment, clinical evaluation, or statistical analysis.",
+          "text_sha256": "67cc040813151b6af718656372e28ab558601d9bbffa7e79db972741b5b4dd33",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot1-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:3",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.1. Study Design and Objectives",
+          "text": "Clinical evaluation was performed using the Silness–Löe Plaque Index and the modified Löe and Silness Gingival Index (Lobene) as standardized outcome measures. Only individuals presenting plaque-induced gingival changes without clinical attachment loss or radiographic evidence of periodontitis were included. Periodontal status was assessed using the modified Löe–Silness Gingival Index and Plaque Index, in accordance with the 2018 classification of periodontal diseases and conditions [35].",
+          "text_sha256": "356d020db02503a5fdf9cbd649d32e33d45e6244d3bf3fd41cae3436018bfc94",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot1-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:4",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.1. Study Design and Objectives",
+          "text": "Clinical assessments were performed at fixed follow-up visits on the first day of each evaluation period, baseline, week 1, week 5, and week 9, while participants continued the assigned mouthrinse protocol during the intervals between visits.",
+          "text_sha256": "5ecf0eda4709ddab6577e94701c1ca2dcfe7fe70e1ba2eba6829d09378ada038",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot1-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:5",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.2. Participants and Ethical Considerations",
+          "text": "A total of 175 young adults aged 20–45 years were recruited from the Clinic of “Vasile Goldiș” Western University in Arad, Romania. All participants were systemically healthy and met the predefined inclusion and exclusion criteria. Subjects were randomly allocated into five study groups (three herbal mouthwash groups, one placebo group, and one chlorhexidine control group), with 35 participants in each group.",
+          "text_sha256": "4957f90db0d8981241c48fcc2908a5ec1f9eda429c124b90b6d2a57aaea3c9a4",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot2-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:6",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.2. Participants and Ethical Considerations",
+          "text": "Inclusion criteria:Age between 20 and 45 years, presenting with plaque-induced gingival changes and without clinical signs of periodontitis, including attachment loss, periodontal pocketing > 3 mm, or radiographic bone loss.At least 20 natural teeth and no extensive prosthetic rehabilitation.No orthodontic or periodontal treatment in the past 6 months.Willingness to use only the assigned mouthwash and follow study instructions.Provided written informed consent.",
+          "text_sha256": "f54e2415ed32ca36f9f673f72e9600550a0aeffeb78e067569ab6c71552f03e7",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot2-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:7",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.2. Participants and Ethical Considerations",
+          "text": "Exclusion criteria:Known allergy or hypersensitivity to chamomile, sage, or ginger.Use of antibiotics, anti-inflammatories, or antiseptic mouthwashes within the last 4 weeks.Chronic medical conditions such as diabetes mellitus, hypertension, cardiovascular disease, autoimmune disorders, or other systemic conditions known to affect gingival health or plaque accumulation.Pregnant or lactating women.Current orthodontic appliances or extensive prosthetic restorations.Active caries or acute oral infections at baseline.",
+          "text_sha256": "e0dcfba7bdf810d9a076c1ecfc4fc2559d0b0b3699ea2ab59a8f1c3b05b6c878",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot2-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:8",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.3. Group Allocation and Mouthwash Preparation",
+          "text": "Participants were randomly assigned to one of five study groups (n = 35 per group) according to the type of mouthwash used (Table 8):",
+          "text_sha256": "111b79783f2885ada4b0eec6a72025afda4cfea84e14b57666a82c020ead1846",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot3-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:9",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.3. Group Allocation and Mouthwash Preparation",
+          "text": "The three herbal mouthwashes were freshly prepared under standardized conditions by steeping 20 g of dried plant material in 1 L of distilled water for 15 min, followed by filtration and cooling to room temperature. The resulting infusions were stored in sterile amber bottles at 4 °C and used within seven days to ensure stability and microbiological safety. On the first day of the week, patients’ mouthwash supplies were replenished for the entire week.",
+          "text_sha256": "f20bbb227195dcc2311961df67f0ce978e075a20e5e989ed25a4763e1bab9673",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot3-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:10",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.3. Group Allocation and Mouthwash Preparation",
+          "text": "The placebo mouthwash consisted of distilled water supplemented with a food-grade flavoring agent (mint), glycerol (1%), prepared and stored under identical conditions, ensuring similar appearance and handling without active pharmacological components. The formulation was designed to mimic the sensory characteristics (taste and mouthfeel) of the active mouthwashes while lacking any known antibacterial or anti-inflammatory activity. The chlorhexidine mouthwash was used as a positive control and consisted of a commercially available 0.12% chlorhexidine digluconate solution.",
+          "text_sha256": "a05eeeb086cbe3ba97a7a72ee3bdae6d81184c1f0d259bcea7b987a9181c9309",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot3-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:11",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.3. Group Allocation and Mouthwash Preparation",
+          "text": "This was a double-blind randomized controlled clinical trial. All mouthwash formulations (herbal, placebo, and chlorhexidine) were dispensed in identical, opaque, and unlabeled containers to ensure indistinguishable appearance.",
+          "text_sha256": "452db39d21f270f7896217b5bd435c1d8f430ce6c8e38221f9cf1fb18b83e479",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot3-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:12",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.4. Rinsing Protocol",
+          "text": "Participants were instructed to use the assigned mouthwash three times daily—after breakfast, lunch, and dinner—for twelve consecutive weeks. Each rinsing session consisted of 10 mL of mouthwash for 30 s, followed by abstaining from eating or drinking for 30 min. This standardized dosing approach may represent a deviation from conventional chlorhexidine regimens and could have influenced the magnitude of the observed clinical response in the control group. Therefore, the chlorhexidine-related outcomes should be interpreted in the context of protocol standardization rather than direct equivalence to routine clinical use [36]. To avoid possible inactivation of chlorhexidine by anionic toothpaste surfactants, particularly sodium lauryl sulfate, participants were instructed to rinse no earlier than 30 min after toothbrushing [37].",
+          "text_sha256": "302f381f1baa4fe2b4b7eb2ca1fdb512b9e8b7e0d9faa520f33a2eadb8d3d0e3",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot4-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:13",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.4. Rinsing Protocol",
+          "text": "Participants were also asked to maintain their regular toothbrushing routine (twice daily using a neutral fluoride-free toothpaste) and to refrain from using any other mouthwashes or adjunctive hygiene products during the study period.",
+          "text_sha256": "87cde7d9210e63a133c7b917b75321429f790f3577fde8903bc591fb01fa5eee",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot4-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:14",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.5. Phytochemical Characterization of Herbal Extracts / 4.5.1. Determination of Total Phenolic and Flavonoid Content",
+          "text": "To obtain preliminary information on the composition of the aqueous extracts, they were analysed by spectral methods, quantifying total phenolic acids and total flavonoid content. For each determination, a Techcomp UV2500 spectrophotometer (Techcomp Ltd., Hong Kong, China) was employed. All determinations were made in triplicate, and the average value was calculated. The results are given as mean ± standard deviation.",
+          "text_sha256": "1034d07e6e2c1150ed2f48ff3498c3a7077389456a0cb807dee34a9670355182",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot5dot1-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:15",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.5. Phytochemical Characterization of Herbal Extracts / 4.5.1. Determination of Total Phenolic and Flavonoid Content",
+          "text": "For the determination of total phenolic acid content, 1 mL of each extract was added to 1 mL of phosphotungstic reagent, and the mixture was diluted to 25 mL with 15% sodium carbonate solution. The spectral determination was performed after 2 min of repose at 715 nm against a blank prepared from 1 mL of extract diluted to 25 mL with 15% sodium carbonate solution, according to the Romanian Pharmacopoeia (1993) [38]. For quantification purposes, a calibration curve was built using standard caffeic acid solution (1–5.6 mg/mL). The curve equation is Absorbance = 0.1201 × concentration − 0.0129, and the correlation factor is R2 = 0.9971. Figure 5 shows the calibration curve.",
+          "text_sha256": "2636ee9a80a33f49c0c7fdb838501e34053eb518a2ac512a867229a50063fd88",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot5dot1-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:16",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.5. Phytochemical Characterization of Herbal Extracts / 4.5.1. Determination of Total Phenolic and Flavonoid Content",
+          "text": "The total flavonoid content is determined by adding 1 mL from each extract to 3 mL of 2% aluminium chloride solution and 5 mL of 10% sodium acetate solution. The mixture was brought to 25 mL with methanol. The determinations were carried out after 30 min of incubation period at 340 nm against a solution obtained from 1 mL extract, 8 mL purified water, and brought to 25 mL with methanol, according to the Romanian Pharmacopoeia [38]. For quantification purposes, a calibration curve was constructed using rutoside (rutin) as the reference standard (3.84–38.40 mg/mL). The curve has the following equation: Absorbance = 0.0255 × concentration + 0.0459. Additionally, the correlation factor was R2 = 0.9938. In Figure 6, the calibration curve is shown.",
+          "text_sha256": "836ca6ab118700bcdbbd5cb5e0d6e4d2920b406db0eeae05a0bd4d222d630e1f",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot5dot1-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:17",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.5. Phytochemical Characterization of Herbal Extracts / 4.5.2. LC–MS/MS Analysis of Individual Polyphenolic Compounds",
+          "text": "The next step in the analysis will evaluate the individual polyphenols and their content in the extracts studied using LC/MS (Table 9).",
+          "text_sha256": "10a53ab9c6404e8c68bf9683b6d0786fb5c78e097362ece56040a271827b2a1d",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot5dot2-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:18",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.5. Phytochemical Characterization of Herbal Extracts / 4.5.2. LC–MS/MS Analysis of Individual Polyphenolic Compounds",
+          "text": "For LC/MS analysis, a Shimadzu Nexera I LC/MS-8045 (Kyoto, Japan) UHPLC system equipped with a quaternary pump and autosampler, an ESI probe, and a quadrupole mass spectrometer was used. The separation was carried out on a Luna C18 reversed-phase column (150 mm × 4.6 mm × 3 mm, 100 Å) from Phenomenex (Torrance, CA, USA). The column was maintained at 40 C degrees during the analysis. The mobile phase (see table below) was a gradient of methanol (Merck, Darmstadt, Germany) and ultrapurified water prepared by a Simplicity Ultra Pure Water Purification System (Merck Millipore, Billerica, MA, USA), with formic acid (Merck, Darmstadt, Germany). The methanol and the formic acid were of LC/MS grade. The used flow rate was 0.5 mL/min. The total run time for each chromatographic analysis was 36 min.",
+          "text_sha256": "b8f13c54c9cee80d4f6dc274954f3da0b75dee05170dfcb2f92755f08f9e26e7",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot5dot2-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:19",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.5. Phytochemical Characterization of Herbal Extracts / 4.5.2. LC–MS/MS Analysis of Individual Polyphenolic Compounds",
+          "text": "The detection was performed on a quadrupole rod mass spectrometer operated in electrospray ionisation (ESI) mode, in both negative and positive MRM (multiple reaction monitoring) ion modes (see the table of standards). The interface temperature was set to 300 °C. For vaporisation and as a drying gas, nitrogen was used at 35 psi and 10 L/min, respectively. The capillary potential was set at +3000 V [19,39].",
+          "text_sha256": "4bf9837338c314fb9e9ccabc5a7ce76e8380c297d6a894b47be336526f39ec96",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot5dot2-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:20",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.5. Phytochemical Characterization of Herbal Extracts / 4.5.2. LC–MS/MS Analysis of Individual Polyphenolic Compounds",
+          "text": "For identification and quantification purposes, several 51 polyphenol standards belonging to phenolic acids, flavonoids and isoflavones classes. Only the standards identified in the studied extracts are included. For each standard, a calibration curve was constructed. The calibration curves, equations and data are included in Table 10 and Table 11. All determinations were made in triplicate, and the results are expressed as mean ± standard deviation.",
+          "text_sha256": "a0b4bc94a827d1f98282bed978a19488bff363a80ed4777b530695e079e8d40a",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot5dot2-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:21",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.6. Examiner Calibration and Data Collection",
+          "text": "Two examiners were trained and calibrated before data collection. Calibration was performed by repeated clinical assessment of 10 participants under standardized conditions, with re-evaluation after 7 days; the intra-examiner agreement was κ = 0.88, while the inter-examiner agreement was κ = 0.86.",
+          "text_sha256": "5d513555e5933a0752eaaf423275a3aa4f6cceaa957c8d341b3f3fa153bdac0f",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot6-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:22",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.6. Examiner Calibration and Data Collection",
+          "text": "Clinical examination was performed under standardized clinical conditions using a dental mirror and a WHO periodontal probe. Plaque accumulation was assessed using the Silness–Löe Plaque Index (PI), recorded on four surfaces of each tooth (mesial, distal, buccal, and lingual/palatal), and mean values were calculated for each participant. Gingival clinical status was evaluated using the modified Löe–Silness Gingival Index (Lobene modification), based on the assessment of color, edema, and visual signs of gingival inflammation around the gingival margin [40]. No adverse effects, including tooth discoloration, mucosal irritation, or taste alteration, were reported by participants during the study period. Data were recorded on individual case report forms and transferred to an electronic database using double-entry verification to minimize transcription errors.",
+          "text_sha256": "86844e0ca988162d5ba10b394b8965338779e5fee36f254f5244e04b6aab5af4",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot6-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:23",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.7. Statistical Analysis",
+          "text": "Descriptive statistics were used to summarize demographic and clinical variables. Statistical analyses were conducted using Jamovi (v2.5.5). Descriptive statistics were reported as mean ± standard deviation (SD). Differences between groups and time points were analyzed using repeated-measures ANOVA (group × time interaction) with Bonferroni correction for multiple comparisons. Normality was tested using the Shapiro–Wilk test. Statistical significance was set at p < 0.05.",
+          "text_sha256": "864969d78b55050900912ed793bba561ec13b7e268f8e780af944b3e5b99ea9f",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot7-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods:24",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "4. Materials and Methods / 4.8. Sample Size and Power Analysis",
+          "text": "The required sample size was estimated a priori using GxPower software (version 3.1.9.4). The calculation was based on a repeated-measures ANOVA with a within–between interaction design, including five groups and four repeated measurements. Assuming a small-to-moderate effect size (Cohen’s f = 0.15), an alpha level of 0.05, a desired power of 0.95, a correlation among repeated measures of 0.5, and a nonsphericity correction ε = 1, the minimum total sample size required was 150 participants. To ensure adequate statistical power and allow for potential dropouts, 175 participants were enrolled in the study. During the 12-week follow-up period, 4 participants were lost to follow-up due to missed scheduled reassessment visits, resulting in a final sample of 171 participants who completed all study visits and were included in the repeated-measures analyses. The flow of participants through the study stages, including enrollment, allocation, follow-up, and analysis, is illustrated in Figure 7.",
+          "text_sha256": "8b37991b7229b0849f6ea48d4df7066e30348a14c3c4597650b028e4de7a6890",
+          "url": "https://europepmc.org/articles/PMC13203699#sec4dot8-antibiotics-15-00433",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        },
+        {
+          "id": "fulltext:PMC13203699:methods-table:antibiotics-15-00433-t008",
+          "paper_id": "PMC13203699",
+          "source_kind": "FULL_TEXT_METHODS_TABLE",
+          "reading_role": "INTERVENTION_FORMULATIONS",
+          "section": "4. Materials and Methods / 4.3. Group Allocation and Mouthwash Preparation / Table 8 / Composition of the Mouthwash Formulations.",
+          "referenced_from_methods_section": "4. Materials and Methods / 4.3. Group Allocation and Mouthwash Preparation",
+          "text": "Composition of the Mouthwash Formulations.\nGroup | Mouthwash Type | Main Active Components | Concentration\nG1 | Matricaria chamomilla (Chamomile) | Apigenin, bisabolol | 2% aqueous infusion\nG2 | Salvia officinalis (Sage) | Rosmarinic acid, cineole | 2% aqueous infusion\nG3 | Zingiber officinale (Ginger) | Gingerols, shogaols | 2% aqueous infusion\nG4 | Placebo | Distilled water, mint flavour, glycerol | \nG5 | Chlorhexidine | Chlorhexidine digluconate | 0.12% solution",
+          "text_sha256": "e029ec317b5fee95b7921bc107bbff18f3586278b67ad31a30bb310aa5ee667d",
+          "headers": [
+            "Group",
+            "Mouthwash Type",
+            "Main Active Components",
+            "Concentration"
+          ],
+          "rows": [
+            {
+              "cells": [
+                "G1",
+                "Matricaria chamomilla (Chamomile)",
+                "Apigenin, bisabolol",
+                "2% aqueous infusion"
+              ],
+              "text": "G1 | Matricaria chamomilla (Chamomile) | Apigenin, bisabolol | 2% aqueous infusion",
+              "start": 107,
+              "end": 189
+            },
+            {
+              "cells": [
+                "G2",
+                "Salvia officinalis (Sage)",
+                "Rosmarinic acid, cineole",
+                "2% aqueous infusion"
+              ],
+              "text": "G2 | Salvia officinalis (Sage) | Rosmarinic acid, cineole | 2% aqueous infusion",
+              "start": 190,
+              "end": 269
+            },
+            {
+              "cells": [
+                "G3",
+                "Zingiber officinale (Ginger)",
+                "Gingerols, shogaols",
+                "2% aqueous infusion"
+              ],
+              "text": "G3 | Zingiber officinale (Ginger) | Gingerols, shogaols | 2% aqueous infusion",
+              "start": 270,
+              "end": 347
+            },
+            {
+              "cells": [
+                "G4",
+                "Placebo",
+                "Distilled water, mint flavour, glycerol",
+                ""
+              ],
+              "text": "G4 | Placebo | Distilled water, mint flavour, glycerol | ",
+              "start": 348,
+              "end": 405
+            },
+            {
+              "cells": [
+                "G5",
+                "Chlorhexidine",
+                "Chlorhexidine digluconate",
+                "0.12% solution"
+              ],
+              "text": "G5 | Chlorhexidine | Chlorhexidine digluconate | 0.12% solution",
+              "start": 406,
+              "end": 469
+            }
+          ],
+          "text_format": "TABLE_CELLS_TRANSCRIBED_WITH_PIPE_SEPARATORS; offsets refer to this transcription, not source prose",
+          "url": "https://europepmc.org/articles/PMC13203699#antibiotics-15-00433-t008",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225"
+        }
+      ],
+      "reported_results": [
+        {
+          "id": "fulltext:PMC13203699:abstract-results:0",
+          "paper_id": "PMC13203699",
+          "source_kind": "JATS_ABSTRACT_RESULTS",
+          "section": "Abstract / explicitly numbered Results",
+          "text": "Repeated-measures ANOVA revealed a significant main effect of time for both plaque accumulation and gingival index scores. For the Silness–Löe Plaque Index, a marked time-dependent reduction was observed across the active treatment groups (p < 0.001; η2p = 0.56), with a significant time × group interaction (p < 0.001; η2p = 0.49). Similarly, the modified Löe–Silness Gingival Index showed a significant reduction over time (p < 0.001; η2p = 0.22), with a significant interaction effect between time and mouthwash type (p < 0.001; η2p = 0.17). No statistically significant differences were found among the three herbal mouthwashes in post hoc Bonferroni comparisons (all p > 0.05), whereas all active treatments showed significantly better outcomes compared with the placebo.",
+          "text_sha256": "7dad6451d02436624e0892a01a21a4d97c0013eebd7ba3b4a0b94f2d62133969",
+          "url": "https://europepmc.org/articles/PMC13203699",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "951b6b96fe40f250db15521fa91d3b46ec3cbaf58ee51e9642b3212b015d5225",
+          "extraction": "EXPLICIT_NUMBERED_RESULTS_HEADING_WITHIN_JATS_ABSTRACT_PARAGRAPH",
+          "scope": "Author-reported Results for the study intervention and population; no inferred condition-specific direction or causal effect."
+        }
+      ]
+    },
+    "PMC13024467": {
+      "paper_id": "PMC13024467",
+      "title": "Upcycling Roman Chamomile Hydrolate and Apple Pomace Agri-Wastes into Sustainable Cosmetic Ingredients",
+      "provenance": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13024467/fullTextXML",
+        "retrieved_at": "2026-10-23T07:14:18.841887+00:00",
+        "sha256": "6ad21ba126edda9de40d49eb1cf40ff57a7489be33e2b4b320c82eb149e5bfd7",
+        "bytes": 155933
+      },
+      "licence": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "extraction": "JATS_METHODS_PARAGRAPHS_REFERENCED_FORMULATION_TABLES_AND_EXPLICIT_ABSTRACT_RESULTS; source-local offsets",
+      "selected_methods_sections": [
+        "Skin Biophysical Parameters"
+      ],
+      "contexts": [
+        {
+          "id": "fulltext:PMC13024467:methods:14",
+          "paper_id": "PMC13024467",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "2. Materials and Methods / 2.11. Skin Biophysical Parameters",
+          "text": "A heterogeneous group of ten female participants (25–65 years) was enrolled for the study. Ethical approval was waived in accordance with the Rules and Regulations of the Research Ethics Committee at Lodz University of Technology, and all participants provided written informed consent prior to the study.",
+          "text_sha256": "cc885cdb7fb1ee034c1160cd1a2db0c5e5be7316245986d072f83aba1c2c7e07",
+          "url": "https://europepmc.org/articles/PMC13024467#sec2dot11-antioxidants-15-00380",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "6ad21ba126edda9de40d49eb1cf40ff57a7489be33e2b4b320c82eb149e5bfd7"
+        },
+        {
+          "id": "fulltext:PMC13024467:methods:15",
+          "paper_id": "PMC13024467",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "2. Materials and Methods / 2.11. Skin Biophysical Parameters",
+          "text": "Participants were eligible if they were free from systemic or active dermatological conditions (e.g., acne, atopic dermatitis, psoriasis, infectious skin diseases) and had not used antibiotics within the previous 3 months. Also, participants declared stable skincare habits and no history of hypersensitivity or allergies to cosmetic ingredients. The experiment employed a face-split design. Each participant applied cream E1 (basic emulsion) to the left side of the face and cream E2 (emulsion enriched with chamomile hydrolate and apple extract) to the right side, twice daily (morning and evening) for 14 days. The application of formulations to the left or right side of the face was fixed for all participants to ensure consistent application and to minimize potential cross-contamination between formulations. The physical differences between the formulations were minimal; therefore, the volunteers were not informed which formulation represented the active treatment.",
+          "text_sha256": "18c81f991fffd709dfaf110dc9dd599608bd1a1c56309ab2c72f428885793a99",
+          "url": "https://europepmc.org/articles/PMC13024467#sec2dot11-antioxidants-15-00380",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "6ad21ba126edda9de40d49eb1cf40ff57a7489be33e2b4b320c82eb149e5bfd7"
+        },
+        {
+          "id": "fulltext:PMC13024467:methods:16",
+          "paper_id": "PMC13024467",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "2. Materials and Methods / 2.11. Skin Biophysical Parameters",
+          "text": "During the experiment, volunteers were instructed to avoid using any additional skincare products, antimicrobial preparations, or medications that could interfere with the results. They were allowed to maintain their own skincare routines, such as skin cleansing or makeup, provided that no new cosmetic products were introduced during the study.",
+          "text_sha256": "1afe132c75f9c3fd537219f571432d1c66726fc1aa793eaae3905754d026758c",
+          "url": "https://europepmc.org/articles/PMC13024467#sec2dot11-antioxidants-15-00380",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "6ad21ba126edda9de40d49eb1cf40ff57a7489be33e2b4b320c82eb149e5bfd7"
+        },
+        {
+          "id": "fulltext:PMC13024467:methods:17",
+          "paper_id": "PMC13024467",
+          "source_kind": "FULL_TEXT_METHODS",
+          "section": "2. Materials and Methods / 2.11. Skin Biophysical Parameters",
+          "text": "Skin biophysical parameters were assessed at baseline (day 0) and after 7 and 14 days of product application. All measurements were conducted under standardized environmental conditions: temperature 22 °C and relative humidity 50%. Prior to each assessment, participants cleansed and dried their faces and then rested for 15 min to allow for acclimatization. The following parameters were analyzed independently on each half of the face: moisture, elasticity, pore visibility, melanin content, inflammation, and sensitivity. Measurements were obtained using the Aram Huvis ASW-300 skin analyzer in combination with Wizard software (ver. V0.0.7) (Aram Huvis Co., Seongnam, Republic of Korea). Each parameter was calculated as the mean of three measurements taken at different points within the cheek area.",
+          "text_sha256": "da6b80ede4b0af7ce6f19371321fa3e435e4c9235731ebde43b04a59003ecfcc",
+          "url": "https://europepmc.org/articles/PMC13024467#sec2dot11-antioxidants-15-00380",
+          "licence": "CC BY 4.0",
+          "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+          "document_sha256": "6ad21ba126edda9de40d49eb1cf40ff57a7489be33e2b4b320c82eb149e5bfd7"
+        }
+      ],
+      "reported_results": []
+    }
+  },
+  "generated_at": "2026-10-23T07:15:33.443751+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "path": "data/demo/study_methods.json",
+  "sha256": "2f5b91ce0734cc02199ceffadffcbd52d670b41e592e9b58dd0a597d0e4c36a7",
+  "paper_ids": [
+    "PMC13013221",
+    "PMC13024467",
+    "PMC13203699"
+  ],
+  "scope": "Selected licensed Methods paragraphs/formulation-table rows and explicitly headed abstract Results; not systematic full-text coverage"
+}
