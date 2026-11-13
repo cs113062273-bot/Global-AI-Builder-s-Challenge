@@ -1,0 +1,46 @@
+[
+  {
+    "name": "library",
+    "violations": []
+  },
+  {
+    "name": "workspace",
+    "violations": []
+  },
+  {
+    "name": "map",
+    "violations": []
+  },
+  {
+    "name": "graph",
+    "violations": []
+  },
+  {
+    "name": "chemistry",
+    "violations": []
+  },
+  {
+    "name": "evaluation",
+    "violations": []
+  },
+  {
+    "name": "input-chapter",
+    "violations": []
+  },
+  {
+    "name": "input-custom",
+    "violations": []
+  },
+  {
+    "name": "input-compare",
+    "violations": []
+  },
+  {
+    "name": "input-snapshot",
+    "violations": []
+  },
+  {
+    "name": "source-drawer",
+    "violations": []
+  }
+]

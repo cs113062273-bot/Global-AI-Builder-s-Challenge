@@ -1,0 +1,10 @@
+{
+  "scope": "Isolated QA only; retraction flag deliberately injected into a real stored record, not a real-world retraction assertion. No bundled source files changed.",
+  "target": "PMC12693992",
+  "title": "Medicinal Plants in Food Supplements for Gastrointestinal Disorders: Critical Assessment of Health Claims on Gastric Acid Regulation.",
+  "status_excludes_target": true,
+  "question_pool_excludes_target": true,
+  "restored_studies_still_include_target": true,
+  "source_endpoint_http": 200,
+  "plant_overview_still_includes_target": false
+}

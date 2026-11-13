@@ -1,0 +1,78 @@
+{
+  "status": "COMPLETE",
+  "scope": "Actual Edge against isolated local QA database. Actual UTF-8 upload, study comparison, V2 handoff restore, reading backup restore, historical-source comparison and snapshot lookup. Synthetic notes only.",
+  "frontend_sha256": {
+    "index.html": "30142168708f8c23d5d6a2250fc98f3e907f76d55fbc1ba95a3fb5c2265d5107",
+    "style.css": "f8f8e5ffa6e656d96774de83fe407806e57bcfbb458db914bbc61549db67c151",
+    "app.js": "f0f3b86ec3ced88dc2f1c1898f6c447c625ceb0e8fed38c0501b4bed43142677",
+    "shell.js": "8e1c6af5751e0e32dc9e2b93f120b3dc3237f9ed5d90280db3595c431a482862",
+    "question-desk.js": "04fc8acac893dca83c661bb100f3fbfc7ba44b68113854c766471267522f168e"
+  },
+  "checks": [
+    {
+      "name": "UTF-8 upload preserves exact wording",
+      "passed": true
+    },
+    {
+      "name": "upload closes input dialog and opens Source",
+      "passed": true
+    },
+    {
+      "name": "two distinct study records can be selected",
+      "passed": true
+    },
+    {
+      "name": "study comparison opens as a named dialog",
+      "passed": true
+    },
+    {
+      "name": "study comparison retains both study columns",
+      "passed": true
+    },
+    {
+      "name": "phone comparison scrolls its table within the dialog",
+      "passed": true
+    },
+    {
+      "name": "uploaded-source conclusion saves",
+      "passed": true
+    },
+    {
+      "name": "handoff contains the uploaded source and saved note",
+      "passed": true
+    },
+    {
+      "name": "handoff restore is accepted",
+      "passed": true
+    },
+    {
+      "name": "handoff restore preserves note and exact input",
+      "passed": true
+    },
+    {
+      "name": "reading backup restores through its file input",
+      "passed": true
+    },
+    {
+      "name": "historical source comparison uses the actual API",
+      "passed": true
+    },
+    {
+      "name": "historical comparison renders source columns",
+      "passed": true
+    },
+    {
+      "name": "snapshot search returns actual records",
+      "passed": true
+    },
+    {
+      "name": "snapshot record results remain actionable",
+      "passed": true
+    },
+    {
+      "name": "no page errors",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

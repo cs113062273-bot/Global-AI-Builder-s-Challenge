@@ -1,0 +1,187 @@
+{
+  "status": "COMPLETE",
+  "scope": "Actual Edge, six existing views at three viewport sizes; visual layout regression only, no media recording.",
+  "rows": [
+    {
+      "view": "library",
+      "viewport": [
+        1440,
+        640
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 1462.875,
+      "footerTop": 1524.875
+    },
+    {
+      "view": "workspace",
+      "viewport": [
+        1440,
+        640
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 1983.84375,
+      "footerTop": 2015.84375
+    },
+    {
+      "view": "map",
+      "viewport": [
+        1440,
+        640
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 383.6875,
+      "footerTop": 415.6875
+    },
+    {
+      "view": "graph",
+      "viewport": [
+        1440,
+        640
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 874.546875,
+      "footerTop": 906.546875
+    },
+    {
+      "view": "chemistry",
+      "viewport": [
+        1440,
+        640
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 313.40625,
+      "footerTop": 359.40625
+    },
+    {
+      "view": "evaluation",
+      "viewport": [
+        1440,
+        640
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 3838.9375,
+      "footerTop": 3870.9375
+    },
+    {
+      "view": "library",
+      "viewport": [
+        982,
+        600
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 1572.125,
+      "footerTop": 1634.125
+    },
+    {
+      "view": "workspace",
+      "viewport": [
+        982,
+        600
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 2805.5625,
+      "footerTop": 2837.5625
+    },
+    {
+      "view": "map",
+      "viewport": [
+        982,
+        600
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 5775.296875,
+      "footerTop": 5831.296875
+    },
+    {
+      "view": "graph",
+      "viewport": [
+        982,
+        600
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 737,
+      "footerTop": 769
+    },
+    {
+      "view": "chemistry",
+      "viewport": [
+        982,
+        600
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 1545.28125,
+      "footerTop": 1577.28125
+    },
+    {
+      "view": "evaluation",
+      "viewport": [
+        982,
+        600
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 4221.609375,
+      "footerTop": 4253.609375
+    },
+    {
+      "view": "library",
+      "viewport": [
+        800,
+        450
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 1791.984375,
+      "footerTop": 1853.984375
+    },
+    {
+      "view": "workspace",
+      "viewport": [
+        800,
+        450
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 2838.390625,
+      "footerTop": 2870.390625
+    },
+    {
+      "view": "map",
+      "viewport": [
+        800,
+        450
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 7942.609375,
+      "footerTop": 7998.609375
+    },
+    {
+      "view": "graph",
+      "viewport": [
+        800,
+        450
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 764.625,
+      "footerTop": 796.625
+    },
+    {
+      "view": "chemistry",
+      "viewport": [
+        800,
+        450
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 1637.359375,
+      "footerTop": 1669.359375
+    },
+    {
+      "view": "evaluation",
+      "viewport": [
+        800,
+        450
+      ],
+      "horizontalOverflow": false,
+      "viewBottom": 4874.515625,
+      "footerTop": 4906.515625
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,211 @@
+{
+  "created_at": "2026-11-13T09:59:42.245045+00:00",
+  "status": "COMPLETE",
+  "protocol": {
+    "text": "Matricaria chamomilla flowers were used for sleep and digestion.",
+    "source_title": "Synthetic publication-policy regression",
+    "retrieval": "bm25",
+    "target": "PMC12693992",
+    "requirements": [
+      "withdrawn publication absent from all active evidence and graph views",
+      "source endpoint refuses access; public search excludes the publication",
+      "original saved source, analysis and conclusion remain unchanged",
+      "new analysis fills available reading slots from active records",
+      "question search and source-bound identity remain usable"
+    ]
+  },
+  "protocol_sha256": "0efc64889eaec699d5221c2c0da58d706f9936681ae3bc95bf01cfc91c2fce8c",
+  "scope": "Exercise publication exclusions across active views and archived researcher work.\n\nRetraction flags and withdrawal identifiers are explicitly injected into an\nisolated Pipeline. They do not assert a real-world retraction or alter data files.\n",
+  "checks": [
+    {
+      "name": "initial source analysis succeeds",
+      "passed": true
+    },
+    {
+      "name": "fixed target exists in the ordinary analysis",
+      "passed": true
+    },
+    {
+      "name": "conclusion with the fixed study reference saves",
+      "passed": true
+    },
+    {
+      "name": "publication-status endpoint excludes the injected flag",
+      "passed": true
+    },
+    {
+      "name": "saved analysis remains readable under current exclusions",
+      "passed": true
+    },
+    {
+      "name": "saved evidence removes the retracted publication",
+      "passed": true
+    },
+    {
+      "name": "source text and historical statements stay unchanged",
+      "passed": true
+    },
+    {
+      "name": "removed evidence is explicitly identified",
+      "passed": true
+    },
+    {
+      "name": "derived summaries are explicitly marked refreshed",
+      "passed": true
+    },
+    {
+      "name": "cached topic readings do not keep the excluded publication",
+      "passed": true
+    },
+    {
+      "name": "plant overview excludes the current flag",
+      "passed": true
+    },
+    {
+      "name": "digest references exclude the current flag",
+      "passed": true
+    },
+    {
+      "name": "curated reading sets exclude the current flag",
+      "passed": true
+    },
+    {
+      "name": "saved conclusion wording is retained",
+      "passed": true
+    },
+    {
+      "name": "withdrawn conclusion reference is marked unmatched",
+      "passed": true
+    },
+    {
+      "name": "stored conclusion is byte-equivalent to its prior object",
+      "passed": true
+    },
+    {
+      "name": "stored analysis is not rewritten by the overlay",
+      "passed": true
+    },
+    {
+      "name": "direct publication endpoint returns 410",
+      "passed": true
+    },
+    {
+      "name": "citation verification refuses the excluded record before network access",
+      "passed": true
+    },
+    {
+      "name": "json atlas withholds unrebuilt summaries after exclusion",
+      "passed": true
+    },
+    {
+      "name": "csv atlas withholds unrebuilt summaries after exclusion",
+      "passed": true
+    },
+    {
+      "name": "general publication search excludes the current flag",
+      "passed": true
+    },
+    {
+      "name": "graph neighborhood excludes the current flag",
+      "passed": true
+    },
+    {
+      "name": "json export remains available",
+      "passed": true
+    },
+    {
+      "name": "JSON active evidence excludes target while preserving archived note",
+      "passed": true
+    },
+    {
+      "name": "graph export remains available",
+      "passed": true
+    },
+    {
+      "name": "graph export excludes target publication node",
+      "passed": true
+    },
+    {
+      "name": "csv export remains available",
+      "passed": true
+    },
+    {
+      "name": "csv evidence export excludes target title",
+      "passed": true
+    },
+    {
+      "name": "bibtex export remains available",
+      "passed": true
+    },
+    {
+      "name": "bibtex evidence export excludes target title",
+      "passed": true
+    },
+    {
+      "name": "brief export remains available",
+      "passed": true
+    },
+    {
+      "name": "real local-model question search remains usable",
+      "passed": true
+    },
+    {
+      "name": "question pool excludes the same retracted publication",
+      "passed": true
+    },
+    {
+      "name": "policy change invalidates the analysis cache",
+      "passed": true
+    },
+    {
+      "name": "new analysis excludes the flag before evidence selection",
+      "passed": true
+    },
+    {
+      "name": "active alternatives refill the bounded retrieval slots",
+      "passed": true
+    },
+    {
+      "name": "new analysis retains the existing saved conclusion",
+      "passed": true
+    },
+    {
+      "name": "removing the injected flag restores the unmodified saved view",
+      "passed": true
+    },
+    {
+      "name": "topic cache changes with the publication policy",
+      "passed": true
+    },
+    {
+      "name": "identifier withdrawal also suppresses saved studies",
+      "passed": true
+    },
+    {
+      "name": "identifier withdrawal also suppresses the source endpoint",
+      "passed": true
+    },
+    {
+      "name": "identifier withdrawal also clears cached topic readings",
+      "passed": true
+    }
+  ],
+  "injected_policy": {
+    "kind": "stored_retraction_flag",
+    "paper_id": "PMC12693992"
+  },
+  "observed": {
+    "original_evidence_count": 8,
+    "active_saved_evidence_count": 7,
+    "fresh_evidence_count": 7,
+    "removed_evidence_ids": [
+      "evidence-0"
+    ],
+    "original_run": "bc6c4fc0d078c4add4f5b7bd",
+    "fresh_run": "2ba92e4c44ded8b643c83f96"
+  },
+  "version": "0.12.2",
+  "code_fingerprint": "dd053408cb29e50128540f13bb0ddc06f480c12f1bd9b02998a2d42f4090e7fb",
+  "passed": 43,
+  "total": 43
+}

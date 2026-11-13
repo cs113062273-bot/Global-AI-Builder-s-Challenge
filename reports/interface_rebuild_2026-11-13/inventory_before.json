@@ -1,0 +1,831 @@
+{
+  "scope": "Before redesign. Static DOM IDs and controls, named JS functions and FastAPI routes. Feature-to-task allocation is documented separately; counts do not claim unique end-user features.",
+  "frontend_sha256": {
+    "frontend/index.html": "f75a9024ed27d5e8453794465c810d1c10a878ce9ac714279edd56d41ef75809",
+    "frontend/style.css": "d9c8b37d9a23d5d94db2f3c70d81e985878e03fa6203ed9d2c118eafd168158c",
+    "frontend/app.js": "d1671459acefed643efc72b5247e13406d8982e8d7f28ddad53565fb31173425",
+    "frontend/question-desk.js": "11490728e59d311d02e3c4200f067d482d538c01f2a65a82c72ffecee0409803"
+  },
+  "dom_ids": [
+    "system-state",
+    "api-link",
+    "literature-availability",
+    "main",
+    "source-picker",
+    "cases",
+    "passage",
+    "analyze",
+    "analysis-ranking-label",
+    "analysis-ranking",
+    "custom-input",
+    "input-source-title",
+    "input",
+    "text-file",
+    "search-box",
+    "search",
+    "search-button",
+    "search-results",
+    "comparison-box",
+    "compare-a",
+    "compare-b",
+    "compare-run",
+    "comparison-result",
+    "status",
+    "view-workspace",
+    "case-desk",
+    "case-handoff",
+    "case-state",
+    "case-steps",
+    "case-version",
+    "source-title",
+    "source-meta",
+    "original",
+    "ai-source-reading",
+    "inspect-source-name",
+    "inspect-source-name-form",
+    "source-name-input",
+    "source-name-reset",
+    "source-name-state",
+    "claims-box",
+    "claims-summary",
+    "claims",
+    "names",
+    "name-title",
+    "name-status",
+    "research-summary",
+    "research-next",
+    "tab-identity",
+    "tab-evidence",
+    "tab-question",
+    "tab-review",
+    "panel-identity",
+    "whatif",
+    "identity-matrix",
+    "historical-identity-references",
+    "identities",
+    "open-world",
+    "external-name-check",
+    "verify-name-form",
+    "verify-scientific-name",
+    "name-check-result",
+    "panel-evidence",
+    "evidence-source-statement",
+    "statement-reading-context",
+    "modern-question",
+    "study-comparison-selection",
+    "branch",
+    "study-type",
+    "relation",
+    "year",
+    "evidence-count",
+    "blocking",
+    "conflicts",
+    "statement-reading-jump",
+    "evidence",
+    "panel-question",
+    "question-desk",
+    "panel-review",
+    "case-conclusion",
+    "case-note-preview",
+    "case-note-editor",
+    "case-note-status",
+    "research-handoff",
+    "handoff-download",
+    "handoff-file",
+    "handoff-status",
+    "handoff-receipts",
+    "export-links",
+    "research-brief",
+    "reviews",
+    "view-map",
+    "map-summary",
+    "map-query",
+    "map-state",
+    "map-order",
+    "map-export",
+    "map-count",
+    "map-table",
+    "map-more",
+    "view-graph",
+    "edge-filter",
+    "graph-reset",
+    "legend",
+    "graph",
+    "graph-list",
+    "inspector",
+    "view-library",
+    "start-research",
+    "restore-research",
+    "resume-reading",
+    "research-trails-title",
+    "research-trails",
+    "library-query",
+    "knowledge-search",
+    "library-examples",
+    "library-collection",
+    "library-condition",
+    "library-role",
+    "knowledge-method-label",
+    "knowledge-method",
+    "knowledge-search-status",
+    "library-count",
+    "library-saved",
+    "library-export-results",
+    "library-export-notes",
+    "library-backup",
+    "library-restore",
+    "library-backup-status",
+    "library-records",
+    "library-more",
+    "library-comparison",
+    "library-summary",
+    "library-exports",
+    "view-chemistry",
+    "chemical-compound",
+    "chemical-records",
+    "view-evaluation",
+    "evaluation-build-scope",
+    "metrics",
+    "limitations",
+    "run-info"
+  ],
+  "controls": [
+    {
+      "tag": "button",
+      "class": "view-tab",
+      "data-view": "library",
+      "aria-current": "page"
+    },
+    {
+      "tag": "button",
+      "class": "view-tab",
+      "data-view": "workspace"
+    },
+    {
+      "tag": "button",
+      "class": "view-tab",
+      "data-view": "map"
+    },
+    {
+      "tag": "button",
+      "class": "view-tab",
+      "data-view": "graph"
+    },
+    {
+      "tag": "button",
+      "class": "view-tab",
+      "data-view": "chemistry"
+    },
+    {
+      "tag": "button",
+      "class": "view-tab",
+      "data-view": "evaluation"
+    },
+    {
+      "tag": "select",
+      "id": "passage"
+    },
+    {
+      "tag": "button",
+      "id": "analyze"
+    },
+    {
+      "tag": "select",
+      "id": "analysis-ranking"
+    },
+    {
+      "tag": "input",
+      "id": "input-source-title",
+      "type": "text",
+      "maxlength": "200",
+      "placeholder": "Book or article, edition, page or section, if known"
+    },
+    {
+      "tag": "textarea",
+      "id": "input",
+      "rows": "6",
+      "maxlength": "50000"
+    },
+    {
+      "tag": "input",
+      "id": "text-file",
+      "type": "file",
+      "accept": ".txt,text/plain"
+    },
+    {
+      "tag": "input",
+      "id": "search",
+      "type": "search",
+      "placeholder": "camomile, headache, salicin…",
+      "maxlength": "150"
+    },
+    {
+      "tag": "button",
+      "id": "search-button",
+      "class": "quiet"
+    },
+    {
+      "tag": "select",
+      "id": "compare-a"
+    },
+    {
+      "tag": "select",
+      "id": "compare-b"
+    },
+    {
+      "tag": "button",
+      "id": "compare-run",
+      "class": "quiet"
+    },
+    {
+      "tag": "button",
+      "id": "case-handoff",
+      "class": "quiet"
+    },
+    {
+      "tag": "input",
+      "id": "source-name-input",
+      "required": null,
+      "minlength": "2",
+      "maxlength": "120",
+      "placeholder": "e.g. Sanicle"
+    },
+    {
+      "tag": "button",
+      "type": "submit",
+      "class": "quiet"
+    },
+    {
+      "tag": "button",
+      "id": "source-name-reset",
+      "type": "button",
+      "class": "text-action",
+      "hidden": null
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "id": "tab-identity",
+      "aria-controls": "panel-identity",
+      "aria-selected": "true"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "id": "tab-evidence",
+      "aria-controls": "panel-evidence",
+      "aria-selected": "false",
+      "tabindex": "-1"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "id": "tab-question",
+      "aria-controls": "panel-question",
+      "aria-selected": "false",
+      "tabindex": "-1"
+    },
+    {
+      "tag": "button",
+      "role": "tab",
+      "id": "tab-review",
+      "aria-controls": "panel-review",
+      "aria-selected": "false",
+      "tabindex": "-1"
+    },
+    {
+      "tag": "input",
+      "id": "verify-scientific-name",
+      "required": null,
+      "minlength": "3",
+      "maxlength": "120",
+      "placeholder": "Thymus serpyllum"
+    },
+    {
+      "tag": "button",
+      "type": "submit",
+      "class": "quiet"
+    },
+    {
+      "tag": "select",
+      "id": "evidence-source-statement"
+    },
+    {
+      "tag": "select",
+      "id": "branch"
+    },
+    {
+      "tag": "select",
+      "id": "study-type"
+    },
+    {
+      "tag": "select",
+      "id": "relation"
+    },
+    {
+      "tag": "input",
+      "id": "year",
+      "type": "number",
+      "min": "1900",
+      "max": "2100",
+      "placeholder": "Any year"
+    },
+    {
+      "tag": "input",
+      "id": "handoff-file",
+      "type": "file",
+      "accept": ".json,application/json"
+    },
+    {
+      "tag": "input",
+      "id": "map-query",
+      "type": "search",
+      "placeholder": "feverfew, cough…",
+      "maxlength": "80"
+    },
+    {
+      "tag": "select",
+      "id": "map-state"
+    },
+    {
+      "tag": "select",
+      "id": "map-order"
+    },
+    {
+      "tag": "button",
+      "id": "map-more",
+      "class": "quiet library-more",
+      "hidden": null
+    },
+    {
+      "tag": "select",
+      "id": "edge-filter"
+    },
+    {
+      "tag": "button",
+      "id": "graph-reset",
+      "class": "quiet"
+    },
+    {
+      "tag": "button",
+      "id": "start-research"
+    },
+    {
+      "tag": "button",
+      "id": "restore-research",
+      "class": "quiet"
+    },
+    {
+      "tag": "button",
+      "id": "resume-reading",
+      "class": "text-action",
+      "hidden": null
+    },
+    {
+      "tag": "input",
+      "id": "library-query",
+      "type": "search",
+      "placeholder": "A plant, a preparation, or a question about a recorded use…",
+      "maxlength": "150"
+    },
+    {
+      "tag": "button",
+      "id": "knowledge-search"
+    },
+    {
+      "tag": "select",
+      "id": "library-collection"
+    },
+    {
+      "tag": "select",
+      "id": "library-condition"
+    },
+    {
+      "tag": "select",
+      "id": "library-role"
+    },
+    {
+      "tag": "select",
+      "id": "knowledge-method"
+    },
+    {
+      "tag": "button",
+      "id": "library-saved",
+      "class": "quiet",
+      "aria-pressed": "false"
+    },
+    {
+      "tag": "button",
+      "id": "library-export-results",
+      "class": "quiet"
+    },
+    {
+      "tag": "button",
+      "id": "library-export-notes",
+      "class": "quiet"
+    },
+    {
+      "tag": "button",
+      "id": "library-backup",
+      "class": "quiet"
+    },
+    {
+      "tag": "input",
+      "id": "library-restore",
+      "type": "file",
+      "accept": ".json,application/json"
+    },
+    {
+      "tag": "button",
+      "id": "library-more",
+      "class": "quiet library-more",
+      "hidden": null
+    },
+    {
+      "tag": "select",
+      "id": "chemical-compound"
+    }
+  ],
+  "sections": [
+    {
+      "id": "view-workspace",
+      "class": "view workspace",
+      "aria-label": "Workspace",
+      "hidden": null
+    },
+    {
+      "id": "panel-identity",
+      "role": "tabpanel",
+      "aria-labelledby": "tab-identity",
+      "class": "tab-panel"
+    },
+    {
+      "id": "panel-evidence",
+      "role": "tabpanel",
+      "aria-labelledby": "tab-evidence",
+      "class": "tab-panel",
+      "hidden": null
+    },
+    {
+      "id": "panel-question",
+      "role": "tabpanel",
+      "aria-labelledby": "tab-question",
+      "class": "tab-panel",
+      "hidden": null
+    },
+    {
+      "id": "panel-review",
+      "role": "tabpanel",
+      "aria-labelledby": "tab-review",
+      "class": "tab-panel",
+      "hidden": null
+    },
+    {
+      "id": "view-map",
+      "class": "view evaluation research-map",
+      "aria-label": "Research map",
+      "hidden": null
+    },
+    {
+      "id": "view-graph",
+      "class": "view graph-view",
+      "aria-label": "Provenance graph",
+      "hidden": null
+    },
+    {
+      "id": "view-library",
+      "class": "view knowledge-view",
+      "aria-label": "Knowledge library"
+    },
+    {
+      "id": "view-chemistry",
+      "class": "view evaluation",
+      "aria-label": "Compound assays",
+      "hidden": null
+    },
+    {
+      "id": "view-evaluation",
+      "class": "view evaluation",
+      "aria-label": "Evaluation",
+      "hidden": null
+    }
+  ],
+  "functions": {
+    "frontend/app.js": [
+      "blockingKey",
+      "el",
+      "link",
+      "pill",
+      "human",
+      "currentLiterature",
+      "option",
+      "status",
+      "api",
+      "benchmarks",
+      "cleanTitle",
+      "plural",
+      "relationTone",
+      "group",
+      "taxonName",
+      "showView",
+      "savedReading",
+      "updateResumeControl",
+      "rememberReading",
+      "resumeReading",
+      "scheduleRememberReading",
+      "statementRoleLabel",
+      "sourceLabel",
+      "readingKey",
+      "persistLibraryReading",
+      "restoreLibraryReading",
+      "storeLibrarySaved",
+      "updateSavedControl",
+      "openLibraryRecord",
+      "saveStatementButton",
+      "libraryAttribution",
+      "readingNoteEditor",
+      "readingBackup",
+      "parseReadingBackup",
+      "restoreReadingBackup",
+      "openSourceStudyReading",
+      "renderResearchTrails",
+      "cancelLibrarySearch",
+      "applyLibraryFilters",
+      "renderLibraryComparison",
+      "loadLibrary",
+      "resetLibrary",
+      "searchLibrary",
+      "loadChemistry",
+      "statementQualifier",
+      "comparisonTopics",
+      "offerExport",
+      "downloadNote",
+      "exportComparison",
+      "comparisonQuotation",
+      "renderComparison",
+      "showTab",
+      "mentionGroup",
+      "renderSource",
+      "renderClaims",
+      "renderNames",
+      "selectName",
+      "focusNameInspector",
+      "designName",
+      "resultCounts",
+      "assessmentBasis",
+      "studyList",
+      "renderResearchSummary",
+      "renderIdentityMatrix",
+      "renderInspector",
+      "renderBrief",
+      "historicalIdentityMarkdown",
+      "renderHistoricalIdentityReferences",
+      "identityBranchDiagram",
+      "readerPanel",
+      "identityPairKey",
+      "identityPairRows",
+      "identityPairMarkdown",
+      "identityPairComparison",
+      "renderWhatIf",
+      "renderIdentity",
+      "groupEvidence",
+      "statementReadingTarget",
+      "statementReadingMarkdown",
+      "renderStatementReading",
+      "setupFilters",
+      "openBranchPublication",
+      "trialReadingMarkdown",
+      "trialReadingComparison",
+      "openTrialReadingSet",
+      "studyComparisonScope",
+      "studyComparisonPool",
+      "selectedStudyComparisons",
+      "toggleStudyComparison",
+      "renderStudyComparisonSelection",
+      "studyMeasurementReadings",
+      "studyMeasurementPanel",
+      "studyComparisonFields",
+      "studyComparisonMarkdown",
+      "openStudyComparison",
+      "renderEvidence",
+      "sourceStudyComparison",
+      "evidenceCard",
+      "outcomeForm",
+      "reviewFor",
+      "reviewForm",
+      "renderReviews",
+      "svgEl",
+      "inspect",
+      "renderGraph",
+      "setupGraphFilter",
+      "productEvaluation",
+      "languageName",
+      "loadMetrics",
+      "mapRows",
+      "independentLine",
+      "independentCell",
+      "regulatoryLine",
+      "nextQuestion",
+      "leadText",
+      "priorityExplanation",
+      "openMapStatement",
+      "leadRow",
+      "renderEvidenceMap",
+      "mapTemporalSummary",
+      "loadEvidenceMap",
+      "populateEvidenceMap",
+      "caseDraftStorageKey",
+      "storeCaseDraft",
+      "loadCaseDraft",
+      "clearCaseDraft",
+      "previousCaseDraft",
+      "keepPreviousCaseDraft",
+      "recoverCaseNoteText",
+      "useQuestionInBrief",
+      "readCaseDraft",
+      "renderCaseConclusion",
+      "sourceAssertionLabel",
+      "renderCaseDesk",
+      "renderHandoff",
+      "render",
+      "analyze",
+      "invalidatePendingAnalysis",
+      "choosePassage",
+      "search",
+      "renderCases",
+      "init"
+    ],
+    "frontend/question-desk.js": [
+      "validResult",
+      "download",
+      "markdown"
+    ]
+  },
+  "api_routes": [
+    {
+      "method": "middleware",
+      "path": "http",
+      "function": "security_headers"
+    },
+    {
+      "method": "get",
+      "path": "/api/reader/status",
+      "function": "reading_model_status"
+    },
+    {
+      "method": "post",
+      "path": "/api/analyses/{run_id}/reader",
+      "function": "reading_proposals"
+    },
+    {
+      "method": "get",
+      "path": "/api/health",
+      "function": "health"
+    },
+    {
+      "method": "get",
+      "path": "/api/passages",
+      "function": "passages"
+    },
+    {
+      "method": "get",
+      "path": "/api/search",
+      "function": "search"
+    },
+    {
+      "method": "post",
+      "path": "/api/analyses",
+      "function": "analyze"
+    },
+    {
+      "method": "post",
+      "path": "/api/uploads/text",
+      "function": "upload_text"
+    },
+    {
+      "method": "get",
+      "path": "/api/analyses/{run_id}/case-note",
+      "function": "case_note"
+    },
+    {
+      "method": "get",
+      "path": "/api/publications/status",
+      "function": "current_publication_status"
+    },
+    {
+      "method": "post",
+      "path": "/api/analyses/{run_id}/question-search",
+      "function": "question_search"
+    },
+    {
+      "method": "put",
+      "path": "/api/analyses/{run_id}/case-note",
+      "function": "save_case_note"
+    },
+    {
+      "method": "delete",
+      "path": "/api/analyses/{run_id}/case-note",
+      "function": "delete_case_note"
+    },
+    {
+      "method": "get",
+      "path": "/api/analyses/{run_id}/handoff",
+      "function": "handoff_export"
+    },
+    {
+      "method": "post",
+      "path": "/api/research/handoff",
+      "function": "handoff_restore"
+    },
+    {
+      "method": "get",
+      "path": "/api/analyses/{run_id}",
+      "function": "analysis"
+    },
+    {
+      "method": "get",
+      "path": "/api/analyses/{run_id}/reviews",
+      "function": "list_reviews"
+    },
+    {
+      "method": "put",
+      "path": "/api/analyses/{run_id}/reviews",
+      "function": "save_review"
+    },
+    {
+      "method": "delete",
+      "path": "/api/analyses/{run_id}/reviews/{target_kind}/{target_id:path}",
+      "function": "delete_review"
+    },
+    {
+      "method": "get",
+      "path": "/api/graph/{run_id}",
+      "function": "graph"
+    },
+    {
+      "method": "get",
+      "path": "/api/sources/{source_id}",
+      "function": "source"
+    },
+    {
+      "method": "get",
+      "path": "/api/benchmarks",
+      "function": "benchmark_results"
+    },
+    {
+      "method": "get",
+      "path": "/api/research/chemistry",
+      "function": "chemical_snapshot"
+    },
+    {
+      "method": "get",
+      "path": "/api/research/corpus",
+      "function": "historical_corpus"
+    },
+    {
+      "method": "get",
+      "path": "/api/research/evidence-map",
+      "function": "evidence_map"
+    },
+    {
+      "method": "get",
+      "path": "/api/research/knowledge-search",
+      "function": "knowledge_search"
+    },
+    {
+      "method": "post",
+      "path": "/api/research/compare-sources",
+      "function": "compare_sources"
+    },
+    {
+      "method": "post",
+      "path": "/api/research/outcome-direction",
+      "function": "predict_outcome"
+    },
+    {
+      "method": "get",
+      "path": "/api/taxonomy/live",
+      "function": "taxonomy_live"
+    },
+    {
+      "method": "get",
+      "path": "/api/taxonomy/verify-scientific",
+      "function": "verify_scientific"
+    },
+    {
+      "method": "get",
+      "path": "/api/citations/{paper_id}/verify-live",
+      "function": "verify_live"
+    },
+    {
+      "method": "get",
+      "path": "/api/exports/{run_id}",
+      "function": "export"
+    },
+    {
+      "method": "get",
+      "path": "/",
+      "function": "home"
+    }
+  ]
+}

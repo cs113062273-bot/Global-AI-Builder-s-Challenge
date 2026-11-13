@@ -1,0 +1,83 @@
+{
+  "status": "COMPLETE",
+  "scope": "Actual headless Edge with real local model. Withdrawal and unavailable status responses are explicitly injected fixtures, not changes to research data. Synthetic notes; no user profile or recording.",
+  "checks": [
+    {
+      "name": "withdrawn source hidden from both active reading orders",
+      "passed": true
+    },
+    {
+      "name": "withdrawn source note remains explicitly archived",
+      "passed": true
+    },
+    {
+      "name": "Markdown preserves note with archival context",
+      "passed": true
+    },
+    {
+      "name": "JSON distinguishes original ranking from current exclusion",
+      "passed": true
+    },
+    {
+      "name": "unchecked cached results are withheld on service failure",
+      "passed": true
+    },
+    {
+      "name": "status failure preserves reader notes",
+      "passed": true
+    },
+    {
+      "name": "1600px no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "1600px one active task retains source reference",
+      "passed": true
+    },
+    {
+      "name": "1440px no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "1440px one active task retains source reference",
+      "passed": true
+    },
+    {
+      "name": "1280px no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "1280px one active task retains source reference",
+      "passed": true
+    },
+    {
+      "name": "982px no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "982px one active task retains source reference",
+      "passed": true
+    },
+    {
+      "name": "800px no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "800px one active task retains source reference",
+      "passed": true
+    },
+    {
+      "name": "390px no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "390px one active task retains source reference",
+      "passed": true
+    },
+    {
+      "name": "no page errors",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

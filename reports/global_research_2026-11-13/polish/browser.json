@@ -1,0 +1,142 @@
+{
+  "status": "COMPLETE",
+  "date_taipei": "2026-11-13",
+  "scope": "Actual headless Chromium, real API/model for ordinary work, isolated browser profile and QA database. Delayed/503 service boundaries and blocked storage are explicitly injected. Automated checks, not human acceptance. No video recording.",
+  "checks": [
+    {
+      "name": "question panel shares workspace with the original source",
+      "passed": true
+    },
+    {
+      "name": "two candidate columns",
+      "passed": true
+    },
+    {
+      "name": "first reading is the prespecified comparison review",
+      "passed": true
+    },
+    {
+      "name": "reading note saved on device",
+      "passed": true
+    },
+    {
+      "name": "readable export keeps question, note and source",
+      "passed": true
+    },
+    {
+      "name": "structured export retains reader decision",
+      "passed": true
+    },
+    {
+      "name": "keyword comparison includes readable abstracts",
+      "passed": true
+    },
+    {
+      "name": "keyword-only candidates accept reading notes",
+      "passed": true
+    },
+    {
+      "name": "comparison restored after reload",
+      "passed": true
+    },
+    {
+      "name": "reading note restored after reload",
+      "passed": true
+    },
+    {
+      "name": "new question does not inherit old relevance decisions",
+      "passed": true
+    },
+    {
+      "name": "previous question recoverable",
+      "passed": true
+    },
+    {
+      "name": "previous question and notes recovered",
+      "passed": true
+    },
+    {
+      "name": "different brief question requires an explicit choice",
+      "passed": true
+    },
+    {
+      "name": "question moves into editable brief",
+      "passed": true
+    },
+    {
+      "name": "existing reasoning preserved",
+      "passed": true
+    },
+    {
+      "name": "earlier brief question recoverable",
+      "passed": true
+    },
+    {
+      "name": "duplicate plants rejected with prior result intact",
+      "passed": true
+    },
+    {
+      "name": "cancellation retains notes",
+      "passed": true
+    },
+    {
+      "name": "service failure retains current reading notes",
+      "passed": true
+    },
+    {
+      "name": "malformed successful response preserves earlier notes",
+      "passed": true
+    },
+    {
+      "name": "question workspace WCAG automated checks",
+      "passed": true
+    },
+    {
+      "name": "supported 1100px desktop has no page overflow",
+      "passed": true
+    },
+    {
+      "name": "different source does not inherit question notes",
+      "passed": true
+    },
+    {
+      "name": "returning to original source restores notes",
+      "passed": true
+    },
+    {
+      "name": "question source selection updates main source inspector",
+      "passed": true
+    },
+    {
+      "name": "unrelated question is flagged rather than presented as a clear match",
+      "passed": true
+    },
+    {
+      "name": "older question survives more than one replacement",
+      "passed": true
+    },
+    {
+      "name": "history restores original reading note",
+      "passed": true
+    },
+    {
+      "name": "all-question export preserves older note",
+      "passed": true
+    },
+    {
+      "name": "blocked browser storage leaves search usable",
+      "passed": true
+    },
+    {
+      "name": "blocked storage leaves portable export usable",
+      "passed": true
+    },
+    {
+      "name": "no page script errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "passed": 33,
+  "total": 33
+}

@@ -1,0 +1,263 @@
+{
+  "created_at": "2026-11-13T10:07:14.085977+00:00",
+  "version": "0.12.2",
+  "status": "REVIEW_COMPLETE_WITH_COMPETITIVE_EVIDENCE_GAP",
+  "scoring_scope": "Self-assessment of working product and existing evidence using official weights. R1 is evaluated here from actual browser traces; this is not a formal submission score or independent second review. Final demo, publication, eligibility and real event-period contribution are separate pending gates.",
+  "rubric": "https://global-ai-builders-challenge.devpost.com/resources",
+  "self_score": 95,
+  "sections": {
+    "V": 15,
+    "A": 30,
+    "R": 30,
+    "D": 20
+  },
+  "checkpoints": [
+    {
+      "id": "V1.a",
+      "section": "V",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Kew MPNS and the historical-identification methodology support the specific naming problem."
+    },
+    {
+      "id": "V1.b",
+      "section": "V",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Real source chapter and working source→identity→question→reading→note/export flow."
+    },
+    {
+      "id": "V2.a",
+      "section": "V",
+      "maximum": 3,
+      "awarded": 3,
+      "evidence": "31-group primary-source comparison includes full-tool and manual alternatives."
+    },
+    {
+      "id": "V2.b",
+      "section": "V",
+      "maximum": 5,
+      "awarded": 0,
+      "evidence": "Reserve the advantage claim: no fair same-task comparison establishes superiority over mature alternatives."
+    },
+    {
+      "id": "V3",
+      "section": "V",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Windows CPU workflow, pinned dependencies/models, public corpus and no paid inference API."
+    },
+    {
+      "id": "A1.a",
+      "section": "A",
+      "maximum": 3,
+      "awarded": 3,
+      "evidence": "Local question/document relevance model matches the bounded ranking job."
+    },
+    {
+      "id": "A1.b",
+      "section": "A",
+      "maximum": 3,
+      "awarded": 3,
+      "evidence": "Same-pool development ablation and scoped external retrieval evidence support the model choice."
+    },
+    {
+      "id": "A2.a",
+      "section": "A",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Implemented scientific-name scopes, separate uncertain-name leads and real neural scores."
+    },
+    {
+      "id": "A2.b",
+      "section": "A",
+      "maximum": 6,
+      "awarded": 6,
+      "evidence": "Prespecified chemical-comparison seed improves from keyword rank 11 to AI rank 1; bounded scope disclosed."
+    },
+    {
+      "id": "A3.a",
+      "section": "A",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Frozen development cases, first outputs, exact fingerprints and current real-model checks."
+    },
+    {
+      "id": "A3.b",
+      "section": "A",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Corpus omissions, seed-only labels, truncation, weak matches, unavailable model and Qwen baseline documented."
+    },
+    {
+      "id": "A4.a",
+      "section": "A",
+      "maximum": 3,
+      "awarded": 3,
+      "evidence": "Owner inspected AI-built interface, supplied overlap screenshot and identified small text."
+    },
+    {
+      "id": "A4.b",
+      "section": "A",
+      "maximum": 3,
+      "awarded": 3,
+      "evidence": "Owner rejected layout and required functional reallocation, full redesign, larger type and concise copy; changes recorded."
+    },
+    {
+      "id": "R1",
+      "section": "R",
+      "maximum": 6,
+      "awarded": 6,
+      "evidence": "Product-level main process observed in actual Edge; required final submission video remains a separate pending item."
+    },
+    {
+      "id": "R2.a",
+      "section": "R",
+      "maximum": 3,
+      "awarded": 3,
+      "evidence": "Ordinary Camomile query retrieves the prespecified comparison source under real inference."
+    },
+    {
+      "id": "R2.b",
+      "section": "R",
+      "maximum": 3,
+      "awarded": 3,
+      "evidence": "Distinct peppermint case retrieves the prespecified blood-pressure trial."
+    },
+    {
+      "id": "R2.c",
+      "section": "R",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Repeat returns matching pool hashes and rank order with retained work."
+    },
+    {
+      "id": "R2.d",
+      "section": "R",
+      "maximum": 6,
+      "awarded": 6,
+      "evidence": "26-check frozen compound source case: affirmative/negative/question boundaries, two plants, identity hypotheses, real neural retrieval and preserved conclusion/export."
+    },
+    {
+      "id": "R3.a",
+      "section": "R",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Invalid source/candidate or malformed data rejected without losing saved work."
+    },
+    {
+      "id": "R3.b",
+      "section": "R",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Absent model and service/storage failures retain available keyword work and saved notes; publication exclusions also checked."
+    },
+    {
+      "id": "D1",
+      "section": "D",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Clear primary tasks, selected identity and research action; optional details separated."
+    },
+    {
+      "id": "D2",
+      "section": "D",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Coordinated task layout, controls, status and responsive states; automatic accessibility checks pass."
+    },
+    {
+      "id": "D3",
+      "section": "D",
+      "maximum": 4,
+      "awarded": 4,
+      "evidence": "Source drawer and preserved question/note/brief state avoid repeated source entry."
+    },
+    {
+      "id": "D4.a",
+      "section": "D",
+      "maximum": 3,
+      "awarded": 3,
+      "evidence": "Six views and five research tasks group content for the current goal."
+    },
+    {
+      "id": "D4.b",
+      "section": "D",
+      "maximum": 5,
+      "awarded": 5,
+      "evidence": "Identity alternatives, shared studies, source quotations and explicit reading/decision links show useful relationships."
+    }
+  ],
+  "all_original_user_conditions_proven": false,
+  "remaining_evidence_gaps": [
+    "Fair same-task advantage over mature competing tools",
+    "Exhaustive whole-market coverage and all-axis superiority are not established",
+    "Best winning direction and championship outcome cannot be established from the unpublished field"
+  ],
+  "satisfaction": {
+    "current_interface_and_verified_workflow": true,
+    "championship_competitiveness_proven": false
+  },
+  "verification": {
+    "interface_final/verification.json": {
+      "checks": 147,
+      "sha256": "efe4cf31418c7a6255ccfb4655be3ca060dc6b370e2892c388bbd662d3214905"
+    },
+    "transfers_final/verification.json": {
+      "checks": 16,
+      "sha256": "e23eedfc0c11829f69942920e67fe334528c65b4caa83a1706aeef0a23f4502b"
+    },
+    "publication_ui_final/verification.json": {
+      "checks": 10,
+      "sha256": "ed7ef452e314b08d34022151ccae0aff5ef84dd46a1c3bd4c61284d542a5254e"
+    },
+    "question_workflow_final/browser.json": {
+      "checks": 33,
+      "sha256": "e5756ff3bcde1eb48565825b31ffba7d49e3a0b9e802b976bc70c773865a9b29"
+    },
+    "restore/verification.json": {
+      "checks": 19,
+      "sha256": "83904a9d15bdcdb7a388afcd64ca5216c67ec685ea818a5c4b5324a12a86468a"
+    },
+    "chrome.json": {
+      "checks": 11,
+      "sha256": "9997762017d64a18f9df8d4a6168698f4a572728a7e91257b9b684ba874ff32e"
+    },
+    "publication_policy_final.json": {
+      "checks": 43,
+      "sha256": "1fba2e85c372111339563298ffdc3e98917903980d83dc17d31b61958db353fe"
+    },
+    "identity_task_first.json": {
+      "checks": 26,
+      "sha256": "00fef7e2e75e93d35d0c2a02812768c0914873b5b45126057304ee67e7a82017"
+    },
+    "api.json": {
+      "checks": 33,
+      "sha256": "6da3c2062aa924a79c729b11782926f7b451aadc30b6946a52cd0a7ccb83e234"
+    },
+    "integrity.json": {
+      "checks": 13,
+      "sha256": "11233f716390e381beb23de5edb34025dfafc762ddc473ef9737b6996a3bb35d"
+    }
+  },
+  "unit_tests": 31,
+  "typography_states": 30,
+  "minimum_visible_css_px": 13,
+  "source_quote_uses": 188,
+  "candidate_publication_readings": 117,
+  "primary_url_rechecks": 60,
+  "frontend_sha256": {
+    "index.html": "4f27b2f1256280756195572cfb1706fcf7c4f5ced6cb5d954450d70f6819ffdc",
+    "style.css": "f8f8e5ffa6e656d96774de83fe407806e57bcfbb458db914bbc61549db67c151",
+    "app.js": "81615c062ffb80c94de27107f6d16076a136f3ca53cd88166e9b2d15df17dd38",
+    "shell.js": "8e1c6af5751e0e32dc9e2b93f120b3dc3237f9ed5d90280db3595c431a482862",
+    "question-desk.js": "04fc8acac893dca83c661bb100f3fbfc7ba44b68113854c766471267522f168e"
+  },
+  "code_fingerprint": "dd053408cb29e50128540f13bb0ddc06f480c12f1bd9b02998a2d42f4090e7fb",
+  "pending_submission_items": [
+    "Real event-period contributions after November 21 16:00 Taipei",
+    "Final actual-use video after product review",
+    "Public repository and submission URLs",
+    "Owner eligibility and roster details"
+  ]
+}

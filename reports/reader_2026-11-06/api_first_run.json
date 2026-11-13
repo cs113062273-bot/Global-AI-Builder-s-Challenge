@@ -1,0 +1,134 @@
+{
+  "created_at": "2026-11-06T08:15:39.182452+00:00",
+  "scope": "Real local-model API responses; isolated research database; no browser or human verification. Quote agreement is not semantic or clinical accuracy.",
+  "passed": 13,
+  "total": 14,
+  "checks": [
+    {
+      "name": "local_model_available",
+      "passed": true
+    },
+    {
+      "name": "analysis_works",
+      "passed": true
+    },
+    {
+      "name": "real_claim_model_response",
+      "passed": true
+    },
+    {
+      "name": "all_quotes_match_original",
+      "passed": true
+    },
+    {
+      "name": "affirmed_denied_question_split",
+      "passed": true
+    },
+    {
+      "name": "reading_does_not_write_database",
+      "passed": true
+    },
+    {
+      "name": "paper_outside_analysis_refused",
+      "passed": true
+    },
+    {
+      "name": "unknown_task_refused",
+      "passed": true
+    },
+    {
+      "name": "extra_request_fields_refused",
+      "passed": true
+    },
+    {
+      "name": "unknown_analysis_refused",
+      "passed": true
+    },
+    {
+      "name": "unavailable_model_explicit",
+      "passed": true
+    },
+    {
+      "name": "real_abstract_model_response",
+      "passed": false
+    },
+    {
+      "name": "abstract_reading_does_not_write_database",
+      "passed": true
+    },
+    {
+      "name": "ai_proposals_not_silently_promoted_into_handoff",
+      "passed": true
+    }
+  ],
+  "actual": {
+    "claims": {
+      "kind": "claims",
+      "model": "Qwen3-4B-Q4_K_M",
+      "provider": "llamacpp",
+      "prompt_version": "grounded-reader-v2",
+      "source_sha256": "ee139c5f76a3b0e78c0806f8288be5709642a88f4197b85f02b9cb6028380f12",
+      "configuration_sha256": "b9e95aa94d902460e0ed35a4ebe252affc84af9513ad15bfb663aa64ef185ee9",
+      "installation_lock_sha256": "5ada6ec06d66d9dcefb48be620840ca8ebdf8cd8a66179fd40685e93a90cc4c7",
+      "items": [
+        {
+          "sentence_id": 0,
+          "quote": "digestion",
+          "assertion": "AFFIRMED_USE_WORDING",
+          "start": 26,
+          "end": 35,
+          "sentence": {
+            "id": 0,
+            "start": 0,
+            "end": 58,
+            "text": "Chamomile tea is used for digestion, but not for headache."
+          },
+          "span_verified": true,
+          "semantic_status": "NEEDS_READER_REVIEW"
+        },
+        {
+          "sentence_id": 0,
+          "quote": "headache",
+          "assertion": "NEGATED_USE",
+          "start": 49,
+          "end": 57,
+          "sentence": {
+            "id": 0,
+            "start": 0,
+            "end": 58,
+            "text": "Chamomile tea is used for digestion, but not for headache."
+          },
+          "span_verified": true,
+          "semantic_status": "NEEDS_READER_REVIEW"
+        },
+        {
+          "sentence_id": 1,
+          "quote": "sleep",
+          "assertion": "QUESTION_NOT_ATTESTATION",
+          "start": 75,
+          "end": 80,
+          "sentence": {
+            "id": 1,
+            "start": 58,
+            "end": 81,
+            "text": " Was it used for sleep?"
+          },
+          "span_verified": true,
+          "semantic_status": "NEEDS_READER_REVIEW"
+        }
+      ],
+      "rejected": [],
+      "elapsed_seconds": 10.94,
+      "scope": "Exact quotations verified; labels still need your review. No pipeline decision changed.",
+      "paper_id": null
+    },
+    "pico": {
+      "paper_id": "PMID37039741",
+      "title": "Systematic review on the anxiolytic and hypnotic effects of flower extracts in in vivo pre-clinical studies published from 2010 to 2020.",
+      "abstract_sha256": "7cf9c8087227a3ce1e1bba2f6822704f406e3648203c2241a4dbf4dd34a761e8",
+      "response": {
+        "detail": "The local reader timed out. Your existing analysis and notes are safe."
+      }
+    }
+  }
+}

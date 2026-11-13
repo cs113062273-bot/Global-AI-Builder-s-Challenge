@@ -1,0 +1,307 @@
+{
+  "status": "COMPLETE",
+  "scope": "Actual Edge text-node measurements for visible text in three CSS viewports and ten view/task states each. Source text and SVG labels included; icon-only glyphs and hidden content excluded. Not an optical acuity or human reading study.",
+  "rows": [
+    {
+      "width": 1440,
+      "height": 960,
+      "view": "library",
+      "count": 52,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "view": "workspace",
+      "count": 53,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "view": "map",
+      "count": 25,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "view": "graph",
+      "count": 38,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "view": "chemistry",
+      "count": 22,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "view": "evaluation",
+      "count": 43,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "view": "identity",
+      "count": 73,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "view": "question",
+      "count": 50,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "view": "evidence",
+      "count": 54,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1440,
+      "height": 960,
+      "view": "review",
+      "count": 51,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "view": "library",
+      "count": 39,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "view": "workspace",
+      "count": 43,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "view": "map",
+      "count": 35,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "view": "graph",
+      "count": 61,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "view": "chemistry",
+      "count": 26,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "view": "evaluation",
+      "count": 31,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "view": "identity",
+      "count": 48,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "view": "question",
+      "count": 42,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "view": "evidence",
+      "count": 43,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 1280,
+      "height": 600,
+      "view": "review",
+      "count": 47,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "view": "library",
+      "count": 26,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "view": "workspace",
+      "count": 28,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "view": "map",
+      "count": 22,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "view": "graph",
+      "count": 34,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "view": "chemistry",
+      "count": 17,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "view": "evaluation",
+      "count": 18,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "view": "identity",
+      "count": 36,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "view": "question",
+      "count": 26,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "view": "evidence",
+      "count": 28,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "view": "review",
+      "count": 30,
+      "min": 13,
+      "small": [],
+      "overflow": false,
+      "statusError": false
+    }
+  ],
+  "errors": []
+}
