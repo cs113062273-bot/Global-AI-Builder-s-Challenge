@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#", "$id": "source-registry",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "review_date", "format_note", "sources"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"}, "review_date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "format_note": {"type": "string"}, "sources": {"type": "array", "items": {"$ref": "#/definitions/source"}}
+  },
+  "definitions": {
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "source_name", "owner", "url", "access_method", "licence", "terms", "retrieval_date", "redistribution_allowed", "commercial_restrictions", "citation_requirement", "data_categories_used", "planned_categories", "cache_policy", "notes", "status"],
+      "properties": {
+        "source_id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+        "source_name": {"type": "string", "minLength": 1}, "owner": {"type": "string", "minLength": 1},
+        "url": {"type": "string", "pattern": "^https://"}, "access_method": {"type": "string", "minLength": 1},
+        "licence": {"type": "string", "minLength": 1}, "terms": {"type": "string", "minLength": 1},
+        "retrieval_date": {"type": ["string", "null"]},
+        "redistribution_allowed": {"enum": ["YES", "NO", "CONDITIONAL", "UNKNOWN"]},
+        "commercial_restrictions": {"type": "string"}, "citation_requirement": {"type": "string", "minLength": 1},
+        "data_categories_used": {"type": "array", "items": {"type": "string"}},
+        "planned_categories": {"type": "array", "items": {"type": "string"}}, "cache_policy": {"type": "string", "minLength": 1},
+        "notes": {"type": "string"}, "status": {"enum": ["REVIEWED_CONDITIONAL", "BLOCKED_RIGHTS", "PENDING_REVIEW", "UNAVAILABLE", "EXCLUDED", "APPROVED"]}
+      }
+    }
+  }
+}

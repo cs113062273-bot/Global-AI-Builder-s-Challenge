@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#", "$id": "research-record",
+  "type": "object", "additionalProperties": false,
+  "required": ["record_id", "label_tier", "source", "supporting_sources", "passage", "mentions", "historical_claims", "resolutions", "modern_hypotheses", "evidence", "edges"],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1},
+    "label_tier": {"enum": ["GOLD", "SILVER", "WEAK_SYNTHETIC", "UNANNOTATED"]},
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "identifier", "title", "source_type", "licence", "redistribution", "community", "context", "human_reviewed"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1}, "identifier": {"type": "string", "minLength": 1},
+        "title": {"type": "string", "minLength": 1}, "source_type": {"enum": ["HISTORICAL", "ETHNOBOTANICAL", "PUBLICATION", "TAXONOMY", "SYNTHETIC_CONTRACT"]},
+        "licence": {"type": "string", "minLength": 1}, "redistribution": {"enum": ["YES", "NO", "UNKNOWN", "CONDITIONAL"]},
+        "community": {"type": ["string", "null"]}, "context": {"type": "string", "minLength": 1}, "human_reviewed": {"type": "boolean"}
+      }
+    },
+    "supporting_sources": {"type": "array", "items": {"$ref": "#/properties/source"}},
+    "passage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "text", "location", "source_id"],
+      "properties": {"id": {"type": "string"}, "text": {"type": "string", "maxLength": 50000}, "location": {"type": "string", "minLength": 1}, "source_id": {"type": "string"}}
+    },
+    "mentions": {"type": "array", "items": {"$ref": "#/definitions/mention"}},
+    "historical_claims": {"type": "array", "items": {"$ref": "#/definitions/historicalClaim"}},
+    "resolutions": {"type": "array", "items": {"$ref": "#/definitions/resolution"}},
+    "modern_hypotheses": {"type": "array", "items": {"$ref": "#/definitions/hypothesis"}},
+    "evidence": {"type": "array", "items": {"$ref": "#/definitions/evidence"}},
+    "edges": {"type": "array", "items": {"$ref": "#/definitions/edge"}}
+  },
+  "definitions": {
+    "span": {"type": "object", "additionalProperties": false, "required": ["start", "end", "text"], "properties": {"start": {"type": "integer", "minimum": 0}, "end": {"type": "integer", "minimum": 1}, "text": {"type": "string", "minLength": 1}}},
+    "mention": {"type": "object", "additionalProperties": false, "required": ["id", "passage_id", "span", "normalized_name"], "properties": {"id": {"type": "string"}, "passage_id": {"type": "string"}, "span": {"$ref": "#/definitions/span"}, "normalized_name": {"type": ["string", "null"]}}},
+    "historicalClaim": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "claim_type", "mention_id", "use_span", "part", "preparation", "route", "dosage", "negated", "provenance"],
+      "properties": {
+        "id": {"type": "string"}, "claim_type": {"const": "HISTORICAL_ATTESTATION"}, "mention_id": {"type": "string"},
+        "use_span": {"anyOf": [{"$ref": "#/definitions/span"}, {"type": "null"}]},
+        "part": {"type": ["string", "null"]}, "preparation": {"type": ["string", "null"]}, "route": {"type": ["string", "null"]}, "dosage": {"type": ["string", "null"]}, "negated": {"type": "boolean"}, "provenance": {"$ref": "#/definitions/provenance"}
+      }
+    },
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "identifier", "location", "retrieved_at", "method", "version", "human_reviewed", "licence"],
+      "properties": {
+        "source_id": {"type": "string", "minLength": 1}, "identifier": {"type": "string", "minLength": 1}, "location": {"type": "string", "minLength": 1},
+        "retrieved_at": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T.*Z$"}, "method": {"type": "string", "minLength": 1}, "version": {"type": "string", "minLength": 1}, "human_reviewed": {"type": "boolean"}, "licence": {"type": "string", "minLength": 1}
+      }
+    },
+    "resolution": {
+      "type": "object", "additionalProperties": false,
+      "required": ["mention_id", "status", "confidence_mode", "calibration_id", "unresolved_probability", "candidates"],
+      "properties": {
+        "mention_id": {"type": "string"}, "status": {"enum": ["RESOLVED", "AMBIGUOUS", "GENUS_ONLY", "UNRESOLVED"]},
+        "confidence_mode": {"enum": ["QUALITATIVE", "CALIBRATED_PROBABILITY"]}, "calibration_id": {"type": ["string", "null"]},
+        "unresolved_probability": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "candidates": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["taxon_id", "name", "rank", "confidence", "probability", "reasons", "provenance"], "properties": {
+          "taxon_id": {"type": "string", "minLength": 1}, "name": {"type": "string", "minLength": 1}, "rank": {"enum": ["SPECIES", "GENUS", "FAMILY", "OTHER"]},
+          "confidence": {"enum": ["HIGH", "MEDIUM", "LOW", "UNKNOWN"]}, "probability": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+          "reasons": {"type": "array", "minItems": 1, "items": {"type": "string"}}, "provenance": {"$ref": "#/definitions/provenance"}
+        }}}
+      },
+      "allOf": [
+        {"if": {"properties": {"confidence_mode": {"const": "QUALITATIVE"}}}, "then": {"properties": {"calibration_id": {"type": "null"}, "unresolved_probability": {"type": "null"}, "candidates": {"items": {"properties": {"probability": {"type": "null"}}}}}}},
+        {"if": {"properties": {"confidence_mode": {"const": "CALIBRATED_PROBABILITY"}}}, "then": {"properties": {"calibration_id": {"type": "string", "minLength": 1}, "unresolved_probability": {"type": "number"}, "candidates": {"items": {"properties": {"probability": {"type": "number"}}}}}}}
+      ]
+    },
+    "hypothesis": {
+      "type": "object", "additionalProperties": false, "required": ["id", "taxon_id", "question", "population", "intervention", "outcome"],
+      "properties": {"id": {"type": "string"}, "taxon_id": {"type": "string"}, "question": {"type": "string", "minLength": 1}, "population": {"type": ["string", "null"]}, "intervention": {"type": ["string", "null"]}, "outcome": {"type": ["string", "null"]}}
+    },
+    "evidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "hypothesis_id", "taxon_id", "identity_qualifier", "evidence_types", "relation", "supporting_text", "quality", "citation_status", "provenance"],
+      "properties": {
+        "id": {"type": "string"}, "hypothesis_id": {"type": "string"}, "taxon_id": {"type": "string"},
+        "identity_qualifier": {"const": "CONDITIONAL_ON_CANDIDATE_IDENTITY"},
+        "evidence_types": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["HISTORICAL_ATTESTATION", "ETHNOBOTANICAL_OBSERVATION", "CHEMICAL_IDENTIFICATION", "IN_VITRO", "IN_VIVO_ANIMAL", "OBSERVATIONAL_HUMAN", "CLINICAL_TRIAL", "REVIEW", "SYSTEMATIC_REVIEW", "META_ANALYSIS", "REGULATORY_MONOGRAPH", "UNKNOWN"]}},
+        "relation": {"enum": ["SUPPORTS", "CONTRADICTS", "MIXED", "IRRELEVANT", "INSUFFICIENT"]},
+        "supporting_text": {"type": ["string", "null"]}, "quality": {"enum": ["NOT_APPRAISED", "HUMAN_APPRAISED"]},
+        "citation_status": {"enum": ["VERIFIED_METADATA_ONLY", "VERIFIED_CLAIM_SUPPORT", "UNVERIFIED", "REJECTED"]}, "provenance": {"$ref": "#/definitions/provenance"}
+      }
+    },
+    "edge": {
+      "type": "object", "additionalProperties": false, "required": ["id", "subject", "predicate", "object", "provenance"],
+      "properties": {"id": {"type": "string"}, "subject": {"type": "string"}, "object": {"type": "string"}, "predicate": {"enum": ["MENTIONED_IN", "CANDIDATE_IDENTITY", "ACCEPTED_AS", "SYNONYM_OF", "USED_FOR", "PREPARED_AS", "COLLECTED_IN", "ASSOCIATED_WITH", "CONTAINS_COMPOUND", "TESTED_AGAINST", "TARGETS", "SUPPORTED_BY", "CONTRADICTED_BY", "DERIVED_FROM", "HAS_SAFETY_SIGNAL"]}, "provenance": {"$ref": "#/definitions/provenance"}}
+    }
+  }
+}

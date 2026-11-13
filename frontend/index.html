@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="#11182b" name="theme-color"/>
+  <title>
+   FoliaTrace — Research workspace
+  </title>
+  <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234857ed'/%3E%3Cpath d='M9 23V9h14M9 16h10' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E" rel="icon"/>
+  <link href="/assets/style.css?v=0.12.3" rel="stylesheet"/>
+  <script src="/assets/app.js?v=0.12.3" type="module">
+  </script>
+ </head>
+ <body data-interface="research-os">
+  <a class="skip" href="#main">
+   Skip to content
+  </a>
+  <aside aria-label="Application navigation" class="app-sidebar" id="app-sidebar">
+   <a class="brand" href="#library">
+    <span aria-hidden="true" class="brand-symbol">
+     F
+    </span>
+    <span>
+     FoliaTrace
+    </span>
+   </a>
+   <nav aria-label="Main navigation" class="views">
+    <button aria-current="page" class="view-tab" data-view="library">
+     <svg aria-hidden="true" viewbox="0 0 24 24">
+      <path d="M4 4h6v16H4zM14 4h6v16h-6zM7 8v5M17 8v5">
+      </path>
+     </svg>
+     <span>
+      Explore
+     </span>
+    </button>
+    <button class="view-tab" data-view="workspace">
+     <svg aria-hidden="true" viewbox="0 0 24 24">
+      <path d="M4 5h16v15H4zM8 3v4M16 3v4M4 10h16M8 14h3M8 17h7">
+      </path>
+     </svg>
+     <span>
+      Research
+     </span>
+    </button>
+    <button class="view-tab" data-view="map">
+     <svg aria-hidden="true" viewbox="0 0 24 24">
+      <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15">
+      </path>
+     </svg>
+     <span>
+      Evidence atlas
+     </span>
+    </button>
+    <button class="view-tab" data-view="graph">
+     <svg aria-hidden="true" viewbox="0 0 24 24">
+      <circle cx="5" cy="12" r="3">
+      </circle>
+      <circle cx="18" cy="5" r="3">
+      </circle>
+      <circle cx="18" cy="19" r="3">
+      </circle>
+      <path d="m8 11 7-5M8 13l7 5">
+      </path>
+     </svg>
+     <span>
+      Trace graph
+     </span>
+    </button>
+    <button class="view-tab" data-view="chemistry">
+     <svg aria-hidden="true" viewbox="0 0 24 24">
+      <path d="M9 3h6M10 3v6L4 19q-1 2 2 2h12q3 0 2-2L14 9V3M8 15h8">
+      </path>
+     </svg>
+     <span>
+      Molecule lab
+     </span>
+    </button>
+    <button class="view-tab" data-view="evaluation">
+     <svg aria-hidden="true" viewbox="0 0 24 24">
+      <path d="m12 3 8 3v6c0 5-8 9-8 9S4 17 4 12V6zM8 12l3 3 5-6">
+      </path>
+     </svg>
+     <span>
+      Validation
+     </span>
+    </button>
+   </nav>
+   <div class="sidebar-bottom">
+    <div class="local-status">
+     <span aria-hidden="true" class="status-dot">
+     </span>
+     <span class="mode" id="system-state" title="What this page can do">
+      Connecting…
+     </span>
+    </div>
+    <a href="/docs" id="api-link" rel="noopener" target="_blank">
+     API reference
+     <span aria-hidden="true">
+      ↗
+     </span>
+    </a>
+   </div>
+  </aside>
+  <div class="app-shell">
+   <header class="appbar">
+    <div class="appbar-location">
+     <button aria-controls="app-sidebar" aria-expanded="false" aria-label="Open navigation" class="icon-button" id="menu-toggle" type="button">
+      <svg aria-hidden="true" viewbox="0 0 24 24">
+       <path d="M4 6h16M4 12h16M4 18h16">
+       </path>
+      </svg>
+     </button>
+     <span class="appbar-root">
+      FoliaTrace
+     </span>
+     <span aria-hidden="true" class="appbar-divider">
+      /
+     </span>
+     <h1 id="view-heading">
+      Explore
+     </h1>
+    </div>
+    <div class="appbar-actions">
+     <button aria-label="Open source record" class="quiet" hidden="" id="source-context" type="button">
+      <svg aria-hidden="true" viewbox="0 0 24 24">
+       <path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7">
+       </path>
+      </svg>
+      <span class="button-label">
+       Source record
+      </span>
+     </button>
+     <button aria-label="Search the collection" class="icon-button" id="global-search" type="button">
+      <svg aria-hidden="true" viewbox="0 0 24 24">
+       <circle cx="10" cy="10" r="6">
+       </circle>
+       <path d="m15 15 5 5">
+       </path>
+      </svg>
+     </button>
+     <button id="new-case" type="button">
+      <span aria-hidden="true">
+       ＋
+      </span>
+      New case
+     </button>
+    </div>
+   </header>
+   <main id="main" tabindex="-1">
+    <div aria-live="polite" hidden="" id="status" role="status">
+     Loading the local research snapshot.
+    </div>
+    <section aria-label="Knowledge library" class="view knowledge-view" id="view-library">
+     <header class="library-heading">
+      <div class="explore-intro">
+       <h2>
+        Historical sources
+       </h2>
+       <p class="library-lede">
+        Search recorded uses and open a chapter to start.
+       </p>
+       <div class="row">
+        <button id="start-research">
+         Check your own source →
+        </button>
+        <button class="quiet" id="restore-research">
+         Continue from a handoff
+        </button>
+       </div>
+       <button class="text-action" hidden="" id="resume-reading">
+        Continue your saved reading →
+       </button>
+      </div>
+      <div aria-label="Available collection" class="collection-numbers">
+       <div>
+        <strong id="collection-passages">
+         —
+        </strong>
+        <span>
+         historical sections
+        </span>
+       </div>
+       <div>
+        <strong id="collection-abstracts">
+         —
+        </strong>
+        <span>
+         readable abstracts
+        </span>
+       </div>
+       <div>
+        <strong id="collection-papers">
+         —
+        </strong>
+        <span>
+         literature records
+        </span>
+       </div>
+      </div>
+     </header>
+     <div class="library-toolbar">
+      <label for="library-query">
+       Search sources
+      </label>
+      <div class="library-search-row">
+       <input id="library-query" maxlength="150" placeholder="Plant, preparation or recorded use" type="search"/>
+       <button id="knowledge-search">
+        Search knowledge
+       </button>
+      </div>
+      <div aria-label="Suggested searches" class="library-examples" id="library-examples">
+      </div>
+      <div class="library-filter-row">
+       <label>
+        Book
+        <select id="library-collection">
+         <option value="">
+          Both books
+         </option>
+        </select>
+       </label>
+       <label>
+        Topic
+        <select id="library-condition">
+         <option value="">
+          All topics
+         </option>
+        </select>
+       </label>
+       <label>
+        Statement
+        <select id="library-role">
+         <option selected="" value="THERAPEUTIC_USE_RECORDED">
+          Recorded uses
+         </option>
+         <option value="ADVERSE_EFFECT_RECORDED">
+          Possible harmful effects
+         </option>
+         <option value="CONTEXT_ONLY_OR_UNCLEAR">
+          Context or unclear
+         </option>
+         <option value="">
+          All statements
+         </option>
+        </select>
+       </label>
+       <details class="library-options" id="knowledge-method-label">
+        <summary>
+         Search options
+        </summary>
+        <label>
+         Match by
+         <select id="knowledge-method">
+          <option value="bm25">
+           Exact wording
+          </option>
+          <option value="embedding">
+           Meaning
+          </option>
+          <option value="hybrid">
+           Wording and meaning
+          </option>
+         </select>
+        </label>
+       </details>
+      </div>
+      <p aria-live="polite" class="hint" id="knowledge-search-status">
+      </p>
+     </div>
+     <details aria-labelledby="research-trails-title" class="research-trails">
+      <summary id="research-trails-title">
+       Guided routes · four ways to investigate
+      </summary>
+      <div class="research-trail-grid" id="research-trails">
+      </div>
+     </details>
+     <div class="library-results-bar">
+      <p aria-live="polite" id="library-count">
+      </p>
+      <div class="row">
+       <button aria-pressed="false" class="quiet" id="library-saved">
+        Saved statements
+       </button>
+       <button class="quiet" id="library-export-results">
+        Export CSV
+       </button>
+       <button class="quiet" id="library-export-notes">
+        Reading notes
+       </button>
+      </div>
+     </div>
+     <details class="more-input">
+      <summary>
+       Back up or restore saved reading
+      </summary>
+      <p class="hint">
+       Keep all saved statements and research notes across browsers. A backup includes entries outside your current filters; it is separate from analysis judgements.
+      </p>
+      <div class="row">
+       <button class="quiet" id="library-backup">
+        Download reading backup
+       </button>
+       <label>
+        Restore reading backup
+        <input accept=".json,application/json" id="library-restore" type="file"/>
+       </label>
+      </div>
+      <p aria-live="polite" class="hint" id="library-backup-status">
+      </p>
+     </details>
+     <div class="library-grid" id="library-records">
+      <p class="hint" role="status">
+       Opening the source library…
+      </p>
+     </div>
+     <button class="quiet library-more" hidden="" id="library-more">
+      Explore more chapters
+     </button>
+     <aside aria-live="polite" class="library-comparison" hidden="" id="library-comparison">
+     </aside>
+     <details class="library-downloads">
+      <summary>
+       Collections and source data
+      </summary>
+      <div class="library-summary" id="library-summary">
+      </div>
+      <p class="row" id="library-exports">
+       <a download="" href="/api/research/corpus?format=csv">
+        All statements (CSV)
+       </a>
+       <a download="" href="/api/research/corpus">
+        Full records and provenance (JSON)
+       </a>
+      </p>
+     </details>
+    </section>
+    <section aria-label="Research workspace" class="view workspace" hidden="" id="view-workspace">
+     <section aria-label="Your research case" class="case-desk" hidden="" id="case-desk">
+      <div class="case-desk-heading">
+       <div>
+        <h2>
+         A question deserves a traceable answer.
+        </h2>
+       </div>
+       <button aria-label="Export and handoff" class="quiet" id="case-handoff" title="Export and handoff">
+        Export
+       </button>
+      </div>
+      <p aria-live="polite" class="hint" id="case-state">
+      </p>
+      <details class="case-progress">
+       <summary>
+        Review checklist
+       </summary>
+       <div class="case-steps" id="case-steps">
+       </div>
+      </details>
+      <p class="hint" hidden="" id="case-version">
+      </p>
+     </section>
+     <nav aria-label="Research tasks" class="workbench-tabs" role="tablist">
+      <button aria-controls="panel-source" aria-selected="true" id="tab-source" role="tab">
+       <span>
+        01
+       </span>
+       Source
+      </button>
+      <button aria-controls="panel-identity" aria-selected="false" id="tab-identity" role="tab" tabindex="-1">
+       <span>
+        02
+       </span>
+       Identity
+      </button>
+      <button aria-controls="panel-question" aria-selected="false" id="tab-question" role="tab" tabindex="-1">
+       <span>
+        03
+       </span>
+       Search
+      </button>
+      <button aria-controls="panel-evidence" aria-selected="false" id="tab-evidence" role="tab" tabindex="-1">
+       <span>
+        04
+       </span>
+       Studies
+      </button>
+      <button aria-controls="panel-review" aria-selected="false" id="tab-review" role="tab" tabindex="-1">
+       <span>
+        05
+       </span>
+       Notebook
+      </button>
+     </nav>
+     <div class="inspector-pane">
+      <div class="name-context">
+       <div aria-label="Plant names in this text" class="names" id="names" role="group">
+       </div>
+       <header class="pane-head name-head">
+        <p class="kicker taxonomy">
+         Selected name
+        </p>
+        <h2 id="name-title">
+         —
+        </h2>
+        <p class="status-line" id="name-status">
+        </p>
+       </header>
+       <details class="context-overview">
+        <summary>
+         Research overview
+        </summary>
+        <div class="research-summary" id="research-summary">
+        </div>
+       </details>
+      </div>
+      <section aria-labelledby="tab-source" class="tab-panel" id="panel-source" role="tabpanel">
+       <article aria-labelledby="source-title" class="pane source-pane">
+        <header class="pane-head">
+         <h1 id="source-title">
+          —
+         </h1>
+         <p class="meta" id="source-meta">
+         </p>
+        </header>
+        <div aria-label="Source tools" class="task-switcher">
+         <button aria-pressed="true" data-task="source" data-task-page="read" type="button">
+          Passage
+         </button>
+         <button aria-label="Extracted statements" aria-pressed="false" data-task="source" data-task-page="claims" type="button">
+          Statements
+         </button>
+         <button aria-pressed="false" data-task="source" data-task-page="ai" type="button">
+          AI reading
+         </button>
+         <button aria-label="Inspect a name" aria-pressed="false" data-task="source" data-task-page="inspect" type="button">
+          Inspect name
+         </button>
+        </div>
+        <section class="source-document" data-task-group="source" data-task-panel="read">
+         <div class="document-label" id="source-reading-help">
+          <span>
+           Select a highlighted name.
+          </span>
+         </div>
+         <div aria-describedby="source-reading-help" aria-label="Source text" class="original" id="original" tabindex="0">
+         </div>
+         <div class="document-actions">
+          <button class="quiet" id="mark-source-read" type="button">
+           Mark source as read
+          </button>
+          <button data-open-stage="identity" type="button">
+           Resolve plant identities
+           <span aria-hidden="true">
+            →
+           </span>
+          </button>
+         </div>
+        </section>
+        <section data-task-group="source" data-task-panel="claims" hidden="">
+         <section class="claims" id="claims-box">
+          <h3 id="claims-summary">
+           Source statements
+          </h3>
+          <div id="claims">
+          </div>
+         </section>
+        </section>
+        <section data-task-group="source" data-task-panel="ai" hidden="">
+         <section aria-label="AI source reading" class="ai-reading" id="ai-source-reading">
+         </section>
+        </section>
+        <section data-task-group="source" data-task-panel="inspect" hidden="">
+         <section class="inspect-source-name" id="inspect-source-name">
+          <h3>
+           Inspect a name the extractor missed
+          </h3>
+          <p class="hint">
+           Enter a name exactly as it appears in this source.
+          </p>
+          <form class="row" id="inspect-source-name-form">
+           <label>
+            Name in this source
+            <input id="source-name-input" maxlength="120" minlength="2" placeholder="e.g. Sanicle" required=""/>
+           </label>
+           <button class="quiet" type="submit">
+            Inspect name
+           </button>
+           <button class="text-action" hidden="" id="source-name-reset" type="button">
+            Return to automatic extraction
+           </button>
+          </form>
+          <p aria-live="polite" class="hint" id="source-name-state">
+          </p>
+         </section>
+        </section>
+       </article>
+      </section>
+      <section aria-labelledby="tab-identity" class="tab-panel" id="panel-identity" role="tabpanel">
+       <div aria-label="Identity tools" class="task-switcher">
+        <button aria-pressed="true" data-task="identity" data-task-page="candidates" type="button">
+         Candidates
+        </button>
+        <button aria-pressed="false" data-task="identity" data-task-page="compare" type="button">
+         Compare two
+        </button>
+        <button aria-pressed="false" data-task="identity" data-task-page="clues" type="button">
+         Source clues
+        </button>
+        <button aria-pressed="false" data-task="identity" data-task-page="history" type="button">
+         Name history
+        </button>
+        <button aria-pressed="false" data-task="identity" data-task-page="decisions" type="button">
+         Your decisions
+        </button>
+        <button aria-pressed="false" data-task="identity" data-task-page="verify" type="button">
+         Verify name
+        </button>
+       </div>
+       <section data-task-group="identity" data-task-panel="candidates">
+        <div id="whatif">
+        </div>
+       </section>
+       <section data-task-group="identity" data-task-panel="compare" hidden="">
+        <div id="identity-pair">
+        </div>
+       </section>
+       <section data-task-group="identity" data-task-panel="clues" hidden="">
+        <div id="identity-matrix">
+        </div>
+       </section>
+       <section data-task-group="identity" data-task-panel="history" hidden="">
+        <div id="historical-identity-references">
+        </div>
+       </section>
+       <section data-task-group="identity" data-task-panel="decisions" hidden="">
+        <div class="section-title">
+         <h3>
+          Record your identity decisions
+         </h3>
+         <p>
+          Keep the reasoning attached to the exact source.
+         </p>
+        </div>
+        <div class="candidates" id="identities">
+        </div>
+        <div id="open-world">
+        </div>
+       </section>
+       <section data-task-group="identity" data-task-panel="verify" hidden="">
+        <section id="external-name-check">
+         <h3>
+          Verify a scientific name
+         </h3>
+         <p class="hint">
+          Look up a scientific name with GNverifier. Requires internet access.
+         </p>
+         <form class="row" id="verify-name-form">
+          <label>
+           Scientific name
+           <input id="verify-scientific-name" maxlength="120" minlength="3" placeholder="Thymus serpyllum" required=""/>
+          </label>
+          <button class="quiet" type="submit">
+           Verify name
+          </button>
+         </form>
+         <div aria-live="polite" id="name-check-result">
+         </div>
+        </section>
+       </section>
+      </section>
+      <section aria-labelledby="tab-question" class="tab-panel" hidden="" id="panel-question" role="tabpanel">
+       <section aria-label="Ask a research question" class="question-desk" hidden="" id="question-desk">
+       </section>
+      </section>
+      <section aria-labelledby="tab-evidence" class="tab-panel" hidden="" id="panel-evidence" role="tabpanel">
+       <section aria-label="Source statement for this reading" class="statement-reading">
+        <label for="evidence-source-statement">
+         Research a source statement
+         <select id="evidence-source-statement">
+          <option value="">
+           All linked statements
+          </option>
+         </select>
+        </label>
+        <div id="statement-reading-context">
+        </div>
+       </section>
+       <section aria-label="Selected studies for comparison" class="study-comparison-selection" hidden="" id="study-comparison-selection">
+       </section>
+       <details class="study-filters">
+        <summary id="study-filter-summary">
+         Filter studies
+        </summary>
+        <div class="filters">
+         <label>
+          Candidate
+          <select id="branch">
+           <option value="">
+            All candidates
+           </option>
+          </select>
+         </label>
+         <label>
+          Study design
+          <select id="study-type">
+           <option value="">
+            All designs
+           </option>
+          </select>
+         </label>
+         <label>
+          Study reports
+          <select id="relation">
+           <option value="">
+            Any finding
+           </option>
+           <option value="SUPPORTS">
+            Benefit
+           </option>
+           <option value="CONTRADICTS">
+            No benefit
+           </option>
+           <option value="MIXED">
+            Mixed
+           </option>
+           <option value="INSUFFICIENT">
+            Inconclusive
+           </option>
+           <option value="NO_RESULT_STATEMENT">
+            No result stated
+           </option>
+          </select>
+         </label>
+         <label>
+          Since
+          <input id="year" max="2100" min="1900" placeholder="Any year" type="number"/>
+         </label>
+        </div>
+        <button class="quiet" id="reset-study-filters" type="button">
+         Reset filters
+        </button>
+       </details>
+       <details class="reading-question-scope">
+        <summary>
+         Research question and scope
+        </summary>
+        <p class="question" id="modern-question">
+        </p>
+       </details>
+       <p class="hint" id="evidence-count">
+       </p>
+       <details class="screening-overview">
+        <summary>
+         Screening overview
+        </summary>
+        <div class="blocking" id="blocking">
+        </div>
+       </details>
+       <div id="conflicts">
+       </div>
+       <div class="statement-reading-jump" hidden="" id="statement-reading-jump">
+       </div>
+       <div id="evidence">
+       </div>
+      </section>
+      <section aria-labelledby="tab-review" class="tab-panel" hidden="" id="panel-review" role="tabpanel">
+       <div aria-label="Notebook tools" class="task-switcher">
+        <button aria-pressed="true" data-task="notebook" data-task-page="conclusion" type="button">
+         Write-up
+        </button>
+        <button aria-pressed="false" data-task="notebook" data-task-page="queue" type="button">
+         Reading queue
+        </button>
+        <button aria-pressed="false" data-task="notebook" data-task-page="judgements" type="button">
+         Decision log
+        </button>
+        <button aria-pressed="false" data-task="notebook" data-task-page="handoff" type="button">
+         Export &amp; handoff
+        </button>
+       </div>
+       <section data-task-group="notebook" data-task-panel="conclusion">
+        <section aria-label="Your conclusion" class="case-note-box" id="case-conclusion">
+         <h3>
+          Your conclusion
+         </h3>
+         <div id="case-note-preview">
+         </div>
+         <div id="case-note-editor">
+         </div>
+         <p aria-live="polite" class="hint" id="case-note-status" role="status">
+         </p>
+        </section>
+       </section>
+       <section data-task-group="notebook" data-task-panel="queue" hidden="">
+        <div id="research-brief">
+        </div>
+       </section>
+       <section data-task-group="notebook" data-task-panel="judgements" hidden="">
+        <div id="reviews">
+        </div>
+       </section>
+       <section data-task-group="notebook" data-task-panel="handoff" hidden="">
+        <section aria-label="Research handoff" class="handoff-box" id="research-handoff">
+         <h3>
+          Continue this research on another computer
+         </h3>
+         <p class="hint">
+          Transfer your source, saved decisions and conclusion.
+         </p>
+         <a class="button-link" download="" id="handoff-download">
+          Download research handoff
+         </a>
+         <label>
+          Restore research handoff
+          <input accept=".json,application/json" id="handoff-file" type="file"/>
+         </label>
+         <p class="hint" id="handoff-status" role="status">
+         </p>
+         <div id="handoff-receipts">
+         </div>
+        </section>
+        <section class="export-section">
+         <h3>
+          Analysis files
+         </h3>
+         <p class="hint">
+          Keep source qualifications, citations and licences with your work.
+         </p>
+         <div aria-label="Download this analysis" class="row" id="export-links">
+         </div>
+        </section>
+       </section>
+      </section>
+      <div class="workbench-next">
+       <div class="research-next" id="research-next">
+       </div>
+      </div>
+     </div>
+    </section>
+    <section aria-label="Research map" class="view evaluation research-map" hidden="" id="view-map">
+     <h2>
+      Evidence atlas
+     </h2>
+     <p class="hint">
+      Compare recorded uses and linked studies by plant and topic.
+     </p>
+     <div class="map-summary" id="map-summary">
+     </div>
+     <div class="filters">
+      <label>
+       Plant or topic
+       <input id="map-query" maxlength="80" placeholder="feverfew, cough…" type="search"/>
+      </label>
+      <label>
+       Modern research
+       <select id="map-state">
+        <option value="">
+         All
+        </option>
+       </select>
+      </label>
+      <label>
+       Order
+       <select id="map-order">
+        <option value="lead">
+         Highest reading priority
+        </option>
+        <option value="statements">
+         Most historical statements
+        </option>
+        <option value="places">
+         Most places reporting it
+        </option>
+        <option value="human">
+         Most human studies
+        </option>
+       </select>
+      </label>
+      <a class="button-link" href="/api/research/evidence-map?format=csv" id="map-export">
+       Export CSV
+      </a>
+     </div>
+     <p class="hint" id="map-count">
+     </p>
+     <div class="table-wrap">
+      <table id="map-table">
+      </table>
+     </div>
+     <button class="quiet library-more" hidden="" id="map-more">
+      Show more
+     </button>
+    </section>
+    <section aria-label="Provenance graph" class="view graph-view" hidden="" id="view-graph">
+     <div class="graph-head">
+      <div>
+       <h2>
+        Provenance graph
+       </h2>
+       <p class="hint">
+        Select a node to show its neighbourhood. Select a line to see the source behind it.
+       </p>
+      </div>
+      <div class="row">
+       <label for="edge-filter">
+        Relation
+       </label>
+       <select id="edge-filter">
+        <option value="">
+         All relations
+        </option>
+       </select>
+       <button class="quiet" id="graph-reset">
+        Reset focus
+       </button>
+      </div>
+     </div>
+     <div class="graph-layout">
+      <div>
+       <div aria-hidden="true" class="legend" id="legend">
+       </div>
+       <svg aria-label="Source and evidence graph" id="graph" role="group" viewbox="0 0 960 500">
+       </svg>
+       <details>
+        <summary>
+         Graph as a list
+        </summary>
+        <div id="graph-list">
+        </div>
+       </details>
+      </div>
+      <aside aria-live="polite" class="inspector" id="inspector">
+       <h3>
+        Provenance
+       </h3>
+       <p class="hint">
+        Select a node or a line.
+       </p>
+      </aside>
+     </div>
+    </section>
+    <section aria-label="Compound assays" class="view evaluation" hidden="" id="view-chemistry">
+     <h2>
+      Compound assays and their sources
+     </h2>
+     <p class="hint">
+      ChEMBL compound assays, with targets, measurements and source publications.
+     </p>
+     <label for="chemical-compound">
+      Compound
+      <select id="chemical-compound">
+      </select>
+     </label>
+     <div id="chemical-records">
+     </div>
+    </section>
+    <section aria-label="Evaluation" class="view evaluation" hidden="" id="view-evaluation">
+     <h2>
+      Validation
+     </h2>
+     <p class="hint" id="evaluation-build-scope">
+     </p>
+     <div id="metrics">
+     </div>
+     <details class="limits">
+      <summary>
+       Scope and limitations of this analysis
+      </summary>
+      <ul id="limitations">
+      </ul>
+      <p>
+       Research use only. No diagnosis, prescribing or treatment recommendations. Work done before the official event is disclosed as pre-existing.
+      </p>
+     </details>
+    </section>
+   </main>
+   <footer>
+    <details class="global-limits">
+     <summary>
+      Methods and data coverage
+     </summary>
+     <p>
+      Coverage, model checks and source licences are listed under Validation.
+     </p>
+     <p class="hint" hidden="" id="literature-availability">
+     </p>
+    </details>
+    <span id="run-info">
+     No analysis yet
+    </span>
+   </footer>
+  </div>
+  <dialog aria-labelledby="case-dialog-title" class="case-dialog" id="case-dialog">
+   <header class="dialog-head">
+    <div>
+     <p class="eyebrow">
+      RESEARCH MATERIAL
+     </p>
+     <h2 id="case-dialog-title">
+      Start with a source.
+     </h2>
+    </div>
+    <button aria-label="Close source selection" class="icon-button" data-close-dialog="case-dialog" type="button">
+     ×
+    </button>
+   </header>
+   <div aria-label="Choose input method" class="task-switcher">
+    <button aria-pressed="true" data-task="input" data-task-page="chapter" type="button">
+     From collection
+    </button>
+    <button aria-pressed="false" data-task="input" data-task-page="custom" type="button">
+     Your text
+    </button>
+    <button aria-pressed="false" data-task="input" data-task-page="compare" type="button">
+     Compare sources
+    </button>
+    <button aria-pressed="false" data-task="input" data-task-page="snapshot" type="button">
+     Find a record
+    </button>
+   </div>
+   <section aria-label="Choose a source" class="source-bar" hidden="">
+    <div class="source-picker" id="source-picker">
+     <div class="source-picker-content">
+      <div class="source-pick" data-task-group="input" data-task-panel="chapter">
+       <div aria-label="Guided cases" class="cases">
+        <span class="label">
+         Start with a guided case
+        </span>
+        <div class="row" id="cases">
+        </div>
+       </div>
+       <label for="passage">
+        or choose any historical section
+       </label>
+       <div class="row">
+        <select id="passage">
+         <option>
+          Loading sources…
+         </option>
+        </select>
+       </div>
+      </div>
+      <section class="more-input" data-task-group="input" data-task-panel="custom" hidden="" id="custom-input">
+       <h3>
+        Paste or upload your own text
+       </h3>
+       <label for="input-source-title">
+        Source title and locator (as recorded by you)
+       </label>
+       <input id="input-source-title" maxlength="200" placeholder="Book or article, edition, page or section, if known" type="text"/>
+       <label for="input">
+        Text (up to 50,000 characters)
+       </label>
+       <textarea id="input" maxlength="50000" rows="6"></textarea>
+       <div class="row">
+        <label class="file" for="text-file">
+         UTF-8 .txt file
+        </label>
+        <input accept=".txt,text/plain" id="text-file" type="file"/>
+       </div>
+       <p class="hint">
+        UTF-8 text only. Analysis runs locally.
+       </p>
+      </section>
+      <section class="search" data-task-group="input" data-task-panel="snapshot" hidden="" id="search-box">
+       <h3>
+        Search the snapshot
+       </h3>
+       <div class="row">
+        <label class="sr-only" for="search">
+         Search names, conditions, compounds or publications
+        </label>
+        <input id="search" maxlength="150" placeholder="camomile, headache, salicin…" type="search"/>
+        <button class="quiet" id="search-button">
+         Search
+        </button>
+       </div>
+       <div aria-live="polite" id="search-results">
+       </div>
+      </section>
+      <section class="source-compare" data-task-group="input" data-task-panel="compare" hidden="" id="comparison-box">
+       <h3>
+        Compare historical sources
+       </h3>
+       <p class="hint">
+        Compare recorded uses and candidate identities across passages. Shared terms do not establish a common historical identity.
+       </p>
+       <div class="row">
+        <label>
+         First passage
+         <select id="compare-a">
+         </select>
+        </label>
+        <label>
+         Second passage
+         <select id="compare-b">
+         </select>
+        </label>
+        <button class="quiet" id="compare-run">
+         Compare sources
+        </button>
+       </div>
+       <div aria-live="polite" id="comparison-result">
+       </div>
+      </section>
+     </div>
+    </div>
+   </section>
+   <footer class="dialog-actions">
+    <label id="analysis-ranking-label">
+     Evidence ranking
+     <select id="analysis-ranking">
+      <option value="bm25">
+       Keywords
+      </option>
+      <option value="rerank">
+       Local AI reranking
+      </option>
+     </select>
+    </label>
+    <div class="row">
+     <button class="quiet" data-close-dialog="case-dialog" type="button">
+      Cancel
+     </button>
+     <button id="analyze">
+      Analyze source
+     </button>
+    </div>
+   </footer>
+  </dialog>
+  <dialog aria-labelledby="context-title" class="context-dialog" id="context-dialog">
+   <header class="dialog-head">
+    <div>
+     <p class="eyebrow">
+      CURRENT RESEARCH SOURCE
+     </p>
+     <h2 id="context-title">
+      Source record
+     </h2>
+    </div>
+    <button aria-label="Close source record" class="icon-button" data-close-dialog="context-dialog" type="button">
+     ×
+    </button>
+   </header>
+   <p class="meta" id="context-meta">
+   </p>
+   <details class="source-provenance">
+    <summary>
+     Source details
+    </summary>
+    <p class="hint" id="context-provenance">
+    </p>
+   </details>
+   <div class="context-wording" id="context-wording">
+   </div>
+   <button id="context-open-source" type="button">
+    Open source workspace →
+   </button>
+  </dialog>
+ </body>
+</html>
