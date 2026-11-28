@@ -76,3 +76,6 @@ sites/foliatrace-demo/
 !/reports/trace_2026-11-14/
 /reports/trace_2026-11-14/*
 !/reports/trace_2026-11-14/photo_ocr.json
+
+# The online preview is deployed from main by .github/workflows/pages.yml
+!/sites/evidence-trace/dist/

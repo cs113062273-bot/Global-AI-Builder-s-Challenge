@@ -46,7 +46,9 @@ def is_public(path):
             return path.endswith('photo_ocr.json')
         return False
     if parts[0] == 'sites':
-        return len(parts) > 2 and parts[1] == 'evidence-trace' and parts[2] != 'dist'
+        return len(parts) > 2 and parts[1] == 'evidence-trace'
+    if parts[0] == '.github':
+        return path == '.github/workflows/pages.yml'
     return parts[0] in {'src','frontend','scripts','benchmark','data','schemas','tests'}
 
 
