@@ -1,6 +1,6 @@
 {
   "name": "foliatrace",
-  "version": "0.12.3",
+  "version": "0.14.0",
   "private": true,
   "type": "module",
   "description": "Source-bound historical plant identity and modern evidence research system.",

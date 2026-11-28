@@ -4,7 +4,7 @@ The optional Qwen3-4B reader is part of source and study reading. It extracts ex
 
 ## Setup
 
-Run `scripts/setup_reader.py` with the project Python environment, then `scripts/start_reader.ps1` in a second PowerShell terminal. Setup downloads about 2.5 GB and verifies SHA-256 against `data/reader_model.lock.json`. The pinned model is Qwen3-4B Q4_K_M (Qwen authors; GGUF by bartowski), Apache-2.0. The pinned Windows CPU runtime is llama.cpp b12144. GPU and paid APIs are unnecessary.
+Run `scripts/setup_reader.py` with the project Python environment, then `scripts/start_reader.ps1` in a second PowerShell terminal. Setup downloads about 2.5 GB and verifies SHA-256 against `data/reader_model.lock.json`. The pinned model is Qwen3-4B Q4_K_M (Qwen authors; GGUF by bartowski), Apache-2.0. The pinned Windows runtimes are llama.cpp b12144, in a CPU build and a Vulkan GPU build (both hashes are in the lock file). `start_reader.ps1` uses the Vulkan build on a discrete GPU with at least 3.5 GB of memory and falls back to the CPU build otherwise, or when `FOLIATRACE_CPU_ONLY` is set. A GPU is optional and paid APIs are unnecessary.
 
 Default server: `http://127.0.0.1:8011`, model alias `Qwen3-4B-Q4_K_M`. The application reads environment variables set in its launching terminal; `.env.example` is documentation and is not automatically loaded. An existing Ollama server may be selected with `LOCAL_MODEL_PROVIDER=ollama`, `LOCAL_MODEL_URL=http://127.0.0.1:11434` and its exact installed `LOCAL_MODEL_NAME`. Only loopback HTTP endpoints are accepted. The installation lock describes the pinned setup; a custom server's model identity is not cryptographically attested.
 

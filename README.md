@@ -1,76 +1,72 @@
-# FoliaTrace Evidence Desk
+# FoliaTrace
 
-One historical plant name can lead to different species—and different studies. FoliaTrace helps readers check that link before citing modern evidence for an old source.
+**One plant name. Several plants. Different evidence.**
 
-**0.12.3 · local research application · local CPU · no paid API.** Explore sources, compare plant identities, search studies and record a sourced finding.
+"Chamomile helps you sleep." Two different plants are sold as chamomile. German chamomile (*Matricaria chamomilla*) has human sleep trials; Roman chamomile (*Chamaemelum nobile*) has none in the literature FoliaTrace reads. A chatbot answers "yes". FoliaTrace shows which plant the evidence belongs to, and whether the studies tested what the claim says.
 
-[0.12.3 UI review](docs/ui_cleanliness_review_2026-11-13.md): fewer repeated layers, earlier source/study content, expandable methods and repaired graph lines.
+Paste a herbal claim or photograph a label. A local AI agent traces it in seven steps and cites a source for every sentence of its answer. It runs on your own computer: no cloud model, no API key, no cost.
 
-[0.12.2 product review](docs/final_review_2026-11-13.md): shared publication exclusions across research views, preserved notes, and a compound source-reading check.
+## How it works
 
-[0.12.1 readability update](docs/release_2026-11-13_readability.md): larger text and concise interface copy. Built on the [0.12.0 task-based interface](docs/interface_rebuild_2026-11-13.md) and the [existing accuracy safeguards](docs/dsh_accuracy_audit_2026-11-13.md).
+| Step | What happens |
+|---|---|
+| 1 Read | Qwen3-4B extracts the claimed uses. Each one must be an exact quote from the text, and denied uses are never searched. Rules find the plant name. |
+| 2 Identify | Lists the species a common name can mean (up to 3), from a 10,846-taxon GBIF/Wikidata snapshot plus documented trade-name mix-ups. |
+| 3 Search | A MiniLM cross-encoder ranks species-named abstracts for each species and use. When a cell has no human study, the agent searches PubMed. |
+| 4 Read studies | Qwen3-4B returns each study's design, finding and the number of the sentence that says so. The app copies that sentence by position, so a quote cannot be invented. |
+| 5 Challenge | When every human result says "benefit", the agent searches for a trial that found no difference, and reads it. |
+| 6 Compare | An evidence grid shows whether the answer changes with the plant. |
+| 7 Answer | Qwen3-4B writes the answer from a numbered fact sheet. A citation gate blocks any sentence it cannot ground and shows why. |
+
+**Applicability check.** Each claim's preparation (tea, oil, juice, capsules, extract), route (by mouth, inhaled, on the skin, bath), group (children, adults, postmenopausal women, type 2 diabetes) and outcome are read from its own words. A study counts only when its abstract shows the same, against placebo or control, for that outcome. *Why these studies*, under the answer, lists what was counted and what was set aside, with the reason for each: peppermint oil trials do not answer "peppermint tea", and a review that pools cranberry juice with capsules does not answer "cranberry juice".
+
+## Results
+
+| Evaluation | Result | Files |
+|---|---|---|
+| NIH (NCCIH) positions, 12 claims, rules frozen before the first run | Blind first run: 6 agree, 2 partial, 4 no answer. Latest: 9 agree, 1 partial, 0 overclaims, 2 no answer (strict 1:1: 7/12) | [claims](benchmark/trace_eval/reference_claims.json) · [results](reports/trace_eval/reference_nccih.json) |
+| Independent reviewer's 8 NCCIH claims | Blind: 4 agree, 1 partial, 1 overclaim, 2 no answer. Latest: 7 agree, 1 partial, 0 overclaims | [claims](benchmark/trace_eval/reference_claims_external.json) · [results](reports/trace_eval/reference_external.json) |
+| Applicability, 44 claims, every counted study judged by PMID | Misattributed citations in 2 of 44 claims. Regression 8/8, held-out 5/8 and 4/8, paraphrases 3/4, reviewer's sets 3/8 and 2/8 | [claims](benchmark/trace_eval/scope_claims.json) · [results](reports/trace_eval/scope_panel.json) · [judgements](benchmark/trace_eval/scope_checks.json) |
+| Step 1 on 12 held-out claims | Uses found: 13/13 with the AI reader, 1/13 with rules alone | [method](docs/evidence_trace.md#measured-does-the-ai-reader-matter-step-1) |
+| Speed, RTX 3060 laptop GPU | Median 8 s per claim (about a minute on CPU) | |
+
+The "latest" rows were re-run after fixes, so they are development results. Each fix and the evidence behind it is in the [event log](docs/event_log.md).
 
 ## Run
 
-Python 3.11+ on Windows, in PowerShell:
+Windows 10/11, Python 3.11+, PowerShell:
 
 ```powershell
-.\scripts\start.ps1 -Port 8010
+.\scripts\start.ps1                                   # creates .venv, installs requirements, verifies the data
+.\.venv\Scripts\python.exe scripts/setup_reader.py    # once: Qwen3-4B GGUF (2.5 GB) and llama.cpp, hash-pinned
+.\scripts\start.ps1                                   # starts the reader and the app
 ```
 
-Open **http://127.0.0.1:8010**. First setup installs dependencies and pinned retrieval models. `-Lightweight` skips retrieval downloads; `-Offline` disables scientific-service lookups after setup. Local study/outcome proposal models are reconstructed from bundled training data. The interface provides six views and five research tasks. Narrow windows use a mobile navigation drawer; comparison tables and the trace graph scroll within their own regions.
+Open **http://127.0.0.1:8010**. Click an example or paste a claim.
+- **GPU or CPU.** The launcher runs the reader on the first discrete GPU with at least 3.5 GB (Vulkan: NVIDIA, AMD, Intel Arc) and on the CPU otherwise. `FOLIATRACE_CPU_ONLY=1` forces the CPU.
+- **Offline.** `.\scripts\start.ps1 -Offline` makes no network lookups. Online, only plant names and outcome words leave the computer, never the claim text.
+- **Without the model.** The agent finishes with rule tools and labels each step that ran without AI.
 
-## Ask a question; compare the evidence you would read
+**Online preview:** `sites/evidence-trace/dist/` replays 12 recorded agent runs at 5× speed, with no install. Build it with `.\.venv\Scripts\python.exe scripts/build_trace_site.py` and serve it from any static host.
 
-In **Research → Search**, enter an English research question and choose one or two candidate plants. **Source record** opens the original source in a reference drawer. The local cross-encoder and BM25 rank the same bounded abstract pool; keyword order is expandable. Read original abstracts, record a decision and note for each lead, and inspect how a different plant changes the reading list. Common-name-only leads stay in a separate species-unconfirmed section.
+## Research desk
 
-Questions and reading notes restore on the same browser and device; earlier questions keep their own decisions. Download readable Markdown or comparison JSON, and copy a question into the research-brief draft with its previous draft recoverable. Exports remain separate from the editable research handoff. A ranked paper is a reading candidate, not a verified answer or evidence that a treatment works. [Method and reproduction](docs/question_search.md).
+The sidebar opens the full workspace behind the trace:
+- **Sources:** 204 historical chapters (Culpeper, Fernie) with extracted statements, including denials and questions.
+- **Research desk:** compare candidate identities, rank abstracts for a free-text question (cross-encoder vs BM25), record judgements, write a sourced conclusion and export it.
+- **Evidence atlas**, **Provenance graph**, **Molecule lab** and **Validation:** the underlying records and evaluations.
 
-For reproducible use of the **415 distributable abstracts**, set `$env:FOLIATRACE_PUBLIC_CORPUS_ONLY='1'` before launching. This skips private abstract caches and disables both scientific cached responses and network enrichment. It preserves the original caches. See [public-corpus mode](docs/question_search.md).
+[Question search](docs/question_search.md) · [Local reader](docs/reader.md)
 
-On 12 frozen AI-authored development tasks over the public corpus, the prespecified source reached the first three for **9/12 with AI versus 7/12 with BM25**. Three seeds lacked scientific-name wording; later they were exposed as unconfirmed common-name leads, not counted as additional species-scope successes. This is seed recovery, not full relevance, expert validation or a commercial-tool comparison. [First run](reports/global_research_2026-11-13/question_search_first.json), [current release](docs/release_2026-11-13.md).
+## Documents
 
-## Read with verifiable AI
+- [Devpost submission](docs/devpost_final.md)
+- [Event-period log](docs/event_log.md)
+- [Design and gates](docs/evidence_trace.md)
+- [AI disclosure](docs/ai_disclosure.md)
+- [Model card](docs/model_card.md)
+- [Data card](docs/data_card.md)
 
-Install the optional pinned Qwen3-4B CPU reader once (about 2.5 GB), then launch the application normally. The launcher starts an installed reader in the background. For a separately managed reader:
+## License
 
-```powershell
-.\.venv\Scripts\python.exe scripts/setup_reader.py
-.\scripts\start_reader.ps1
-```
-
-Open **Research → Source → AI reading** for the original source. In **Studies**, expand a paper to access its optional local AI reading. The model proposes use topics, including denials and questions, or extracts population, intervention, comparator and outcome wording. Each proposal must quote an exact, unambiguous substring of a numbered source sentence. The application derives and verifies Unicode character ranges; invented, ambiguous and malformed outputs are rejected.
-
-**AI proposes → source checks → you decide.** Quote verification confirms provenance, not the correctness of an AI label. Keep or reject reading notes and download them; use **Notebook → Write-up** for your final decision. AI notes do not silently alter botanical identities, literature links or your saved conclusion. The reader runs only when requested, accepts up to 12,000 source characters and sends text only to a loopback endpoint. Missing models and timeouts leave the research workflow available. [Reader setup and contract](docs/reader.md).
-
-## Work through a source
-
-1. Open a source from **Explore**, or choose **New case → Your text** to paste or upload UTF-8 `.txt` (up to 50,000 characters).
-2. In **Source → Passage / Statements**, read the original wording and extracted statements, including denials and questions.
-3. In **Identity**, inspect the candidate table and compare two plants. A modern species name does not establish a historical identity.
-4. Use **Search** for your question; use **Studies** to inspect species, preparation and reported results. Record plant and study judgements.
-5. In **Notebook → Write-up**, save a conclusion with quotations and references; **Export & handoff** holds portable records.
-
-A handoff restores against current offline records. Exact source/target matching, checksums, size limits and local-conflict precedence protect existing notes; unmatched decisions remain inspectable. Reading backups cover browser-local library notes separately. Source title and author fields are user-recorded, not authenticated.
-
-## Evidence
-
-MiniLM and a cross-encoder rank existing records; BM25 remains the keyword baseline. Existing SciFact component Recall@10 was 0.955 reranked versus 0.924 BM25 on 188 annotated claims. This is retrieval evidence, not whole-product accuracy. Qwen reading has a separate reproducible comparison against the existing 31- and 29-case development panels; [current release and results](docs/release_2026-11-06.md) states what was actually measured. [Model card](docs/model_card.md).
-
-The identification problem is documented in the [competitor and methodology comparison](docs/global_competitors_2026-11-05.md). Actual student demand, learning benefit and time savings remain unmeasured. The [student feedback packet](docs/student_feedback.md) contains tasks and blank observation records; it contains no invented participants or results.
-
-## Public source and competition
-
-```powershell
-.\.venv\Scripts\python.exe scripts/package_source.py
-```
-
-Builds `reports/local/foliatrace-evidence-desk-source.zip` with SHA-256 file checksums. Internal prompts/audits, private data, user databases, models and runtime files stay out of the package and public Git view. Documentation uses an explicit allowlist in `scripts/public_source.py`; local records are preserved. This command does not publish a repository or submission.
-
-[Latest product/UI review](docs/ui_cleanliness_review_2026-11-13.md) · [Submission draft](docs/global_devpost_submission_2026-11-13.md) · [Competitor and paper review](docs/global_landscape_2026-11-13.md) · [AI disclosure](docs/ai_disclosure.md). All work through **November 13, 2026** is pre-event for Global; the event starts November 21 at 16:00 Taipei. Event contributions must be recorded when they occur. Current product verification is identified in the release notes; no final demo video is claimed.
-
-## Limits and rights
-
-Historical identity, coverage and automated interpretation remain uncertain. The collection includes 204 chapters and 8,932 literature records, with 415 licensed abstracts in the distributable corpus; private abstract caches are excluded. These are research reading aids, not systematic review, clinical validation or treatment advice. No superiority over commercial research tools is claimed.
-
-Code: MIT. Data and models have separate rights: [data notice](data/NOTICE.md), [data card](docs/data_card.md), [traditional knowledge policy](docs/traditional_knowledge_ethics.md). Model downloads verify pinned file hashes. [Development timeline](docs/development_timeline.md).
+Code: MIT. Data and models keep their own licences: see the [data notice](data/NOTICE.md), the [data card](docs/data_card.md) and the [traditional knowledge policy](docs/traditional_knowledge_ethics.md). The public corpus ships 415 abstracts licensed for redistribution. Recorded runs keep only the quoted sentence of each study, with its PubMed link. FoliaTrace is a research reading aid, not medical advice.

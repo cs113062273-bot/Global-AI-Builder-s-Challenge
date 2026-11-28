@@ -2,7 +2,7 @@
 
 November 13, 2026 addition: [question-search ranking](question_search.md) uses the same pinned cross-encoder on up to 60 scientific-name-scoped abstracts per plant, with a separate pool of up to 20 common-name-only leads. This reader-entered question path does not apply the source-use topic filter. Its 12-task seed-recovery evaluation is separate from the older SciFact component and Qwen reading assessments. Other ranking paths retain the documented 40-candidate configuration below; the 0.9.0 reader description records its introduction.
 
-Current 0.9.0: the optional Qwen3-4B Q4_K_M reader proposes source-use labels and PICO quotations on a local CPU. Installation pins model and llama.cpp hashes in `data/reader_model.lock.json`. Quote validation establishes provenance, not semantic correctness. [Contract and reproduction](reader.md), [current results](release_2026-11-06.md).
+Current 0.9.0: the optional Qwen3-4B Q4_K_M reader proposes source-use labels and PICO quotations on a local CPU. Installation pins model and llama.cpp hashes in `data/reader_model.lock.json`. Quote validation establishes provenance, not semantic correctness. [Contract and reproduction](reader.md), current results.
 
 Literature ranking filters species/topics before model work. Rerank sends up to 40 BM25 candidates to the pinned cross-encoder; hybrid/embedding encode eligible abstracts. Saved citations are labelled retained references. The generative reader does not silently alter that pipeline or saved decisions.
 

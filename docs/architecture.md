@@ -45,4 +45,4 @@ assumed to be a 12GB desktop card. Current retrieval evidence and limits are in 
 the optional generative reader has not beaten its rule baseline on the documented topic panel.
 The hosted Sites viewer contains only approved recorded pipeline results, with new inference disabled.
 
-The 0.12.2 publication-policy overlay is shared by current analyses and saved views. It filters publication exclusions before retrieval limits, refreshes dependent summaries and graphs, and preserves original stored analysis and case-note payloads. Analysis/topic cache keys include the exclusion policy. Recorded evidence maps carry a policy fingerprint and are withheld after an exclusion until rebuilt. [Regression and review](final_review_2026-11-13.md).
+The 0.12.2 publication-policy overlay is shared by current analyses and saved views. It filters publication exclusions before retrieval limits, refreshes dependent summaries and graphs, and preserves original stored analysis and case-note payloads. Analysis/topic cache keys include the exclusion policy. Recorded evidence maps carry a policy fingerprint and are withheld after an exclusion until rebuilt. Regression and review.
