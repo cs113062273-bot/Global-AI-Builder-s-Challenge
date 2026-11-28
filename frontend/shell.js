@@ -1,5 +1,5 @@
 const $ = selector => document.querySelector(selector);
-const VIEW_NAMES = {library:'Explore',workspace:'Research',map:'Evidence atlas',graph:'Trace graph',chemistry:'Molecule lab',evaluation:'Validation'};
+const VIEW_NAMES = {trace:'Evidence Trace',library:'Sources',workspace:'Research desk',map:'Evidence atlas',graph:'Provenance graph',chemistry:'Molecule lab',evaluation:'Validation'};
 const STAGES = {source:['Source','Read the source'],identity:['Identity','Compare plant identities'],question:['Search','Search the literature'],evidence:['Studies','Review linked studies'],review:['Notebook','Research notebook']};
 let actions, analysis, currentView='library', currentStage='source';
 
@@ -60,7 +60,7 @@ function setNavigationAvailability(){
 
 export function mountShell(callbacks){
   actions=callbacks;
-  $('.brand').addEventListener('click',event=>{event.preventDefault();actions.showView('library');});
+  $('.brand').addEventListener('click',event=>{event.preventDefault();actions.showView('trace');});
   $('#case-dialog').addEventListener('close',()=>actions.inputClosed());
   for(const button of document.querySelectorAll('[data-task]'))button.addEventListener('click',()=>selectTask(button.dataset.task,button.dataset.taskPage));
   for(const button of document.querySelectorAll('[data-open-stage]'))button.addEventListener('click',()=>actions.showTab('tab-'+button.dataset.openStage,true));

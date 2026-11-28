@@ -1,5 +1,5 @@
-import { questionDesk } from './question-desk.js?v=0.12.3';
-import { mountShell, syncShell, openInput, closeInput, selectTask, layoutSourceRecord, sourceMetadata } from './shell.js?v=0.12.3';
+import { questionDesk } from './question-desk.js?v=0.14.0';
+import { mountShell, syncShell, openInput, closeInput, selectTask, layoutSourceRecord, sourceMetadata } from './shell.js?v=0.14.0';
 const $ = (s) => document.querySelector(s);
 let data,
   health,
@@ -184,18 +184,21 @@ function taxonName(id) {
 $('#reset-study-filters').addEventListener('click',()=>{for(const id of ['branch','study-type','relation','year'])$('#'+id).value='';renderEvidence();rememberReading();});
 
 /* ---------- Views and tabs ---------- */
+let deferredStartCase=false;
 function showView(name) {
   rememberReading();
   for (const b of document.querySelectorAll(".view-tab")) {
     if (b.dataset.view === name) b.setAttribute("aria-current", "page");
     else b.removeAttribute("aria-current");
   }
-  for (const v of ["workspace", "map", "graph", "evaluation", "chemistry", "library"]) $("#view-" + v).hidden = v !== name;
+  for (const v of ["trace", "workspace", "map", "graph", "evaluation", "chemistry", "library"]) $("#view-" + v).hidden = v !== name;
   history.replaceState(null,'','#'+name);
   syncShell({view:name});
   $(".source-bar").hidden = name !== "workspace";
   $("#status").hidden = name !== "workspace";
   if(!restoringReading&&data&&['workspace','graph'].includes(name))readingResumeActive=true;
+  // The Evidence Trace home page leaves the CPU to the agent; the demonstration case opens with the desk.
+  if(deferredStartCase&&!data&&['workspace','graph'].includes(name)){deferredStartCase=false;const p=passages.find(p=>p.title===CASES[0][0])||passages[0];if(p){choosePassage(p.id);analyze({remember:false});}}
   if (name === "graph" && data) renderGraph();
   if (name === "chemistry") return loadChemistry();
   if (name === "map") return loadEvidenceMap();
@@ -520,7 +523,13 @@ async function loadLibrary() {
       if(preparations.length)card.append(el('p',(group.length>1?'Preparations across matching statements: ':'Preparation wording: ')+preparations.join(' · '),'hint'));
       if(group.length>1){const more=el('details',undefined,'knowledge-more');more.open=libraryExpanded.has(r.source_id);more.addEventListener('toggle',()=>{more.open?libraryExpanded.add(r.source_id):libraryExpanded.delete(r.source_id);});more.append(el('summary',(group.length-1)+' more matching statement'+(group.length>2?'s':'')));for(const row of group.slice(1)){const item=el('div',undefined,'knowledge-extra');item.append(pill(statementRoleLabel(row),row.statement_role==='ADVERSE_EFFECT_RECORDED'?'bad':'neutral'),el('blockquote',row.statement.text),libraryAttribution(row));const actions=el('div',undefined,'knowledge-actions');const open=el('button','Read in context','text-action');open.addEventListener('click',()=>openLibraryRecord(row));if(passages.some(p=>p.id===row.source_id))actions.append(open);actions.append(saveStatementButton(row));item.append(actions);if(librarySavedOnly||libraryNotes[row.id])item.append(readingNoteEditor(row));more.append(item);}card.append(more);}
       const actions=el('div',undefined,'knowledge-actions');
-      if(passages.some(p=>p.id===r.source_id)){const open=el('button','Read in workspace →');open.addEventListener('click',()=>openLibraryRecord(r));actions.append(open);}else actions.append(link('Read original source ↗',r.url));
+      if(passages.some(p=>p.id===r.source_id)){
+        const trace=el('button','Trace with AI →','trace-from-source');
+        const topics=[...new Map(group.flatMap(row=>row.conditions).map(c=>[c.id,c.label])).values()].slice(0,3);
+        trace.title='Send this chapter to the Evidence Trace agent'+(topics.length?' for: '+topics.join(', '):'');
+        trace.addEventListener('click',()=>{showView('trace');window.dispatchEvent(new CustomEvent('foliatrace:trace',{detail:{passage_id:r.source_id,topics,preview:sourceLabel(r.source_title)+' — '+r.statement.text}}));});
+        const open=el('button','Read in workspace','quiet');open.addEventListener('click',()=>openLibraryRecord(r));actions.append(trace,open);
+      }else actions.append(link('Read original source ↗',r.url));
       actions.append(saveStatementButton(r));card.append(actions);
       if(librarySavedOnly||libraryNotes[r.id])card.append(readingNoteEditor(r));
       const foot=el('div',undefined,'knowledge-card-foot');foot.append(link('Original book ↗',r.url));
@@ -2395,6 +2404,75 @@ async function loadMetrics() {
   try {
     const m = await benchmarks();
     $('#evaluation-build-scope').textContent='Recorded evaluations, each with its original build, dataset and method.';
+    if (m.trace_eval) {
+      const t = m.trace_eval.summary, section = el('section', undefined, 'metric-group trace-metric');
+      section.append(el('h3', 'Evidence Trace agent · reading the claim'), el('p', `Hand-labelled everyday claims in benchmark/trace_eval/. Development set (${t.claims} claims): errors found on its first run were fixed, so its score is optimistic. Held-out set: written after those fixes and run once. Same agent code in both modes; the only difference is whether the local Qwen3-4B reader is used.`, 'hint'));
+      const wrap = el('div', undefined, 'table-wrap'), table = el('table'), head = el('tr');
+      head.append(el('th', 'Mode'), el('th', 'Claimed uses found'), el('th', 'Precision'), el('th', 'Denied / question uses searched'), el('th', 'Plant name found'), el('th', 'Claims fully correct'));
+      table.append(head);
+      const sets = [['Development set', t]];
+      if (m.trace_eval.holdout) sets.push(['Held-out set (run once)', m.trace_eval.holdout.summary]);
+      for (const [setName, s] of sets) for (const [label, r] of [['Rules only', s.rules_only], ['Qwen3-4B + rules', s.ai_plus_rules]]) {
+        const row = el('tr');
+        row.append(el('td', `${setName} · ${label}`), el('td', `${r.found}/${r.gold_uses} (${Math.round(r.recall * 100)}%)`), el('td', `${Math.round((r.precision || 0) * 100)}%`), el('td', String(r.denied_or_question_uses_searched)), el('td', `${r.plant_name_found}/${s.claims}`), el('td', `${r.claims_fully_correct}/${s.claims}`));
+        table.append(row);
+      }
+      wrap.append(table); section.append(wrap, el('p', 'A use counts as found when the traced topic matches the labelled wording. This measures step 1 only; study reading and the written answer are checked by the verification gates shown in each trace.', 'hint'));
+      box.append(section);
+    }
+    if (m.trace_reference) {
+      const r = m.trace_reference, s = r.summary, section = el('section', undefined, 'metric-group trace-metric');
+      const said = { benefit: 'Human benefit', mixed: 'Human results mixed', no_benefit: 'Human: no benefit', none: 'No human result read' };
+      const ref = { supported: 'May help', inconsistent: 'Inconsistent', not_supported: 'Not shown to help' };
+      const tallyText = (label, x) => `${label}: ${x.agree} agree · ${x.partial} partial · ${x.overclaim} overclaim · ${x.underclaim} underclaim · ${x.miss} no human result`;
+      const claimTable = (rows) => {
+        const wrap = el('div', undefined, 'table-wrap'), table = el('table'), head = el('tr');
+        head.append(el('th', 'Claim'), el('th', 'NCCIH'), el('th', 'Agent (latest run)'), el('th', 'Outcome'), el('th', 'Strict 1:1'));
+        table.append(head);
+        for (const row of rows) {
+          const tr = el('tr'), link = el('a', ref[row.reference] || row.reference); link.href = row.source; link.target = '_blank'; link.rel = 'noopener';
+          const refCell = el('td'); refCell.append(link);
+          tr.append(el('td', row.text), refCell, el('td', said[row.agent] || row.agent), el('td', row.outcome), el('td', row.strict || ''));
+          table.append(tr);
+        }
+        wrap.append(table);
+        return wrap;
+      };
+      section.append(el('h3', 'Evidence Trace agent · whole answers checked against NIH'),
+        el('p', `Development panel: ${s.claims} everyday claims that are not built-in examples, each paired with the position of the US National Center for Complementary and Integrative Health (NCCIH) on the human evidence. Positions and scoring rules were frozen before the first run; later runs came after fixes found on this panel, so they are no longer blind. The score compares the direction of each evidence cell with NCCIH; the strict column asks for an exact match (may help = benefit, inconsistent = mixed, not shown = no benefit).`, 'hint'));
+      const runs = [...(r.history || []), s];
+      section.append(el('p', runs.map((x, i) => tallyText(i === 0 && runs.length > 1 ? 'First run (blind)' : 'Latest run (after fixes)', x)).join('   |   ') + (s.strict_match != null ? `   |   strict 1:1 match: ${s.strict_match}/${s.claims}` : ''), 'hint'), claimTable(r.rows));
+      if (m.trace_external) {
+        const e = m.trace_external, b = e.blind, x = e.summary;
+        section.append(el('h4', `Second panel written by an independent AI reviewer (${x.claims} claims)`),
+          el('p', `OpenAI Codex wrote these claims with NCCIH references during its review and ran them before any fix: ${tallyText('blind', b)}. After fixing the failures it found (general rules, not per-claim): ${tallyText('latest', x)}; strict 1:1 match ${x.strict_match}/${x.claims}. The latest run is therefore a development result too.`, 'hint'),
+          claimTable(e.rows));
+      }
+      if (m.trace_scope) {
+        const sc = m.trace_scope, sm = sc.summary, groups = { regression: 'Regression (incl. the review’s counter-examples)', holdout: 'Held-out', holdout2: 'Held-out, second set', paraphrase: 'Paraphrases', codex4: 'Reviewer’s 8 claims (round 4, development)', codex6: 'Reviewer’s 8 claims (round 6, development)' };
+        const said = { benefit: 'Benefit', mixed: 'Mixed', no_benefit: 'No benefit', none: 'No applicable study' };
+        section.append(el('h4', `Does each citation fit the claim? ${sm.claims} claims, every counted study checked by hand`),
+          el('p', 'Each claim names a preparation, route, population or cause (tea, oil, juice, capsules, inhaled, children, type 2 diabetes). Frozen before the first run. A claim passes only when every counted study tested what the claim names and the answer is in the accepted set.', 'hint'));
+        const wrap = el('div', undefined, 'table-wrap'), table = el('table'), head = el('tr');
+        head.append(el('th', 'Group'), el('th', 'Pass'), el('th', 'Claims with a misattributed citation'));
+        table.append(head);
+        for (const [key, label] of Object.entries(groups)) {
+          const g = sm[key]; if (!g) continue;
+          const tr = el('tr'); tr.append(el('td', label), el('td', `${g.pass}/${g.claims}` + (g.same_class_as_original != null ? ` · ${g.same_class_as_original}/${g.claims} same answer as the original wording` : '')), el('td', String(g.claims_with_misattribution)));
+          table.append(tr);
+        }
+        wrap.append(table);
+        const wrap2 = el('div', undefined, 'table-wrap'), t2 = el('table'), h2 = el('tr');
+        h2.append(el('th', 'Claim'), el('th', 'Agent'), el('th', 'Accepted'), el('th', 'Pass'));
+        t2.append(h2);
+        for (const row of sc.rows || []) { const tr = el('tr'); tr.append(el('td', row.text), el('td', said[row.agent] || row.agent), el('td', (row.accept || []).map(a => said[a] || a).join(' or ')), el('td', row.pass ? '✓' : '—')); t2.append(tr); }
+        wrap2.append(t2);
+        section.append(wrap, wrap2);
+      }
+      section.append(el('p', 'Agree: may help ↔ benefit or mixed; inconsistent ↔ mixed; not shown to help ↔ no benefit or mixed. Partial: the agent leans one way where NCCIH sees conflict. Overclaim: benefit where NCCIH says it is not shown to help. "Mixed" counts as agreeing with both "may help" and "not shown to help", which makes this score lenient; the strict column does not.', 'hint'));
+      const first = box.querySelector('.trace-metric');
+      if (first) box.insertBefore(section, first); else box.append(section);
+    }
     if (m.product_evaluation) box.append(productEvaluation(m.product_evaluation, m.known_answers, m.unseen_books, m));
     if (m.retrieval_external) {
       const r = m.retrieval_external, section = el('section', undefined, 'metric-group retrieval-metric');
@@ -2474,7 +2552,7 @@ async function loadMetrics() {
     const notes=el('details',undefined,'validation-notes');notes.append(el('summary','Evaluation scope'),el('p',(m.limitations||[]).join(' '),'hint'));box.append(notes);
     for(const section of [...box.children].filter(n=>n.tagName==='SECTION'&&n.classList.contains('metric-group'))){
       const heading=section.querySelector(':scope>h3');if(!heading)continue;
-      const disclosure=el('details',undefined,section.className+' validation-result'),summary=el('summary');summary.append(heading);disclosure.append(summary,...section.childNodes);section.replaceWith(disclosure);
+      const disclosure=el('details',undefined,section.className+' validation-result'),summary=el('summary');summary.append(heading);disclosure.append(summary,...section.childNodes);if(section.classList.contains('trace-metric'))disclosure.open=true;section.replaceWith(disclosure);
     }
   } catch (error) {
     box.append(el("p", "Evaluation report unavailable: " + error.message, "empty"));
@@ -3068,7 +3146,7 @@ $("#text-file").addEventListener("change", async (e) => {
 });
 async function init() {
   const requestedView=location.hash.slice(1);
-  const initialView=['workspace','library','map','chemistry','graph','evaluation'].includes(requestedView)?requestedView:'library';
+  const initialView=["trace","workspace","library","map","chemistry","graph","evaluation"].includes(requestedView)?requestedView:"trace";
   try {
     health = await api("/api/health");
     syncShell({health});
@@ -3117,7 +3195,8 @@ async function init() {
     const saved=savedReading();let resumed=false,resumeError=null;
     // Open the named historical case first. Saved work remains an explicit Continue action.
     // A reader may have started typing while the collection was still loading.
-    if(resumed===false&&!custom){
+    if(resumed===false&&!custom&&initialView==='trace'){deferredStartCase=true;}
+    else if(resumed===false&&!custom){
       const p=passages.find(p=>p.title===CASES[0][0])||passages[0];
       if(p){choosePassage(p.id);await analyze({remember:false});}
       if(!saved&&data&&['workspace','graph'].includes(initialView)){readingResumeActive=true;rememberReading();}
@@ -3131,5 +3210,13 @@ async function init() {
     $("#system-state").className = "mode error";
   }
 }
+window.addEventListener('foliatrace:open-run',async event=>{
+  const runId=event.detail?.runId;if(!/^[a-f0-9]{24}$/.test(runId||''))return;
+  try{
+    const opened=await resumeReading({version:1,runId,tab:'tab-identity'},{navigate:true,position:false});
+    if(opened){custom=true;status('Opened the traced claim in the Research desk: compare identities, search, review studies and record a conclusion.',false,true);}
+  }catch(error){status('Could not open the traced case: '+error.message,true);}
+});
+window.addEventListener('foliatrace:show-view',event=>showView(event.detail?.view||'trace'));
 mountShell({showView,showTab,switchInputMode,inputClosed});
 init();
