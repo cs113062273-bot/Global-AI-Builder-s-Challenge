@@ -4,7 +4,7 @@
 
 "Chamomile helps you sleep." Two different plants are sold as chamomile. German chamomile (*Matricaria chamomilla*) has human sleep trials; Roman chamomile (*Chamaemelum nobile*) has none in the literature FoliaTrace reads. A chatbot answers "yes". FoliaTrace shows which plant the evidence belongs to, and whether the studies tested what the claim says.
 
-Paste a herbal claim or photograph a label. A local AI agent traces it in seven steps and cites a source for every sentence of its answer. It runs on your own computer: no cloud model, no API key, no cost.
+[Try it online](https://cs113062273-bot.github.io/Global-AI-Builder-s-Challenge/) · Paste a herbal claim or photograph a label. A local AI agent traces it in seven steps and cites a source for every sentence of its answer. It runs on your own computer: no cloud model, no API key, no cost.
 
 ## How it works
 
@@ -47,7 +47,7 @@ Open **http://127.0.0.1:8010**. Click an example or paste a claim.
 - **Offline.** `.\scripts\start.ps1 -Offline` makes no network lookups. Online, only plant names and outcome words leave the computer, never the claim text.
 - **Without the model.** The agent finishes with rule tools and labels each step that ran without AI.
 
-**Online preview:** `sites/evidence-trace/dist/` replays 12 recorded agent runs at 5× speed, with no install. Build it with `.\.venv\Scripts\python.exe scripts/build_trace_site.py` and serve it from any static host.
+**Online preview:** [cs113062273-bot.github.io/Global-AI-Builder-s-Challenge](https://cs113062273-bot.github.io/Global-AI-Builder-s-Challenge/) replays 12 recorded agent runs at 5× speed, with no install. It deploys from `sites/evidence-trace/dist/`; rebuild it with `.\.venv\Scripts\python.exe scripts/build_trace_site.py`.
 
 ## Research desk
 
