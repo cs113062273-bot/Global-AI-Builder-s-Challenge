@@ -64,7 +64,7 @@ def rank_scope(index, scores, positions, query, limit, identity_scope, cap=POOL_
             'top_k_overlap': len(set(keyword_ids[:limit]) & set(ai_ids[:limit])) if neural else None}
 
 
-def compare_question(index, taxa, question, *, limit=5, withdrawn=()):
+def compare_question(index, taxa, question, *, limit=5, withdrawn=(), pool_limit=POOL_LIMIT):
     question = question.strip()
     if not 5 <= len(question) <= 500:
         raise ValueError('Enter a research question of 5–500 characters')
@@ -90,7 +90,7 @@ def compare_question(index, taxa, question, *, limit=5, withdrawn=()):
                      if index.papers[i]['id'] not in excluded}
             exact = [i for i, kind in named.items() if kind == 'SCIENTIFIC_NAME']
             available = [i for i in exact if index.papers[i].get('abstract', '').strip()]
-            ranked = rank_scope(index, scores, available, query, limit, 'SCIENTIFIC_NAME_MENTION_NOT_STUDY_ELIGIBILITY', named_candidates=named_candidates)
+            ranked = rank_scope(index, scores, available, query, limit, 'SCIENTIFIC_NAME_MENTION_NOT_STUDY_ELIGIBILITY', cap=pool_limit, named_candidates=named_candidates)
             uncertain = [i for i, kind in named.items() if kind != 'SCIENTIFIC_NAME']
             # Common-name-only studies can be useful leads. Keep them visible in
             # a separate queue; they cannot establish this species' evidence.

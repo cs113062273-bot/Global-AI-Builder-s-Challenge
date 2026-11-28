@@ -3,7 +3,9 @@ from __future__ import annotations
 import csv
 import io
 import json
+import os
 import re
+from pathlib import Path
 from threading import Lock
 from functools import lru_cache
 from collections import Counter
@@ -12,7 +14,7 @@ from urllib.parse import urlencode
 from urllib.parse import quote
 
 from fastapi import FastAPI, HTTPException, Query, UploadFile, File
-from fastapi.responses import FileResponse, Response
+from fastapi.responses import FileResponse, Response, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
@@ -41,9 +43,32 @@ from src.nlp.reader import propose as reader_propose, status as reader_status
 from src.evidence.question_search import compare_question
 from src.evidence.question_provenance import anchor_legacy_outcome
 from src.evidence.integrity import publication_status, publication_excluded
+from src.agent import trace as trace_agent
 import httpx
 
 app = FastAPI(title="FoliaTrace research API", version=__version__, description="Research use only. Historical attestation and modern evidence are distinct; no medical advice.")
+
+
+def _warm_reader():
+    # A GPU build compiles its kernels on the first request (about 20 s); do it before the first claim.
+    import threading, time as _time, httpx as _httpx
+    from src.nlp import reader as _reader
+
+    def run():
+        for _ in range(60):
+            if _reader.status().get('available'):
+                try:
+                    _httpx.post(_reader.endpoint() + '/v1/chat/completions', json={'model': _reader.status()['model'], 'max_tokens': 1,
+                                'messages': [{'role': 'user', 'content': 'Hi'}]}, timeout=120, trust_env=False)
+                except _httpx.HTTPError:
+                    pass
+                return
+            _time.sleep(2)
+    threading.Thread(target=run, daemon=True).start()
+
+
+if not os.environ.get('LOCAL_MODEL_PROVIDER'):
+    _warm_reader()
 app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost", "127.0.0.1", "testserver"])
 _corpus_lock = Lock()
 
@@ -404,6 +429,35 @@ def benchmark_results():
         path = ROOT / 'reports' / (name + '.json')
         if path.exists():
             result[name] = read_json(path)
+    reference = ROOT / 'reports/trace_eval/reference_nccih.json'
+    if reference.exists():
+        data = read_json(reference)
+        history = []
+        for n in (1,):  # the blind first run; intermediate debugging runs are kept in reports/trace_eval only
+            earlier = ROOT / f'reports/trace_eval/reference_nccih_run{n}.json'
+            if earlier.exists():
+                history.append(read_json(earlier)['summary'])
+        result['trace_reference'] = {'summary': data['summary'], 'panel': data['panel'], 'history': history,
+                                     'rows': [{k: r.get(k) for k in ('id', 'text', 'species_traced', 'use', 'reference', 'agent', 'outcome', 'strict', 'source', 'seconds')} for r in data['rows']]}
+    external = ROOT / 'reports/trace_eval/reference_external.json'
+    panel = ROOT / 'benchmark/trace_eval/reference_claims_external.json'
+    if external.exists() and panel.exists():
+        data, blind = read_json(external), read_json(panel).get('blind_run') or {}
+        result['trace_external'] = {'summary': data['summary'], 'blind': {k: blind.get(k) for k in ('by', 'date', 'agree', 'partial', 'overclaim', 'underclaim', 'miss', 'notes')},
+                                    'rows': [{k: r.get(k) for k in ('id', 'text', 'species_traced', 'use', 'reference', 'agent', 'outcome', 'strict', 'source')} for r in data['rows']]}
+    scope = ROOT / 'reports/trace_eval/scope_panel.json'
+    if scope.exists():
+        data = read_json(scope)
+        result['trace_scope'] = {'summary': data['summary'], 'rules': data['panel'].get('rules'),
+                                 'rows': [{k: r.get(k) for k in ('id', 'group', 'text', 'agent', 'accept', 'pass', 'misattributed', 'seconds')} for r in data['rows']]}
+    trace_eval = ROOT / 'reports/trace_eval/claims_step1.json'
+    if trace_eval.exists():
+        data = read_json(trace_eval)
+        result['trace_eval'] = {'summary': data['summary'], 'run_at': data.get('run_at'), 'version': data.get('version')}
+        holdout = ROOT / 'reports/trace_eval/claims_holdout_step1.json'
+        if holdout.exists():
+            data = read_json(holdout)
+            result['trace_eval']['holdout'] = {'summary': data['summary'], 'run_at': data.get('run_at'), 'version': data.get('version')}
     audit = ROOT / 'benchmark/gold/book_statement_audit.json'
     if audit.exists():
         result['book_statement_audit'] = {k: v for k, v in read_json(audit).items() if k != 'items'}
@@ -567,8 +621,16 @@ def predict_outcome(request: OutcomeRequest):
     return {**prediction, 'paper_id': paper['id'], 'supporting_text': request.evidence, 'question': {k: getattr(request, k) for k in ('outcome', 'intervention', 'comparator')}, 'provenance': paper['provenance'], 'licence': paper['licence'], 'stored_as_scientific_fact': False}
 
 
+def refuse_if_offline():
+    """The research-desk lookups honour the same switches as the trace: nothing leaves the computer offline."""
+    flags = ('FOLIATRACE_OFFLINE', 'FOLIATRACE_PUBLIC_CORPUS_ONLY')
+    if any(os.environ.get(f, '').lower() in {'1', 'true', 'yes'} for f in flags):
+        raise HTTPException(503, 'Offline mode: external lookups are turned off')
+
+
 @app.get("/api/taxonomy/live")
 def taxonomy_live(name: str = Query(min_length=3, max_length=120)):
+    refuse_if_offline()
     try:
         result, provenance = ScientificClient().json("https://api.gbif.org/v1/species/match?" + urlencode({"name": name, "kingdom": "Plantae", "verbose": "true"}))
         return {"result": result, "provenance": provenance, "limitation": "Service match confidence is not historical identity probability; not automatically inserted into local graph."}
@@ -578,6 +640,7 @@ def taxonomy_live(name: str = Query(min_length=3, max_length=120)):
 
 @app.get('/api/taxonomy/verify-scientific')
 def verify_scientific(name: str = Query(min_length=3, max_length=120)):
+    refuse_if_offline()
     try:
         response, provenance = ScientificClient().json('https://verifier.globalnames.org/api/v1/verifications/' + quote(name, safe=''))
         names = response.get('names', []) if isinstance(response, dict) else response
@@ -596,6 +659,7 @@ def verify_live(paper_id: str):
         raise HTTPException(404, "Citation not registered in snapshot")
     if publication_excluded(paper, p.withdrawn()):
         raise HTTPException(410, 'Publication withdrawn from active views')
+    refuse_if_offline()
     try:
         if paper_id.startswith('PMID'):
             row = next(iter(fetch_records(ScientificClient(), [paper['pmid']])), {})
@@ -658,6 +722,103 @@ def export(run_id: str, format: Literal["json", "csv", "bibtex", "graph", "brief
         values.append(json.dumps({k:v for k,v in (e['relation'].get('reported_finding') or {}).items() if k in ('candidate_scope_note','unassigned_statements')}, ensure_ascii=False))
         writer.writerow([safe(value) for value in values])
     return Response(output.getvalue(), media_type="text/csv", headers={"Content-Disposition": f'attachment; filename="foliatrace-{run_id}.csv"'})
+
+
+class TraceRequest(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+    text: str | None = Field(None, min_length=3, max_length=12000)
+    passage_id: str | None = Field(None, max_length=100)
+    topics: list[str] | None = Field(None, max_length=3)
+    use_ai: bool = True
+    fresh: bool = False
+
+
+@app.post('/api/trace')
+def evidence_trace(request: TraceRequest):
+    """Stream the Evidence Trace agent as newline-delimited JSON events."""
+    p = pipeline()
+    source = None
+    if request.passage_id:
+        row = next((r for r in p.passages + p.extra_passages if r['id'] == request.passage_id), None)
+        if not row or row['id'] in p.withdrawn():
+            raise HTTPException(404, 'Historical passage not found')
+        text = row['title'] + '\n\n' + row['text']
+        source = {k: v for k, v in row.items() if k != 'text'}
+    else:
+        text = (request.text or '').strip()
+        source = {'id': 'user-provided', 'title': 'Claim to trace', 'url': None, 'licence': 'USER_RIGHTS_UNVERIFIED',
+                  'context': 'Text supplied by the reader; provenance not independently verified', 'community': None}
+    if len(text) < 3:
+        raise HTTPException(422, 'Enter a claim that names a plant and a use, for example "Chamomile tea helps you sleep."')
+    topics = [t.strip()[:60] for t in (request.topics or []) if t and t.strip()] or None
+
+    def stream():
+        try:
+            for item in trace_agent.run(p, text, source=source, topics=topics, use_ai=request.use_ai, fresh=request.fresh):
+                yield json.dumps(item, ensure_ascii=False) + '\n'
+        except (ValueError, RuntimeError) as error:
+            yield json.dumps({'type': 'error', 'message': str(error)}) + '\n'
+    return StreamingResponse(stream(), media_type='application/x-ndjson', headers={'Cache-Control': 'no-store', 'X-Accel-Buffering': 'no'})
+
+
+class ReadClaimRequest(BaseModel):
+    model_config = ConfigDict(extra='forbid')
+    text: str = Field(min_length=3, max_length=2000)
+    use_ai: bool = True
+
+
+@app.post('/api/trace/read')
+def trace_read(request: ReadClaimRequest):
+    """Step 1 of the agent only: the plant names and uses it would trace (used by benchmark/trace_eval)."""
+    return trace_agent.read_claim(pipeline(), request.text, use_ai=request.use_ai)
+
+
+@app.post('/api/trace/image')
+async def trace_image_text(file: UploadFile = File()):
+    """Read the words on a photographed label or book page with the offline Windows OCR engine."""
+    import subprocess, sys, tempfile, time as _time
+    body = await file.read(8_000_001)
+    if len(body) > 8_000_000:
+        raise HTTPException(413, 'Image exceeds 8 MB')
+    kind = 'png' if body[:8] == b'\x89PNG\r\n\x1a\n' else 'jpg' if body[:3] == b'\xff\xd8\xff' else 'bmp' if body[:2] == b'BM' else None
+    if not kind:
+        raise HTTPException(415, 'Use a PNG, JPEG or BMP photo')
+    if sys.platform != 'win32':
+        raise HTTPException(501, 'Photo reading uses the Windows 10/11 OCR engine; paste the text instead')
+    with tempfile.TemporaryDirectory() as folder:
+        path = Path(folder) / f'upload.{kind}'
+        path.write_bytes(body)
+        started = _time.monotonic()
+        try:
+            done = await run_in_threadpool(subprocess.run, ['powershell', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', str(ROOT / 'scripts/ocr_image.ps1'), '-Path', str(path)],
+                                           capture_output=True, text=True, encoding='utf-8', errors='replace', timeout=45)
+        except subprocess.TimeoutExpired as error:
+            raise HTTPException(504, 'Reading the photo took too long; try a smaller or sharper image') from error
+    if done.returncode != 0 or not (done.stdout or '').strip():
+        raise HTTPException(422, 'The photo could not be read. Try a sharper, well-lit image, or paste the text.')
+    try:
+        result = json.loads(done.stdout.strip().splitlines()[-1])
+    except ValueError as error:
+        raise HTTPException(422, 'The photo could not be read. Try a sharper, well-lit image, or paste the text.') from error
+    text = re.sub(r'[ \t]+', ' ', result.get('text') or '').strip()
+    if len(text) < 3:
+        raise HTTPException(422, 'No readable text was found in this photo. Try a closer, sharper picture of the words.')
+    return {'text': text[:12000], 'lines': result.get('lines'), 'language': result.get('language'),
+            'engine': 'Windows.Media.Ocr (offline, on this computer)', 'elapsed_seconds': round(_time.monotonic() - started, 2)}
+
+
+@app.get('/api/trace/examples')
+def trace_examples():
+    p = pipeline()
+    camomile = next((r for r in p.passages if r['title'] == 'CAMOMILE.'), None)
+    return {'examples': [
+        {'label': 'Grandma’s chamomile tea', 'kind': 'Everyday claim', 'text': 'My grandmother always said chamomile tea helps you sleep and calms an upset stomach.'},
+        {'label': 'Echinacea for colds', 'kind': 'Wellness shelf', 'text': 'Echinacea tea helps you get over a cold faster.'},
+        {'label': 'St John’s wort', 'kind': 'Online forum', 'text': "St John's wort is a natural remedy for depression and anxiety."},
+        {'label': 'Valerian for sleep', 'kind': 'Pharmacy label', 'text': 'Valerian root helps with sleep and anxiety.'},
+        {'label': 'Bedtime tea blend', 'kind': 'Two plants', 'text': 'A bedtime tea of chamomile and valerian calms anxiety and helps you sleep.'},
+        *([{'label': 'Culpeper, 1652: Camomile', 'kind': 'Historical herbal', 'passage_id': camomile['id'], 'text': camomile['text'][:420]}] if camomile else []),
+    ]}
 
 
 @app.get("/")

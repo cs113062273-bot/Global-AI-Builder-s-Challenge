@@ -81,11 +81,32 @@ def validate(text, kind, payload):
             sentence = indexed[row['sentence_id']]
             quote = row['quote']
             local = sentence['text'].find(quote)
+            if local < 0 and kind == 'claims':
+                # "lowers blood pressure" for "lowers systolic blood pressure": the model dropped a word. Snap to
+                # the source span that contains the quoted words in order with at most two extra words between
+                # them; the accepted quote is then the exact source text, verified like any other.
+                words = re.findall(r"[\w'-]+", quote)
+                if 2 <= len(words) <= 12:
+                    # "lowering" for "lowers": words of five letters or more match on their stem
+                    stem = lambda w: re.escape(w[:max(4, len(w) - 3)]) + r"[\w'-]*" if len(w) >= 5 else re.escape(w)
+                    pattern = r'\b' + r"(?:\W+[\w'-]+){0,2}?\W+".join(stem(w) for w in words) + r'\b'
+                    hits = list(re.finditer(pattern, sentence['text'], re.I))
+                    added = set(re.findall(r"[\w'-]+", hits[0].group(0).lower())) - {w.lower() for w in words} if len(hits) == 1 else set()
+                    if len(hits) == 1 and not added & {'not', 'no', 'never', "n't", 'neither', 'nor', 'without', 'cannot', "doesn't", "don't", "didn't", 'fails', 'failed'}:
+                        quote = hits[0].group(0)
+                        local = hits[0].start()
+                        row = {**row, 'quote': quote}
             if local < 0:
                 reason = 'quote_not_in_source'
             elif sentence['text'].find(quote, local + 1) >= 0:
                 reason = 'ambiguous_quote'
             else:
+                # "does not lower blood pressure" quoted as "lower blood pressure" and labelled affirmed: the words
+                # just before the quote decide, not the model's label.
+                if kind == 'claims' and row[field] == 'AFFIRMED_USE_WORDING' and re.search(
+                        r"\b(?:not|no|never|neither|nor|without|cannot|fails? to|failed to)\b(?:\W+[\w'-]+){0,2}\W*$|n't(?:\W+[\w'-]+){0,2}\W*$",
+                        sentence['text'][:local], re.I):
+                    row = {**row, field: 'NEGATED_USE'}
                 start = sentence['start'] + local
                 key = (start, start + len(quote), row[field])
                 if key in seen:

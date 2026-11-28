@@ -79,6 +79,11 @@ def index_locked(method):
     return wrapped
 
 
+# Homonyms: the same Latin binomial published by different authors for different plants.
+# "Cinnamomum aromaticum Nees" is cassia (C. cassia); the snapshot lists the name under C. verum.
+MISAPPLIED_NAMES = {'Cinnamomum verum': ('Cinnamomum aromaticum',)}
+
+
 class LiteratureIndex:
     def __init__(self, papers, taxa, *, encoder=None):
         self.lock = threading.RLock()
@@ -138,8 +143,23 @@ class LiteratureIndex:
             self.naming_cache[key] = self.find_naming(taxon)
         return self.naming_cache[key]
 
+    def scientific_owners(self):
+        """Normalised scientific name → taxa that carry it as accepted name or synonym."""
+        if getattr(self, '_owners_size', None) != len(self.taxa):
+            owners = {}
+            for t in self.taxa:
+                for n in {normalize(t['name'])} | {normalize(a['name']) for a in t['aliases'] if a['kind'] in ('SYNONYM', 'INPUT_SYNONYM_MATCH')}:
+                    owners.setdefault(n, set()).add(t['id'])
+            self._owners, self._owners_size = owners, len(self.taxa)
+        return self._owners
+
     def find_naming(self, taxon):
-        scientific = [taxon["name"]] + [a["name"] for a in taxon["aliases"] if a["kind"] in ("SYNONYM", "INPUT_SYNONYM_MATCH")]
+        # A synonym shared with another taxon (GBIF lists "Sambucus nigra" under S. ebulus) or a known
+        # homonym cannot place a study under this species; the accepted name always can.
+        owners = self.scientific_owners()
+        misapplied = {normalize(n) for n in MISAPPLIED_NAMES.get(taxon["name"], ())}
+        scientific = [taxon["name"]] + [a["name"] for a in taxon["aliases"] if a["kind"] in ("SYNONYM", "INPUT_SYNONYM_MATCH")
+                                        and len(owners.get(normalize(a["name"]), ())) <= 1 and normalize(a["name"]) not in misapplied]
         common = [a["name"] for a in taxon["aliases"] if a["kind"] in ("VERNACULAR", "HISTORICAL_LEXICON") and a.get('lang', 'en') == 'en' and len(a["name"]) >= 5 and normalize(a["name"]) not in SENSE_REQUIRED]
         found = {}
         common += taxon.get('drug_names', [])
