@@ -1,0 +1,1652 @@
+{
+  "created_at": "2026-10-21T04:08:12.696526+00:00",
+  "snapshot_sha256": "e78da0d58f6b3d470ce7e75219e2faf40e183030b33a1ce976455ebbe4585602",
+  "code_fingerprint": "318a7babeee78e9b263c85304a5a211d872b6f53dbcd763d946e5620b78392b4",
+  "taxa": 143,
+  "original_taxa": 24,
+  "papers": 415,
+  "chapters": 204,
+  "statement_records": 927,
+  "statement_roles": {
+    "THERAPEUTIC_USE_RECORDED": 585,
+    "CONTEXT_ONLY_OR_UNCLEAR": 321,
+    "ADVERSE_EFFECT_RECORDED": 21
+  },
+  "verified_field_spans": 2982,
+  "all_source_and_field_spans_exact": true,
+  "sources_with_heading_candidate": 58,
+  "sources_with_scientific_name_in_snapshot": 94,
+  "coverage": [
+    {
+      "source_id": "culpeper-24",
+      "heading": "BALM.",
+      "heading_candidates": [
+        "gbif:5341501"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-52",
+      "heading": "BUCK’S-HORN PLANTAIN.",
+      "heading_candidates": [
+        "gbif:3189767",
+        "gbif:8208358"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3189767",
+        "gbif:8208358"
+      ]
+    },
+    {
+      "source_id": "culpeper-60",
+      "heading": "CALAMINT, OR MOUNTAIN-MINT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:8707933"
+      ]
+    },
+    {
+      "source_id": "culpeper-61",
+      "heading": "CAMOMILE.",
+      "heading_candidates": [
+        "gbif:5391599",
+        "gbif:8035698",
+        "gbif:8370958"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-105",
+      "heading": "DODDER OF THYME, EPITHYMUM, AND OTHER DODDERS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-111",
+      "heading": "THE ELDER TREE.",
+      "heading_candidates": [
+        "gbif:2888728"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-112",
+      "heading": "THE DWARF-ELDER.",
+      "heading_candidates": [
+        "gbif:2888722"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-120",
+      "heading": "FEVERFEW OR FEATHERFEW.",
+      "heading_candidates": [
+        "gbif:3118430"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-132",
+      "heading": "FOX-GLOVE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-166",
+      "heading": "ST. JOHN’S WORT.",
+      "heading_candidates": [
+        "gbif:3189486"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-173",
+      "heading": "LAVENDER.",
+      "heading_candidates": [
+        "gbif:2927305"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-174",
+      "heading": "LAVENDER-COTTON.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-180",
+      "heading": "LIQUORICE.",
+      "heading_candidates": [
+        "gbif:2965732"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-182",
+      "heading": "LOOSESTRIFE OR WILLOW-HERB.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:5372513",
+        "gbif:5372829"
+      ]
+    },
+    {
+      "source_id": "culpeper-190",
+      "heading": "MALLOWS AND MARSHMALLOWS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-201",
+      "heading": "MINT.",
+      "heading_candidates": [
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:8707933"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:8707933"
+      ]
+    },
+    {
+      "source_id": "culpeper-214",
+      "heading": "NEP, OR CATMINT.",
+      "heading_candidates": [
+        "gbif:5341499"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-215",
+      "heading": "NETTLES.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-238",
+      "heading": "PLANTAIN.",
+      "heading_candidates": [
+        "gbif:3189767",
+        "gbif:8208358"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3189767",
+        "gbif:8208358"
+      ]
+    },
+    {
+      "source_id": "culpeper-256",
+      "heading": "ROSEMARY.",
+      "heading_candidates": [
+        "gbif:10902460"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-266",
+      "heading": "SAGE.",
+      "heading_candidates": [
+        "gbif:2927004"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3189767",
+        "gbif:8208358"
+      ]
+    },
+    {
+      "source_id": "culpeper-267",
+      "heading": "WOOD-SAGE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-307",
+      "heading": "THYME.",
+      "heading_candidates": [
+        "gbif:5341442"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-308",
+      "heading": "WILD THYME, OR MOTHER OF THYME.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-315",
+      "heading": "GARDEN VALERIAN.",
+      "heading_candidates": [
+        "gbif:2888763"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-324",
+      "heading": "THE WILLOW TREE.",
+      "heading_candidates": [
+        "gbif:5372513",
+        "gbif:5372829"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:5372513",
+        "gbif:5372829"
+      ]
+    },
+    {
+      "source_id": "culpeper-327",
+      "heading": "WORMWOOD.",
+      "heading_candidates": [
+        "gbif:3121319"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "culpeper-328",
+      "heading": "YARROW, CALLED NOSE-BLEED, MILFOIL AND THOUSAND-LEAL.",
+      "heading_candidates": [
+        "gbif:3120060"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-1",
+      "heading": "[15] ACORN.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-2",
+      "heading": "AGRIMONY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id00136",
+      "heading": "ANEMONE (Wood).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id00139",
+      "heading": "ANGELICA (also called MASTER-WORT).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-3",
+      "heading": "ANISEED.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:8707933"
+      ]
+    },
+    {
+      "source_id": "fernie-section-4",
+      "heading": "APPLE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-5",
+      "heading": "ARUM—THE COMMON.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-6",
+      "heading": "ASPARAGUS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-7",
+      "heading": "BALM.",
+      "heading_candidates": [
+        "gbif:5341501"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-8",
+      "heading": "BARBERRY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-9",
+      "heading": "BARLEY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-10",
+      "heading": "BASIL.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2926945"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id00199",
+      "heading": "BENNET HERB (Avens).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-11",
+      "heading": "BETONY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id00210",
+      "heading": "BILBERRY (Whortleberry, or Whinberry).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-12",
+      "heading": "BLACKBERRY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id00230",
+      "heading": "BLUEBELL (Wild Hyacinth).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:5410907"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id00239",
+      "heading": "BOG BEAN (or Marsh-trefoil).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-13",
+      "heading": "[60] BORAGE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-14",
+      "heading": "BROOM.",
+      "heading_candidates": [
+        "gbif:5354656"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:5354656"
+      ]
+    },
+    {
+      "source_id": "fernie-section-15",
+      "heading": "BRYONY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2874497"
+      ]
+    },
+    {
+      "source_id": "fernie-section-16",
+      "heading": "BUCKTHORN.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-17",
+      "heading": "BUTTERCUP.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3033363"
+      ]
+    },
+    {
+      "source_id": "fernie-section-18",
+      "heading": "CABBAGE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-19",
+      "heading": "CAPSICUM (CAYENNE).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-20",
+      "heading": "CARAWAY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-21",
+      "heading": "CHAMOMILE.",
+      "heading_candidates": [
+        "gbif:5391599",
+        "gbif:8035698",
+        "gbif:8370958"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:5391599",
+        "gbif:8035698",
+        "gbif:8370958"
+      ]
+    },
+    {
+      "source_id": "fernie-section-22",
+      "heading": "CARROT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id00329",
+      "heading": "CELANDINE (Greater, and Lesser).",
+      "heading_candidates": [
+        "gbif:5334186"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:5334186"
+      ]
+    },
+    {
+      "source_id": "fernie-section-23",
+      "heading": "CELERY.",
+      "heading_candidates": [
+        "gbif:5371879"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:5371879"
+      ]
+    },
+    {
+      "source_id": "fernie-section-24",
+      "heading": "CENTAURY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-25",
+      "heading": "[98] CHERRY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3022668"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id00357",
+      "heading": "CHERVIL, or BEAKED PARSLEY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id00364",
+      "heading": "[102] CHESTNUTS (Horse, and Sweet).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-26",
+      "heading": "CHICKWEED.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-27",
+      "heading": "CHRISTMAS ROSE—BLACK HELLEBORE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-28",
+      "heading": "CLOVER.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:8324121"
+      ]
+    },
+    {
+      "source_id": "fernie-section-29",
+      "heading": "CLUB MOSS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:5372513",
+        "gbif:5372829"
+      ]
+    },
+    {
+      "source_id": "fernie-section-30",
+      "heading": "COLTSFOOT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-31",
+      "heading": "COMFREY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-32",
+      "heading": "CORIANDER.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-33",
+      "heading": "[124] COWSLIP.",
+      "heading_candidates": [
+        "gbif:5371685",
+        "gbif:8377689"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:8377689"
+      ]
+    },
+    {
+      "source_id": "fernie-section-34",
+      "heading": "[127] CRESSES.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:7701037"
+      ]
+    },
+    {
+      "source_id": "fernie-section-35",
+      "heading": "CUMIN.",
+      "heading_candidates": [
+        "gbif:3034775"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:3034775",
+        "gbif:8707933"
+      ]
+    },
+    {
+      "source_id": "fernie-section-36",
+      "heading": "CURRANTS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-37",
+      "heading": "DAFFODIL.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-38",
+      "heading": "DAISY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-39",
+      "heading": "DANDELION.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3137498"
+      ]
+    },
+    {
+      "source_id": "fernie-section-40",
+      "heading": "DATE.",
+      "heading_candidates": [
+        "gbif:6109699"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:6109699"
+      ]
+    },
+    {
+      "source_id": "fernie-section-41",
+      "heading": "[156] DILL.",
+      "heading_candidates": [
+        "gbif:3034646"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3034646"
+      ]
+    },
+    {
+      "source_id": "fernie-section-42",
+      "heading": "DOCK.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2888948",
+        "gbif:2888960",
+        "gbif:2889011",
+        "gbif:7291247",
+        "gbif:7353729",
+        "gbif:7689506",
+        "gbif:8195144",
+        "gbif:8211958"
+      ]
+    },
+    {
+      "source_id": "fernie-section-43",
+      "heading": "ELDER.",
+      "heading_candidates": [
+        "gbif:2888728"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2888722",
+        "gbif:2888728",
+        "gbif:5372513",
+        "gbif:5372829"
+      ]
+    },
+    {
+      "source_id": "fernie-section-44",
+      "heading": "ELECAMPANE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-45",
+      "heading": "EYEBRIGHT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-46",
+      "heading": "FENNEL.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-47",
+      "heading": "FERNS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:11072362",
+        "gbif:2650617",
+        "gbif:2650832",
+        "gbif:3033110",
+        "gbif:8049341",
+        "gbif:8108066"
+      ]
+    },
+    {
+      "source_id": "fernie-section-48",
+      "heading": "FEVERFEW.",
+      "heading_candidates": [
+        "gbif:3118430"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3118430",
+        "gbif:5391599"
+      ]
+    },
+    {
+      "source_id": "fernie-section-49",
+      "heading": "FIGS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:5361935"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id00713",
+      "heading": "FLAG (Common).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2873769",
+        "gbif:5298019",
+        "gbif:5298231"
+      ]
+    },
+    {
+      "source_id": "fernie-section-50",
+      "heading": "FLAX (LINSEED).",
+      "heading_candidates": [
+        "gbif:2873861"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2873861",
+        "gbif:2873865"
+      ]
+    },
+    {
+      "source_id": "fernie-section-51",
+      "heading": "FOXGLOVE.",
+      "heading_candidates": [
+        "gbif:5414995"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:5414995"
+      ]
+    },
+    {
+      "source_id": "fernie-section-52",
+      "heading": "[207] FUMITORY.",
+      "heading_candidates": [
+        "gbif:5334217"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:5334217"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id00750",
+      "heading": "GARLIC, LEEK, and ONION.",
+      "heading_candidates": [
+        "gbif:2856681"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2855860",
+        "gbif:2856681",
+        "gbif:2857601"
+      ]
+    },
+    {
+      "source_id": "fernie-section-53",
+      "heading": "GOOSEBERRY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-54",
+      "heading": "GOOSEFOOT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:8290282"
+      ]
+    },
+    {
+      "source_id": "fernie-section-55",
+      "heading": "GOOSEGRASS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2913548",
+        "gbif:9063248"
+      ]
+    },
+    {
+      "source_id": "fernie-section-56",
+      "heading": "GOUTWEED.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id00867",
+      "heading": "GRAPES (see also VINE).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:5372392"
+      ]
+    },
+    {
+      "source_id": "fernie-section-57",
+      "heading": "GRASSES.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-58",
+      "heading": "GROUNDSEL.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id00906",
+      "heading": "HAWTHORN (Whitethorn).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id00919",
+      "heading": "[248] HEMLOCK and HENBANE.",
+      "heading_candidates": [
+        "gbif:2928978",
+        "gbif:3034807"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2928978",
+        "gbif:3034681",
+        "gbif:3034807"
+      ]
+    },
+    {
+      "source_id": "fernie-section-59",
+      "heading": "[256] HONEY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-60",
+      "heading": "HOP.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2984535"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id01019",
+      "heading": "[267] HOREHOUND (White and Black).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2926894"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id01032",
+      "heading": "HORSE RADISH ( Radix , a Root).",
+      "heading_candidates": [
+        "gbif:7678610"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:7678610"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id01045",
+      "heading": "HOUSE LEEK (Crassulaceoe).",
+      "heading_candidates": [
+        "gbif:2985949"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2985949",
+        "gbif:8196211"
+      ]
+    },
+    {
+      "source_id": "fernie-section-61",
+      "heading": "HYSSOP.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3171915"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id01076",
+      "heading": "IVY, Common ( Araliaceoe ).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:8351737"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id01093",
+      "heading": "IVY (Ground).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2926557",
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:8351737",
+        "gbif:8707933"
+      ]
+    },
+    {
+      "source_id": "fernie-section-62",
+      "heading": "[287] JOHN'S WORT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-63",
+      "heading": "JUNIPER.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id01141",
+      "heading": "[296] KNAPWEED (The Lesser).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-64",
+      "heading": "LAVENDER.",
+      "heading_candidates": [
+        "gbif:2927305"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:8707933"
+      ]
+    },
+    {
+      "source_id": "fernie-section-65",
+      "heading": "LEMON.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-66",
+      "heading": "[305] LENTIL.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-67",
+      "heading": "[307] LETTUCE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3034782",
+        "gbif:3140346"
+      ]
+    },
+    {
+      "source_id": "fernie-section-68",
+      "heading": "LILY OF THE VALLEY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id01228",
+      "heading": "LIME TREE, Flowers of ( Tiliaceoe ).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id01239",
+      "heading": "LIQUORICE, English ( Leguminous ).",
+      "heading_candidates": [
+        "gbif:2965732"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2965732",
+        "gbif:2977171"
+      ]
+    },
+    {
+      "source_id": "fernie-section-69",
+      "heading": "MALLOWS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3152379"
+      ]
+    },
+    {
+      "source_id": "fernie-section-70",
+      "heading": "[326] MARIGOLD.",
+      "heading_candidates": [
+        "gbif:5391480"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3089561",
+        "gbif:5371685",
+        "gbif:5391480",
+        "gbif:7638492"
+      ]
+    },
+    {
+      "source_id": "fernie-section-71",
+      "heading": "MARJORAM.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id01297",
+      "heading": "MERCURY-DOG'S ( Euphorbiaceoe ).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id01301",
+      "heading": "MINTS. (Pennyroyal, Peppermint, and Spearmint).",
+      "heading_candidates": [
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:8707933"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:5341499",
+        "gbif:8707933"
+      ]
+    },
+    {
+      "source_id": "fernie-section-72",
+      "heading": "MISTLETOE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-73",
+      "heading": "[350] MOUNTAIN ASH.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id01358",
+      "heading": "MUGWORT and WORMWOOD.",
+      "heading_candidates": [
+        "gbif:3121319"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3120946",
+        "gbif:3121319"
+      ]
+    },
+    {
+      "source_id": "fernie-section-74",
+      "heading": "MULBERRY.",
+      "heading_candidates": [
+        "gbif:5361888"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3040249",
+        "gbif:5361888"
+      ]
+    },
+    {
+      "source_id": "fernie-section-75",
+      "heading": "MULLEIN.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3171949"
+      ]
+    },
+    {
+      "source_id": "fernie-section-76",
+      "heading": "MUSHROOMS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-77",
+      "heading": "MUSTARD.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3046890",
+        "gbif:7958208"
+      ]
+    },
+    {
+      "source_id": "fernie-section-78",
+      "heading": "NETTLE.",
+      "heading_candidates": [
+        "gbif:7960979"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:5361815",
+        "gbif:7960979"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id01476",
+      "heading": "[388] NIGHT SHADE, DEADLY ( Belladonna ).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id01484",
+      "heading": "[390] NUTMEG, CINNAMON, GINGER, and CLOVES.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-79",
+      "heading": "OAT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2705290"
+      ]
+    },
+    {
+      "source_id": "fernie-section-80",
+      "heading": "ORANGE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-81",
+      "heading": "ORCHIDS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-82",
+      "heading": "PARSLEY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-83",
+      "heading": "PARSNIP.",
+      "heading_candidates": [
+        "gbif:8262702"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:8262702"
+      ]
+    },
+    {
+      "source_id": "fernie-section-84",
+      "heading": "PEA AND BEAN.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:5347846",
+        "gbif:5350452"
+      ]
+    },
+    {
+      "source_id": "fernie-section-85",
+      "heading": "PEACH.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-86",
+      "heading": "PEAR.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-87",
+      "heading": "PELLITORY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-88",
+      "heading": "PERIWINKLE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-89",
+      "heading": "PIMPERNEL.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3169313",
+        "gbif:4005183"
+      ]
+    },
+    {
+      "source_id": "fernie-section-90",
+      "heading": "PINK.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-91",
+      "heading": "PLANTAIN.",
+      "heading_candidates": [
+        "gbif:3189767",
+        "gbif:8208358"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3189767",
+        "gbif:8208358"
+      ]
+    },
+    {
+      "source_id": "fernie-section-92",
+      "heading": "POPPY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2888439"
+      ]
+    },
+    {
+      "source_id": "fernie-section-93",
+      "heading": "POTATO.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-94",
+      "heading": "PRIMROSE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:8377689"
+      ]
+    },
+    {
+      "source_id": "fernie-section-95",
+      "heading": "QUINCE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-96",
+      "heading": "RADISH.",
+      "heading_candidates": [
+        "gbif:7678610"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:7678610"
+      ]
+    },
+    {
+      "source_id": "fernie-section-97",
+      "heading": "RAGWORT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-98",
+      "heading": "RASPBERRY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-99",
+      "heading": "RICE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-100",
+      "heading": "ROSES.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:8174785"
+      ]
+    },
+    {
+      "source_id": "fernie-section-101",
+      "heading": "ROSEMARY.",
+      "heading_candidates": [
+        "gbif:10902460"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-102",
+      "heading": "RUE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-103",
+      "heading": "[479] RUSHES.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2710941",
+        "gbif:2873769",
+        "gbif:5289423",
+        "gbif:5602614",
+        "gbif:8243603"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id01863",
+      "heading": "SAFFRON (Meadow and Cultivated).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2739622"
+      ]
+    },
+    {
+      "source_id": "fernie-section-104",
+      "heading": "SAGE.",
+      "heading_candidates": [
+        "gbif:2927004"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:6409706"
+      ]
+    },
+    {
+      "source_id": "fernie-section-105",
+      "heading": "SAVIN.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-106",
+      "heading": "[495] SCURVY GRASS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id01929",
+      "heading": "SEA PLANTS and SEA WEEDS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3034391",
+        "gbif:3632234"
+      ]
+    },
+    {
+      "source_id": "fernie-section-107",
+      "heading": "SELFHEAL.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2927078"
+      ]
+    },
+    {
+      "source_id": "fernie-section-108",
+      "heading": "SHEPHERD'S PURSE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-109",
+      "heading": "SILVERWEED.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-110",
+      "heading": "SKULLCAP.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:5341345"
+      ]
+    },
+    {
+      "source_id": "fernie-section-111",
+      "heading": "SLOE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:7931731"
+      ]
+    },
+    {
+      "source_id": "fernie-section-112",
+      "heading": "SOAPWORT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3085360"
+      ]
+    },
+    {
+      "source_id": "fernie-section-113",
+      "heading": "SOLOMON'S SEAL.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:7876528"
+      ]
+    },
+    {
+      "source_id": "fernie-section-114",
+      "heading": "SOUTHERNWOOD.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-115",
+      "heading": "SPEEDWELL.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-116",
+      "heading": "SPINACH.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id02104",
+      "heading": "SPINDLE TREE (Celastracoe).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-117",
+      "heading": "SPURGE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-118",
+      "heading": "STITCHWORT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:11071158"
+      ]
+    },
+    {
+      "source_id": "fernie-section-119",
+      "heading": "STRAWBERRY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3029817"
+      ]
+    },
+    {
+      "source_id": "fernie-section-120",
+      "heading": "SUCCORY.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:5392252"
+      ]
+    },
+    {
+      "source_id": "fernie-section-121",
+      "heading": "SUNDEW.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-122",
+      "heading": "SUNFLOWER.",
+      "heading_candidates": [
+        "gbif:9206251"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3119175",
+        "gbif:9206251"
+      ]
+    },
+    {
+      "source_id": "fernie-section-123",
+      "heading": "TANSY.",
+      "heading_candidates": [
+        "gbif:3118274"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3118274"
+      ]
+    },
+    {
+      "source_id": "fernie-section-124",
+      "heading": "TARRAGON.",
+      "heading_candidates": [
+        "gbif:3121581"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3121581"
+      ]
+    },
+    {
+      "source_id": "fernie-section-125",
+      "heading": "THISTLES.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:3105380",
+        "gbif:3113745",
+        "gbif:3145214",
+        "gbif:8104538",
+        "gbif:8228544",
+        "gbif:8435025"
+      ]
+    },
+    {
+      "source_id": "fernie-section-126",
+      "heading": "THYME.",
+      "heading_candidates": [
+        "gbif:5341442"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:5341442",
+        "gbif:5607452",
+        "gbif:6409622",
+        "gbif:7308317",
+        "gbif:8707933"
+      ]
+    },
+    {
+      "source_id": "fernie-section-127",
+      "heading": "TOADFLAX.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:5415020"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id02279",
+      "heading": "TOMATO (or LOVE APPLE).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-128",
+      "heading": "[573] TORMENTIL.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-129",
+      "heading": "TURNIP.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-130",
+      "heading": "TURPENTINE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-131",
+      "heading": "VALERIAN.",
+      "heading_candidates": [
+        "gbif:2888763"
+      ],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-132",
+      "heading": "VERBENA.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-133",
+      "heading": "VINE.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:5372392"
+      ]
+    },
+    {
+      "source_id": "fernie-section-134",
+      "heading": "VIOLET.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:4006551",
+        "gbif:5331181",
+        "gbif:5331258",
+        "gbif:5331347"
+      ]
+    },
+    {
+      "source_id": "fernie-section-135",
+      "heading": "VIPER'S BUGLOSS.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-136",
+      "heading": "WALLFLOWER.",
+      "heading_candidates": [
+        "gbif:3048203"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3048203"
+      ]
+    },
+    {
+      "source_id": "fernie-section-137",
+      "heading": "WALNUT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-section-138",
+      "heading": "WART-WORT, OR WART-WEED.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": []
+    },
+    {
+      "source_id": "fernie-subsection-id02458",
+      "heading": "WATER PLANTS (Other).",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:7551339"
+      ]
+    },
+    {
+      "source_id": "fernie-section-139",
+      "heading": "WOODRUFF.",
+      "heading_candidates": [
+        "gbif:2914642"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:2914642"
+      ]
+    },
+    {
+      "source_id": "fernie-subsection-id02500",
+      "heading": "WOODSORRELL ( See also \"Docks.\" )",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:8211958"
+      ]
+    },
+    {
+      "source_id": "fernie-section-140",
+      "heading": "WORMWOOD.",
+      "heading_candidates": [
+        "gbif:3121319"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3121319"
+      ]
+    },
+    {
+      "source_id": "fernie-section-141",
+      "heading": "[615] WOUNDWORT.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2927282"
+      ]
+    },
+    {
+      "source_id": "fernie-section-142",
+      "heading": "YARROW.",
+      "heading_candidates": [
+        "gbif:3120060"
+      ],
+      "scientific_taxa_mentioned": [
+        "gbif:3120060"
+      ]
+    },
+    {
+      "source_id": "fernie-section-143",
+      "heading": "YEW.",
+      "heading_candidates": [],
+      "scientific_taxa_mentioned": [
+        "gbif:2927175",
+        "gbif:2927208",
+        "gbif:3189767",
+        "gbif:5284517",
+        "gbif:8208358",
+        "gbif:8707933"
+      ]
+    }
+  ],
+  "scope": "Snapshot and lexical coverage, not identity correctness or extraction precision. Includes historical adverse effects and background separately from therapeutic uses. Frozen original 24-taxon heading-only benchmark stays separate from expanded-source ingestion."
+}

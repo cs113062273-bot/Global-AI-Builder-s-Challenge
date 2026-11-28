@@ -1,0 +1,214 @@
+{
+  "created_at": "2026-11-04T19:24:07.176304+00:00",
+  "code_fingerprint": "d8d8b4104cf6bf6db767f0fd09609eda5b238fc2281fd2a2f132152ca7464495",
+  "snapshot_sha256": "bd5418df7b46c0f9e37fcb57f1b8fddb1938b469d3b616c453bf1e3c7847786c",
+  "evaluator_sha256": "11744bb8ea149ec12854ad2c63a3fb8c8d2c18a376af45b235be1421e585e98d",
+  "evidence_map_sha256": "b8fddedd22d0ad113595ea48e3f9149a218ff5083ad2e2b66f283308c4b317c0",
+  "scope": "Retrospective source-only time split, using all retrieved human studies.",
+  "pairs_in_map": 1554,
+  "cutoffs": {
+    "2005": {
+      "eligible_pairs": 802,
+      "pairs_without_dated_source_support": 733,
+      "pairs_with_undated_human_study_excluded": 0,
+      "tested_in_humans_after": {
+        "pairs_with_outcome": 102,
+        "auc_history_score": 0.569,
+        "auc_95_interval": [
+          0.52,
+          0.618
+        ],
+        "auc_prior_publications_only": 0.639,
+        "auc_history_within_publication_bands": 0.54,
+        "permutation_p_within_bands": 0.0546,
+        "top_decile_rate": 0.212,
+        "overall_rate": 0.127
+      },
+      "benefit_reported_after": {
+        "pairs_with_outcome": 64,
+        "auc_history_score": 0.593,
+        "auc_95_interval": [
+          0.53,
+          0.655
+        ],
+        "auc_prior_publications_only": 0.648,
+        "auc_history_within_publication_bands": 0.558,
+        "permutation_p_within_bands": 0.0354,
+        "top_decile_rate": 0.163,
+        "overall_rate": 0.08
+      }
+    },
+    "2010": {
+      "eligible_pairs": 783,
+      "pairs_without_dated_source_support": 733,
+      "pairs_with_undated_human_study_excluded": 0,
+      "tested_in_humans_after": {
+        "pairs_with_outcome": 83,
+        "auc_history_score": 0.574,
+        "auc_95_interval": [
+          0.52,
+          0.628
+        ],
+        "auc_prior_publications_only": 0.665,
+        "auc_history_within_publication_bands": 0.546,
+        "permutation_p_within_bands": 0.0438,
+        "top_decile_rate": 0.192,
+        "overall_rate": 0.106
+      },
+      "benefit_reported_after": {
+        "pairs_with_outcome": 51,
+        "auc_history_score": 0.599,
+        "auc_95_interval": [
+          0.529,
+          0.671
+        ],
+        "auc_prior_publications_only": 0.666,
+        "auc_history_within_publication_bands": 0.57,
+        "permutation_p_within_bands": 0.0204,
+        "top_decile_rate": 0.141,
+        "overall_rate": 0.065
+      }
+    },
+    "2015": {
+      "eligible_pairs": 766,
+      "pairs_without_dated_source_support": 733,
+      "pairs_with_undated_human_study_excluded": 0,
+      "tested_in_humans_after": {
+        "pairs_with_outcome": 66,
+        "auc_history_score": 0.58,
+        "auc_95_interval": [
+          0.52,
+          0.64
+        ],
+        "auc_prior_publications_only": 0.673,
+        "auc_history_within_publication_bands": 0.556,
+        "permutation_p_within_bands": 0.0252,
+        "top_decile_rate": 0.158,
+        "overall_rate": 0.086
+      },
+      "benefit_reported_after": {
+        "pairs_with_outcome": 42,
+        "auc_history_score": 0.604,
+        "auc_95_interval": [
+          0.528,
+          0.682
+        ],
+        "auc_prior_publications_only": 0.655,
+        "auc_history_within_publication_bands": 0.576,
+        "permutation_p_within_bands": 0.018,
+        "top_decile_rate": 0.118,
+        "overall_rate": 0.055
+      }
+    }
+  },
+  "first_run": {
+    "created_at": "2026-11-02T16:41:58.863956+00:00",
+    "pairs_in_map": 1611,
+    "cutoffs": {
+      "2005": {
+        "eligible_pairs": 1571,
+        "tested_in_humans_after": {
+          "pairs_with_outcome": 202,
+          "auc_history_score": 0.643,
+          "auc_95_interval": [
+            0.598,
+            0.688
+          ],
+          "auc_prior_publications_only": 0.635,
+          "auc_history_within_publication_bands": 0.611,
+          "permutation_p_within_bands": 0.0002,
+          "top_decile_rate": 0.248,
+          "overall_rate": 0.129
+        },
+        "benefit_reported_after": {
+          "pairs_with_outcome": 152,
+          "auc_history_score": 0.665,
+          "auc_95_interval": [
+            0.616,
+            0.714
+          ],
+          "auc_prior_publications_only": 0.64,
+          "auc_history_within_publication_bands": 0.645,
+          "permutation_p_within_bands": 0.0002,
+          "top_decile_rate": 0.204,
+          "overall_rate": 0.097
+        }
+      },
+      "2010": {
+        "eligible_pairs": 1542,
+        "tested_in_humans_after": {
+          "pairs_with_outcome": 173,
+          "auc_history_score": 0.638,
+          "auc_95_interval": [
+            0.594,
+            0.686
+          ],
+          "auc_prior_publications_only": 0.675,
+          "auc_history_within_publication_bands": 0.586,
+          "permutation_p_within_bands": 0.0004,
+          "top_decile_rate": 0.227,
+          "overall_rate": 0.112
+        },
+        "benefit_reported_after": {
+          "pairs_with_outcome": 130,
+          "auc_history_score": 0.659,
+          "auc_95_interval": [
+            0.612,
+            0.709
+          ],
+          "auc_prior_publications_only": 0.678,
+          "auc_history_within_publication_bands": 0.614,
+          "permutation_p_within_bands": 0.0002,
+          "top_decile_rate": 0.188,
+          "overall_rate": 0.084
+        }
+      },
+      "2015": {
+        "eligible_pairs": 1507,
+        "tested_in_humans_after": {
+          "pairs_with_outcome": 138,
+          "auc_history_score": 0.634,
+          "auc_95_interval": [
+            0.583,
+            0.682
+          ],
+          "auc_prior_publications_only": 0.694,
+          "auc_history_within_publication_bands": 0.581,
+          "permutation_p_within_bands": 0.0018,
+          "top_decile_rate": 0.187,
+          "overall_rate": 0.092
+        },
+        "benefit_reported_after": {
+          "pairs_with_outcome": 102,
+          "auc_history_score": 0.649,
+          "auc_95_interval": [
+            0.591,
+            0.705
+          ],
+          "auc_prior_publications_only": 0.678,
+          "auc_history_within_publication_bands": 0.605,
+          "permutation_p_within_bands": 0.0006,
+          "top_decile_rate": 0.16,
+          "overall_rate": 0.068
+        }
+      }
+    }
+  },
+  "protocol_version": "SOURCE_ONLY_ALL_HUMAN_STUDIES_V2",
+  "historical_feature_policy": "Count unique eligible source statements and two points per additional book, only when the printed source year precedes the cutoff. No Duke places, related-species counts, current research states or undated toxicity inputs.",
+  "human_study_selection": "Every identified, on-subject human study in the retrieved snapshot, deduplicated by paper ID; no interface display cap. Undated-human pairs excluded.",
+  "first_run_validity": {
+    "status": "SUPERSEDED_EXPLORATORY_NOT_VALIDATED_ASOF_FORECAST",
+    "reasons": [
+      "Used the six-card UI excerpt for temporal eligibility and outcomes; older human studies could be omitted.",
+      "Used independent-use and relative-species summaries without publication-date filtering."
+    ],
+    "original_numbers_preserved": true
+  },
+  "top_decile_tiebreak": "History score descending, then taxon and topic spelling. No inherited modern-research map order.",
+  "cohort_manifest": {
+    "file": "reports/temporal_cohort_manifest.json",
+    "sha256": "d91e05e3bd208a788db98f8703f2779a68c446eff7ec864fd9f8659e52fbcafe",
+    "pairs": 1554
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "created_at": "2026-11-04T19:13:46.130744+00:00",
+  "tier": "BLIND_FREE_TEXT_ROUND_8",
+  "rule": "Ten short texts in languages and styles a reviewer might paste, with the expected genus and use for each plant, written before the one blind run and not edited after. A name counts when the expected genus leads its candidates; a use counts when any statement carries the expected use.",
+  "snapshot_sha256": "bd5418df7b46c0f9e37fcb57f1b8fddb1938b469d3b616c453bf1e3c7847786c",
+  "code_fingerprint": "d8d8b4104cf6bf6db767f0fd09609eda5b238fc2281fd2a2f132152ca7464495",
+  "texts": 10,
+  "first_run": {
+    "run_at": "2026-11-03T14:20+08:00",
+    "names_leading": [
+      19,
+      22
+    ],
+    "uses": [
+      15,
+      21
+    ],
+    "other_leading_names": [
+      [
+        "bulgarian",
+        "Чай",
+        "Camellia sinensis"
+      ],
+      [
+        "turkish",
+        "soğuk",
+        "Salix alba"
+      ],
+      [
+        "portuguese",
+        "chá",
+        "Camellia sinensis"
+      ]
+    ]
+  },
+  "current": {
+    "names_leading": [
+      22,
+      22
+    ],
+    "uses": [
+      21,
+      21
+    ],
+    "other_leading_names": [],
+    "rows": {
+      "albanian": {
+        "language": "sq",
+        "names": [
+          [
+            "sherebelës",
+            [
+              "Salvia officinalis"
+            ]
+          ],
+          [
+            "hithrës",
+            [
+              "Urtica dioica"
+            ]
+          ],
+          [
+            "kamomilit",
+            [
+              "Matricaria chamomilla"
+            ]
+          ]
+        ],
+        "uses": [
+          "anaemia",
+          "eye",
+          "oral throat care"
+        ]
+      },
+      "bulgarian": {
+        "language": "bg",
+        "names": [
+          [
+            "лайка",
+            [
+              "Matricaria chamomilla"
+            ]
+          ],
+          [
+            "Жълт кантарион",
+            [
+              "Hypericum perforatum"
+            ]
+          ]
+        ],
+        "uses": [
+          "burns",
+          "digestive symptoms",
+          "pain",
+          "wounds"
+        ]
+      },
+      "turkish": {
+        "language": "tr",
+        "names": [
+          [
+            "Ihlamur",
+            [
+              "Tilia platyphyllos"
+            ]
+          ],
+          [
+            "Adaçayı",
+            [
+              "Salvia officinalis",
+              "Salvia glutinosa",
+              "Salvia tomentosa",
+              "Salvia absconditiflora",
+              "Salvia viridis"
+            ]
+          ]
+        ],
+        "uses": [
+          "oral throat care",
+          "respiratory"
+        ]
+      },
+      "portuguese": {
+        "language": "pt",
+        "names": [
+          [
+            "erva-cidreira",
+            [
+              "Melissa officinalis"
+            ]
+          ],
+          [
+            "eucalipto",
+            [
+              "Eucalyptus globulus",
+              "Eucalyptus camaldulensis",
+              "Eucalyptus robusta"
+            ]
+          ]
+        ],
+        "uses": [
+          "anxiety",
+          "cough",
+          "sleep"
+        ]
+      },
+      "romanian": {
+        "language": "ro",
+        "names": [
+          [
+            "mușețel",
+            [
+              "Matricaria chamomilla"
+            ]
+          ],
+          [
+            "pătlagină",
+            [
+              "Plantago major",
+              "Plantago lanceolata"
+            ]
+          ]
+        ],
+        "uses": [
+          "digestive symptoms",
+          "wounds"
+        ]
+      },
+      "spanish": {
+        "language": "es",
+        "names": [
+          [
+            "ruda",
+            [
+              "Ruta graveolens",
+              "Ruta chalepensis",
+              "Ruta angustifolia"
+            ]
+          ],
+          [
+            "romero",
+            [
+              "Salvia rosmarinus"
+            ]
+          ]
+        ],
+        "uses": [
+          "menstrual",
+          "pain"
+        ]
+      },
+      "english_1650": {
+        "language": "en",
+        "names": [
+          [
+            "Wormwood",
+            [
+              "Artemisia absinthium",
+              "Artemisia dracunculus"
+            ]
+          ],
+          [
+            "Celandine",
+            [
+              "Chelidonium majus"
+            ]
+          ]
+        ],
+        "uses": [
+          "digestive symptoms",
+          "eye",
+          "parasites"
+        ]
+      },
+      "gora_fieldnotes": {
+        "language": "en",
+        "names": [
+          [
+            "Teucrium chamaedrys",
+            [
+              "Teucrium chamaedrys"
+            ]
+          ],
+          [
+            "Juniperus communis",
+            [
+              "Juniperus communis"
+            ]
+          ],
+          [
+            "walnut",
+            [
+              "Juglans regia",
+              "Juglans jamaicensis"
+            ]
+          ]
+        ],
+        "uses": [
+          "diabetes",
+          "kidney stones",
+          "skin"
+        ]
+      },
+      "croatian": {
+        "language": "hr",
+        "names": [
+          [
+            "lipe",
+            [
+              "Tilia cordata",
+              "Tilia platyphyllos",
+              "Tilia europaea"
+            ]
+          ],
+          [
+            "koprive",
+            [
+              "Urtica dioica",
+              "Urtica urens",
+              "Urtica cannabina"
+            ]
+          ]
+        ],
+        "uses": [
+          "cough",
+          "pain",
+          "respiratory"
+        ]
+      },
+      "german_1850": {
+        "language": "de",
+        "names": [
+          [
+            "Wermuth",
+            [
+              "Artemisia absinthium",
+              "Artemisia vulgaris"
+            ]
+          ],
+          [
+            "Holunderblüthen",
+            [
+              "Sambucus nigra"
+            ]
+          ]
+        ],
+        "uses": [
+          "digestive symptoms"
+        ]
+      }
+    }
+  },
+  "caveat": "The first run is the blind figure. The current figure follows fixes the first run prompted (Bulgarian detection, tea as a drink, short local names, inflection), so it is a development figure."
+}

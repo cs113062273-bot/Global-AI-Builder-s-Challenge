@@ -1,0 +1,3540 @@
+{
+ "summary": {
+  "claims": 8,
+  "mode": "qwen3-4b + rules",
+  "agree": 7,
+  "partial": 1,
+  "overclaim": 0,
+  "underclaim": 0,
+  "miss": 0,
+  "strict_match": 4,
+  "run_at": "2026-11-29 01:12",
+  "median_seconds": 7.4
+ },
+ "panel": {
+  "description": "External held-out panel. Eight claims chosen on 2026-11-25 by an independent AI reviewer (OpenAI Codex), who had not seen the agent fixed on them, with the NCCIH position for each. Scored with the same frozen rules as reference_claims.json. The reviewer's first run of these claims is the blind result; any later run is after fixes and is a development result.",
+  "reference": "NCCIH fact sheets and digests, read 2026-11-25 by the reviewer",
+  "classes": {
+   "supported": "NCCIH says the plant may help this use in people (even if the evidence is limited or short-term)",
+   "inconsistent": "NCCIH says trial results conflict or are too weak to conclude",
+   "not_supported": "NCCIH says trials found no benefit over placebo, or too little to say it helps"
+  },
+  "scoring": {
+   "agent_class": "As reference_claims.json.",
+   "agree": "supported: benefit or mixed. inconsistent: mixed. not_supported: no_benefit or mixed.",
+   "partial": "inconsistent: benefit or no_benefit.",
+   "overclaim": "benefit where the reference is not_supported.",
+   "underclaim": "no_benefit where the reference is supported.",
+   "miss": "none (no human result read)."
+  }
+ },
+ "rows": [
+  {
+   "id": "N01",
+   "text": "Chasteberry reduces premenstrual breast tenderness.",
+   "species": "Vitex agnus-castus",
+   "use": "premenstrual breast tenderness",
+   "reference": "supported",
+   "source": "https://www.nccih.nih.gov/health/chasteberry",
+   "agent": "mixed",
+   "species_traced": "Vitex agnus-castus",
+   "cells": [
+    [
+     "Vitex agnus-castus",
+     "premenstrual breast tenderness",
+     "human_mixed"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "differ",
+   "seconds": 7.3,
+   "pubmed_lookups": [
+    {
+     "species": "Vitex agnus-castus",
+     "topic": "premenstrual breast tenderness",
+     "query_words": [
+      "premenstrual breast tenderness",
+      "premenstrual"
+     ],
+     "found": 8,
+     "added": 8
+    }
+   ],
+   "verdict": {
+    "headline": "Chasteberry may help with premenstrual breast tenderness (mixed evidence)",
+    "sentences": [
+     {
+      "text": "Chasteberry (Vitex agnus-castus) shows mixed human results (fact:.",
+      "cites": [
+       "C1"
+      ]
+     },
+     {
+      "text": "A 2019 human review found VAC may reduce PMS symptoms (fact:.",
+      "cites": [
+       "S1"
+      ]
+     },
+     {
+      "text": "A 2013 study found some women had reduced symptoms, others not (fact:.",
+      "cites": [
+       "S2"
+      ]
+     },
+     {
+      "text": "The species used does not affect the evidence level (fact:.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [],
+    "elapsed_seconds": 2.73
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Chasteberry reduces premenstrual breast tenderness.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "fd45555a80d55661a60f2484",
+    "reading": {
+     "input": "Chasteberry reduces premenstrual breast tenderness.",
+     "plants": [
+      {
+       "label": "Chasteberry",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 11,
+         "text": "Chasteberry"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "premenstrual breast tenderness",
+       "wording": "premenstrual breast tenderness",
+       "by": "ai",
+       "start": 20,
+       "end": 50,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 11,
+       "text": "Chasteberry"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.77
+     },
+     "run_id": "fd45555a80d55661a60f2484"
+    },
+    "identity": {
+     "label": "Chasteberry",
+     "status": "AGENT_OPEN_WORLD_LOOKUP",
+     "species": [
+      {
+       "taxon_id": "gbif:2925562",
+       "name": "Vitex agnus-castus",
+       "family": "Not in snapshot",
+       "common": "Hayit",
+       "reasons": [
+        "OPEN_WORLD_NAME_LOOKUP"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Chasteberry"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "topics": [
+      "premenstrual breast tenderness"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "premenstrual breast tenderness",
+      "wording": "premenstrual breast tenderness",
+      "by": "ai",
+      "start": 20,
+      "end": 50,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Vitex agnus-castus",
+      "taxon_id": "gbif:2925562",
+      "topic": "premenstrual breast tenderness",
+      "species_records": 22,
+      "ranked": 12,
+      "relevant": 3,
+      "common_name_leads": 2,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_mixed",
+      "query_plant": "Chasteberry",
+      "single_name": true,
+      "label": "Human results are mixed",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID31780016",
+      "title": "Vitex agnus-castus in premenstrual syndrome: A meta-analysis of double-blind randomised controlled trials.",
+      "year": "2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31780016/",
+      "doi": "10.1016/j.ctim.2019.08.024",
+      "ai_score": 4.73918,
+      "keyword_rank": 7,
+      "species": "Vitex agnus-castus",
+      "taxon_id": "gbif:2925562",
+      "topic": "premenstrual breast tenderness",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "REVIEW"
+      ],
+      "window": [
+       {
+        "id": 8,
+        "text": "VAC preparations were confirmed to be effective in the reduction of PMS symptoms: women taking VAC were 2.57 (95% CI 1.52-4.35) times more likely to experience a remission in their symptoms compared to those taking the placebo.",
+        "start": 1316,
+        "end": 1543
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "BENEFIT",
+       "quote": "VAC preparations were confirmed to be effective in the reduction of PMS symptoms: women taking VAC were 2.57 (95% CI 1.52-4.35) times more likely to experience a remission in their symptoms compared to those taking the placebo.",
+       "quote_start": 1316,
+       "quote_end": 1543,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID22791378",
+      "title": "Use of Vitex agnus-castus in migrainous women with premenstrual syndrome: an open-label clinical observation.",
+      "year": "2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22791378/",
+      "doi": "10.1007/s13760-012-0111-4",
+      "ai_score": 2.6687,
+      "keyword_rank": 8,
+      "species": "Vitex agnus-castus",
+      "taxon_id": "gbif:2925562",
+      "topic": "premenstrual breast tenderness",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "Out of them, 66 women reported a dramatic reduction of PMS symptoms, 26 a mild reduction, and 8 no effect.",
+        "start": 719,
+        "end": 825
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_OBSERVATIONAL",
+       "finding": "MIXED",
+       "quote": "Out of them, 66 women reported a dramatic reduction of PMS symptoms, 26 a mild reduction, and 8 no effect.",
+       "quote_start": 719,
+       "quote_end": 825,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said benefit, but the same sentence reports no improvement on another measure → counted as mixed"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID29063202",
+      "title": "Vitex agnus castus for premenstrual syndrome and premenstrual dysphoric disorder: a systematic review.",
+      "year": "2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29063202/",
+      "doi": "10.1007/s00737-017-0791-0",
+      "ai_score": 2.38704,
+      "keyword_rank": 4,
+      "species": "Vitex agnus-castus",
+      "taxon_id": "gbif:2925562",
+      "topic": "premenstrual breast tenderness",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "Nevertheless, all eight studies were positive for VAC in the treatment of PMS or PMDD and VAC was overall well tolerated.",
+        "start": 982,
+        "end": 1103
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "Nevertheless, all eight studies were positive for VAC in the treatment of PMS or PMDD and VAC was overall well tolerated.",
+       "quote_start": 982,
+       "quote_end": 1103,
+       "quote_verified": true,
+       "gate_notes": [
+        "Neither the result sentence nor the title names this plant → not counted"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Chasteberry": {
+      "premenstrual breast tenderness": false
+     }
+    },
+    "verdict": {
+     "headline": "Chasteberry may help with premenstrual breast tenderness (mixed evidence)",
+     "sentences": [
+      {
+       "text": "Chasteberry (Vitex agnus-castus) shows mixed human results (fact:.",
+       "cites": [
+        "C1"
+       ]
+      },
+      {
+       "text": "A 2019 human review found VAC may reduce PMS symptoms (fact:.",
+       "cites": [
+        "S1"
+       ]
+      },
+      {
+       "text": "A 2013 study found some women had reduced symptoms, others not (fact:.",
+       "cites": [
+        "S2"
+       ]
+      },
+      {
+       "text": "The species used does not affect the evidence level (fact:.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [],
+     "elapsed_seconds": 2.73
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Chasteberry",
+      "status": "AGENT_OPEN_WORLD_LOOKUP",
+      "species": [
+       {
+        "taxon_id": "gbif:2925562",
+        "name": "Vitex agnus-castus",
+        "family": "Not in snapshot",
+        "common": "Hayit",
+        "reasons": [
+         "OPEN_WORLD_NAME_LOOKUP"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Chasteberry"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "topics": [
+       "premenstrual breast tenderness"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Vitex agnus-castus",
+      "topic": "premenstrual breast tenderness",
+      "query_words": [
+       "premenstrual breast tenderness",
+       "premenstrual"
+      ],
+      "found": 8,
+      "added": 8
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Chasteberry' can refer to 1 species: Vitex agnus-castus (Hayit)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Chasteberry', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Vitex agnus-castus for premenstrual breast tenderness: evidence level = Human results are mixed (human results read: 2)."
+     },
+     {
+      "key": "S1",
+      "text": "Vitex agnus-castus, premenstrual breast tenderness: human review (2019) says \"VAC preparations were confirmed to be effective in the reduction of PMS symptoms: women taking VAC were 2.57 (95% CI 1.52-4.35) times more likely to experience a remission in their symptoms compared to those taking the placebo.\" (finding: benefit)"
+     },
+     {
+      "key": "S2",
+      "text": "Vitex agnus-castus, premenstrual breast tenderness: human observational (2013) says \"Out of them, 66 women reported a dramatic reduction of PMS symptoms, 26 a mild reduction, and 8 no effect.\" (finding: mixed)"
+     }
+    ],
+    "elapsed_seconds": 7.3,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "N02",
+   "text": "Butterbur root extract reduces the frequency of migraines.",
+   "species": "Petasites hybridus",
+   "use": "migraine",
+   "reference": "supported",
+   "source": "https://www.nccih.nih.gov/health/butterbur",
+   "agent": "benefit",
+   "species_traced": "Petasites hybridus",
+   "cells": [
+    [
+     "Petasites hybridus",
+     "migraines",
+     "human_benefit"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 7.5,
+   "pubmed_lookups": [
+    {
+     "species": "Petasites hybridus",
+     "topic": "migraines",
+     "query_words": [
+      "migraines",
+      "migraine",
+      "headache"
+     ],
+     "found": 4,
+     "added": 4
+    },
+    {
+     "species": "Petasites hybridus",
+     "topic": "migraines",
+     "query_words": [
+      "migraines",
+      "migraine",
+      "headache"
+     ],
+     "found": 1,
+     "added": 0,
+     "purpose": "counter-evidence"
+    }
+   ],
+   "verdict": {
+    "headline": "Butterbur extract shows benefit for migraines in human studies",
+    "sentences": [
+     {
+      "text": "Butterbur (Petasites hybridus) reduces migraine frequency in human studies.",
+      "cites": [
+       "C1",
+       "S1",
+       "S2",
+       "S3"
+      ]
+     },
+     {
+      "text": "All studies found a significant reduction in migraine attacks compared to placebo.",
+      "cites": [
+       "S1",
+       "S2",
+       "S3"
+      ]
+     },
+     {
+      "text": "The species used in the studies is the only Butterbur species considered.",
+      "cites": [
+       "N1",
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "No human studies reported no difference in migraine frequency (C1).",
+      "reason": "says no evidence exists; it may only say none was found in the studies read here; says nothing was found, but every cell it cites has results"
+     }
+    ],
+    "elapsed_seconds": 3.06
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Butterbur root extract reduces the frequency of migraines.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "64558f7a670c5ce3f8e49442",
+    "reading": {
+     "input": "Butterbur root extract reduces the frequency of migraines.",
+     "plants": [
+      {
+       "label": "Butterbur",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 9,
+         "text": "Butterbur"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "migraines",
+       "wording": "migraines",
+       "by": "ai",
+       "start": 48,
+       "end": 57,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 9,
+       "text": "Butterbur"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 1.11
+     },
+     "run_id": "64558f7a670c5ce3f8e49442"
+    },
+    "identity": {
+     "label": "Butterbur",
+     "status": "OPEN_WORLD_AMBIGUOUS",
+     "species": [
+      {
+       "taxon_id": "gbif:9490132",
+       "name": "Petasites hybridus",
+       "family": "Not in snapshot",
+       "common": "Kabalak",
+       "reasons": [
+        "GBIF_GENUS_MEMBER"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Butterbur"
+      }
+     ],
+     "more": 2,
+     "set_aside": 2,
+     "scope": {
+      "preparation": "extract",
+      "preparation_words": "butterbur extract",
+      "route": null,
+      "population": null
+     },
+     "scope_label": "butterbur extract",
+     "topics": [
+      "migraines"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "migraines",
+      "wording": "migraines",
+      "by": "ai",
+      "start": 48,
+      "end": 57,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Petasites hybridus",
+      "taxon_id": "gbif:9490132",
+      "topic": "migraines",
+      "species_records": 8,
+      "ranked": 8,
+      "relevant": 3,
+      "common_name_leads": 0,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_benefit",
+      "query_plant": "Butterbur",
+      "single_name": true,
+      "challenge": {
+       "searched": true,
+       "pubmed": true,
+       "found": null
+      },
+      "label": "Human studies report benefit",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID15623680",
+      "title": "Petasites hybridus root (butterbur) is an effective preventive treatment for migraine.",
+      "year": "2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15623680/",
+      "doi": "10.1212/01.wnl.0000147290.68260.11",
+      "ai_score": 6.6752,
+      "keyword_rank": 1,
+      "species": "Petasites hybridus",
+      "taxon_id": "gbif:9490132",
+      "topic": "migraines",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 4,
+        "text": "RESULTS: Over 4 months of treatment, in the per-protocol analysis, migraine attack frequency was reduced by 48% for Petasites extract 75 mg bid (p = 0.0012 vs placebo), 36% for Petasites extract 50 mg bid (p = 0.127 vs placebo), and 26% for the placebo group.",
+        "start": 664,
+        "end": 923
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "BENEFIT",
+       "quote": "RESULTS: Over 4 months of treatment, in the per-protocol analysis, migraine attack frequency was reduced by 48% for Petasites extract 75 mg bid (p = 0.0012 vs placebo), 36% for Petasites extract 50 mg bid (p = 0.127 vs placebo), and 26% for the placebo group.",
+       "quote_start": 664,
+       "quote_end": 923,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID11410074",
+      "title": "An extract of Petasites hybridus is effective in the prophylaxis of migraine.",
+      "year": "2001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11410074/",
+      "doi": null,
+      "ai_score": 5.54881,
+      "keyword_rank": 2,
+      "species": "Petasites hybridus",
+      "taxon_id": "gbif:9490132",
+      "topic": "migraines",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 6,
+        "text": "This reduction in migraine attacks with Petadolex was significant (p < 0.05) compared to placebo.",
+        "start": 772,
+        "end": 869
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "BENEFIT",
+       "quote": "This reduction in migraine attacks with Petadolex was significant (p < 0.05) compared to placebo.",
+       "quote_start": 772,
+       "quote_end": 869,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID11020030",
+      "title": "An extract of Petasites hybridus is effective in the prophylaxis of migraine.",
+      "year": "2000",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11020030/",
+      "doi": "10.5414/cpp38430",
+      "ai_score": 5.46484,
+      "keyword_rank": 3,
+      "species": "Petasites hybridus",
+      "taxon_id": "gbif:9490132",
+      "topic": "migraines",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 6,
+        "text": "This reduction in migraine attacks with petadolex was significant (p < 0.05) compared to placebo.",
+        "start": 760,
+        "end": 857
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "BENEFIT",
+       "quote": "This reduction in migraine attacks with petadolex was significant (p < 0.05) compared to placebo.",
+       "quote_start": 760,
+       "quote_end": 857,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Butterbur": {
+      "migraines": false
+     }
+    },
+    "verdict": {
+     "headline": "Butterbur extract shows benefit for migraines in human studies",
+     "sentences": [
+      {
+       "text": "Butterbur (Petasites hybridus) reduces migraine frequency in human studies.",
+       "cites": [
+        "C1",
+        "S1",
+        "S2",
+        "S3"
+       ]
+      },
+      {
+       "text": "All studies found a significant reduction in migraine attacks compared to placebo.",
+       "cites": [
+        "S1",
+        "S2",
+        "S3"
+       ]
+      },
+      {
+       "text": "The species used in the studies is the only Butterbur species considered.",
+       "cites": [
+        "N1",
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "No human studies reported no difference in migraine frequency (C1).",
+       "reason": "says no evidence exists; it may only say none was found in the studies read here; says nothing was found, but every cell it cites has results"
+      }
+     ],
+     "elapsed_seconds": 3.06
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Butterbur",
+      "status": "OPEN_WORLD_AMBIGUOUS",
+      "species": [
+       {
+        "taxon_id": "gbif:9490132",
+        "name": "Petasites hybridus",
+        "family": "Not in snapshot",
+        "common": "Kabalak",
+        "reasons": [
+         "GBIF_GENUS_MEMBER"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Butterbur"
+       }
+      ],
+      "more": 2,
+      "set_aside": 2,
+      "scope": {
+       "preparation": "extract",
+       "preparation_words": "butterbur extract",
+       "route": null,
+       "population": null
+      },
+      "scope_label": "butterbur extract",
+      "topics": [
+       "migraines"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Petasites hybridus",
+      "topic": "migraines",
+      "query_words": [
+       "migraines",
+       "migraine",
+       "headache"
+      ],
+      "found": 4,
+      "added": 4
+     },
+     {
+      "species": "Petasites hybridus",
+      "topic": "migraines",
+      "query_words": [
+       "migraines",
+       "migraine",
+       "headache"
+      ],
+      "found": 1,
+      "added": 0,
+      "purpose": "counter-evidence"
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Butterbur' can refer to 1 species: Petasites hybridus (Kabalak)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Butterbur', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Petasites hybridus for migraines: evidence level = Human studies report benefit (human results read: 3). The claim names butterbur extract, so only studies of that count here. A search for human studies reporting no difference found none."
+     },
+     {
+      "key": "S1",
+      "text": "Petasites hybridus, migraines: human trial (2004) says \"RESULTS: Over 4 months of treatment, in the per-protocol analysis, migraine attack frequency was reduced by 48% for Petasites extract 75 mg bid (p = 0.0012 vs placebo), 36% for Petasites extract 50 mg bid (p = 0.127 vs placebo), and 26% for the placebo group.\" (finding: benefit)"
+     },
+     {
+      "key": "S2",
+      "text": "Petasites hybridus, migraines: human trial (2001) says \"This reduction in migraine attacks with Petadolex was significant (p < 0.05) compared to placebo.\" (finding: benefit)"
+     },
+     {
+      "key": "S3",
+      "text": "Petasites hybridus, migraines: human trial (2000) says \"This reduction in migraine attacks with petadolex was significant (p < 0.05) compared to placebo.\" (finding: benefit)"
+     }
+    ],
+    "elapsed_seconds": 7.5,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "N03",
+   "text": "Feverfew helps prevent migraines.",
+   "species": "Tanacetum parthenium",
+   "use": "migraine",
+   "reference": "inconsistent",
+   "source": "https://www.nccih.nih.gov/health/feverfew",
+   "agent": "mixed",
+   "species_traced": "Tanacetum parthenium",
+   "cells": [
+    [
+     "Tanacetum parthenium",
+     "migraines",
+     "human_mixed"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 9.9,
+   "pubmed_lookups": [
+    {
+     "species": "Parthenium hysterophorus",
+     "topic": "migraines",
+     "query_words": [
+      "migraines",
+      "migraine",
+      "headache"
+     ],
+     "found": 8,
+     "added": 0
+    }
+   ],
+   "verdict": {
+    "headline": "The answer depends on which plant 'Feverfew' means",
+    "sentences": [
+     {
+      "text": "'Feverfew' is not one plant: it can mean 2 different species.",
+      "cites": [
+       "N1"
+      ]
+     },
+     {
+      "text": "Preventing migraines: human results are mixed for Tanacetum parthenium. In the studies read here, that finding does not carry over to Parthenium hysterophorus.",
+      "cites": [
+       "C1",
+       "C2"
+      ]
+     }
+    ],
+    "by": "template",
+    "rejected": [
+     {
+      "text": "Feverfew (Tanacetum parthenium) may help prevent migraines, but human studies show mixed results (S1, S2, S3).",
+      "reason": "speaks about Tanacetum parthenium for migraines without citing that result (C1)"
+     },
+     {
+      "text": "Santa Maria Feverfew (Parthenium hysterophorus) has no studies on migraine prevention (C2).",
+      "reason": "says no evidence exists; it may only say none was found in the studies read here"
+     },
+     {
+      "text": "In the studies read here, no evidence supports Feverfew for migraine prevention beyond reasonable doubt.",
+      "reason": "says nothing was found, but every cell it cites has results"
+     }
+    ],
+    "fallback_reason": "Only 0 AI sentence(s) passed verification",
+    "elapsed_seconds": 2.5
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Feverfew helps prevent migraines.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "1ef1e84ad572027420359610",
+    "reading": {
+     "input": "Feverfew helps prevent migraines.",
+     "plants": [
+      {
+       "label": "Feverfew",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 8,
+         "text": "Feverfew"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "migraines",
+       "wording": "prevent migraines",
+       "by": "ai+rules",
+       "start": 15,
+       "end": 32,
+       "condition_ids": [
+        "condition:migraine"
+       ],
+       "purpose": "prevention"
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 8,
+       "text": "Feverfew"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.78
+     },
+     "run_id": "1ef1e84ad572027420359610"
+    },
+    "identity": {
+     "label": "Feverfew",
+     "status": "OPEN_WORLD_AMBIGUOUS",
+     "species": [
+      {
+       "taxon_id": "gbif:3118430",
+       "name": "Tanacetum parthenium",
+       "family": "Asteraceae",
+       "common": "Feverfew",
+       "reasons": [
+        "EXACT_VERNACULAR"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Feverfew"
+      },
+      {
+       "taxon_id": "gbif:3086784",
+       "name": "Parthenium hysterophorus",
+       "family": "Asteraceae",
+       "common": "Santa Maria Feverfew",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Feverfew"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "topics": [
+      "migraines"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "migraines",
+      "wording": "prevent migraines",
+      "by": "ai+rules",
+      "start": 15,
+      "end": 32,
+      "condition_ids": [
+       "condition:migraine"
+      ],
+      "purpose": "prevention"
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Tanacetum parthenium",
+      "taxon_id": "gbif:3118430",
+      "topic": "migraines",
+      "species_records": 31,
+      "ranked": 10,
+      "relevant": 3,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_mixed",
+      "query_plant": "Feverfew",
+      "single_name": false,
+      "purpose": "prevention",
+      "label": "Human results are mixed",
+      "pooled": false
+     },
+     {
+      "key": "C2",
+      "species": "Parthenium hysterophorus",
+      "taxon_id": "gbif:3086784",
+      "topic": "migraines",
+      "species_records": 23,
+      "ranked": 10,
+      "relevant": 1,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S4"
+      ],
+      "level": "no_answer",
+      "query_plant": "Santa Maria Feverfew",
+      "single_name": false,
+      "purpose": "prevention",
+      "label": "Studies found, none answer this",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID14973986",
+      "title": "Feverfew for preventing migraine.",
+      "year": "2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14973986/",
+      "doi": "10.1002/14651858.CD002286.pub2",
+      "ai_score": 5.61922,
+      "keyword_rank": 8,
+      "species": "Tanacetum parthenium",
+      "taxon_id": "gbif:3118430",
+      "topic": "migraines",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 13,
+        "text": "Results from these trials were mixed and did not convincingly establish that feverfew is efficacious for preventing migraine.",
+        "start": 1697,
+        "end": 1822
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "MIXED",
+       "quote": "Results from these trials were mixed and did not convincingly establish that feverfew is efficacious for preventing migraine.",
+       "quote_start": 1697,
+       "quote_end": 1822,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said no benefit, but the sentence also reports an improvement → counted as mixed"
+       ],
+       "ai_finding": "NO_BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID10908545",
+      "title": "Feverfew for preventing migraine.",
+      "year": "2000",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10908545/",
+      "doi": "10.1002/14651858.CD002286",
+      "ai_score": 5.55919,
+      "keyword_rank": 5,
+      "species": "Tanacetum parthenium",
+      "taxon_id": "gbif:3118430",
+      "topic": "migraines",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 12,
+        "text": "REVIEWER'S CONCLUSIONS: The efficacy of feverfew for the prevention of migraine has not been established beyond reasonable doubt.",
+        "start": 1441,
+        "end": 1570
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "MIXED",
+       "quote": "REVIEWER'S CONCLUSIONS: The efficacy of feverfew for the prevention of migraine has not been established beyond reasonable doubt.",
+       "quote_start": 1441,
+       "quote_end": 1570,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "MIXED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID12230594",
+      "title": "The efficacy and safety of Tanacetum parthenium (feverfew) in migraine prophylaxis--a double-blind, multicentre, randomized placebo-controlled dose-response study.",
+      "year": "2002",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12230594/",
+      "doi": "10.1046/j.1468-2982.2002.00396.x",
+      "ai_score": 5.95165,
+      "keyword_rank": 2,
+      "species": "Tanacetum parthenium",
+      "taxon_id": "gbif:3118430",
+      "topic": "migraines",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 14,
+        "text": "MIG-99 failed to show a significant migraine prophylactic effect in general.",
+        "start": 2267,
+        "end": 2343
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "MIXED",
+       "quote": "MIG-99 failed to show a significant migraine prophylactic effect in general.",
+       "quote_start": 2267,
+       "quote_end": 2343,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "MIXED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S4",
+      "cell": "C2",
+      "paper_id": "PMID32686900",
+      "title": "Parthenium hysterophorus mediated inflammation and hyper-responsiveness via NF-κB pathway in human A549 lung cancer cell line.",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32686900/",
+      "doi": "10.1002/tox.22989",
+      "ai_score": -2.63833,
+      "keyword_rank": 11,
+      "species": "Parthenium hysterophorus",
+      "taxon_id": "gbif:3086784",
+      "topic": "migraines",
+      "rule_design": "ANIMAL_OR_LAB",
+      "rule_types": [
+       "IN_VITRO"
+      ],
+      "window": [],
+      "reading": {
+       "design": "ANIMAL_OR_LAB",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Feverfew": {
+      "migraines": true
+     }
+    },
+    "verdict": {
+     "headline": "The answer depends on which plant 'Feverfew' means",
+     "sentences": [
+      {
+       "text": "'Feverfew' is not one plant: it can mean 2 different species.",
+       "cites": [
+        "N1"
+       ]
+      },
+      {
+       "text": "Preventing migraines: human results are mixed for Tanacetum parthenium. In the studies read here, that finding does not carry over to Parthenium hysterophorus.",
+       "cites": [
+        "C1",
+        "C2"
+       ]
+      }
+     ],
+     "by": "template",
+     "rejected": [
+      {
+       "text": "Feverfew (Tanacetum parthenium) may help prevent migraines, but human studies show mixed results (S1, S2, S3).",
+       "reason": "speaks about Tanacetum parthenium for migraines without citing that result (C1)"
+      },
+      {
+       "text": "Santa Maria Feverfew (Parthenium hysterophorus) has no studies on migraine prevention (C2).",
+       "reason": "says no evidence exists; it may only say none was found in the studies read here"
+      },
+      {
+       "text": "In the studies read here, no evidence supports Feverfew for migraine prevention beyond reasonable doubt.",
+       "reason": "says nothing was found, but every cell it cites has results"
+      }
+     ],
+     "fallback_reason": "Only 0 AI sentence(s) passed verification",
+     "elapsed_seconds": 2.5
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Feverfew",
+      "status": "OPEN_WORLD_AMBIGUOUS",
+      "species": [
+       {
+        "taxon_id": "gbif:3118430",
+        "name": "Tanacetum parthenium",
+        "family": "Asteraceae",
+        "common": "Feverfew",
+        "reasons": [
+         "EXACT_VERNACULAR"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Feverfew"
+       },
+       {
+        "taxon_id": "gbif:3086784",
+        "name": "Parthenium hysterophorus",
+        "family": "Asteraceae",
+        "common": "Santa Maria Feverfew",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Feverfew"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "topics": [
+       "migraines"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Parthenium hysterophorus",
+      "topic": "migraines",
+      "query_words": [
+       "migraines",
+       "migraine",
+       "headache"
+      ],
+      "found": 8,
+      "added": 0
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Feverfew' can refer to 2 species: Tanacetum parthenium (Feverfew), Parthenium hysterophorus (Santa Maria Feverfew)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Feverfew', which species is meant CHANGES the evidence for: migraines."
+     },
+     {
+      "key": "C1",
+      "text": "Tanacetum parthenium for migraines: evidence level = Human results are mixed (human results read: 3). The claim is about preventing this, so only results about prevention count here."
+     },
+     {
+      "key": "C2",
+      "text": "Parthenium hysterophorus for migraines: evidence level = Studies found, none answer this (human results read: none). The claim is about preventing this, so only results about prevention count here."
+     },
+     {
+      "key": "S1",
+      "text": "Tanacetum parthenium, migraines: human review (2004) says \"Results from these trials were mixed and did not convincingly establish that feverfew is efficacious for preventing migraine.\" (finding: mixed)"
+     },
+     {
+      "key": "S2",
+      "text": "Tanacetum parthenium, migraines: human review (2000) says \"REVIEWER'S CONCLUSIONS: The efficacy of feverfew for the prevention of migraine has not been established beyond reasonable doubt.\" (finding: mixed)"
+     },
+     {
+      "key": "S3",
+      "text": "Tanacetum parthenium, migraines: human trial (2002) says \"MIG-99 failed to show a significant migraine prophylactic effect in general.\" (finding: mixed)"
+     }
+    ],
+    "elapsed_seconds": 9.9,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "N04",
+   "text": "Kava relieves symptoms of generalized anxiety disorder.",
+   "species": "Piper methysticum",
+   "use": "generalized anxiety disorder",
+   "reference": "not_supported",
+   "source": "https://www.nccih.nih.gov/health/kava",
+   "agent": "mixed",
+   "species_traced": "Piper methysticum",
+   "cells": [
+    [
+     "Piper methysticum",
+     "generalized anxiety disorder",
+     "human_mixed"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "differ",
+   "seconds": 6.7,
+   "pubmed_lookups": [],
+   "verdict": {
+    "headline": "Kava may help with anxiety, but evidence is mixed",
+    "sentences": [
+     {
+      "text": "Kava (Piper methysticum) shows mixed results for anxiety in human studies.",
+      "cites": [
+       "C1"
+      ]
+     },
+     {
+      "text": "Another 2018 review suggested a modest effect, but it wasn't statistically significant.",
+      "cites": [
+       "S2"
+      ]
+     },
+     {
+      "text": "The species used in studies does not change the evidence level.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "A 2018 review found no clear benefit from Kava for generalized anxiety disorder (S1).",
+      "reason": "speaks about Piper methysticum for generalized anxiety disorder without citing that result (C1)"
+     }
+    ],
+    "elapsed_seconds": 2.64
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Kava relieves symptoms of generalized anxiety disorder.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "433bdc1ceefc2036c0649175",
+    "reading": {
+     "input": "Kava relieves symptoms of generalized anxiety disorder.",
+     "plants": [
+      {
+       "label": "Kava",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 4,
+         "text": "Kava"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "generalized anxiety disorder",
+       "wording": "generalized anxiety disorder",
+       "by": "ai",
+       "start": 26,
+       "end": 54,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 4,
+       "text": "Kava"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.75
+     },
+     "run_id": "433bdc1ceefc2036c0649175"
+    },
+    "identity": {
+     "label": "Kava",
+     "status": "AGENT_NAME_LOOKUP",
+     "species": [
+      {
+       "taxon_id": "gbif:4187154",
+       "name": "Piper methysticum",
+       "family": "Not in snapshot",
+       "common": "Kava kava",
+       "reasons": [
+        "NAME_INDEX_LOOKUP"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Kava"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "topics": [
+      "generalized anxiety disorder"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "generalized anxiety disorder",
+      "wording": "generalized anxiety disorder",
+      "by": "ai",
+      "start": 26,
+      "end": 54,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Piper methysticum",
+      "taxon_id": "gbif:4187154",
+      "topic": "generalized anxiety disorder",
+      "species_records": 21,
+      "ranked": 17,
+      "relevant": 3,
+      "common_name_leads": 7,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_mixed",
+      "query_plant": "Kava",
+      "single_name": true,
+      "label": "Human results are mixed",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID29641222",
+      "title": "Kava for Generalized Anxiety Disorder: A Review of Current Evidence.",
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29641222/",
+      "doi": "10.1089/acm.2018.0001",
+      "ai_score": 6.05472,
+      "keyword_rank": 6,
+      "species": "Piper methysticum",
+      "taxon_id": "gbif:4187154",
+      "topic": "generalized anxiety disorder",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "REVIEW",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 8,
+        "text": "Meta-analyses of the results of three placebo-controlled trials (n = 130) favored Kava for GAD treatment with effect sizes between 0.59 and 0.99 (standard mean difference) without reaching statistical significance.",
+        "start": 897,
+        "end": 1111
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NO_BENEFIT",
+       "quote": "Meta-analyses of the results of three placebo-controlled trials (n = 130) favored Kava for GAD treatment with effect sizes between 0.59 and 0.99 (standard mean difference) without reaching statistical significance.",
+       "quote_start": 897,
+       "quote_end": 1111,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "NO_BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID29508154",
+      "title": "Complementary and Alternative Medicine Treatments for Generalized Anxiety Disorder: Systematic Review and Meta-analysis of Randomized Controlled Trials.",
+      "year": "2018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29508154/",
+      "doi": "10.1007/s12325-018-0680-6",
+      "ai_score": 2.05192,
+      "keyword_rank": 5,
+      "species": "Piper methysticum",
+      "taxon_id": "gbif:4187154",
+      "topic": "generalized anxiety disorder",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "Network meta-regression reduced heterogeneity and suggested a modest Kava effect [end-of-treatment Hamilton Anxiety scale score difference adjusted for baseline scores and trial duration: - 3.24 (95% CI - 6.65, 0.17; P = 0.059), Kava Kava 4 arms, n = 139; placebo 5 arms, n = 359].",
+        "start": 1104,
+        "end": 1385
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "MIXED",
+       "quote": "Network meta-regression reduced heterogeneity and suggested a modest Kava effect [end-of-treatment Hamilton Anxiety scale score difference adjusted for baseline scores and trial duration: - 3.24 (95% CI - 6.65, 0.17; P = 0.059), Kava Kava 4 arms, n = 139; placebo 5 arms, n = 359].",
+       "quote_start": 1104,
+       "quote_end": 1385,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said benefit, but the estimate does not rule out no effect (not statistically significant) → counted as mixed",
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID21308265",
+      "title": "[Medicinal plants for the treatment of generalized anxiety disorder: a review of controlled clinical studies].",
+      "year": "2010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21308265/",
+      "doi": "10.1590/s1516-44462010005000026",
+      "ai_score": 3.59367,
+      "keyword_rank": 2,
+      "species": "Piper methysticum",
+      "taxon_id": "gbif:4187154",
+      "topic": "generalized anxiety disorder",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "REVIEW"
+      ],
+      "window": [
+       {
+        "id": 4,
+        "text": "RESULTS: Piper methysticum presented an unequivocal anxiolytic effect, but most studies also included patients with other anxiety disorders (e.g. phobias).",
+        "start": 602,
+        "end": 757
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "RESULTS: Piper methysticum presented an unequivocal anxiolytic effect, but most studies also included patients with other anxiety disorders (e.g. phobias).",
+       "quote_start": 602,
+       "quote_end": 757,
+       "quote_verified": true,
+       "gate_notes": [
+        "The result pools generalized anxiety disorder with other conditions → not counted",
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Kava": {
+      "generalized anxiety disorder": false
+     }
+    },
+    "verdict": {
+     "headline": "Kava may help with anxiety, but evidence is mixed",
+     "sentences": [
+      {
+       "text": "Kava (Piper methysticum) shows mixed results for anxiety in human studies.",
+       "cites": [
+        "C1"
+       ]
+      },
+      {
+       "text": "Another 2018 review suggested a modest effect, but it wasn't statistically significant.",
+       "cites": [
+        "S2"
+       ]
+      },
+      {
+       "text": "The species used in studies does not change the evidence level.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "A 2018 review found no clear benefit from Kava for generalized anxiety disorder (S1).",
+       "reason": "speaks about Piper methysticum for generalized anxiety disorder without citing that result (C1)"
+      }
+     ],
+     "elapsed_seconds": 2.64
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Kava",
+      "status": "AGENT_NAME_LOOKUP",
+      "species": [
+       {
+        "taxon_id": "gbif:4187154",
+        "name": "Piper methysticum",
+        "family": "Not in snapshot",
+        "common": "Kava kava",
+        "reasons": [
+         "NAME_INDEX_LOOKUP"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Kava"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "topics": [
+       "generalized anxiety disorder"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Kava' can refer to 1 species: Piper methysticum (Kava kava)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Kava', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Piper methysticum for generalized anxiety disorder: evidence level = Human results are mixed (human results read: 2)."
+     },
+     {
+      "key": "S1",
+      "text": "Piper methysticum, generalized anxiety disorder: human review (2018) says \"Meta-analyses of the results of three placebo-controlled trials (n = 130) favored Kava for GAD treatment with effect sizes between 0.59 and 0.99 (standard mean difference) without reaching statistical significance.\" (finding: no benefit)"
+     },
+     {
+      "key": "S2",
+      "text": "Piper methysticum, generalized anxiety disorder: human review (2018) says \"Network meta-regression reduced heterogeneity and suggested a modest Kava effect [end-of-treatment Hamilton Anxiety scale score difference adjusted for baseline scores and trial duration: - 3.24 (95% CI - 6.65, 0.17; P = 0.059), Kava Kava 4 arms, n = 139; plac\" (finding: mixed)"
+     }
+    ],
+    "elapsed_seconds": 6.6,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "N05",
+   "text": "Oral evening primrose oil improves atopic eczema.",
+   "species": "Oenothera biennis",
+   "use": "eczema",
+   "reference": "not_supported",
+   "source": "https://www.nccih.nih.gov/health/evening-primrose-oil",
+   "agent": "mixed",
+   "species_traced": "Oenothera biennis",
+   "cells": [
+    [
+     "Oenothera biennis",
+     "atopic eczema",
+     "human_mixed"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "differ",
+   "seconds": 7.1,
+   "pubmed_lookups": [],
+   "verdict": {
+    "headline": "Evening primrose oil shows mixed results for eczema in humans",
+    "sentences": [
+     {
+      "text": "Oenothera biennis for atopic eczema: human results are mixed.",
+      "cites": [
+       "C1"
+      ]
+     },
+     {
+      "text": "One 1996 study found mixed results, but it did not specify the form taken.",
+      "cites": [
+       "S2"
+      ]
+     },
+     {
+      "text": "The species used does not affect the evidence level found here.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "In the studies read here, no study clearly identified the form of evening primrose oil used.",
+      "reason": "says nothing was found, but every cell it cites has results"
+     }
+    ],
+    "elapsed_seconds": 2.52
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Oral evening primrose oil improves atopic eczema.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "31ef6283992039ab69255e8b",
+    "reading": {
+     "input": "Oral evening primrose oil improves atopic eczema.",
+     "plants": [
+      {
+       "label": "evening primrose oil",
+       "occurrences": [
+        {
+         "start": 5,
+         "end": 25,
+         "text": "evening primrose oil"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "atopic eczema",
+       "wording": "atopic eczema",
+       "by": "ai+rules",
+       "start": 35,
+       "end": 48,
+       "condition_ids": [
+        "condition:skin"
+       ]
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 5,
+       "end": 25,
+       "text": "evening primrose oil"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.8
+     },
+     "run_id": "31ef6283992039ab69255e8b"
+    },
+    "identity": {
+     "label": "evening primrose oil",
+     "status": "PROVISIONAL",
+     "species": [
+      {
+       "taxon_id": "gbif:3188924",
+       "name": "Oenothera biennis",
+       "family": "Not in snapshot",
+       "common": "Evening primrose oil",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "evening primrose oil"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "scope": {
+      "preparation": "oil",
+      "preparation_words": "evening primrose oil",
+      "route": "oral",
+      "population": null
+     },
+     "scope_label": "evening primrose oil",
+     "topics": [
+      "atopic eczema"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "atopic eczema",
+      "wording": "atopic eczema",
+      "by": "ai+rules",
+      "start": 35,
+      "end": 48,
+      "condition_ids": [
+       "condition:skin"
+      ]
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Oenothera biennis",
+      "taxon_id": "gbif:3188924",
+      "topic": "atopic eczema",
+      "species_records": 20,
+      "ranked": 20,
+      "relevant": 3,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_mixed",
+      "query_plant": "evening primrose oil",
+      "single_name": true,
+      "label": "Human results are mixed",
+      "pooled": false,
+      "scope_set_aside": [
+       {
+        "key": "S3",
+        "note": "The abstract does not say how the plant was given, so it cannot be checked against by mouth",
+        "scope": "unstated",
+        "finding": "MIXED"
+       }
+      ]
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID35889936",
+      "title": "Effect of Evening Primrose Oil Supplementation on Selected Parameters of Skin Condition in a Group of Patients Treated with Isotretinoin-A Randomized Double-Blind Trial.",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35889936/",
+      "doi": "10.3390/nu14142980",
+      "ai_score": 1.84029,
+      "keyword_rank": 8,
+      "species": "Oenothera biennis",
+      "taxon_id": "gbif:3188924",
+      "topic": "atopic eczema",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "evening primrose oil"
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID9014601",
+      "title": "Epogam evening primrose oil treatment in atopic dermatitis and asthma.",
+      "year": "1996",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9014601/",
+      "doi": "10.1136/adc.75.6.494",
+      "ai_score": 5.48633,
+      "keyword_rank": 1,
+      "species": "Oenothera biennis",
+      "taxon_id": "gbif:3188924",
+      "topic": "atopic eczema",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 6,
+        "text": "The study demonstrated significant improvements of the eczema symptoms but no significant difference was found between the placebo and the Epogam groups.",
+        "start": 694,
+        "end": 847
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "MIXED",
+       "quote": "The study demonstrated significant improvements of the eczema symptoms but no significant difference was found between the placebo and the Epogam groups.",
+       "quote_start": 694,
+       "quote_end": 847,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said benefit, but the same sentence reports no improvement on another measure → counted as mixed"
+       ],
+       "ai_finding": "BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "evening primrose oil"
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID36958415",
+      "title": "Phytotherapy in paediatric skin disorders - A systematic literature review.",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36958415/",
+      "doi": "10.1016/j.ctim.2023.102942",
+      "ai_score": 1.88535,
+      "keyword_rank": 5,
+      "species": "Oenothera biennis",
+      "taxon_id": "gbif:3188924",
+      "topic": "atopic eczema",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "REVIEW",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 8,
+        "text": "Yet we found some indication that evening primrose oil may be effective for treating atopic dermatitis in children, while comfrey appears to have a positive effect on wound healing.",
+        "start": 1312,
+        "end": 1493
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "Yet we found some indication that evening primrose oil may be effective for treating atopic dermatitis in children, while comfrey appears to have a positive effect on wound healing.",
+       "quote_start": 1312,
+       "quote_end": 1493,
+       "quote_verified": true,
+       "gate_notes": [
+        "The abstract does not say how the plant was given, so it cannot be checked against by mouth → not counted"
+       ],
+       "ai_finding": "MIXED",
+       "scope": "unstated",
+       "scope_note": "The abstract does not say how the plant was given, so it cannot be checked against by mouth",
+       "unscoped_finding": "MIXED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "evening primrose oil"
+     }
+    ],
+    "splits": {
+     "evening primrose oil": {
+      "atopic eczema": false
+     }
+    },
+    "verdict": {
+     "headline": "Evening primrose oil shows mixed results for eczema in humans",
+     "sentences": [
+      {
+       "text": "Oenothera biennis for atopic eczema: human results are mixed.",
+       "cites": [
+        "C1"
+       ]
+      },
+      {
+       "text": "One 1996 study found mixed results, but it did not specify the form taken.",
+       "cites": [
+        "S2"
+       ]
+      },
+      {
+       "text": "The species used does not affect the evidence level found here.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "In the studies read here, no study clearly identified the form of evening primrose oil used.",
+       "reason": "says nothing was found, but every cell it cites has results"
+      }
+     ],
+     "elapsed_seconds": 2.52
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "evening primrose oil",
+      "status": "PROVISIONAL",
+      "species": [
+       {
+        "taxon_id": "gbif:3188924",
+        "name": "Oenothera biennis",
+        "family": "Not in snapshot",
+        "common": "Evening primrose oil",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "evening primrose oil"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "scope": {
+       "preparation": "oil",
+       "preparation_words": "evening primrose oil",
+       "route": "oral",
+       "population": null
+      },
+      "scope_label": "evening primrose oil",
+      "topics": [
+       "atopic eczema"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'evening primrose oil' can refer to 1 species: Oenothera biennis (Evening primrose oil)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'evening primrose oil', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Oenothera biennis for atopic eczema: evidence level = Human results are mixed (human results read: 1). The claim names evening primrose oil, so only studies of that count here. 1 study read here did not say which form was taken, so it is not counted; what it found: S3 reports mixed results."
+     },
+     {
+      "key": "S2",
+      "text": "Oenothera biennis, atopic eczema: human trial (1996) says \"The study demonstrated significant improvements of the eczema symptoms but no significant difference was found between the placebo and the Epogam groups.\" (finding: mixed) The study names the plant only as 'evening primrose oil'; it does not say which species was used."
+     }
+    ],
+    "elapsed_seconds": 7.1,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "N06",
+   "text": "Bitter orange by itself helps people lose weight.",
+   "species": "Citrus aurantium",
+   "use": "weight loss",
+   "reference": "inconsistent",
+   "source": "https://www.nccih.nih.gov/health/bitter-orange",
+   "agent": "no_benefit",
+   "species_traced": "Citrus aurantium",
+   "cells": [
+    [
+     "Citrus aurantium",
+     "lose weight",
+     "human_no_benefit"
+    ]
+   ],
+   "outcome": "partial",
+   "strict": "differ",
+   "seconds": 8.2,
+   "pubmed_lookups": [
+    {
+     "species": "Citrus aurantium",
+     "topic": "lose weight",
+     "query_words": [
+      "lose weight",
+      "weight",
+      "obesity",
+      "adiposity"
+     ],
+     "found": 8,
+     "added": 5
+    }
+   ],
+   "verdict": {
+    "headline": "Bitter orange does not help lose weight, per human studies",
+    "sentences": [
+     {
+      "text": "Bitter orange (Citrus aurantium) does not help lose weight, as human studies found no benefit.",
+      "cites": [
+       "C1",
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "text": "The species used in the studies is Citrus aurantium, and it does not change the evidence level.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "In the studies read here, no evidence supports weight loss benefits from Bitter orange.",
+      "reason": "says nothing was found, but every cell it cites has results; says the plant helps; every result it cites found no benefit"
+     }
+    ],
+    "elapsed_seconds": 2.36
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Bitter orange by itself helps people lose weight.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "831eb4dd97f46437da25673f",
+    "reading": {
+     "input": "Bitter orange by itself helps people lose weight.",
+     "plants": [
+      {
+       "label": "Bitter orange",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 13,
+         "text": "Bitter orange"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "lose weight",
+       "wording": "lose weight",
+       "by": "ai",
+       "start": 37,
+       "end": 48,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 13,
+       "text": "Bitter orange"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.73
+     },
+     "run_id": "831eb4dd97f46437da25673f"
+    },
+    "identity": {
+     "label": "Bitter orange",
+     "status": "PROVISIONAL",
+     "species": [
+      {
+       "taxon_id": "gbif:8077391",
+       "name": "Citrus aurantium",
+       "family": "Rutaceae",
+       "common": "Bitter orange",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Bitter orange"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "topics": [
+      "lose weight"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "lose weight",
+      "wording": "lose weight",
+      "by": "ai",
+      "start": 37,
+      "end": 48,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Citrus aurantium",
+      "taxon_id": "gbif:8077391",
+      "topic": "lose weight",
+      "species_records": 54,
+      "ranked": 16,
+      "relevant": 3,
+      "common_name_leads": 6,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_no_benefit",
+      "query_plant": "Bitter orange",
+      "single_name": true,
+      "label": "Human studies found no benefit",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID15541270",
+      "title": "Safety and efficacy of citrus aurantium for weight loss.",
+      "year": "2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15541270/",
+      "doi": "10.1016/j.amjcard.2004.07.137",
+      "ai_score": 3.03518,
+      "keyword_rank": 14,
+      "species": "Citrus aurantium",
+      "taxon_id": "gbif:8077391",
+      "topic": "lose weight",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 1,
+        "text": "An extensive search of MEDLINE, EMBASE, BIOSIS, and the Cochrane Collaboration Database identified only 1 eligible randomized placebo controlled trial, which followed 20 patients for 6 weeks, demonstrated no statistically significant benefit for weight loss, and provided limited information about the safety of the herb.",
+        "start": 200,
+        "end": 521
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NO_BENEFIT",
+       "quote": "An extensive search of MEDLINE, EMBASE, BIOSIS, and the Cochrane Collaboration Database identified only 1 eligible randomized placebo controlled trial, which followed 20 patients for 6 weeks, demonstrated no statistically significant benefit for weight loss, and provided limited information about the safety of the herb.",
+       "quote_start": 200,
+       "quote_end": 521,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "NO_BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID36235672",
+      "title": "The Safety and Efficacy of Citrus aurantium (Bitter Orange) Extracts and p-Synephrine: A Systematic Review and Meta-Analysis.",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36235672/",
+      "doi": "10.3390/nu14194019",
+      "ai_score": 5.45665,
+      "keyword_rank": 9,
+      "species": "Citrus aurantium",
+      "taxon_id": "gbif:8077391",
+      "topic": "lose weight",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 8,
+        "text": "Based on the analyzed clinical studies, synephrine tends to raise blood pressure and heart rate, and there is no evidence that synephrine can facilitate weight loss.",
+        "start": 1099,
+        "end": 1264
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NO_BENEFIT",
+       "quote": "Based on the analyzed clinical studies, synephrine tends to raise blood pressure and heart rate, and there is no evidence that synephrine can facilitate weight loss.",
+       "quote_start": 1099,
+       "quote_end": 1264,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "NO_BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID24237193",
+      "title": "An evidence-based systematic review of bitter orange (Citrus aurantium) by the Natural Standard Research Collaboration.",
+      "year": "2013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24237193/",
+      "doi": "10.3109/19390211.2013.830821",
+      "ai_score": 1.77479,
+      "keyword_rank": 4,
+      "species": "Citrus aurantium",
+      "taxon_id": "gbif:8077391",
+      "topic": "lose weight",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [
+        "AI said other; the abstract describes a systematic review → rule label used"
+       ],
+       "ai_finding": "NOT_REPORTED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Bitter orange": {
+      "lose weight": false
+     }
+    },
+    "verdict": {
+     "headline": "Bitter orange does not help lose weight, per human studies",
+     "sentences": [
+      {
+       "text": "Bitter orange (Citrus aurantium) does not help lose weight, as human studies found no benefit.",
+       "cites": [
+        "C1",
+        "S1",
+        "S2"
+       ]
+      },
+      {
+       "text": "The species used in the studies is Citrus aurantium, and it does not change the evidence level.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "In the studies read here, no evidence supports weight loss benefits from Bitter orange.",
+       "reason": "says nothing was found, but every cell it cites has results; says the plant helps; every result it cites found no benefit"
+      }
+     ],
+     "elapsed_seconds": 2.36
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Bitter orange",
+      "status": "PROVISIONAL",
+      "species": [
+       {
+        "taxon_id": "gbif:8077391",
+        "name": "Citrus aurantium",
+        "family": "Rutaceae",
+        "common": "Bitter orange",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Bitter orange"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "topics": [
+       "lose weight"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Citrus aurantium",
+      "topic": "lose weight",
+      "query_words": [
+       "lose weight",
+       "weight",
+       "obesity",
+       "adiposity"
+      ],
+      "found": 8,
+      "added": 5
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Bitter orange' can refer to 1 species: Citrus aurantium (Bitter orange)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Bitter orange', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Citrus aurantium for lose weight: evidence level = Human studies found no benefit (human results read: 2)."
+     },
+     {
+      "key": "S1",
+      "text": "Citrus aurantium, lose weight: human review (2004) says \"An extensive search of MEDLINE, EMBASE, BIOSIS, and the Cochrane Collaboration Database identified only 1 eligible randomized placebo controlled trial, which followed 20 patients for 6 weeks, demonstrated no statistically significant benefit for weight loss, a\" (finding: no benefit)"
+     },
+     {
+      "key": "S2",
+      "text": "Citrus aurantium, lose weight: human review (2022) says \"Based on the analyzed clinical studies, synephrine tends to raise blood pressure and heart rate, and there is no evidence that synephrine can facilitate weight loss.\" (finding: no benefit)"
+     }
+    ],
+    "elapsed_seconds": 8.2,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "N07",
+   "text": "Flaxseed oil lowers LDL cholesterol.",
+   "species": "Linum usitatissimum",
+   "use": "LDL cholesterol",
+   "reference": "not_supported",
+   "source": "https://www.nccih.nih.gov/health/tips/high-cholesterol-and-dietary-supplements",
+   "agent": "no_benefit",
+   "species_traced": "Linum usitatissimum",
+   "cells": [
+    [
+     "Linum usitatissimum",
+     "LDL cholesterol",
+     "human_no_benefit"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 7.3,
+   "pubmed_lookups": [
+    {
+     "species": "Linum usitatissimum",
+     "topic": "LDL cholesterol",
+     "query_words": [
+      "ldl cholesterol",
+      "cholesterol",
+      "lipid",
+      "lipids"
+     ],
+     "found": 8,
+     "added": 0
+    }
+   ],
+   "verdict": {
+    "headline": "Flaxseed oil does not lower LDL cholesterol in humans",
+    "sentences": [
+     {
+      "text": "In human studies, flaxseed oil did not lower LDL cholesterol (finding: no benefit).",
+      "cites": [
+       "C1",
+       "S2",
+       "S3"
+      ]
+     },
+     {
+      "text": "The studies reviewed were human trials and observational research.",
+      "cites": [
+       "C1",
+       "S2",
+       "S3"
+      ]
+     },
+     {
+      "text": "The studies read here did not find evidence that flaxseed oil lowers LDL cholesterol.",
+      "cites": [
+       "C1",
+       "S2",
+       "S3"
+      ]
+     },
+     {
+      "text": "The species used in the studies was not specified, but it does not affect the evidence level.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [],
+    "elapsed_seconds": 2.58
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Flaxseed oil lowers LDL cholesterol.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "c80d5d2f4e075ee7b8a1ed80",
+    "reading": {
+     "input": "Flaxseed oil lowers LDL cholesterol.",
+     "plants": [
+      {
+       "label": "Flaxseed",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 8,
+         "text": "Flaxseed"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "LDL cholesterol",
+       "wording": "lowers LDL cholesterol",
+       "by": "ai",
+       "start": 13,
+       "end": 35,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 8,
+       "text": "Flaxseed"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.72
+     },
+     "run_id": "c80d5d2f4e075ee7b8a1ed80"
+    },
+    "identity": {
+     "label": "Flaxseed",
+     "status": "PROVISIONAL",
+     "species": [
+      {
+       "taxon_id": "gbif:2873861",
+       "name": "Linum usitatissimum",
+       "family": "Linaceae",
+       "common": "Ground flaxseed",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Flaxseed"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "scope": {
+      "preparation": "oil",
+      "preparation_words": "flaxseed oil",
+      "route": null,
+      "population": null
+     },
+     "scope_label": "flaxseed oil",
+     "topics": [
+      "LDL cholesterol"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "LDL cholesterol",
+      "wording": "lowers LDL cholesterol",
+      "by": "ai",
+      "start": 13,
+      "end": 35,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Linum usitatissimum",
+      "taxon_id": "gbif:2873861",
+      "topic": "LDL cholesterol",
+      "species_records": 33,
+      "ranked": 20,
+      "relevant": 3,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_no_benefit",
+      "query_plant": "Flaxseed",
+      "single_name": true,
+      "label": "Human studies found no benefit",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID38726572",
+      "title": "The impact of flaxseed oil on lipid profiles, weight loss, and inflammatory markers in hemodialysis patients: A systematic review and meta-analysis of randomized controlled trials.",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38726572/",
+      "doi": "10.1111/1744-9987.14140",
+      "ai_score": 0.9353,
+      "keyword_rank": 5,
+      "species": "Linum usitatissimum",
+      "taxon_id": "gbif:2873861",
+      "topic": "LDL cholesterol",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Flaxseed"
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID27904000",
+      "title": "Effects of Flaxseed Oil on Serum Lipids and Lipoproteins in Hemodialysis Patients: a Randomized Controlled Trial.",
+      "year": "2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27904000/",
+      "doi": null,
+      "ai_score": 0.73084,
+      "keyword_rank": 2,
+      "species": "Linum usitatissimum",
+      "taxon_id": "gbif:2873861",
+      "topic": "LDL cholesterol",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 6,
+        "text": "There were no significant differences between the two groups in the mean changes of serum total cholesterol, low-density lipoprotein cholesterol, high-density lipoprotein cholesterol, and lipoprotein(a).",
+        "start": 1098,
+        "end": 1301
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NO_BENEFIT",
+       "quote": "There were no significant differences between the two groups in the mean changes of serum total cholesterol, low-density lipoprotein cholesterol, high-density lipoprotein cholesterol, and lipoprotein(a).",
+       "quote_start": 1098,
+       "quote_end": 1301,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "NO_BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Flaxseed"
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID19515737",
+      "title": "Meta-analysis of the effects of flaxseed interventions on blood lipids.",
+      "year": "2009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19515737/",
+      "doi": "10.3945/ajcn.2009.27469",
+      "ai_score": 0.55025,
+      "keyword_rank": 1,
+      "species": "Linum usitatissimum",
+      "taxon_id": "gbif:2873861",
+      "topic": "LDL cholesterol",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS"
+      ],
+      "window": [
+       {
+        "id": 6,
+        "text": "Flaxseed interventions reduced total and LDL cholesterol by 0.10 mmol/L (95% CI: -0.20, 0.00 mmol/L) and 0.08 mmol/L (95% CI: -0.16, 0.00 mmol/L), respectively; significant reductions were observed with whole flaxseed (-0.21 and -0.16 mmol/L, respectively) and lignan (-0.28 and -0.16 mmol/L, respectively) supplements but not with flaxseed oil.",
+        "start": 738,
+        "end": 1083
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_OBSERVATIONAL",
+       "finding": "NO_BENEFIT",
+       "quote": "Flaxseed interventions reduced total and LDL cholesterol by 0.10 mmol/L (95% CI: -0.20, 0.00 mmol/L) and 0.08 mmol/L (95% CI: -0.16, 0.00 mmol/L), respectively; significant reductions were observed with whole flaxseed (-0.21 and -0.16 mmol/L, respectively) and lignan (-0.28 and -0.16 mmol/L, respectively) supplements but not with flaxseed oil.",
+       "quote_start": 738,
+       "quote_end": 1083,
+       "quote_verified": true,
+       "gate_notes": [
+        "The sentence gives results for several preparations; for flaxseed oil it reports no improvement → counted as no benefit"
+       ],
+       "ai_finding": "BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Flaxseed"
+     }
+    ],
+    "splits": {
+     "Flaxseed": {
+      "LDL cholesterol": false
+     }
+    },
+    "verdict": {
+     "headline": "Flaxseed oil does not lower LDL cholesterol in humans",
+     "sentences": [
+      {
+       "text": "In human studies, flaxseed oil did not lower LDL cholesterol (finding: no benefit).",
+       "cites": [
+        "C1",
+        "S2",
+        "S3"
+       ]
+      },
+      {
+       "text": "The studies reviewed were human trials and observational research.",
+       "cites": [
+        "C1",
+        "S2",
+        "S3"
+       ]
+      },
+      {
+       "text": "The studies read here did not find evidence that flaxseed oil lowers LDL cholesterol.",
+       "cites": [
+        "C1",
+        "S2",
+        "S3"
+       ]
+      },
+      {
+       "text": "The species used in the studies was not specified, but it does not affect the evidence level.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [],
+     "elapsed_seconds": 2.58
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Flaxseed",
+      "status": "PROVISIONAL",
+      "species": [
+       {
+        "taxon_id": "gbif:2873861",
+        "name": "Linum usitatissimum",
+        "family": "Linaceae",
+        "common": "Ground flaxseed",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Flaxseed"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "scope": {
+       "preparation": "oil",
+       "preparation_words": "flaxseed oil",
+       "route": null,
+       "population": null
+      },
+      "scope_label": "flaxseed oil",
+      "topics": [
+       "LDL cholesterol"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Linum usitatissimum",
+      "topic": "LDL cholesterol",
+      "query_words": [
+       "ldl cholesterol",
+       "cholesterol",
+       "lipid",
+       "lipids"
+      ],
+      "found": 8,
+      "added": 0
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Flaxseed' can refer to 1 species: Linum usitatissimum (Ground flaxseed)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Flaxseed', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Linum usitatissimum for LDL cholesterol: evidence level = Human studies found no benefit (human results read: 2). The claim names flaxseed oil, so only studies of that count here."
+     },
+     {
+      "key": "S2",
+      "text": "Linum usitatissimum, LDL cholesterol: human trial (2016) says \"There were no significant differences between the two groups in the mean changes of serum total cholesterol, low-density lipoprotein cholesterol, high-density lipoprotein cholesterol, and lipoprotein(a).\" (finding: no benefit) The study names the plant only as 'Flaxseed'; it does not say which species was used."
+     },
+     {
+      "key": "S3",
+      "text": "Linum usitatissimum, LDL cholesterol: human observational (2009) says \"Flaxseed interventions reduced total and LDL cholesterol by 0.10 mmol/L (95% CI: -0.20, 0.00 mmol/L) and 0.08 mmol/L (95% CI: -0.16, 0.00 mmol/L), respectively; significant reductions were observed with whole flaxseed (-0.21 and -0.16 mmol/L, respectively) and\" (finding: no benefit) The study names the plant only as 'Flaxseed'; it does not say which species was used."
+     }
+    ],
+    "elapsed_seconds": 7.3,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "N08",
+   "text": "Green tea extract lowers LDL cholesterol.",
+   "species": "Camellia sinensis",
+   "use": "LDL cholesterol",
+   "reference": "supported",
+   "source": "https://www.nccih.nih.gov/health/green-tea",
+   "agent": "benefit",
+   "species_traced": "Camellia sinensis",
+   "cells": [
+    [
+     "Camellia sinensis",
+     "LDL cholesterol",
+     "human_benefit"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 13.0,
+   "pubmed_lookups": [
+    {
+     "species": "Camellia sinensis",
+     "topic": "LDL cholesterol",
+     "query_words": [
+      "ldl cholesterol",
+      "cholesterol",
+      "lipid",
+      "lipids"
+     ],
+     "found": 8,
+     "added": 0
+    },
+    {
+     "species": "Camellia sinensis",
+     "topic": "LDL cholesterol",
+     "query_words": [
+      "ldl cholesterol",
+      "cholesterol",
+      "lipid",
+      "lipids"
+     ],
+     "found": 8,
+     "added": 8,
+     "purpose": "counter-evidence"
+    }
+   ],
+   "verdict": {
+    "headline": "Green tea extract may lower LDL cholesterol in humans",
+    "sentences": [
+     {
+      "text": "Human studies show green tea extract (Camellia sinensis) lowers LDL cholesterol.",
+      "cites": [
+       "C1",
+       "S3",
+       "S4"
+      ]
+     },
+     {
+      "text": "One study did not specify the form, so it's not counted.",
+      "cites": [
+       "C1"
+      ]
+     },
+     {
+      "text": "A 2003 trial found a benefit in LDL cholesterol after 12 weeks.",
+      "cites": [
+       "S3"
+      ]
+     },
+     {
+      "text": "A 2011 review found a benefit in LDL cholesterol with various doses.",
+      "cites": [
+       "S4"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [],
+    "elapsed_seconds": 2.89
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Green tea extract lowers LDL cholesterol.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "e18560f02653ca7ef40fe6d7",
+    "reading": {
+     "input": "Green tea extract lowers LDL cholesterol.",
+     "plants": [
+      {
+       "label": "Green tea",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 9,
+         "text": "Green tea"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "LDL cholesterol",
+       "wording": "lowers LDL cholesterol",
+       "by": "ai",
+       "start": 18,
+       "end": 40,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 9,
+       "text": "Green tea"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.75
+     },
+     "run_id": "e18560f02653ca7ef40fe6d7"
+    },
+    "identity": {
+     "label": "Green tea",
+     "status": "AGENT_NAME_LOOKUP",
+     "species": [
+      {
+       "taxon_id": "gbif:3189635",
+       "name": "Camellia sinensis",
+       "family": "Not in snapshot",
+       "common": "Tea plant",
+       "reasons": [
+        "NAME_INDEX_LOOKUP"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Green tea"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "scope": {
+      "preparation": "extract",
+      "preparation_words": "green tea extract",
+      "route": "oral",
+      "population": null
+     },
+     "scope_label": "green tea extract",
+     "topics": [
+      "LDL cholesterol"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "LDL cholesterol",
+      "wording": "lowers LDL cholesterol",
+      "by": "ai",
+      "start": 18,
+      "end": 40,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Camellia sinensis",
+      "taxon_id": "gbif:3189635",
+      "topic": "LDL cholesterol",
+      "species_records": 34,
+      "ranked": 20,
+      "relevant": 3,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3",
+       "S4"
+      ],
+      "level": "human_benefit",
+      "query_plant": "Green tea",
+      "single_name": true,
+      "challenge": {
+       "searched": true,
+       "pubmed": true,
+       "found": null,
+       "read": [
+        "S4"
+       ]
+      },
+      "label": "Human studies report benefit",
+      "pooled": false,
+      "scope_set_aside": [
+       {
+        "key": "S1",
+        "note": "The abstract does not say which preparation was tested, so it cannot be checked against green tea extract",
+        "scope": "unstated"
+       }
+      ]
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID33762150",
+      "title": "The effects of foods on LDL cholesterol levels: A systematic review of the accumulated evidence from systematic reviews and meta-analyses of randomized controlled trials.",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33762150/",
+      "doi": "10.1016/j.numecd.2020.12.032",
+      "ai_score": -1.9522,
+      "keyword_rank": 9,
+      "species": "Camellia sinensis",
+      "taxon_id": "gbif:3189635",
+      "topic": "LDL cholesterol",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "scope": "unstated",
+       "scope_note": "The abstract does not say which preparation was tested, so it cannot be checked against green tea extract",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Green tea"
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID31084381",
+      "title": "Effect of green tea extract on arterial stiffness, lipid profile and sRAGE in patients with type 2 diabetes mellitus: a randomised, double-blind, placebo-controlled trial.",
+      "year": "2019",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31084381/",
+      "doi": "10.1080/09637486.2019.1589430",
+      "ai_score": -0.14914,
+      "keyword_rank": 3,
+      "species": "Camellia sinensis",
+      "taxon_id": "gbif:3189635",
+      "topic": "LDL cholesterol",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Green tea"
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID12824094",
+      "title": "Cholesterol-lowering effect of a theaflavin-enriched green tea extract: a randomized controlled trial.",
+      "year": "2003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12824094/",
+      "doi": "10.1001/archinte.163.12.1448",
+      "ai_score": 4.58198,
+      "keyword_rank": 1,
+      "species": "Camellia sinensis",
+      "taxon_id": "gbif:3189635",
+      "topic": "LDL cholesterol",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 6,
+        "text": "RESULTS: After 12 weeks, the mean +/- SEM changes from baseline in total cholesterol, LDL-C, HDL-C, and triglyceride levels were -11.3% +/- 0.9% (P =.01), -16.4% +/- 1.1% (P =.01), 2.3% +/- 2.1% (P =.27), and 2.6% +/- 3.5% (P =.47), respectively, in the tea extract group.",
+        "start": 1125,
+        "end": 1397
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "BENEFIT",
+       "quote": "RESULTS: After 12 weeks, the mean +/- SEM changes from baseline in total cholesterol, LDL-C, HDL-C, and triglyceride levels were -11.3% +/- 0.9% (P =.01), -16.4% +/- 1.1% (P =.01), 2.3% +/- 2.1% (P =.27), and 2.6% +/- 3.5% (P =.47), respectively, in the tea extract group.",
+       "quote_start": 1125,
+       "quote_end": 1397,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Green tea"
+     },
+     {
+      "key": "S4",
+      "cell": "C1",
+      "paper_id": "PMID22027055",
+      "title": "Green tea catechins decrease total and low-density lipoprotein cholesterol: a systematic review and meta-analysis.",
+      "year": "2011",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22027055/",
+      "doi": "10.1016/j.jada.2011.08.009",
+      "ai_score": 0.55152,
+      "keyword_rank": 4,
+      "species": "Camellia sinensis",
+      "taxon_id": "gbif:3189635",
+      "topic": "LDL cholesterol",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "Upon meta-analysis, GTCs at doses ranging from 145 to 3,000 mg/day taken for 3 to 24 weeks reduced total (-5.46 mg/dL [-0.14 mmol/L]; 95% CI -9.59 to -1.32) and LDL cholesterol (-5.30 mg/dL [-0.14 mmol/L]; 95% CI -9.99 to -0.62) compared to control.",
+        "start": 1003,
+        "end": 1252
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "BENEFIT",
+       "quote": "Upon meta-analysis, GTCs at doses ranging from 145 to 3,000 mg/day taken for 3 to 24 weeks reduced total (-5.46 mg/dL [-0.14 mmol/L]; 95% CI -9.59 to -1.32) and LDL cholesterol (-5.30 mg/dL [-0.14 mmol/L]; 95% CI -9.99 to -0.62) compared to control.",
+       "quote_start": 1003,
+       "quote_end": 1252,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null,
+      "challenge": true
+     }
+    ],
+    "splits": {
+     "Green tea": {
+      "LDL cholesterol": false
+     }
+    },
+    "verdict": {
+     "headline": "Green tea extract may lower LDL cholesterol in humans",
+     "sentences": [
+      {
+       "text": "Human studies show green tea extract (Camellia sinensis) lowers LDL cholesterol.",
+       "cites": [
+        "C1",
+        "S3",
+        "S4"
+       ]
+      },
+      {
+       "text": "One study did not specify the form, so it's not counted.",
+       "cites": [
+        "C1"
+       ]
+      },
+      {
+       "text": "A 2003 trial found a benefit in LDL cholesterol after 12 weeks.",
+       "cites": [
+        "S3"
+       ]
+      },
+      {
+       "text": "A 2011 review found a benefit in LDL cholesterol with various doses.",
+       "cites": [
+        "S4"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [],
+     "elapsed_seconds": 2.89
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Green tea",
+      "status": "AGENT_NAME_LOOKUP",
+      "species": [
+       {
+        "taxon_id": "gbif:3189635",
+        "name": "Camellia sinensis",
+        "family": "Not in snapshot",
+        "common": "Tea plant",
+        "reasons": [
+         "NAME_INDEX_LOOKUP"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Green tea"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "scope": {
+       "preparation": "extract",
+       "preparation_words": "green tea extract",
+       "route": "oral",
+       "population": null
+      },
+      "scope_label": "green tea extract",
+      "topics": [
+       "LDL cholesterol"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Camellia sinensis",
+      "topic": "LDL cholesterol",
+      "query_words": [
+       "ldl cholesterol",
+       "cholesterol",
+       "lipid",
+       "lipids"
+      ],
+      "found": 8,
+      "added": 0
+     },
+     {
+      "species": "Camellia sinensis",
+      "topic": "LDL cholesterol",
+      "query_words": [
+       "ldl cholesterol",
+       "cholesterol",
+       "lipid",
+       "lipids"
+      ],
+      "found": 8,
+      "added": 8,
+      "purpose": "counter-evidence"
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Green tea' can refer to 1 species: Camellia sinensis (Tea plant)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Green tea', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Camellia sinensis for LDL cholesterol: evidence level = Human studies report benefit (human results read: 2). The claim names green tea extract, so only studies of that count here. 1 study read here did not say which form was taken, so it is not counted. A search for human studies reporting no difference found none."
+     },
+     {
+      "key": "S3",
+      "text": "Camellia sinensis, LDL cholesterol: human trial (2003) says \"RESULTS: After 12 weeks, the mean +/- SEM changes from baseline in total cholesterol, LDL-C, HDL-C, and triglyceride levels were -11.3% +/- 0.9% (P =.01), -16.4% +/- 1.1% (P =.01), 2.3% +/- 2.1% (P =.27), and 2.6% +/- 3.5% (P =.47), respectively, in the tea ex\" (finding: benefit) The study names the plant only as 'Green tea'; it does not say which species was used."
+     },
+     {
+      "key": "S4",
+      "text": "Camellia sinensis, LDL cholesterol: human review (2011) says \"Upon meta-analysis, GTCs at doses ranging from 145 to 3,000 mg/day taken for 3 to 24 weeks reduced total (-5.46 mg/dL [-0.14 mmol/L]; 95% CI -9.59 to -1.32) and LDL cholesterol (-5.30 mg/dL [-0.14 mmol/L]; 95% CI -9.99 to -0.62) compared to control.\" (finding: benefit)"
+     }
+    ],
+    "elapsed_seconds": 13.0,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  }
+ ]
+}

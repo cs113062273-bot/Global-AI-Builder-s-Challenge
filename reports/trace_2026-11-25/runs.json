@@ -1,0 +1,93 @@
+{
+ "photo": "photo_ocr.json",
+ "runs": [
+  {
+   "file": "chamomile.ndjson",
+   "label": "Grandma’s chamomile tea",
+   "kind": "Everyday claim",
+   "text": "My grandmother always said chamomile tea helps you sleep and calms an upset stomach.",
+   "passage_id": null,
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "echinacea.ndjson",
+   "label": "Echinacea for colds",
+   "kind": "Wellness shelf",
+   "text": "Echinacea tea helps you get over a cold faster.",
+   "passage_id": null,
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "st_johns_wort.ndjson",
+   "label": "St John’s wort",
+   "kind": "Online forum",
+   "text": "St John's wort is a natural remedy for depression and anxiety.",
+   "passage_id": null,
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "valerian.ndjson",
+   "label": "Valerian for sleep",
+   "kind": "Pharmacy label",
+   "text": "Valerian root helps with sleep and anxiety.",
+   "passage_id": null,
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "bedtime_blend.ndjson",
+   "label": "Bedtime tea blend",
+   "kind": "Two plants",
+   "text": "A bedtime tea of chamomile and valerian calms anxiety and helps you sleep.",
+   "passage_id": null,
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "culpeper_camomile.ndjson",
+   "label": "Culpeper, 1652: Camomile",
+   "kind": "Historical herbal",
+   "text": "It is so well known every where, that it is but lost time and labour to describe it. The virtues thereof are as follow.\n\nA decoction made of Camomile, and drank, takes away all pains and stitches in the side. The flowers of Camomile beaten, and made up into balls with Gill, drive away all sorts of agues, if the part grieved be anointed with that oil, taken from the flowers, from the crown of the head to the sole of t",
+   "passage_id": "culpeper-61",
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "photo_tea_label.ndjson",
+   "text": "MEADOW & MOON • ORGANIC\nSleepy Meadow\nChamomile & Valerian bedtime tea\nA traditional bedtime blend. Chamomile and valerian\nhelp you sleep and calm anxiety.\nIngredients: chamomile flowers (60%), valerian root (25%), lemon balm leaf (15%).\nSteep one bag in hot water for 5 minutes.\n20 TEA BAGS",
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "ginseng.ndjson",
+   "label": "Ginseng for energy",
+   "kind": "New claim",
+   "text": "Ginseng gives you energy and improves memory.",
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "cinnamon.ndjson",
+   "label": "Cinnamon and blood sugar",
+   "kind": "New claim",
+   "text": "Cinnamon lowers blood sugar.",
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "peppermint_ibs.ndjson",
+   "label": "Peppermint oil for IBS",
+   "kind": "New claim",
+   "text": "Peppermint oil eases IBS.",
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "peppermint_tea_ibs.ndjson",
+   "label": "Peppermint tea for IBS",
+   "kind": "New claim · tea, not oil",
+   "text": "Peppermint tea relieves irritable bowel syndrome.",
+   "recorded": "2026-11-29"
+  },
+  {
+   "file": "cranberry_juice.ndjson",
+   "label": "Cranberry juice for UTIs",
+   "kind": "New claim · juice, not capsules",
+   "text": "Cranberry juice prevents urinary tract infections.",
+   "recorded": "2026-11-29"
+  }
+ ]
+}

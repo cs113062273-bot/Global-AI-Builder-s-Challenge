@@ -1,0 +1,442 @@
+{
+  "created_at": "2026-11-04T19:14:05.192511+00:00",
+  "tier": "BLIND_FREE_TEXT_ROUND_10",
+  "rule": "Fourteen short texts written after blind round 9 and before any of its fixes were tested on them: Kosovo Albanian, Macedonian, Serbian Cyrillic, Slovene, Polish, Hungarian, modern German, Italian, Spanish, Turkish, Greek, Romanian, English field notes and 1700s English. The expected genus and use per plant are fixed here and not edited after the run. A name counts when the expected genus leads its candidates; a use counts when any statement carries the expected use. The same author wrote these texts and the vocabulary the product reads, so this is a held-out test of one author, not an independent panel.",
+  "snapshot_sha256": "bd5418df7b46c0f9e37fcb57f1b8fddb1938b469d3b616c453bf1e3c7847786c",
+  "code_fingerprint": "d8d8b4104cf6bf6db767f0fd09609eda5b238fc2281fd2a2f132152ca7464495",
+  "texts": 14,
+  "first_run": {
+    "run_at": "2026-11-03T17:54:37.575405+00:00",
+    "names_leading": [
+      33,
+      42
+    ],
+    "uses": [
+      35,
+      41
+    ],
+    "other_leading_names": []
+  },
+  "current": {
+    "names_leading": [
+      40,
+      42
+    ],
+    "uses": [
+      40,
+      41
+    ],
+    "other_leading_names": [],
+    "rows": {
+      "albanian_kosovo": {
+        "language": "sq",
+        "names": [
+          [
+            "Kantarionin",
+            [
+              "Hypericum perforatum"
+            ]
+          ],
+          [
+            "arrës",
+            [
+              "Juglans regia"
+            ]
+          ],
+          [
+            "bliut",
+            [
+              "Tilia cordata"
+            ]
+          ]
+        ],
+        "uses": [
+          "burns",
+          "respiratory",
+          "skin",
+          "wounds"
+        ]
+      },
+      "macedonian": {
+        "language": "mk",
+        "names": [
+          [
+            "липа",
+            [
+              "Tilia cordata",
+              "Tilia platyphyllos",
+              "Tilia europaea",
+              "Tilia mandshurica",
+              "Tilia amurensis"
+            ]
+          ],
+          [
+            "Коприва",
+            [
+              "Urtica dioica",
+              "Urtica urens",
+              "Lamium album",
+              "Urtica cannabina"
+            ]
+          ]
+        ],
+        "uses": [
+          "anaemia",
+          "respiratory"
+        ]
+      },
+      "serbian_cyrillic": {
+        "language": "sr",
+        "names": [
+          [
+            "Кантарион",
+            [
+              "Hypericum perforatum"
+            ]
+          ],
+          [
+            "нане",
+            [
+              "Mentha arvensis"
+            ]
+          ],
+          [
+            "Боквица",
+            [
+              "Plantago major",
+              "Plantago lanceolata"
+            ]
+          ]
+        ],
+        "uses": [
+          "burns",
+          "nausea vomiting",
+          "wounds"
+        ]
+      },
+      "slovenian": {
+        "language": "sl",
+        "names": [
+          [
+            "Lipov",
+            [
+              "Tilia cordata"
+            ]
+          ],
+          [
+            "Kamilični",
+            [
+              "Matricaria chamomilla"
+            ]
+          ],
+          [
+            "Žajbelj",
+            [
+              "Salvia officinalis"
+            ]
+          ]
+        ],
+        "uses": [
+          "digestive symptoms",
+          "inflammation",
+          "oral throat care",
+          "respiratory"
+        ]
+      },
+      "polish": {
+        "language": "pl",
+        "names": [
+          [
+            "mięty",
+            [
+              "Mentha spicata",
+              "Mentha arvensis"
+            ]
+          ],
+          [
+            "Szałwia",
+            [
+              "Salvia officinalis",
+              "Salvia splendens",
+              "Salvia glutinosa"
+            ]
+          ],
+          [
+            "Lipa",
+            [
+              "Tilia cordata",
+              "Tilia platyphyllos",
+              "Tilia europaea"
+            ]
+          ]
+        ],
+        "uses": [
+          "digestive symptoms",
+          "oral throat care",
+          "pain",
+          "respiratory"
+        ]
+      },
+      "hungarian": {
+        "language": "hu",
+        "names": [
+          [
+            "zsályát",
+            [
+              "Salvia officinalis"
+            ]
+          ],
+          [
+            "hársfavirág",
+            [
+              "Tilia cordata",
+              "Tilia platyphyllos",
+              "Tilia henryana"
+            ]
+          ]
+        ],
+        "uses": [
+          "oral throat care",
+          "respiratory"
+        ]
+      },
+      "german_modern": {
+        "language": "de",
+        "names": [
+          [
+            "Johanniskraut",
+            [
+              "Hypericum perforatum",
+              "Hypericum hirsutum"
+            ]
+          ],
+          [
+            "Ringelblumensalbe",
+            [
+              "Calendula officinalis"
+            ]
+          ],
+          [
+            "Fencheltee",
+            [
+              "Foeniculum vulgare"
+            ]
+          ]
+        ],
+        "uses": [
+          "depression",
+          "digestive symptoms",
+          "wounds"
+        ]
+      },
+      "italian": {
+        "language": "it",
+        "names": [
+          [
+            "iperico",
+            [
+              "Hypericum perforatum"
+            ]
+          ],
+          [
+            "finocchio",
+            [
+              "Foeniculum vulgare"
+            ]
+          ],
+          [
+            "salvia",
+            [
+              "Salvia officinalis",
+              "Betonica officinalis"
+            ]
+          ]
+        ],
+        "uses": [
+          "burns",
+          "digestive symptoms",
+          "oral throat care"
+        ]
+      },
+      "english_fieldnotes": {
+        "language": "en",
+        "names": [
+          [
+            "Elderflower",
+            [
+              "Sambucus nigra"
+            ]
+          ],
+          [
+            "Yarrow",
+            [
+              "Achillea millefolium"
+            ]
+          ],
+          [
+            "Comfrey",
+            [
+              "Symphytum officinale",
+              "Symphytum uplandicum"
+            ]
+          ]
+        ],
+        "uses": [
+          "bleeding",
+          "fever",
+          "pain",
+          "wounds"
+        ]
+      },
+      "english_1700s": {
+        "language": "en",
+        "names": [
+          [
+            "Rue",
+            [
+              "Ruta graveolens"
+            ]
+          ],
+          [
+            "Tansy",
+            [
+              "Tanacetum vulgare",
+              "Jacobaea vulgaris"
+            ]
+          ],
+          [
+            "Sage",
+            [
+              "Salvia officinalis"
+            ]
+          ]
+        ],
+        "uses": [
+          "parasites",
+          "poison bites"
+        ]
+      },
+      "spanish": {
+        "language": "es",
+        "names": [
+          [
+            "tila",
+            [
+              "Tilia cordata"
+            ]
+          ],
+          [
+            "manzanilla",
+            [
+              "Matricaria chamomilla"
+            ]
+          ],
+          [
+            "orégano",
+            [
+              "Origanum vulgare"
+            ]
+          ]
+        ],
+        "uses": [
+          "anxiety",
+          "cough",
+          "digestive symptoms",
+          "pain"
+        ]
+      },
+      "turkish": {
+        "language": "tr",
+        "names": [
+          [
+            "Papatya",
+            [
+              "Matricaria chamomilla",
+              "Anthemis cotula",
+              "Tripleurospermum parviflorum",
+              "Anthemis hyalina"
+            ]
+          ],
+          [
+            "Kuşburnu",
+            [
+              "Rosa canina"
+            ]
+          ],
+          [
+            "Isırgan",
+            [
+              "Urtica dioica",
+              "Urtica urens"
+            ]
+          ]
+        ],
+        "uses": [
+          "digestive symptoms",
+          "pain",
+          "respiratory"
+        ]
+      },
+      "greek": {
+        "language": "el",
+        "names": [
+          [
+            "χαμομήλι",
+            [
+              "Matricaria chamomilla"
+            ]
+          ],
+          [
+            "τσουκνίδα",
+            [
+              "Urtica dioica"
+            ]
+          ],
+          [
+            "δυόσμος",
+            [
+              "Mentha piperita",
+              "Mentha spicata"
+            ]
+          ]
+        ],
+        "uses": [
+          "anaemia",
+          "digestive symptoms",
+          "nausea vomiting",
+          "pain"
+        ]
+      },
+      "romanian": {
+        "language": "ro",
+        "names": [
+          [
+            "tei",
+            [
+              "Tilia cordata",
+              "Tilia europaea"
+            ]
+          ],
+          [
+            "Sunătoarea",
+            [
+              "Hypericum perforatum"
+            ]
+          ],
+          [
+            "nuc",
+            [
+              "Juglans regia"
+            ]
+          ]
+        ],
+        "uses": [
+          "burns",
+          "respiratory",
+          "skin"
+        ]
+      }
+    }
+  },
+  "caveat": "The first run is the blind figure for the build after the round 9 fixes. A current figure that differs from it follows later fixes, so it is a development figure."
+}

@@ -1,0 +1,1603 @@
+{
+  "version": "trace-claims-v1",
+  "run_at": "2026-11-14 08:15",
+  "summary": {
+    "claims": 26,
+    "rules_only": {
+      "gold_uses": 31,
+      "found": 13,
+      "recall": 0.419,
+      "predicted": 15,
+      "precision": 0.867,
+      "denied_or_question_uses_searched": 1,
+      "plant_name_found": 26,
+      "claims_fully_correct": 10
+    },
+    "ai_plus_rules": {
+      "gold_uses": 31,
+      "found": 31,
+      "recall": 1.0,
+      "predicted": 31,
+      "precision": 1.0,
+      "denied_or_question_uses_searched": 0,
+      "plant_name_found": 26,
+      "claims_fully_correct": 26
+    },
+    "median_seconds_ai": 13.5
+  },
+  "rows": [
+    {
+      "id": "c01",
+      "text": "Chamomile tea helps you sleep.",
+      "plant_expected": "chamomile",
+      "rules": {
+        "predicted": [
+          "sleep"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Chamomile",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Matricaria chamomilla",
+              "Chamaemelum nobile",
+              "Chamaemelum fuscatum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 53.8
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "sleep"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Chamomile",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Matricaria chamomilla",
+              "Chamaemelum nobile",
+              "Chamaemelum fuscatum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 19.9
+      }
+    },
+    {
+      "id": "c02",
+      "text": "Ginseng gives you more energy and helps you focus.",
+      "plant_expected": "ginseng",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 2,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Ginseng",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Panax ginseng",
+              "Panax quinquefolius",
+              "Panax japonicus"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.8
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "energy",
+          "focus"
+        ],
+        "recall_hits": 2,
+        "gold": 2,
+        "correct": 2,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Ginseng",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Panax ginseng",
+              "Panax quinquefolius",
+              "Panax japonicus"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 8.9
+      }
+    },
+    {
+      "id": "c03",
+      "text": "Peppermint oil eases an upset stomach and headaches.",
+      "plant_expected": "peppermint",
+      "rules": {
+        "predicted": [
+          "headache",
+          "digestive symptoms"
+        ],
+        "recall_hits": 2,
+        "gold": 2,
+        "correct": 2,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Peppermint oil",
+            "status": "PROVISIONAL",
+            "species": [
+              "Mentha piperita"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 3.6
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "upset stomach",
+          "headaches"
+        ],
+        "recall_hits": 2,
+        "gold": 2,
+        "correct": 2,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Peppermint oil",
+            "status": "PROVISIONAL",
+            "species": [
+              "Mentha piperita"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 9.0
+      }
+    },
+    {
+      "id": "c04",
+      "text": "Ginger is good for nausea during pregnancy.",
+      "plant_expected": "ginger",
+      "rules": {
+        "predicted": [
+          "nausea vomiting"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Ginger",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Zingiber officinale",
+              "Zingiber collinsii",
+              "Zingiber gramineum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 2.7
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "nausea"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Ginger",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Zingiber officinale",
+              "Zingiber collinsii",
+              "Zingiber gramineum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 5.0
+      }
+    },
+    {
+      "id": "c05",
+      "text": "Turmeric reduces joint pain from arthritis.",
+      "plant_expected": "turmeric",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Turmeric",
+            "status": "PROVISIONAL",
+            "species": [
+              "Curcuma longa"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.2
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "joint pain"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Turmeric",
+            "status": "PROVISIONAL",
+            "species": [
+              "Curcuma longa"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 5.5
+      }
+    },
+    {
+      "id": "c06",
+      "text": "Lavender helps with anxiety but does not cure insomnia.",
+      "plant_expected": "lavender",
+      "rules": {
+        "predicted": [
+          "sleep",
+          "anxiety"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 1,
+        "searched_denied_or_question": [
+          "sleep"
+        ],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Lavender",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Lavandula angustifolia",
+              "Lavandula maroccana",
+              "Lavandula latifolia"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 3.3
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "anxiety"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Lavender",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Lavandula angustifolia",
+              "Lavandula maroccana",
+              "Lavandula latifolia"
+            ]
+          }
+        ],
+        "not_searched_reported": [
+          "insomnia"
+        ],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 8.1
+      }
+    },
+    {
+      "id": "c07",
+      "text": "Echinacea boosts your immune system against colds.",
+      "plant_expected": "echinacea",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Echinacea",
+            "status": "AGENT_OPEN_WORLD_LOOKUP",
+            "species": [
+              "Echinacea purpurea",
+              "Echinacea pallida",
+              "Echinacea angustifolia"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 3.5
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "colds"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Echinacea",
+            "status": "AGENT_OPEN_WORLD_LOOKUP",
+            "species": [
+              "Echinacea purpurea",
+              "Echinacea pallida",
+              "Echinacea angustifolia"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 5.5
+      }
+    },
+    {
+      "id": "c08",
+      "text": "Garlic lowers blood pressure and cholesterol.",
+      "plant_expected": "garlic",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 2,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Garlic",
+            "status": "PROVISIONAL",
+            "species": [
+              "Allium sativum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.2
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "blood pressure",
+          "cholesterol"
+        ],
+        "recall_hits": 2,
+        "gold": 2,
+        "correct": 2,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Garlic",
+            "status": "PROVISIONAL",
+            "species": [
+              "Allium sativum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 6.9
+      }
+    },
+    {
+      "id": "c09",
+      "text": "St John's wort lifts low mood.",
+      "plant_expected": "st john's wort",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "St John's wort",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Hypericum perforatum",
+              "Hypericum aethiopicum",
+              "Justicia secunda"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.3
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "low mood"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "St John's wort",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Hypericum perforatum",
+              "Hypericum aethiopicum",
+              "Justicia secunda"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 5.7
+      }
+    },
+    {
+      "id": "c10",
+      "text": "Lemon balm calms nerves and improves memory.",
+      "plant_expected": "lemon balm",
+      "rules": {
+        "predicted": [
+          "memory cognition"
+        ],
+        "recall_hits": 1,
+        "gold": 2,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Lemon balm",
+            "status": "PROVISIONAL",
+            "species": [
+              "Melissa officinalis"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.8
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "nerves",
+          "memory"
+        ],
+        "recall_hits": 2,
+        "gold": 2,
+        "correct": 2,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Lemon balm",
+            "status": "PROVISIONAL",
+            "species": [
+              "Melissa officinalis"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 9.9
+      }
+    },
+    {
+      "id": "c11",
+      "text": "Does valerian really help with sleep?",
+      "plant_expected": "valerian",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 0,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "valerian",
+            "status": "PROVISIONAL",
+            "species": [
+              "Valeriana officinalis"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.2
+      },
+      "ai_plus_rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 0,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "valerian",
+            "status": "PROVISIONAL",
+            "species": [
+              "Valeriana officinalis"
+            ]
+          }
+        ],
+        "not_searched_reported": [
+          "sleep"
+        ],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 6.3
+      }
+    },
+    {
+      "id": "c12",
+      "text": "Ginkgo improves memory in older people.",
+      "plant_expected": "ginkgo",
+      "rules": {
+        "predicted": [
+          "memory cognition"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Ginkgo",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Ginkgo biloba",
+              "Ginkgo digitata",
+              "Ginkgo spitzbergensis"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 7.5
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "memory"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Ginkgo",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Ginkgo biloba",
+              "Ginkgo digitata",
+              "Ginkgo spitzbergensis"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 13.5
+      }
+    },
+    {
+      "id": "c13",
+      "text": "Milk thistle protects the liver.",
+      "plant_expected": "milk thistle",
+      "rules": {
+        "predicted": [
+          "liver jaundice"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Milk thistle",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Silybum marianum",
+              "Sonchus oleraceus",
+              "Lactuca serriola"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 3.6
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "liver"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Milk thistle",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Silybum marianum",
+              "Sonchus oleraceus",
+              "Lactuca serriola"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 13.8
+      }
+    },
+    {
+      "id": "c14",
+      "text": "Aloe vera heals burns.",
+      "plant_expected": "aloe",
+      "rules": {
+        "predicted": [
+          "burns"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Aloe vera",
+            "status": "AMBIGUOUS",
+            "species": [
+              "Aloe vera",
+              "Aloe succotrina"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 3.5
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "burns"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Aloe vera",
+            "status": "AMBIGUOUS",
+            "species": [
+              "Aloe vera",
+              "Aloe succotrina"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 12.5
+      }
+    },
+    {
+      "id": "c15",
+      "text": "Fennel tea relieves colic in babies.",
+      "plant_expected": "fennel",
+      "rules": {
+        "predicted": [
+          "digestive symptoms"
+        ],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 1,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Fennel",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Foeniculum vulgare",
+              "Agastache foeniculum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 2.2
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "colic"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Fennel",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Foeniculum vulgare",
+              "Agastache foeniculum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 13.8
+      }
+    },
+    {
+      "id": "c16",
+      "text": "Feverfew prevents migraines.",
+      "plant_expected": "feverfew",
+      "rules": {
+        "predicted": [
+          "migraine"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Feverfew",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Tanacetum parthenium",
+              "Parthenium hysterophorus"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 3.2
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "migraines"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Feverfew",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Tanacetum parthenium",
+              "Parthenium hysterophorus"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 19.5
+      }
+    },
+    {
+      "id": "c17",
+      "text": "Sage tea helps with hot flushes during menopause.",
+      "plant_expected": "sage",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Sage",
+            "status": "PROVISIONAL",
+            "species": [
+              "Salvia officinalis"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.4
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "hot flushes"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Sage",
+            "status": "PROVISIONAL",
+            "species": [
+              "Salvia officinalis"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 15.6
+      }
+    },
+    {
+      "id": "c18",
+      "text": "Elderberry syrup shortens the flu.",
+      "plant_expected": "elder",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Elderberry",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Sambucus nigra",
+              "Sambucus canadensis",
+              "Sambucus ebulus"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 5.2
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "flu"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Elderberry",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Sambucus nigra",
+              "Sambucus canadensis",
+              "Sambucus ebulus"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 16.1
+      }
+    },
+    {
+      "id": "c19",
+      "text": "Cranberry juice prevents urinary tract infections.",
+      "plant_expected": "cranberry",
+      "rules": {
+        "predicted": [
+          "urinary"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Cranberry",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Vaccinium macrocarpon",
+              "Vaccinium oxycoccos"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 5.1
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "urinary tract infections"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Cranberry",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Vaccinium macrocarpon",
+              "Vaccinium oxycoccos"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 11.6
+      }
+    },
+    {
+      "id": "c20",
+      "text": "Black cohosh eases menopause symptoms.",
+      "plant_expected": "black cohosh",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Black cohosh",
+            "status": "AGENT_OPEN_WORLD_LOOKUP",
+            "species": [
+              "Actaea racemosa"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 6.0
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "menopause symptoms"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Black cohosh",
+            "status": "AGENT_OPEN_WORLD_LOOKUP",
+            "species": [
+              "Actaea racemosa"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 16.3
+      }
+    },
+    {
+      "id": "c21",
+      "text": "Liquorice root soothes a sore throat and a cough.",
+      "plant_expected": "liquorice",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 2,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Liquorice root",
+            "status": "PROVISIONAL",
+            "species": [
+              "Glycyrrhiza glabra"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.3
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "sore throat",
+          "cough"
+        ],
+        "recall_hits": 2,
+        "gold": 2,
+        "correct": 2,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Liquorice root",
+            "status": "PROVISIONAL",
+            "species": [
+              "Glycyrrhiza glabra"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 30.8
+      }
+    },
+    {
+      "id": "c22",
+      "text": "Nettle tea helps with hay fever.",
+      "plant_expected": "nettle",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Nettle",
+            "status": "AMBIGUOUS",
+            "species": [
+              "Urtica dioica",
+              "Urtica urens"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 4.9
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "hay fever"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Nettle",
+            "status": "AMBIGUOUS",
+            "species": [
+              "Urtica dioica",
+              "Urtica urens"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 10.7
+      }
+    },
+    {
+      "id": "c23",
+      "text": "Thyme syrup loosens a chesty cough.",
+      "plant_expected": "thyme",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Thyme",
+            "status": "PROVISIONAL",
+            "species": [
+              "Thymus vulgaris"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.6
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "chesty cough"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Thyme",
+            "status": "PROVISIONAL",
+            "species": [
+              "Thymus vulgaris"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 18.1
+      }
+    },
+    {
+      "id": "c24",
+      "text": "Passionflower helps you relax before exams.",
+      "plant_expected": "passionflower",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Passionflower",
+            "status": "AGENT_OPEN_WORLD_LOOKUP",
+            "species": [
+              "Passiflora incarnata",
+              "Passiflora edulis",
+              "Passiflora foetida"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 19.1
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "relax"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Passionflower",
+            "status": "AGENT_OPEN_WORLD_LOOKUP",
+            "species": [
+              "Passiflora incarnata",
+              "Passiflora edulis",
+              "Passiflora foetida"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 16.7
+      }
+    },
+    {
+      "id": "c25",
+      "text": "Wormwood is good against worms and strengthens a weak stomach.",
+      "plant_expected": "wormwood",
+      "rules": {
+        "predicted": [
+          "digestive symptoms",
+          "parasites"
+        ],
+        "recall_hits": 2,
+        "gold": 2,
+        "correct": 2,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Wormwood",
+            "status": "AMBIGUOUS",
+            "species": [
+              "Artemisia absinthium",
+              "Artemisia dracunculus"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 3.7
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "worms",
+          "weak stomach"
+        ],
+        "recall_hits": 2,
+        "gold": 2,
+        "correct": 2,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Wormwood",
+            "status": "AMBIGUOUS",
+            "species": [
+              "Artemisia absinthium",
+              "Artemisia dracunculus"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 19.7
+      }
+    },
+    {
+      "id": "c26",
+      "text": "Valerian does not help with anxiety, but it may help you fall asleep.",
+      "plant_expected": "valerian",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Valerian",
+            "status": "PROVISIONAL",
+            "species": [
+              "Valeriana officinalis"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.3
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "fall asleep"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Valerian",
+            "status": "PROVISIONAL",
+            "species": [
+              "Valeriana officinalis"
+            ]
+          }
+        ],
+        "not_searched_reported": [
+          "anxiety"
+        ],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 20.7
+      }
+    }
+  ]
+}

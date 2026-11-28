@@ -1,0 +1,1473 @@
+{
+  "created_at": "2026-11-04T19:14:47.557591+00:00",
+  "tier": "EUROPEAN_REGULATOR_COMMITTEE_READ_BY_RULE",
+  "scope": "Well-established use needs clinical evidence; traditional use does not exclude benefit. Labels were read from EU herbal monographs by rule, and no project annotator touched them.",
+  "pairs": 158,
+  "well_established": 12,
+  "traditional": 146,
+  "auc": 0.559,
+  "auc_95_interval": [
+    0.41,
+    0.696
+  ],
+  "well_established_read_as_favourable": 0.0,
+  "well_established_human_study_found": 0.667,
+  "well_established_states": {
+    "HUMAN_NO_BENEFIT_REPORTED": 1,
+    "HUMAN_FINDINGS_MIXED": 3,
+    "HUMAN_STUDIED_RESULT_UNCLEAR": 4,
+    "SPECIES_NAMED_NO_TESTED_RESULT": 3,
+    "COMMON_NAME_ONLY": 1
+  },
+  "traditional_read_as_favourable": 0.082,
+  "traditional_human_study_found": 0.411,
+  "traditional_states": {
+    "SPECIES_NAMED_NO_TESTED_RESULT": 52,
+    "HUMAN_STUDIED_RESULT_UNCLEAR": 21,
+    "HUMAN_FINDINGS_EARLY": 12,
+    "HUMAN_FINDINGS_MIXED": 13,
+    "HUMAN_FINDINGS_FAVOURABLE": 12,
+    "PRECLINICAL_ONLY": 11,
+    "COMMON_NAME_ONLY": 18,
+    "NO_STUDY_RETRIEVED": 5,
+    "HUMAN_NO_BENEFIT_REPORTED": 2
+  },
+  "first_blind_run": {
+    "pairs": 163,
+    "well_established": 15,
+    "traditional": 148,
+    "auc": 0.599,
+    "auc_95_interval": [
+      0.464,
+      0.736
+    ],
+    "well_established_human_study_found": 0.6,
+    "traditional_human_study_found": 0.378,
+    "note": "Before the topic reading was corrected and drug names were added."
+  },
+  "code_fingerprint": "d8d8b4104cf6bf6db767f0fd09609eda5b238fc2281fd2a2f132152ca7464495",
+  "rows": [
+    {
+      "taxon": "Salvia rosmarinus",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Rosmarini folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Salvia rosmarinus",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Rosmarini folium",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 2,
+      "score": 1
+    },
+    {
+      "taxon": "Juniperus communis",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Juniperi galbulus (pseudo-fructus)",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 1,
+      "score": 2
+    },
+    {
+      "taxon": "Juniperus communis",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Juniperi galbulus (pseudo-fructus)",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Serenoa repens",
+      "topic": "urinary",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Sabalis serrulatae fructus",
+      "state": "HUMAN_NO_BENEFIT_REPORTED",
+      "human_studies": 14,
+      "score": 0
+    },
+    {
+      "taxon": "Zingiber officinale",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Zingiberis rhizoma",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 5,
+      "score": 2
+    },
+    {
+      "taxon": "Zingiber officinale",
+      "topic": "nausea_vomiting",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Zingiberis rhizoma",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 15,
+      "score": 2
+    },
+    {
+      "taxon": "Zingiber officinale",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Zingiberis rhizoma",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 10,
+      "score": 3
+    },
+    {
+      "taxon": "Zingiber officinale",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Zingiberis rhizoma",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 5,
+      "score": 2
+    },
+    {
+      "taxon": "Curcuma longa",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Curcumae longae rhizoma",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 7,
+      "score": 3
+    },
+    {
+      "taxon": "Aloe vera",
+      "topic": "constipation",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Aloes folii succus siccatus",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Allium sativum",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Allii sativi bulbus",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 5,
+      "score": 2
+    },
+    {
+      "taxon": "Passiflora incarnata",
+      "topic": "anxiety",
+      "class": "TRADITIONAL",
+      "substance": "Passiflorae herba",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 7,
+      "score": 3
+    },
+    {
+      "taxon": "Passiflora incarnata",
+      "topic": "sleep",
+      "class": "TRADITIONAL",
+      "substance": "Passiflorae herba",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 3,
+      "score": 2
+    },
+    {
+      "taxon": "Cucurbita pepo",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Cucurbitae semen",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 5,
+      "score": 1
+    },
+    {
+      "taxon": "Vaccinium myrtillus",
+      "topic": "diarrhoea",
+      "class": "TRADITIONAL",
+      "substance": "Myrtilli fructus siccus",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Vaccinium myrtillus",
+      "topic": "oral_throat_care",
+      "class": "TRADITIONAL",
+      "substance": "Myrtilli fructus siccus",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Vaccinium macrocarpon",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Vaccinii macrocarpi fructus",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 7,
+      "score": 2
+    },
+    {
+      "taxon": "Eschscholzia californica",
+      "topic": "anxiety",
+      "class": "TRADITIONAL",
+      "substance": "Eschscholziae herba",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Rheum palmatum",
+      "topic": "constipation",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Rhei radix",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 2,
+      "score": 1
+    },
+    {
+      "taxon": "Rheum officinale",
+      "topic": "constipation",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Rhei radix",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 2,
+      "score": 1
+    },
+    {
+      "taxon": "Origanum majorana",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Origani majoranae herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Origanum majorana",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Origani majoranae herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Marrubium vulgare",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Marrubii herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Lavandula angustifolia",
+      "topic": "anxiety",
+      "class": "TRADITIONAL",
+      "substance": "Lavandulae flos",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 20,
+      "score": 2
+    },
+    {
+      "taxon": "Lavandula angustifolia",
+      "topic": "sleep",
+      "class": "TRADITIONAL",
+      "substance": "Lavandulae flos",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 14,
+      "score": 3
+    },
+    {
+      "taxon": "Solanum dulcamara",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Solani dulcamarae stipites",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Capsicum annuum",
+      "topic": "pain",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Capsici fructus",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Senna alexandrina",
+      "topic": "constipation",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Sennae fructus",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Glycyrrhiza glabra",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Liquiritiae radix",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 3,
+      "score": 2
+    },
+    {
+      "taxon": "Glycyrrhiza inflata",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Liquiritiae radix",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Ononis spinosa",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Ononidis radix",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Rhodiola rosea",
+      "topic": "anxiety",
+      "class": "TRADITIONAL",
+      "substance": "Rhodiolae roseae rhizoma et radix",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 4,
+      "score": 3
+    },
+    {
+      "taxon": "Rubus idaeus",
+      "topic": "diarrhoea",
+      "class": "TRADITIONAL",
+      "substance": "Rubi idaei folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Rubus idaeus",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Rubi idaei folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Rubus idaeus",
+      "topic": "oral_throat_care",
+      "class": "TRADITIONAL",
+      "substance": "Rubi idaei folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Agrimonia eupatoria",
+      "topic": "diarrhoea",
+      "class": "TRADITIONAL",
+      "substance": "Agrimoniae herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Agrimonia eupatoria",
+      "topic": "oral_throat_care",
+      "class": "TRADITIONAL",
+      "substance": "Agrimoniae herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Agrimonia eupatoria",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Agrimoniae herba",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Agrimonia eupatoria",
+      "topic": "wounds",
+      "class": "TRADITIONAL",
+      "substance": "Agrimoniae herba",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Rosa centifolia",
+      "topic": "oral_throat_care",
+      "class": "TRADITIONAL",
+      "substance": "Rosae flos",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Rosa centifolia",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Rosae flos",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Rosa gallica",
+      "topic": "oral_throat_care",
+      "class": "TRADITIONAL",
+      "substance": "Rosae flos",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Rosa gallica",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Rosae flos",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Prunus avium",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Prunus avium peduncle",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Prunus cerasus",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Prunus avium peduncle",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 1,
+      "score": 2
+    },
+    {
+      "taxon": "Fragaria vesca",
+      "topic": "diarrhoea",
+      "class": "TRADITIONAL",
+      "substance": "Fragariae folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Fragaria vesca",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Fragariae folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Fragaria ananassa",
+      "topic": "diarrhoea",
+      "class": "TRADITIONAL",
+      "substance": "Fragariae folium",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Fragaria ananassa",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Fragariae folium",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Cinnamomum verum",
+      "topic": "diarrhoea",
+      "class": "TRADITIONAL",
+      "substance": "Cinnamomi cortex",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Cinnamomum verum",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Cinnamomi corticis aetheroleum",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 2,
+      "score": 2
+    },
+    {
+      "taxon": "Centella asiatica",
+      "topic": "wounds",
+      "class": "TRADITIONAL",
+      "substance": "Centellae asiaticae herba",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 7,
+      "score": 3
+    },
+    {
+      "taxon": "Carum carvi",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Carvi fructus",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 10,
+      "score": 1
+    },
+    {
+      "taxon": "Foeniculum vulgare",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Foeniculi amari fructus",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 2,
+      "score": 2
+    },
+    {
+      "taxon": "Foeniculum vulgare",
+      "topic": "menstrual",
+      "class": "TRADITIONAL",
+      "substance": "Foeniculi amari fructus",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 10,
+      "score": 3
+    },
+    {
+      "taxon": "Sisymbrium officinale",
+      "topic": "oral_throat_care",
+      "class": "TRADITIONAL",
+      "substance": "Sisymbrii officinalis herba",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Juglans regia",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Juglandis folium",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Helichrysum arenarium",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Helichrysi flos",
+      "state": "NO_STUDY_RETRIEVED",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Silybum marianum",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Silybi mariani fructus",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Silybum marianum",
+      "topic": "liver_jaundice",
+      "class": "TRADITIONAL",
+      "substance": "Silybi mariani fructus",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 10,
+      "score": 2
+    },
+    {
+      "taxon": "Grindelia squarrosa",
+      "topic": "cough",
+      "class": "TRADITIONAL",
+      "substance": "Grindeliae herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Grindelia squarrosa",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Grindeliae herba",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Grindelia hirsutula",
+      "topic": "cough",
+      "class": "TRADITIONAL",
+      "substance": "Grindeliae herba",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Grindelia hirsutula",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Grindeliae herba",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Tilia europaea",
+      "topic": "anxiety",
+      "class": "TRADITIONAL",
+      "substance": "Tiliae flos",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Tilia europaea",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Tiliae flos",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Tilia cordata",
+      "topic": "anxiety",
+      "class": "TRADITIONAL",
+      "substance": "Tiliae flos",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Tilia cordata",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Tiliae flos",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Tilia platyphyllos",
+      "topic": "anxiety",
+      "class": "TRADITIONAL",
+      "substance": "Tiliae flos",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Tilia platyphyllos",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Tiliae flos",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Hamamelis virginiana",
+      "topic": "haemorrhoids",
+      "class": "TRADITIONAL",
+      "substance": "Hamamelidis cortex",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Hamamelis virginiana",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Hamamelidis cortex",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Fraxinus excelsior",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Fraxini folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Fraxinus excelsior",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Fraxini folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Eucalyptus globulus",
+      "topic": "cough",
+      "class": "TRADITIONAL",
+      "substance": "Eucalypti aetheroleum",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Eucalyptus globulus",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Eucalypti aetheroleum",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Eucalyptus globulus",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Eucalypti aetheroleum",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Epilobium parviflorum",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Epilobii herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Hypericum perforatum",
+      "topic": "burns",
+      "class": "TRADITIONAL",
+      "substance": "Hyperici herba",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Hypericum perforatum",
+      "topic": "depression",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Hyperici herba",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 14,
+      "score": 2
+    },
+    {
+      "taxon": "Hypericum perforatum",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Hyperici herba",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 5,
+      "score": 2
+    },
+    {
+      "taxon": "Hypericum perforatum",
+      "topic": "sleep",
+      "class": "TRADITIONAL",
+      "substance": "Hyperici herba",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 2,
+      "score": 2
+    },
+    {
+      "taxon": "Hypericum perforatum",
+      "topic": "wounds",
+      "class": "TRADITIONAL",
+      "substance": "Hyperici herba",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 4,
+      "score": 2
+    },
+    {
+      "taxon": "Aesculus hippocastanum",
+      "topic": "haemorrhoids",
+      "class": "TRADITIONAL",
+      "substance": "Hippocastani cortex",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Aesculus hippocastanum",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Hippocastani cortex",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Harpagophytum zeyheri",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Harpagophyti radix",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Harpagophytum zeyheri",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Harpagophyti radix",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Harpagophytum procumbens",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Harpagophyti radix",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Harpagophytum procumbens",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Harpagophyti radix",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 7,
+      "score": 3
+    },
+    {
+      "taxon": "Origanum dictamnus",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Origani dictamni herba",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Origanum dictamnus",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Origani dictamni herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Curcuma xanthorrhiza",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Curcumae xanthorrhizae rhizoma",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Elymus repens",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Agropyri repentis rhizoma",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Viola arvensis",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Violae herba cum flore",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Viola tricolor",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Violae herba cum flore",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 1,
+      "score": 2
+    },
+    {
+      "taxon": "Betula pendula",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Betulae folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Fumaria officinalis",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Fumariae herba",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 2,
+      "score": 1
+    },
+    {
+      "taxon": "Thymus vulgaris",
+      "topic": "cough",
+      "class": "TRADITIONAL",
+      "substance": "Thymi herba",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 6,
+      "score": 2
+    },
+    {
+      "taxon": "Thymus vulgaris",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Thymi herba",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 11,
+      "score": 3
+    },
+    {
+      "taxon": "Menyanthes trifoliata",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Menyanthidis trifoliatae folium",
+      "state": "NO_STUDY_RETRIEVED",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Menyanthes trifoliata",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Menyanthidis trifoliatae folium",
+      "state": "NO_STUDY_RETRIEVED",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Urtica urens",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Urticae herba",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 2,
+      "score": 1
+    },
+    {
+      "taxon": "Urtica urens",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Urticae herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Urtica urens",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Urticae radix",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Levisticum officinale",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Levistici radix",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Capsella bursa-pastoris",
+      "topic": "menstrual",
+      "class": "TRADITIONAL",
+      "substance": "Bursae pastoris herba",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 1,
+      "score": 2
+    },
+    {
+      "taxon": "Cichorium intybus",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Cichorii intybi radix",
+      "state": "HUMAN_NO_BENEFIT_REPORTED",
+      "human_studies": 1,
+      "score": 0
+    },
+    {
+      "taxon": "Taraxacum officinale",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Taraxaci officinalis radix",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Taraxacum officinale",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Taraxaci officinalis radix",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Arnica montana",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Arnicae flos",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 5,
+      "score": 2
+    },
+    {
+      "taxon": "Melaleuca alternifolia",
+      "topic": "oral_throat_care",
+      "class": "TRADITIONAL",
+      "substance": "Melaleucae aetheroleum",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 10,
+      "score": 3
+    },
+    {
+      "taxon": "Melaleuca alternifolia",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Melaleucae aetheroleum",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 2,
+      "score": 3
+    },
+    {
+      "taxon": "Melaleuca alternifolia",
+      "topic": "wounds",
+      "class": "TRADITIONAL",
+      "substance": "Melaleucae aetheroleum",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 3,
+      "score": 2
+    },
+    {
+      "taxon": "Viola reichenbachiana",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Violae herba cum flore",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Aloysia citrodora",
+      "topic": "anxiety",
+      "class": "TRADITIONAL",
+      "substance": "Verbenae citriodorae folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Aloysia citrodora",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Verbenae citriodorae folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Frangula purshiana",
+      "topic": "constipation",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Rhamni purshianae cortex",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Cistus creticus",
+      "topic": "cough",
+      "class": "TRADITIONAL",
+      "substance": "Cisti cretici herba",
+      "state": "NO_STUDY_RETRIEVED",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Cistus creticus",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Cisti cretici herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Solidago virgaurea",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Solidaginis virgaureae herba",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Senna alexandrina",
+      "topic": "constipation",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Sennae fructus",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Plantago arenaria",
+      "topic": "constipation",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Psyllii semen",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Plantago afra",
+      "topic": "constipation",
+      "class": "WELL_ESTABLISHED",
+      "substance": "Psyllii semen",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 6,
+      "score": 2
+    },
+    {
+      "taxon": "Orthosiphon aristatus",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Orthosiphonis folium",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Chamaenerion angustifolium",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Epilobii herba",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Fraxinus angustifolia",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Fraxini folium",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Fraxinus angustifolia",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Fraxini folium",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Rosa damascena",
+      "topic": "oral_throat_care",
+      "class": "TRADITIONAL",
+      "substance": "Rosae flos",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Rosa damascena",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Rosae flos",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Thymus zygis",
+      "topic": "cough",
+      "class": "TRADITIONAL",
+      "substance": "Thymi herba",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 4,
+      "score": 1
+    },
+    {
+      "taxon": "Thymus zygis",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Thymi herba",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 6,
+      "score": 1
+    },
+    {
+      "taxon": "Polygonum aviculare",
+      "topic": "oral_throat_care",
+      "class": "TRADITIONAL",
+      "substance": "Polygoni avicularis herba",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 1,
+      "score": 2
+    },
+    {
+      "taxon": "Polygonum aviculare",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Polygoni avicularis herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Polygonum aviculare",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Polygoni avicularis herba",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Glycyrrhiza uralensis",
+      "topic": "digestive_symptoms",
+      "class": "TRADITIONAL",
+      "substance": "Liquiritiae radix",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Equisetum arvense",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Equiseti herba",
+      "state": "HUMAN_NO_BENEFIT_REPORTED",
+      "human_studies": 3,
+      "score": 0
+    },
+    {
+      "taxon": "Equisetum arvense",
+      "topic": "wounds",
+      "class": "TRADITIONAL",
+      "substance": "Equiseti herba",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Urtica dioica",
+      "topic": "pain",
+      "class": "TRADITIONAL",
+      "substance": "Urticae herba",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 3,
+      "score": 2
+    },
+    {
+      "taxon": "Urtica dioica",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Urticae herba",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Urtica dioica",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Urticae radix",
+      "state": "HUMAN_FINDINGS_MIXED",
+      "human_studies": 7,
+      "score": 2
+    },
+    {
+      "taxon": "Plantago lanceolata",
+      "topic": "cough",
+      "class": "TRADITIONAL",
+      "substance": "Plantaginis lanceolatae folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Plantago lanceolata",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Plantaginis lanceolatae folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Plantago lanceolata",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Plantaginis lanceolatae folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Fragaria moschata",
+      "topic": "diarrhoea",
+      "class": "TRADITIONAL",
+      "substance": "Fragariae folium",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Fragaria moschata",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Fragariae folium",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Matricaria chamomilla",
+      "topic": "burns",
+      "class": "TRADITIONAL",
+      "substance": "Matricariae flos",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Matricaria chamomilla",
+      "topic": "oral_throat_care",
+      "class": "TRADITIONAL",
+      "substance": "Matricariae flos",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 2,
+      "score": 2
+    },
+    {
+      "taxon": "Matricaria chamomilla",
+      "topic": "respiratory",
+      "class": "TRADITIONAL",
+      "substance": "Matricariae flos",
+      "state": "HUMAN_FINDINGS_EARLY",
+      "human_studies": 1,
+      "score": 2
+    },
+    {
+      "taxon": "Matricaria chamomilla",
+      "topic": "skin",
+      "class": "TRADITIONAL",
+      "substance": "Matricariae aetheroleum",
+      "state": "HUMAN_STUDIED_RESULT_UNCLEAR",
+      "human_studies": 1,
+      "score": 1
+    },
+    {
+      "taxon": "Matricaria chamomilla",
+      "topic": "wounds",
+      "class": "TRADITIONAL",
+      "substance": "Matricariae flos",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Fragaria viridis",
+      "topic": "diarrhoea",
+      "class": "TRADITIONAL",
+      "substance": "Fragariae folium",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Fragaria viridis",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Fragariae folium",
+      "state": "COMMON_NAME_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Betula pubescens",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Betulae folium",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Crataegus monogyna",
+      "topic": "anxiety",
+      "class": "TRADITIONAL",
+      "substance": "Crataegi folium cum flore",
+      "state": "SPECIES_NAMED_NO_TESTED_RESULT",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Crataegus monogyna",
+      "topic": "heart",
+      "class": "TRADITIONAL",
+      "substance": "Crataegi folium cum flore",
+      "state": "HUMAN_FINDINGS_FAVOURABLE",
+      "human_studies": 8,
+      "score": 3
+    },
+    {
+      "taxon": "Crataegus monogyna",
+      "topic": "sleep",
+      "class": "TRADITIONAL",
+      "substance": "Crataegi folium cum flore",
+      "state": "PRECLINICAL_ONLY",
+      "human_studies": 0,
+      "score": 0
+    },
+    {
+      "taxon": "Pilosella officinarum",
+      "topic": "urinary",
+      "class": "TRADITIONAL",
+      "substance": "Pilosellae herba cum radice",
+      "state": "NO_STUDY_RETRIEVED",
+      "human_studies": 0,
+      "score": 0
+    }
+  ]
+}

@@ -1,0 +1,1533 @@
+{
+  "created_at": "2026-11-04T19:14:16.583969+00:00",
+  "snapshot_sha256": "bd5418df7b46c0f9e37fcb57f1b8fddb1938b469d3b616c453bf1e3c7847786c",
+  "code_fingerprint": "d8d8b4104cf6bf6db767f0fd09609eda5b238fc2281fd2a2f132152ca7464495",
+  "scope": "Self-measured on this repository. Transfer references are author-asserted, and the external panel is AI-written; neither is expert gold.",
+  "coverage": {
+    "chapters": {
+      "total": 204,
+      "with_evidence": 189,
+      "subject_resolved": 199,
+      "subject_has_papers": 181,
+      "subject_has_human_study": 93,
+      "leading_plant_has_human_study": 84,
+      "leading_plant_has_stated_human_result": 66
+    },
+    "heading_status": {
+      "PROVISIONAL": 67,
+      "AMBIGUOUS": 147,
+      "OPEN_WORLD_AMBIGUOUS": 7,
+      "GENUS_ONLY": 4,
+      "UNRESOLVED": 4,
+      "RESOLVED_MODERN_NAME": 13
+    },
+    "papers_in_snapshot": 8932,
+    "papers_reachable_from_chapters": 1867,
+    "relations": {
+      "INSUFFICIENT": 5046,
+      "CONTRADICTS": 2,
+      "SUPPORTS": 39,
+      "MIXED": 4,
+      "IRRELEVANT": 76
+    },
+    "research_states": {
+      "HUMAN_FINDINGS_FAVOURABLE": 39,
+      "HUMAN_FINDINGS_EARLY": 101,
+      "HUMAN_NO_BENEFIT_REPORTED": 14,
+      "HUMAN_STUDIED_RESULT_UNCLEAR": 128,
+      "SPECIES_NAMED_NO_TESTED_RESULT": 779,
+      "COMMON_NAME_ONLY": 840,
+      "HUMAN_FINDINGS_MIXED": 47,
+      "PRECLINICAL_ONLY": 98
+    },
+    "statement_roles": {
+      "THERAPEUTIC_USE_RECORDED": 1622,
+      "CONTEXT_ONLY_OR_UNCLEAR": 395,
+      "ADVERSE_EFFECT_RECORDED": 70
+    },
+    "statement_scopes": {
+      "SOURCE_SECTION_HEADING": 899,
+      "SENTENCE": 305,
+      "MULTI_PLANT_CLAUSE_UNCERTAIN_RELATION": 454,
+      "PARAGRAPH_CONTEXT_UNCERTAIN_RELATION": 420,
+      "PRECEDING_SENTENCE_SUBJECT": 9
+    },
+    "use_statements": 1622,
+    "names_with_several_candidates": 826,
+    "names_with_two_branches_with_papers": 191,
+    "names_where_candidates_reach_different_papers": 216,
+    "false_name_hits": {},
+    "latency_ms_median": 634.8,
+    "latency_ms_max": 10757.4
+  },
+  "identity_transfer": {
+    "baseline_gbif_vernacular": {
+      "correct": 24,
+      "wrong": 21,
+      "no_answer": 10,
+      "top1_of_all": 0.436,
+      "top1_of_answered": 0.533
+    },
+    "with_historical_lexicon": {
+      "label": "with lexicon",
+      "records": 55,
+      "genus_first": 53,
+      "correct_first": 49,
+      "correct_listed": 2,
+      "wrong": 4,
+      "genus_top1_of_all": 0.964,
+      "top1_of_all": 0.891,
+      "top1_of_answered": 0.891,
+      "listed_of_all": 0.927,
+      "rows": [
+        {
+          "id": "fernie-8",
+          "query": "BARBERRY",
+          "reference": "Berberis",
+          "candidates": [
+            "Berberis vulgaris",
+            "Berberis koreana",
+            "Berberis baluchistanica"
+          ]
+        },
+        {
+          "id": "fernie-10",
+          "query": "BASIL",
+          "reference": "Ocimum basilicum",
+          "candidates": [
+            "Ocimum basilicum",
+            "Clinopodium vulgare",
+            "Ocimum campechianum"
+          ]
+        },
+        {
+          "id": "fernie-12",
+          "query": "BLACKBERRY",
+          "reference": "Rubus fruticosus",
+          "candidates": [
+            "Rubus fruticosus",
+            "Morus nigra",
+            "Rubus ulmifolius"
+          ]
+        },
+        {
+          "id": "fernie-14",
+          "query": "BROOM",
+          "reference": "Cytisus scoparius",
+          "candidates": [
+            "Cytisus scoparius"
+          ]
+        },
+        {
+          "id": "fernie-17",
+          "query": "BUTTERCUP",
+          "reference": "Ranunculus bulbosus",
+          "candidates": [
+            "Ranunculus acris",
+            "Ranunculus repens",
+            "Ranunculus bulbosus",
+            "Narcissus pseudonarcissus"
+          ]
+        },
+        {
+          "id": "fernie-25",
+          "query": "CHERRY",
+          "reference": "Prunus",
+          "candidates": [
+            "Prunus cerasus",
+            "Prunus avium",
+            "Pseudolmedia glabrata"
+          ]
+        },
+        {
+          "id": "fernie-28",
+          "query": "CLOVER",
+          "reference": "Trifolium pratense",
+          "candidates": [
+            "Trifolium pratense",
+            "Trifolium repens"
+          ]
+        },
+        {
+          "id": "fernie-35",
+          "query": "CUMIN",
+          "reference": "Cuminum cyminum",
+          "candidates": [
+            "Cuminum cyminum"
+          ]
+        },
+        {
+          "id": "fernie-40",
+          "query": "DATE",
+          "reference": "Phoenix dactylifera",
+          "candidates": [
+            "Phoenix dactylifera"
+          ]
+        },
+        {
+          "id": "fernie-41",
+          "query": "DILL",
+          "reference": "Anethum graveolens",
+          "candidates": [
+            "Anethum graveolens"
+          ]
+        },
+        {
+          "id": "fernie-44",
+          "query": "ELECAMPANE",
+          "reference": "Enula",
+          "candidates": [
+            "Inula helenium",
+            "Duhaldea cappa"
+          ]
+        },
+        {
+          "id": "fernie-48",
+          "query": "FEVERFEW",
+          "reference": "Tanacetum parthenium",
+          "candidates": [
+            "Tanacetum parthenium",
+            "Parthenium hysterophorus"
+          ]
+        },
+        {
+          "id": "fernie-50",
+          "query": "FLAX",
+          "reference": "Linum usitatissimum",
+          "candidates": [
+            "Linum usitatissimum",
+            "Linum usitatissimum"
+          ]
+        },
+        {
+          "id": "fernie-51",
+          "query": "FOXGLOVE",
+          "reference": "Digitalis purpurea",
+          "candidates": [
+            "Digitalis purpurea"
+          ]
+        },
+        {
+          "id": "fernie-52",
+          "query": "FUMITORY",
+          "reference": "Fumaria officinalis",
+          "candidates": [
+            "Fumaria officinalis",
+            "Fumaria densiflora"
+          ]
+        },
+        {
+          "id": "fernie-53",
+          "query": "GOOSEBERRY",
+          "reference": "Ribes",
+          "candidates": [
+            "Ribes uva-crispa",
+            "Physalis angulata",
+            "Byrsonima lucida",
+            "Phyllanthus acidus"
+          ]
+        },
+        {
+          "id": "fernie-55",
+          "query": "GOOSEGRASS",
+          "reference": "Galium aparine",
+          "candidates": [
+            "Galium aparine",
+            "Eleusine indica",
+            "Acrachne racemosa",
+            "Puccinellia phryganodes"
+          ]
+        },
+        {
+          "id": "fernie-60",
+          "query": "HOP",
+          "reference": "Humulus lupulus",
+          "candidates": [
+            "Humulus lupulus"
+          ]
+        },
+        {
+          "id": "fernie-62",
+          "query": "JOHN'S WORT",
+          "reference": "Hypericum perforatum",
+          "candidates": [
+            "Hypericum perforatum",
+            "Hypericum aethiopicum",
+            "Justicia secunda"
+          ]
+        },
+        {
+          "id": "fernie-65",
+          "query": "LEMON",
+          "reference": "Citrus limon",
+          "candidates": [
+            "Citrus limon"
+          ]
+        },
+        {
+          "id": "fernie-67",
+          "query": "LETTUCE",
+          "reference": "Lactuca virosa",
+          "candidates": [
+            "Lactuca sativa",
+            "Lactuca virosa"
+          ]
+        },
+        {
+          "id": "fernie-71",
+          "query": "MARJORAM",
+          "reference": "Origanum",
+          "candidates": [
+            "Origanum majorana",
+            "Origanum vulgare"
+          ]
+        },
+        {
+          "id": "fernie-74",
+          "query": "MULBERRY",
+          "reference": "Morus nigra",
+          "candidates": [
+            "Morus nigra",
+            "Morus alba",
+            "Morus indica"
+          ]
+        },
+        {
+          "id": "fernie-75",
+          "query": "MULLEIN",
+          "reference": "Verbascum thapsus",
+          "candidates": [
+            "Verbascum thapsus",
+            "Verbascum phlomoides",
+            "Verbascum densiflorum",
+            "Verbascum ramigerum",
+            "Verbascum spurium"
+          ]
+        },
+        {
+          "id": "fernie-77",
+          "query": "MUSTARD",
+          "reference": "Sinapis arvensis",
+          "candidates": [
+            "Sinapis alba",
+            "Brassica juncea",
+            "Brassica rapa",
+            "Brassica nigra",
+            "Brassica oleracea"
+          ]
+        },
+        {
+          "id": "fernie-83",
+          "query": "PARSNIP",
+          "reference": "Pastinaca sativa",
+          "candidates": [
+            "Pastinaca sativa",
+            "Angelica archangelica"
+          ]
+        },
+        {
+          "id": "fernie-85",
+          "query": "PEACH",
+          "reference": "Prunus persica",
+          "candidates": [
+            "Prunus persica"
+          ]
+        },
+        {
+          "id": "fernie-92",
+          "query": "POPPY",
+          "reference": "Papaver rhoeas",
+          "candidates": [
+            "Papaver rhoeas",
+            "Papaver somniferum",
+            "Papaver strigosum"
+          ]
+        },
+        {
+          "id": "fernie-94",
+          "query": "PRIMROSE",
+          "reference": "Primula veris",
+          "candidates": [
+            "Primula vulgaris"
+          ]
+        },
+        {
+          "id": "fernie-95",
+          "query": "QUINCE",
+          "reference": "Cydonia",
+          "candidates": [
+            "Cydonia oblonga",
+            "Chaenomeles superba"
+          ]
+        },
+        {
+          "id": "fernie-96",
+          "query": "RADISH",
+          "reference": "Raphanus sativus",
+          "candidates": [
+            "Raphanus sativus",
+            "Raphanus raphanistrum"
+          ]
+        },
+        {
+          "id": "fernie-97",
+          "query": "RAGWORT",
+          "reference": "Senecio jacobaea",
+          "candidates": [
+            "Jacobaea vulgaris"
+          ]
+        },
+        {
+          "id": "fernie-98",
+          "query": "RASPBERRY",
+          "reference": "Rubus idaeus",
+          "candidates": [
+            "Rubus idaeus",
+            "Rubus rosifolius"
+          ]
+        },
+        {
+          "id": "fernie-101",
+          "query": "ROSEMARY",
+          "reference": "Salvia",
+          "candidates": [
+            "Salvia rosmarinus",
+            "Strumpfia maritima",
+            "Phylica polifolia"
+          ]
+        },
+        {
+          "id": "fernie-105",
+          "query": "SAVIN",
+          "reference": "Juniperus",
+          "candidates": [
+            "Juniperus sabina"
+          ]
+        },
+        {
+          "id": "fernie-110",
+          "query": "SKULLCAP",
+          "reference": "Scutellaria",
+          "candidates": [
+            "Scutellaria galericulata",
+            "Scutellaria lateriflora",
+            "Scutellaria nummulariifolia"
+          ]
+        },
+        {
+          "id": "fernie-112",
+          "query": "SOAPWORT",
+          "reference": "Saponaria officinalis",
+          "candidates": [
+            "Saponaria officinalis",
+            "Saponaria jagelii"
+          ]
+        },
+        {
+          "id": "fernie-113",
+          "query": "SOLOMON'S SEAL",
+          "reference": "Convallaria polygonatum",
+          "candidates": [
+            "Polygonatum odoratum",
+            "Polygonatum multiflorum",
+            "Polygonatum biflorum"
+          ]
+        },
+        {
+          "id": "fernie-116",
+          "query": "SPINACH",
+          "reference": "Rumex patientia",
+          "candidates": [
+            "Spinacia oleracea",
+            "Basella alba"
+          ]
+        },
+        {
+          "id": "fernie-118",
+          "query": "STITCHWORT",
+          "reference": "Rabelera holostea",
+          "candidates": [
+            "Rabelera holostea",
+            "Stellaria graminea"
+          ]
+        },
+        {
+          "id": "fernie-119",
+          "query": "STRAWBERRY",
+          "reference": "Fragaria vesca",
+          "candidates": [
+            "Fragaria vesca",
+            "Fragaria ananassa"
+          ]
+        },
+        {
+          "id": "fernie-120",
+          "query": "SUCCORY",
+          "reference": "Cichorium intybus",
+          "candidates": [
+            "Cichorium intybus"
+          ]
+        },
+        {
+          "id": "fernie-122",
+          "query": "SUNFLOWER",
+          "reference": "Helianthus annuus",
+          "candidates": [
+            "Helianthus annuus",
+            "Osteospermum spinescens",
+            "Gamochaeta stachidifolia"
+          ]
+        },
+        {
+          "id": "fernie-124",
+          "query": "TARRAGON",
+          "reference": "Artemisia dracunculus",
+          "candidates": [
+            "Artemisia dracunculus"
+          ]
+        },
+        {
+          "id": "fernie-126",
+          "query": "THYME",
+          "reference": "Thymus serpyllum",
+          "candidates": [
+            "Thymus serpyllum",
+            "Thymus pulegioides",
+            "Thymus praecox",
+            "Thymus alpestris",
+            "Thymus vulgaris"
+          ]
+        },
+        {
+          "id": "fernie-127",
+          "query": "TOADFLAX",
+          "reference": "Linaria vulgaris",
+          "candidates": [
+            "Linaria vulgaris",
+            "Chaenorhinum minus",
+            "Linaria sepium",
+            "Kickxia elatine",
+            "Nuttallanthus canadensis"
+          ]
+        },
+        {
+          "id": "fernie-128",
+          "query": "TORMENTIL",
+          "reference": "Potentilla erecta",
+          "candidates": [
+            "Potentilla erecta"
+          ]
+        },
+        {
+          "id": "fernie-129",
+          "query": "TURNIP",
+          "reference": "Brassica rapa",
+          "candidates": [
+            "Brassica rapa"
+          ]
+        },
+        {
+          "id": "fernie-133",
+          "query": "VINE",
+          "reference": "Vitis vinifera",
+          "candidates": [
+            "Vitis vinifera"
+          ]
+        },
+        {
+          "id": "fernie-134",
+          "query": "VIOLET",
+          "reference": "Viola tricolor",
+          "candidates": [
+            "Viola tricolor",
+            "Viola odorata",
+            "Viola sororia"
+          ]
+        },
+        {
+          "id": "fernie-136",
+          "query": "WALLFLOWER",
+          "reference": "Erysimum cheiri",
+          "candidates": [
+            "Erysimum cheiri"
+          ]
+        },
+        {
+          "id": "fernie-139",
+          "query": "WOODRUFF",
+          "reference": "Galium odoratum",
+          "candidates": [
+            "Galium odoratum"
+          ]
+        },
+        {
+          "id": "fernie-140",
+          "query": "WORMWOOD",
+          "reference": "Artemisia absinthium",
+          "candidates": [
+            "Artemisia absinthium",
+            "Artemisia dracunculus"
+          ]
+        },
+        {
+          "id": "fernie-141",
+          "query": "WOUNDWORT",
+          "reference": "Stachys sylvatica",
+          "candidates": [
+            "Stachys sylvatica",
+            "Stachys palustris",
+            "Prunella vulgaris",
+            "Anthyllis vulneraria",
+            "Stachys pilosa"
+          ]
+        },
+        {
+          "id": "fernie-142",
+          "query": "YARROW",
+          "reference": "Achillea millefolium",
+          "candidates": [
+            "Achillea millefolium"
+          ]
+        }
+      ]
+    },
+    "without_historical_lexicon": {
+      "label": "without lexicon",
+      "records": 55,
+      "genus_first": 49,
+      "correct_first": 44,
+      "wrong": 10,
+      "no_answer": 1,
+      "genus_top1_of_all": 0.891,
+      "top1_of_all": 0.8,
+      "top1_of_answered": 0.815,
+      "listed_of_all": 0.8,
+      "rows": [
+        {
+          "id": "fernie-8",
+          "query": "BARBERRY",
+          "reference": "Berberis",
+          "candidates": [
+            "Berberis vulgaris",
+            "Berberis koreana",
+            "Berberis baluchistanica"
+          ]
+        },
+        {
+          "id": "fernie-10",
+          "query": "BASIL",
+          "reference": "Ocimum basilicum",
+          "candidates": [
+            "Ocimum basilicum",
+            "Ocimum campechianum"
+          ]
+        },
+        {
+          "id": "fernie-12",
+          "query": "BLACKBERRY",
+          "reference": "Rubus fruticosus",
+          "candidates": [
+            "Rubus fruticosus",
+            "Morus nigra"
+          ]
+        },
+        {
+          "id": "fernie-14",
+          "query": "BROOM",
+          "reference": "Cytisus scoparius",
+          "candidates": [
+            "Cytisus scoparius"
+          ]
+        },
+        {
+          "id": "fernie-17",
+          "query": "BUTTERCUP",
+          "reference": "Ranunculus bulbosus",
+          "candidates": [
+            "Narcissus pseudonarcissus"
+          ]
+        },
+        {
+          "id": "fernie-25",
+          "query": "CHERRY",
+          "reference": "Prunus",
+          "candidates": [
+            "Pseudolmedia glabrata"
+          ]
+        },
+        {
+          "id": "fernie-28",
+          "query": "CLOVER",
+          "reference": "Trifolium pratense",
+          "candidates": [
+            "Syzygium aromaticum"
+          ]
+        },
+        {
+          "id": "fernie-35",
+          "query": "CUMIN",
+          "reference": "Cuminum cyminum",
+          "candidates": [
+            "Cuminum cyminum"
+          ]
+        },
+        {
+          "id": "fernie-40",
+          "query": "DATE",
+          "reference": "Phoenix dactylifera",
+          "candidates": [
+            "Phoenix dactylifera"
+          ]
+        },
+        {
+          "id": "fernie-41",
+          "query": "DILL",
+          "reference": "Anethum graveolens",
+          "candidates": [
+            "Anethum graveolens"
+          ]
+        },
+        {
+          "id": "fernie-44",
+          "query": "ELECAMPANE",
+          "reference": "Enula",
+          "candidates": [
+            "Inula helenium",
+            "Duhaldea cappa"
+          ]
+        },
+        {
+          "id": "fernie-48",
+          "query": "FEVERFEW",
+          "reference": "Tanacetum parthenium",
+          "candidates": [
+            "Tanacetum parthenium",
+            "Parthenium hysterophorus"
+          ]
+        },
+        {
+          "id": "fernie-50",
+          "query": "FLAX",
+          "reference": "Linum usitatissimum",
+          "candidates": [
+            "Linum usitatissimum",
+            "Linum usitatissimum"
+          ]
+        },
+        {
+          "id": "fernie-51",
+          "query": "FOXGLOVE",
+          "reference": "Digitalis purpurea",
+          "candidates": [
+            "Digitalis purpurea"
+          ]
+        },
+        {
+          "id": "fernie-52",
+          "query": "FUMITORY",
+          "reference": "Fumaria officinalis",
+          "candidates": [
+            "Fumaria officinalis",
+            "Fumaria densiflora"
+          ]
+        },
+        {
+          "id": "fernie-53",
+          "query": "GOOSEBERRY",
+          "reference": "Ribes",
+          "candidates": [
+            "Ribes uva-crispa",
+            "Physalis angulata",
+            "Byrsonima lucida",
+            "Phyllanthus acidus"
+          ]
+        },
+        {
+          "id": "fernie-55",
+          "query": "GOOSEGRASS",
+          "reference": "Galium aparine",
+          "candidates": [
+            "Galium aparine",
+            "Eleusine indica",
+            "Acrachne racemosa",
+            "Puccinellia phryganodes"
+          ]
+        },
+        {
+          "id": "fernie-60",
+          "query": "HOP",
+          "reference": "Humulus lupulus",
+          "candidates": [
+            "Humulus lupulus"
+          ]
+        },
+        {
+          "id": "fernie-62",
+          "query": "JOHN'S WORT",
+          "reference": "Hypericum perforatum",
+          "candidates": [
+            "Hypericum perforatum",
+            "Hypericum aethiopicum",
+            "Justicia secunda"
+          ]
+        },
+        {
+          "id": "fernie-65",
+          "query": "LEMON",
+          "reference": "Citrus limon",
+          "candidates": [
+            "Citrus limon"
+          ]
+        },
+        {
+          "id": "fernie-67",
+          "query": "LETTUCE",
+          "reference": "Lactuca virosa",
+          "candidates": [
+            "Lactuca sativa"
+          ]
+        },
+        {
+          "id": "fernie-71",
+          "query": "MARJORAM",
+          "reference": "Origanum",
+          "candidates": [
+            "Origanum majorana"
+          ]
+        },
+        {
+          "id": "fernie-74",
+          "query": "MULBERRY",
+          "reference": "Morus nigra",
+          "candidates": [
+            "Morus nigra",
+            "Morus alba",
+            "Morus indica"
+          ]
+        },
+        {
+          "id": "fernie-75",
+          "query": "MULLEIN",
+          "reference": "Verbascum thapsus",
+          "candidates": [
+            "Verbascum thapsus",
+            "Verbascum phlomoides",
+            "Verbascum densiflorum",
+            "Verbascum ramigerum",
+            "Verbascum spurium"
+          ]
+        },
+        {
+          "id": "fernie-77",
+          "query": "MUSTARD",
+          "reference": "Sinapis arvensis",
+          "candidates": [
+            "Brassica rapa",
+            "Brassica nigra",
+            "Brassica juncea",
+            "Brassica oleracea",
+            "Brassica cretica"
+          ]
+        },
+        {
+          "id": "fernie-83",
+          "query": "PARSNIP",
+          "reference": "Pastinaca sativa",
+          "candidates": [
+            "Pastinaca sativa",
+            "Angelica archangelica"
+          ]
+        },
+        {
+          "id": "fernie-85",
+          "query": "PEACH",
+          "reference": "Prunus persica",
+          "candidates": [
+            "Prunus persica"
+          ]
+        },
+        {
+          "id": "fernie-92",
+          "query": "POPPY",
+          "reference": "Papaver rhoeas",
+          "candidates": [
+            "Papaver strigosum"
+          ]
+        },
+        {
+          "id": "fernie-94",
+          "query": "PRIMROSE",
+          "reference": "Primula veris",
+          "candidates": [
+            "Primula vulgaris"
+          ]
+        },
+        {
+          "id": "fernie-95",
+          "query": "QUINCE",
+          "reference": "Cydonia",
+          "candidates": [
+            "Cydonia oblonga",
+            "Chaenomeles superba"
+          ]
+        },
+        {
+          "id": "fernie-96",
+          "query": "RADISH",
+          "reference": "Raphanus sativus",
+          "candidates": [
+            "Raphanus sativus",
+            "Raphanus raphanistrum"
+          ]
+        },
+        {
+          "id": "fernie-97",
+          "query": "RAGWORT",
+          "reference": "Senecio jacobaea",
+          "candidates": [
+            "Jacobaea vulgaris"
+          ]
+        },
+        {
+          "id": "fernie-98",
+          "query": "RASPBERRY",
+          "reference": "Rubus idaeus",
+          "candidates": [
+            "Rubus idaeus",
+            "Rubus rosifolius"
+          ]
+        },
+        {
+          "id": "fernie-101",
+          "query": "ROSEMARY",
+          "reference": "Salvia",
+          "candidates": [
+            "Salvia rosmarinus",
+            "Strumpfia maritima",
+            "Phylica polifolia"
+          ]
+        },
+        {
+          "id": "fernie-105",
+          "query": "SAVIN",
+          "reference": "Juniperus",
+          "candidates": [
+            "Juniperus sabina"
+          ]
+        },
+        {
+          "id": "fernie-110",
+          "query": "SKULLCAP",
+          "reference": "Scutellaria",
+          "candidates": [
+            "Scutellaria galericulata",
+            "Scutellaria nummulariifolia"
+          ]
+        },
+        {
+          "id": "fernie-112",
+          "query": "SOAPWORT",
+          "reference": "Saponaria officinalis",
+          "candidates": [
+            "Saponaria officinalis",
+            "Saponaria jagelii"
+          ]
+        },
+        {
+          "id": "fernie-113",
+          "query": "SOLOMON'S SEAL",
+          "reference": "Convallaria polygonatum",
+          "candidates": [
+            "Polygonatum odoratum",
+            "Polygonatum multiflorum",
+            "Polygonatum biflorum"
+          ]
+        },
+        {
+          "id": "fernie-116",
+          "query": "SPINACH",
+          "reference": "Rumex patientia",
+          "candidates": [
+            "Spinacia oleracea",
+            "Basella alba"
+          ]
+        },
+        {
+          "id": "fernie-118",
+          "query": "STITCHWORT",
+          "reference": "Rabelera holostea",
+          "candidates": []
+        },
+        {
+          "id": "fernie-119",
+          "query": "STRAWBERRY",
+          "reference": "Fragaria vesca",
+          "candidates": [
+            "Fragaria ananassa"
+          ]
+        },
+        {
+          "id": "fernie-120",
+          "query": "SUCCORY",
+          "reference": "Cichorium intybus",
+          "candidates": [
+            "Cichorium intybus"
+          ]
+        },
+        {
+          "id": "fernie-122",
+          "query": "SUNFLOWER",
+          "reference": "Helianthus annuus",
+          "candidates": [
+            "Helianthus annuus",
+            "Osteospermum spinescens",
+            "Gamochaeta stachidifolia"
+          ]
+        },
+        {
+          "id": "fernie-124",
+          "query": "TARRAGON",
+          "reference": "Artemisia dracunculus",
+          "candidates": [
+            "Artemisia dracunculus"
+          ]
+        },
+        {
+          "id": "fernie-126",
+          "query": "THYME",
+          "reference": "Thymus serpyllum",
+          "candidates": [
+            "Thymus serpyllum",
+            "Thymus pulegioides",
+            "Thymus praecox",
+            "Thymus alpestris",
+            "Thymus vulgaris"
+          ]
+        },
+        {
+          "id": "fernie-127",
+          "query": "TOADFLAX",
+          "reference": "Linaria vulgaris",
+          "candidates": [
+            "Linaria vulgaris",
+            "Chaenorhinum minus",
+            "Linaria sepium",
+            "Kickxia elatine",
+            "Nuttallanthus canadensis"
+          ]
+        },
+        {
+          "id": "fernie-128",
+          "query": "TORMENTIL",
+          "reference": "Potentilla erecta",
+          "candidates": [
+            "Potentilla erecta"
+          ]
+        },
+        {
+          "id": "fernie-129",
+          "query": "TURNIP",
+          "reference": "Brassica rapa",
+          "candidates": [
+            "Brassica rapa"
+          ]
+        },
+        {
+          "id": "fernie-133",
+          "query": "VINE",
+          "reference": "Vitis vinifera",
+          "candidates": [
+            "Vitis vinifera"
+          ]
+        },
+        {
+          "id": "fernie-134",
+          "query": "VIOLET",
+          "reference": "Viola tricolor",
+          "candidates": [
+            "Viola tricolor",
+            "Viola sororia"
+          ]
+        },
+        {
+          "id": "fernie-136",
+          "query": "WALLFLOWER",
+          "reference": "Erysimum cheiri",
+          "candidates": [
+            "Erysimum cheiri"
+          ]
+        },
+        {
+          "id": "fernie-139",
+          "query": "WOODRUFF",
+          "reference": "Galium odoratum",
+          "candidates": [
+            "Galium odoratum"
+          ]
+        },
+        {
+          "id": "fernie-140",
+          "query": "WORMWOOD",
+          "reference": "Artemisia absinthium",
+          "candidates": [
+            "Artemisia absinthium",
+            "Artemisia dracunculus"
+          ]
+        },
+        {
+          "id": "fernie-141",
+          "query": "WOUNDWORT",
+          "reference": "Stachys sylvatica",
+          "candidates": [
+            "Stachys sylvatica",
+            "Stachys palustris",
+            "Prunella vulgaris",
+            "Anthyllis vulneraria",
+            "Stachys pilosa"
+          ]
+        },
+        {
+          "id": "fernie-142",
+          "query": "YARROW",
+          "reference": "Achillea millefolium",
+          "candidates": [
+            "Achillea millefolium"
+          ]
+        }
+      ]
+    }
+  },
+  "external_texts": {
+    "tier": "AI_WRITTEN_DEVELOPMENT_PANEL",
+    "passages": 14,
+    "plants_expected": 53,
+    "plants_found": 53,
+    "recall": 1.0,
+    "passages_with_statements": 14,
+    "passages_with_publications": 14,
+    "rows": [
+      {
+        "id": "ethnobotany-italy",
+        "kind": "ethnobotanical study",
+        "language": "en",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [],
+        "statements": 3,
+        "publications": 12,
+        "on_demand": 5
+      },
+      {
+        "id": "ethnobotany-kosovo",
+        "kind": "ethnobotanical study",
+        "language": "en",
+        "expected": 5,
+        "found": 5,
+        "missed": [],
+        "unexpected": [
+          "Gentianella incurva"
+        ],
+        "statements": 3,
+        "publications": 18,
+        "on_demand": 5
+      },
+      {
+        "id": "africa-ethnobotany",
+        "kind": "ethnobotanical study",
+        "language": "en",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [],
+        "statements": 2,
+        "publications": 12,
+        "on_demand": 4
+      },
+      {
+        "id": "ayurveda-english",
+        "kind": "traditional medicine",
+        "language": "en",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [],
+        "statements": 3,
+        "publications": 26,
+        "on_demand": 4
+      },
+      {
+        "id": "tcm-english",
+        "kind": "traditional medicine",
+        "language": "en",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [
+          "Eleutherococcus sieboldianus"
+        ],
+        "statements": 2,
+        "publications": 5,
+        "on_demand": 7
+      },
+      {
+        "id": "folk-england",
+        "kind": "folklore",
+        "language": "en",
+        "expected": 5,
+        "found": 5,
+        "missed": [],
+        "unexpected": [
+          "Acrachne racemosa",
+          "Eleusine indica",
+          "Puccinellia phryganodes",
+          "Urtica dioica",
+          "Urtica urens"
+        ],
+        "statements": 2,
+        "publications": 15,
+        "on_demand": 8
+      },
+      {
+        "id": "gerard-style",
+        "kind": "early modern herbal",
+        "language": "en",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [
+          "Ballota nigra",
+          "Mesosphaerum suaveolens",
+          "Pedicularis bracteosa",
+          "Pedicularis canadensis",
+          "Pseudodictamnus africanus",
+          "Stachys sylvatica"
+        ],
+        "statements": 3,
+        "publications": 6,
+        "on_demand": 8
+      },
+      {
+        "id": "dioscorides-style",
+        "kind": "classical herbal",
+        "language": "en",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [],
+        "statements": 3,
+        "publications": 27,
+        "on_demand": 8
+      },
+      {
+        "id": "greek",
+        "kind": "non-English",
+        "language": "el",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [],
+        "statements": 3,
+        "publications": 10,
+        "on_demand": 2
+      },
+      {
+        "id": "italian",
+        "kind": "non-English",
+        "language": "it",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [
+          "Betonica officinalis"
+        ],
+        "statements": 3,
+        "publications": 22,
+        "on_demand": 8
+      },
+      {
+        "id": "german",
+        "kind": "non-English",
+        "language": "de",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [
+          "Salvia coccinea",
+          "Salvia glutinosa",
+          "Salvia miltiorrhiza",
+          "Salvia officinalis",
+          "Salvia splendens"
+        ],
+        "statements": 2,
+        "publications": 36,
+        "on_demand": 8
+      },
+      {
+        "id": "french",
+        "kind": "non-English",
+        "language": "fr",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [],
+        "statements": 2,
+        "publications": 22,
+        "on_demand": 4
+      },
+      {
+        "id": "spanish",
+        "kind": "non-English",
+        "language": "es",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [
+          "Hippomane mancinella"
+        ],
+        "statements": 2,
+        "publications": 26,
+        "on_demand": 5
+      },
+      {
+        "id": "albanian",
+        "kind": "non-English",
+        "language": "sq",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [],
+        "statements": 2,
+        "publications": 23,
+        "on_demand": 3
+      }
+    ]
+  },
+  "external_texts_final": {
+    "tier": "AI_WRITTEN_DEVELOPMENT_PANEL",
+    "passages": 16,
+    "plants_expected": 62,
+    "plants_found": 61,
+    "recall": 0.984,
+    "passages_with_statements": 16,
+    "passages_with_publications": 16,
+    "rows": [
+      {
+        "id": "final-ethno-epirus",
+        "kind": "ethnobotanical study",
+        "language": "en",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [
+          "Picea mariana"
+        ],
+        "statements": 3,
+        "publications": 16,
+        "on_demand": 7
+      },
+      {
+        "id": "final-ethno-serbia",
+        "kind": "ethnobotanical study",
+        "language": "en",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [],
+        "statements": 3,
+        "publications": 20,
+        "on_demand": 4
+      },
+      {
+        "id": "final-ethno-andes",
+        "kind": "ethnobotanical study",
+        "language": "en",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [],
+        "statements": 2,
+        "publications": 4,
+        "on_demand": 3
+      },
+      {
+        "id": "final-folk-wales",
+        "kind": "folklore",
+        "language": "en",
+        "expected": 5,
+        "found": 5,
+        "missed": [],
+        "unexpected": [
+          "Parnassia caroliniana",
+          "Plumbago zeylanica"
+        ],
+        "statements": 2,
+        "publications": 25,
+        "on_demand": 8
+      },
+      {
+        "id": "final-folk-scotland",
+        "kind": "folklore",
+        "language": "en",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [
+          "Menyanthes trifoliata"
+        ],
+        "statements": 2,
+        "publications": 17,
+        "on_demand": 7
+      },
+      {
+        "id": "final-herbal-parkinson",
+        "kind": "early modern herbal",
+        "language": "en",
+        "expected": 5,
+        "found": 5,
+        "missed": [],
+        "unexpected": [
+          "Agastache foeniculum",
+          "Jacobaea vulgaris"
+        ],
+        "statements": 4,
+        "publications": 22,
+        "on_demand": 8
+      },
+      {
+        "id": "final-classical-pliny",
+        "kind": "classical herbal",
+        "language": "en",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [],
+        "statements": 3,
+        "publications": 16,
+        "on_demand": 5
+      },
+      {
+        "id": "final-tcm",
+        "kind": "traditional medicine",
+        "language": "en",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [],
+        "statements": 3,
+        "publications": 36,
+        "on_demand": 7
+      },
+      {
+        "id": "final-ayurveda",
+        "kind": "traditional medicine",
+        "language": "en",
+        "expected": 6,
+        "found": 5,
+        "missed": [
+          "Phyllanthus emblica"
+        ],
+        "unexpected": [],
+        "statements": 3,
+        "publications": 23,
+        "on_demand": 5
+      },
+      {
+        "id": "final-greek",
+        "kind": "non-English",
+        "language": "el",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [],
+        "statements": 3,
+        "publications": 27,
+        "on_demand": 4
+      },
+      {
+        "id": "final-italian",
+        "kind": "non-English",
+        "language": "it",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [],
+        "statements": 2,
+        "publications": 18,
+        "on_demand": 3
+      },
+      {
+        "id": "final-german",
+        "kind": "non-English",
+        "language": "de",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [],
+        "statements": 3,
+        "publications": 26,
+        "on_demand": 5
+      },
+      {
+        "id": "final-french",
+        "kind": "non-English",
+        "language": "fr",
+        "expected": 4,
+        "found": 4,
+        "missed": [],
+        "unexpected": [],
+        "statements": 2,
+        "publications": 25,
+        "on_demand": 7
+      },
+      {
+        "id": "final-spanish",
+        "kind": "non-English",
+        "language": "es",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [],
+        "statements": 2,
+        "publications": 35,
+        "on_demand": 4
+      },
+      {
+        "id": "final-albanian",
+        "kind": "non-English",
+        "language": "sq",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [],
+        "statements": 2,
+        "publications": 27,
+        "on_demand": 3
+      },
+      {
+        "id": "final-croatian",
+        "kind": "non-English",
+        "language": "hr",
+        "expected": 3,
+        "found": 3,
+        "missed": [],
+        "unexpected": [
+          "Anthemis arvensis"
+        ],
+        "statements": 2,
+        "publications": 23,
+        "on_demand": 7
+      }
+    ]
+  },
+  "statement_audit": {
+    "tier": "SINGLE_AI_ANNOTATOR",
+    "n": 80,
+    "seed": 20261120,
+    "use_precision": 0.933,
+    "use_recall": 0.971,
+    "topic_correct": 0.95,
+    "plant_name_correct": 0.983,
+    "note": "Drawn after the 2026-11-02 rule changes, which voided the earlier audits. A bare effect does not count as a use."
+  }
+}

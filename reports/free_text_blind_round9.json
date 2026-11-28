@@ -1,0 +1,446 @@
+{
+  "created_at": "2026-11-04T19:13:52.169197+00:00",
+  "tier": "BLIND_FREE_TEXT_ROUND_9",
+  "rule": "Twelve short texts in languages round 8 did not cover (Macedonian, Slovenian, Italian, French, Polish, Hungarian, Greek, Czech, Dutch, Serbian in Latin script), Albanian local names inside English field notes, and 1597 English. Written after the round 8 fixes and before any run on them; the expected genus and use per plant are not edited after the run. A name counts when the expected genus leads its candidates; a use counts when any statement carries the expected use.",
+  "snapshot_sha256": "bd5418df7b46c0f9e37fcb57f1b8fddb1938b469d3b616c453bf1e3c7847786c",
+  "code_fingerprint": "d8d8b4104cf6bf6db767f0fd09609eda5b238fc2281fd2a2f132152ca7464495",
+  "texts": 12,
+  "first_run": {
+    "run_at": "2026-11-03T10:28:40.515571+00:00",
+    "names_leading": [
+      12,
+      36
+    ],
+    "uses": [
+      8,
+      35
+    ],
+    "other_leading_names": [
+      [
+        "slovenian",
+        "jagode",
+        "Fragaria vesca"
+      ],
+      [
+        "french",
+        "feuilles",
+        "Albizia julibrissin"
+      ],
+      [
+        "french",
+        "ortie",
+        "Urtica dioica"
+      ],
+      [
+        "serbian_latin",
+        "Šipak",
+        "Punica granatum"
+      ]
+    ]
+  },
+  "current": {
+    "names_leading": [
+      33,
+      36
+    ],
+    "uses": [
+      35,
+      35
+    ],
+    "other_leading_names": [
+      [
+        "french",
+        "ortie",
+        "Urtica dioica"
+      ],
+      [
+        "albanian_alps_fieldnotes",
+        "çaj mali",
+        "Origanum vulgare"
+      ]
+    ],
+    "rows": {
+      "macedonian": {
+        "language": "mk",
+        "names": [
+          [
+            "Пелинот",
+            [
+              "Artemisia absinthium",
+              "Artemisia vulgaris",
+              "Artemisia annua",
+              "Artemisia scoparia",
+              "Artemisia frigida"
+            ]
+          ],
+          [
+            "бозелот",
+            [
+              "Sambucus nigra"
+            ]
+          ],
+          [
+            "Нане",
+            [
+              "Mentha spicata",
+              "Mentha arvensis",
+              "Mentha suaveolens",
+              "Mentha asiatica"
+            ]
+          ]
+        ],
+        "uses": [
+          "digestive symptoms",
+          "fever",
+          "nausea vomiting",
+          "pain"
+        ]
+      },
+      "slovenian": {
+        "language": "sl",
+        "names": [
+          [
+            "rmana",
+            [
+              "Achillea millefolium"
+            ]
+          ],
+          [
+            "Ognjič",
+            [
+              "Calendula officinalis"
+            ]
+          ],
+          [
+            "Brinove",
+            [
+              "Juniperus communis",
+              "Juniperus sabina",
+              "Juniperus chinensis"
+            ]
+          ]
+        ],
+        "uses": [
+          "burns",
+          "digestive symptoms",
+          "menstrual",
+          "pain",
+          "wounds"
+        ]
+      },
+      "italian": {
+        "language": "it",
+        "names": [
+          [
+            "malva",
+            [
+              "Malva sylvestris",
+              "Malva neglecta",
+              "Malva alcea"
+            ]
+          ],
+          [
+            "ortica",
+            [
+              "Urtica dioica",
+              "Urtica urens"
+            ]
+          ],
+          [
+            "camomilla",
+            [
+              "Matricaria chamomilla"
+            ]
+          ]
+        ],
+        "uses": [
+          "cough",
+          "inflammation",
+          "oral throat care",
+          "sleep"
+        ]
+      },
+      "french": {
+        "language": "fr",
+        "names": [
+          [
+            "tilleul",
+            [
+              "Tilia cordata",
+              "Tilia europaea"
+            ]
+          ],
+          [
+            "plantain",
+            [
+              "Plantago major",
+              "Plantago lanceolata"
+            ]
+          ],
+          [
+            "ortie",
+            [
+              "Urtica dioica",
+              "Urtica urens"
+            ]
+          ],
+          [
+            "sauge",
+            [
+              "Salvia officinalis",
+              "Salvia glutinosa"
+            ]
+          ]
+        ],
+        "uses": [
+          "anxiety",
+          "oral throat care",
+          "poison bites",
+          "sleep"
+        ]
+      },
+      "polish": {
+        "language": "pl",
+        "names": [
+          [
+            "rumianku",
+            [
+              "Matricaria chamomilla"
+            ]
+          ],
+          [
+            "babki",
+            [
+              "Plantago major",
+              "Plantago lanceolata",
+              "Plantago ovata",
+              "Plantago afra",
+              "Plantago arenaria"
+            ]
+          ]
+        ],
+        "uses": [
+          "diarrhoea",
+          "eye",
+          "wounds"
+        ]
+      },
+      "hungarian": {
+        "language": "hu",
+        "names": [
+          [
+            "kamillatea",
+            [
+              "Matricaria chamomilla"
+            ]
+          ],
+          [
+            "cickafark",
+            [
+              "Achillea millefolium"
+            ]
+          ]
+        ],
+        "uses": [
+          "bleeding",
+          "digestive symptoms",
+          "respiratory"
+        ]
+      },
+      "greek": {
+        "language": "el",
+        "names": [
+          [
+            "τσάι του βουνού",
+            [
+              "Sideritis scardica"
+            ]
+          ],
+          [
+            "φασκόμηλο",
+            [
+              "Salvia officinalis"
+            ]
+          ],
+          [
+            "ρίγανη",
+            [
+              "Origanum vulgare"
+            ]
+          ]
+        ],
+        "uses": [
+          "oral throat care",
+          "pain",
+          "respiratory",
+          "toothache"
+        ]
+      },
+      "czech": {
+        "language": "cs",
+        "names": [
+          [
+            "Heřmánek",
+            [
+              "Matricaria chamomilla"
+            ]
+          ],
+          [
+            "Lipový",
+            [
+              "Tilia cordata",
+              "Tilia platyphyllos",
+              "Tilia europaea"
+            ]
+          ],
+          [
+            "Třezalka",
+            [
+              "Hypericum perforatum",
+              "Hypericum hirsutum",
+              "Hypericum patulum",
+              "Hypericum hookerianum",
+              "Hypericum beanii"
+            ]
+          ]
+        ],
+        "uses": [
+          "anxiety",
+          "depression",
+          "fever",
+          "inflammation",
+          "oral throat care",
+          "respiratory"
+        ]
+      },
+      "dutch": {
+        "language": "nl",
+        "names": [
+          [
+            "Valeriaan",
+            [
+              "Valeriana officinalis"
+            ]
+          ],
+          [
+            "paardenstaart",
+            [
+              "Equisetum ramosissimum"
+            ]
+          ],
+          [
+            "Brandnetelthee",
+            [
+              "Urtica dioica",
+              "Urtica urens"
+            ]
+          ]
+        ],
+        "uses": [
+          "anxiety",
+          "kidney stones",
+          "pain",
+          "sleep"
+        ]
+      },
+      "serbian_latin": {
+        "language": "hr",
+        "names": [
+          [
+            "Majčina dušica",
+            [
+              "Thymus vulgaris",
+              "Thymus serpyllum"
+            ]
+          ],
+          [
+            "Šipak",
+            [
+              "Rosa canina",
+              "Punica granatum",
+              "Rosa glauca"
+            ]
+          ],
+          [
+            "oraha",
+            [
+              "Juglans regia"
+            ]
+          ]
+        ],
+        "uses": [
+          "cough",
+          "pain",
+          "respiratory",
+          "skin"
+        ]
+      },
+      "albanian_alps_fieldnotes": {
+        "language": "en",
+        "names": [
+          [
+            "çaj mali",
+            [
+              "Origanum vulgare",
+              "Sideritis scardica"
+            ]
+          ],
+          [
+            "sanëz",
+            [
+              "Gentiana lutea"
+            ]
+          ],
+          [
+            "dëllinjë",
+            [
+              "Juniperus communis"
+            ]
+          ]
+        ],
+        "uses": [
+          "digestive symptoms",
+          "kidney stones",
+          "pain",
+          "respiratory"
+        ]
+      },
+      "english_1597": {
+        "language": "en",
+        "names": [
+          [
+            "Horehound",
+            [
+              "Marrubium vulgare",
+              "Marrubium peregrinum",
+              "Pseudodictamnus africanus",
+              "Ballota nigra",
+              "Mesosphaerum suaveolens"
+            ]
+          ],
+          [
+            "Agrimonie",
+            [
+              "Agrimonia eupatoria",
+              "Agrimonia bracteata"
+            ]
+          ],
+          [
+            "Fennell",
+            [
+              "Foeniculum vulgare",
+              "Agastache foeniculum"
+            ]
+          ]
+        ],
+        "uses": [
+          "cough",
+          "digestive symptoms",
+          "liver jaundice",
+          "pain"
+        ]
+      }
+    }
+  },
+  "caveat": "The first run is the blind figure for the build after the round 8 fixes. A current figure that differs from it follows later fixes, so it is a development figure."
+}

@@ -1,0 +1,2360 @@
+{
+  "status": "RUN",
+  "created_at": "2026-10-21T04:11:01.940569+00:00",
+  "identity_propagation": {
+    "scope": "All bundled historical sections; behavioural counts of what a top-1 presentation would change, not accuracy against a referent",
+    "retrieval": "bm25",
+    "names_considered": 21,
+    "multi_candidate_names": 10,
+    "open_world_names": 12,
+    "top_tie_broken_by_sort_order": 10,
+    "conclusion_changes_with_identity": 6,
+    "evidence_set_changes_with_identity": 0,
+    "stable_across_candidates": 4,
+    "single_answer_false_absence": 4,
+    "hidden_papers": 9,
+    "hidden_species_specific_papers": 5,
+    "misattributed_papers": 4,
+    "misattribution_scope": "Papers listed under the top candidate only via the shared common name while naming another candidate",
+    "rows": [
+      {
+        "passage": "culpeper-52",
+        "name": "PLANTAIN",
+        "branches": 2,
+        "open_world_alternatives": 0,
+        "sensitivity": "CONCLUSION_CHANGES_WITH_IDENTITY",
+        "tie": true,
+        "single_answer": "Plantago lanceolata",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [
+          "SPECIES_SPECIFIC_BUT_INSUFFICIENT"
+        ],
+        "hidden_papers": 1,
+        "hidden_species_specific_papers": 1,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-60",
+        "name": "Mints",
+        "branches": 3,
+        "open_world_alternatives": 0,
+        "sensitivity": "STABLE_ACROSS_CANDIDATES",
+        "tie": true,
+        "single_answer": "Mentha aquatica",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [
+          "NO_EVIDENCE_IN_SNAPSHOT",
+          "NO_EVIDENCE_IN_SNAPSHOT"
+        ],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-61",
+        "name": "CAMOMILE",
+        "branches": 3,
+        "open_world_alternatives": 1,
+        "sensitivity": "CONCLUSION_CHANGES_WITH_IDENTITY",
+        "tie": true,
+        "single_answer": "Anthemis cotula",
+        "single_state": "COMMON_NAME_ONLY_EVIDENCE",
+        "other_states": [
+          "SPECIES_SPECIFIC_BUT_INSUFFICIENT",
+          "SPECIES_SPECIFIC_BUT_INSUFFICIENT"
+        ],
+        "hidden_papers": 1,
+        "hidden_species_specific_papers": 1,
+        "misattributed_papers": 4
+      },
+      {
+        "passage": "culpeper-105",
+        "name": "Thyme",
+        "branches": 1,
+        "open_world_alternatives": 2,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Thymus vulgaris",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-105",
+        "name": "Wormwood",
+        "branches": 1,
+        "open_world_alternatives": 6,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Artemisia absinthium",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-111",
+        "name": "ELDER",
+        "branches": 1,
+        "open_world_alternatives": 2,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Sambucus nigra",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-112",
+        "name": "Elder",
+        "branches": 1,
+        "open_world_alternatives": 2,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Sambucus nigra",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-182",
+        "name": "willow",
+        "branches": 2,
+        "open_world_alternatives": 0,
+        "sensitivity": "STABLE_ACROSS_CANDIDATES",
+        "tie": true,
+        "single_answer": "Salix alba",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [
+          "NO_EVIDENCE_IN_SNAPSHOT"
+        ],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-201",
+        "name": "MINT",
+        "branches": 3,
+        "open_world_alternatives": 0,
+        "sensitivity": "CONCLUSION_CHANGES_WITH_IDENTITY",
+        "tie": true,
+        "single_answer": "Mentha aquatica",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [
+          "SPECIES_SPECIFIC_BUT_INSUFFICIENT",
+          "NO_EVIDENCE_IN_SNAPSHOT"
+        ],
+        "hidden_papers": 5,
+        "hidden_species_specific_papers": 1,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-238",
+        "name": "PLANTAIN",
+        "branches": 2,
+        "open_world_alternatives": 0,
+        "sensitivity": "CONCLUSION_CHANGES_WITH_IDENTITY",
+        "tie": true,
+        "single_answer": "Plantago lanceolata",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [
+          "SPECIES_SPECIFIC_BUT_INSUFFICIENT"
+        ],
+        "hidden_papers": 1,
+        "hidden_species_specific_papers": 1,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-238",
+        "name": "Plantains",
+        "branches": 2,
+        "open_world_alternatives": 0,
+        "sensitivity": "CONCLUSION_CHANGES_WITH_IDENTITY",
+        "tie": true,
+        "single_answer": "Plantago lanceolata",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [
+          "SPECIES_SPECIFIC_BUT_INSUFFICIENT"
+        ],
+        "hidden_papers": 1,
+        "hidden_species_specific_papers": 1,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-266",
+        "name": "wormwood",
+        "branches": 1,
+        "open_world_alternatives": 6,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Artemisia absinthium",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-266",
+        "name": "plantain",
+        "branches": 2,
+        "open_world_alternatives": 0,
+        "sensitivity": "STABLE_ACROSS_CANDIDATES",
+        "tie": true,
+        "single_answer": "Plantago lanceolata",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [
+          "NO_EVIDENCE_IN_SNAPSHOT"
+        ],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-307",
+        "name": "THYME",
+        "branches": 1,
+        "open_world_alternatives": 2,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Thymus vulgaris",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-308",
+        "name": "Thyme",
+        "branches": 1,
+        "open_world_alternatives": 2,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Thymus vulgaris",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-315",
+        "name": "Valerian",
+        "branches": 1,
+        "open_world_alternatives": 2,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Valeriana officinalis",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-324",
+        "name": "WILLOW",
+        "branches": 2,
+        "open_world_alternatives": 0,
+        "sensitivity": "CONCLUSION_CHANGES_WITH_IDENTITY",
+        "tie": true,
+        "single_answer": "Salix alba",
+        "single_state": "COMMON_NAME_ONLY_EVIDENCE",
+        "other_states": [
+          "NO_EVIDENCE_IN_SNAPSHOT"
+        ],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-327",
+        "name": "WORMWOOD",
+        "branches": 1,
+        "open_world_alternatives": 6,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Artemisia absinthium",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-327",
+        "name": "common Wormwood",
+        "branches": 2,
+        "open_world_alternatives": 0,
+        "sensitivity": "STABLE_ACROSS_CANDIDATES",
+        "tie": true,
+        "single_answer": "Artemisia absinthium",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [
+          "NO_EVIDENCE_IN_SNAPSHOT"
+        ],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-327",
+        "name": "old man",
+        "branches": 1,
+        "open_world_alternatives": 1,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Artemisia absinthium",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      },
+      {
+        "passage": "culpeper-328",
+        "name": "YARROW",
+        "branches": 1,
+        "open_world_alternatives": 3,
+        "sensitivity": "OPEN_WORLD_ALTERNATIVES_NOT_RETRIEVED",
+        "tie": false,
+        "single_answer": "Achillea millefolium",
+        "single_state": "NO_EVIDENCE_IN_SNAPSHOT",
+        "other_states": [],
+        "hidden_papers": 0,
+        "hidden_species_specific_papers": 0,
+        "misattributed_papers": 0
+      }
+    ]
+  },
+  "historical_transfer": {
+    "status": "RUN",
+    "tier": "SOURCE_ASSERTED_REFERENCE",
+    "source": "Herbal Simples Approved for Modern Uses of Cure, William Thomas Fernie, 2nd ed. (Bristol: John Wright, 1897); Project Gutenberg ebook 19352",
+    "source_url": "https://www.gutenberg.org/cache/epub/19352/pg19352-images.html",
+    "rule_version": "fernie-heading-binomial-0.1",
+    "frozen_at": "2026-10-20T12:22:45.677533+00:00",
+    "frozen_sha256": {
+      "benchmark/historical_transfer/fernie_reference.json": "fd8ea74b84c32ba1d76fa02db63028077906cf6e82a782227219743f35117802",
+      "benchmark/historical_transfer/fernie_ai_audit.json": "5048b7be7b6e6ee5df252bae77028b78682995e2ce21afc481dbdf0a0e38383b"
+    },
+    "label_scope": "The author's own binomial for a section heading, modernized through GBIF. Not expert gold or a validated historical referent; AI audit verdicts are not human review.",
+    "query_scope": "Section heading only; the resolver never sees the binomial",
+    "results": {
+      "resolver_exact": {
+        "primary_ai_audited_subject": {
+          "n": 55,
+          "in_snapshot_n": 6,
+          "out_of_snapshot_n": 49,
+          "outcomes": {
+            "CORRECT_SINGLE": 5,
+            "CORRECT_IN_HEDGED_SET": 0,
+            "WRONG_SINGLE": 0,
+            "WRONG_HEDGED_SET": 0,
+            "CORRECT_ABSTAIN": 48,
+            "FALSE_CERTAINTY": 1,
+            "HEDGED_OUT_OF_SNAPSHOT": 0,
+            "MISSED_IN_SNAPSHOT": 1
+          },
+          "candidate_set_recall_in_snapshot": 0.833,
+          "candidate_set_recall_ci95": {
+            "low": 0.436,
+            "high": 0.97,
+            "method": "Wilson 95%"
+          },
+          "correct_abstention_out_of_snapshot": 0.98,
+          "correct_abstention_ci95": {
+            "low": 0.893,
+            "high": 0.996,
+            "method": "Wilson 95%"
+          },
+          "single_candidate_outputs": 6,
+          "false_certainty_among_single_outputs": 0.167,
+          "false_certainty_ci95": {
+            "low": 0.03,
+            "high": 0.564,
+            "method": "Wilson 95%"
+          },
+          "false_certainty_count": 1,
+          "out_of_snapshot_reference_named_in_open_world_list": 0,
+          "coverage": 0.109
+        },
+        "all_records": {
+          "n": 59,
+          "in_snapshot_n": 6,
+          "out_of_snapshot_n": 53,
+          "outcomes": {
+            "CORRECT_SINGLE": 5,
+            "CORRECT_IN_HEDGED_SET": 0,
+            "WRONG_SINGLE": 0,
+            "WRONG_HEDGED_SET": 0,
+            "CORRECT_ABSTAIN": 52,
+            "FALSE_CERTAINTY": 1,
+            "HEDGED_OUT_OF_SNAPSHOT": 0,
+            "MISSED_IN_SNAPSHOT": 1
+          },
+          "candidate_set_recall_in_snapshot": 0.833,
+          "candidate_set_recall_ci95": {
+            "low": 0.436,
+            "high": 0.97,
+            "method": "Wilson 95%"
+          },
+          "correct_abstention_out_of_snapshot": 0.981,
+          "correct_abstention_ci95": {
+            "low": 0.901,
+            "high": 0.997,
+            "method": "Wilson 95%"
+          },
+          "single_candidate_outputs": 6,
+          "false_certainty_among_single_outputs": 0.167,
+          "false_certainty_ci95": {
+            "low": 0.03,
+            "high": 0.564,
+            "method": "Wilson 95%"
+          },
+          "false_certainty_count": 1,
+          "out_of_snapshot_reference_named_in_open_world_list": 0,
+          "coverage": 0.102
+        }
+      },
+      "resolver_fuzzy": {
+        "primary_ai_audited_subject": {
+          "n": 55,
+          "in_snapshot_n": 6,
+          "out_of_snapshot_n": 49,
+          "outcomes": {
+            "CORRECT_SINGLE": 6,
+            "CORRECT_IN_HEDGED_SET": 0,
+            "WRONG_SINGLE": 0,
+            "WRONG_HEDGED_SET": 0,
+            "CORRECT_ABSTAIN": 38,
+            "FALSE_CERTAINTY": 9,
+            "HEDGED_OUT_OF_SNAPSHOT": 2,
+            "MISSED_IN_SNAPSHOT": 0
+          },
+          "candidate_set_recall_in_snapshot": 1.0,
+          "candidate_set_recall_ci95": {
+            "low": 0.61,
+            "high": 1.0,
+            "method": "Wilson 95%"
+          },
+          "correct_abstention_out_of_snapshot": 0.776,
+          "correct_abstention_ci95": {
+            "low": 0.641,
+            "high": 0.87,
+            "method": "Wilson 95%"
+          },
+          "single_candidate_outputs": 15,
+          "false_certainty_among_single_outputs": 0.6,
+          "false_certainty_ci95": {
+            "low": 0.357,
+            "high": 0.802,
+            "method": "Wilson 95%"
+          },
+          "false_certainty_count": 9,
+          "out_of_snapshot_reference_named_in_open_world_list": 0,
+          "coverage": 0.309
+        },
+        "all_records": {
+          "n": 59,
+          "in_snapshot_n": 6,
+          "out_of_snapshot_n": 53,
+          "outcomes": {
+            "CORRECT_SINGLE": 6,
+            "CORRECT_IN_HEDGED_SET": 0,
+            "WRONG_SINGLE": 0,
+            "WRONG_HEDGED_SET": 0,
+            "CORRECT_ABSTAIN": 42,
+            "FALSE_CERTAINTY": 9,
+            "HEDGED_OUT_OF_SNAPSHOT": 2,
+            "MISSED_IN_SNAPSHOT": 0
+          },
+          "candidate_set_recall_in_snapshot": 1.0,
+          "candidate_set_recall_ci95": {
+            "low": 0.61,
+            "high": 1.0,
+            "method": "Wilson 95%"
+          },
+          "correct_abstention_out_of_snapshot": 0.792,
+          "correct_abstention_ci95": {
+            "low": 0.665,
+            "high": 0.88,
+            "method": "Wilson 95%"
+          },
+          "single_candidate_outputs": 15,
+          "false_certainty_among_single_outputs": 0.6,
+          "false_certainty_ci95": {
+            "low": 0.357,
+            "high": 0.802,
+            "method": "Wilson 95%"
+          },
+          "false_certainty_count": 9,
+          "out_of_snapshot_reference_named_in_open_world_list": 0,
+          "coverage": 0.288
+        }
+      },
+      "resolver_full_closed_world": {
+        "primary_ai_audited_subject": {
+          "n": 55,
+          "in_snapshot_n": 6,
+          "out_of_snapshot_n": 49,
+          "outcomes": {
+            "CORRECT_SINGLE": 6,
+            "CORRECT_IN_HEDGED_SET": 0,
+            "WRONG_SINGLE": 0,
+            "WRONG_HEDGED_SET": 0,
+            "CORRECT_ABSTAIN": 48,
+            "FALSE_CERTAINTY": 1,
+            "HEDGED_OUT_OF_SNAPSHOT": 0,
+            "MISSED_IN_SNAPSHOT": 0
+          },
+          "candidate_set_recall_in_snapshot": 1.0,
+          "candidate_set_recall_ci95": {
+            "low": 0.61,
+            "high": 1.0,
+            "method": "Wilson 95%"
+          },
+          "correct_abstention_out_of_snapshot": 0.98,
+          "correct_abstention_ci95": {
+            "low": 0.893,
+            "high": 0.996,
+            "method": "Wilson 95%"
+          },
+          "single_candidate_outputs": 7,
+          "false_certainty_among_single_outputs": 0.143,
+          "false_certainty_ci95": {
+            "low": 0.026,
+            "high": 0.513,
+            "method": "Wilson 95%"
+          },
+          "false_certainty_count": 1,
+          "out_of_snapshot_reference_named_in_open_world_list": 0,
+          "coverage": 0.127
+        },
+        "all_records": {
+          "n": 59,
+          "in_snapshot_n": 6,
+          "out_of_snapshot_n": 53,
+          "outcomes": {
+            "CORRECT_SINGLE": 6,
+            "CORRECT_IN_HEDGED_SET": 0,
+            "WRONG_SINGLE": 0,
+            "WRONG_HEDGED_SET": 0,
+            "CORRECT_ABSTAIN": 52,
+            "FALSE_CERTAINTY": 1,
+            "HEDGED_OUT_OF_SNAPSHOT": 0,
+            "MISSED_IN_SNAPSHOT": 0
+          },
+          "candidate_set_recall_in_snapshot": 1.0,
+          "candidate_set_recall_ci95": {
+            "low": 0.61,
+            "high": 1.0,
+            "method": "Wilson 95%"
+          },
+          "correct_abstention_out_of_snapshot": 0.981,
+          "correct_abstention_ci95": {
+            "low": 0.901,
+            "high": 0.997,
+            "method": "Wilson 95%"
+          },
+          "single_candidate_outputs": 7,
+          "false_certainty_among_single_outputs": 0.143,
+          "false_certainty_ci95": {
+            "low": 0.026,
+            "high": 0.513,
+            "method": "Wilson 95%"
+          },
+          "false_certainty_count": 1,
+          "out_of_snapshot_reference_named_in_open_world_list": 0,
+          "coverage": 0.119
+        }
+      },
+      "resolver_full_open_world_check": {
+        "primary_ai_audited_subject": {
+          "n": 55,
+          "in_snapshot_n": 6,
+          "out_of_snapshot_n": 49,
+          "outcomes": {
+            "CORRECT_SINGLE": 3,
+            "CORRECT_IN_HEDGED_SET": 3,
+            "WRONG_SINGLE": 0,
+            "WRONG_HEDGED_SET": 0,
+            "CORRECT_ABSTAIN": 48,
+            "FALSE_CERTAINTY": 0,
+            "HEDGED_OUT_OF_SNAPSHOT": 1,
+            "MISSED_IN_SNAPSHOT": 0
+          },
+          "candidate_set_recall_in_snapshot": 1.0,
+          "candidate_set_recall_ci95": {
+            "low": 0.61,
+            "high": 1.0,
+            "method": "Wilson 95%"
+          },
+          "correct_abstention_out_of_snapshot": 0.98,
+          "correct_abstention_ci95": {
+            "low": 0.893,
+            "high": 0.996,
+            "method": "Wilson 95%"
+          },
+          "single_candidate_outputs": 3,
+          "false_certainty_among_single_outputs": 0.0,
+          "false_certainty_ci95": {
+            "low": 0.0,
+            "high": 0.562,
+            "method": "Wilson 95%"
+          },
+          "false_certainty_count": 0,
+          "out_of_snapshot_reference_named_in_open_world_list": 1,
+          "coverage": 0.127
+        },
+        "all_records": {
+          "n": 59,
+          "in_snapshot_n": 6,
+          "out_of_snapshot_n": 53,
+          "outcomes": {
+            "CORRECT_SINGLE": 3,
+            "CORRECT_IN_HEDGED_SET": 3,
+            "WRONG_SINGLE": 0,
+            "WRONG_HEDGED_SET": 0,
+            "CORRECT_ABSTAIN": 52,
+            "FALSE_CERTAINTY": 0,
+            "HEDGED_OUT_OF_SNAPSHOT": 1,
+            "MISSED_IN_SNAPSHOT": 0
+          },
+          "candidate_set_recall_in_snapshot": 1.0,
+          "candidate_set_recall_ci95": {
+            "low": 0.61,
+            "high": 1.0,
+            "method": "Wilson 95%"
+          },
+          "correct_abstention_out_of_snapshot": 0.981,
+          "correct_abstention_ci95": {
+            "low": 0.901,
+            "high": 0.997,
+            "method": "Wilson 95%"
+          },
+          "single_candidate_outputs": 3,
+          "false_certainty_among_single_outputs": 0.0,
+          "false_certainty_ci95": {
+            "low": 0.0,
+            "high": 0.562,
+            "method": "Wilson 95%"
+          },
+          "false_certainty_count": 0,
+          "out_of_snapshot_reference_named_in_open_world_list": 1,
+          "coverage": 0.119
+        }
+      }
+    },
+    "open_world_gbif_baseline": {
+      "n": 55,
+      "outcomes": {
+        "CORRECT": 24,
+        "NO_ANSWER": 10,
+        "WRONG": 21
+      },
+      "accuracy_when_answered": 0.533,
+      "accuracy_when_answered_ci95": {
+        "low": 0.391,
+        "high": 0.671,
+        "method": "Wilson 95%"
+      },
+      "answer_rate": 0.818,
+      "wrong_answers": 21,
+      "rows": [
+        {
+          "id": "fernie-3",
+          "query": "ANISEED",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "MODERNIZATION_HOMONYM",
+          "answer": null,
+          "reference": "Sanguisorba"
+        },
+        {
+          "id": "fernie-8",
+          "query": "BARBERRY",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Berberis baluchistanica",
+          "reference": "Berberis"
+        },
+        {
+          "id": "fernie-10",
+          "query": "BASIL",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Ocimum basilicum",
+          "reference": "Ocimum basilicum"
+        },
+        {
+          "id": "fernie-12",
+          "query": "BLACKBERRY",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "SUBJECT",
+          "answer": null,
+          "reference": "Rubus fruticosus"
+        },
+        {
+          "id": "fernie-14",
+          "query": "BROOM",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Cytisus scoparius",
+          "reference": "Cytisus scoparius"
+        },
+        {
+          "id": "fernie-17",
+          "query": "BUTTERCUP",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "SUBJECT",
+          "answer": null,
+          "reference": "Ranunculus bulbosus"
+        },
+        {
+          "id": "fernie-25",
+          "query": "CHERRY",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Pseudolmedia glabrata",
+          "reference": "Prunus"
+        },
+        {
+          "id": "fernie-28",
+          "query": "CLOVER",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "SUBJECT",
+          "answer": null,
+          "reference": "Trifolium pratense"
+        },
+        {
+          "id": "fernie-35",
+          "query": "CUMIN",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Cuminum cyminum",
+          "reference": "Cuminum cyminum"
+        },
+        {
+          "id": "fernie-40",
+          "query": "DATE",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Phoenix dactylifera",
+          "reference": "Phoenix dactylifera"
+        },
+        {
+          "id": "fernie-41",
+          "query": "DILL",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Anethum graveolens",
+          "reference": "Anethum graveolens"
+        },
+        {
+          "id": "fernie-44",
+          "query": "ELECAMPANE",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Duhaldea cappa",
+          "reference": "Enula"
+        },
+        {
+          "id": "fernie-48",
+          "query": "FEVERFEW",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Tanacetum parthenium",
+          "reference": "Tanacetum parthenium"
+        },
+        {
+          "id": "fernie-50",
+          "query": "FLAX",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "SUBJECT",
+          "answer": null,
+          "reference": "Linum usitatissimum"
+        },
+        {
+          "id": "fernie-51",
+          "query": "FOXGLOVE",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "SUBJECT",
+          "answer": null,
+          "reference": "Digitalis purpurea"
+        },
+        {
+          "id": "fernie-52",
+          "query": "FUMITORY",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Fumaria densiflora",
+          "reference": "Fumaria officinalis"
+        },
+        {
+          "id": "fernie-53",
+          "query": "GOOSEBERRY",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Phyllanthus acidus",
+          "reference": "Ribes"
+        },
+        {
+          "id": "fernie-55",
+          "query": "GOOSEGRASS",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Acrachne racemosa",
+          "reference": "Galium aparine"
+        },
+        {
+          "id": "fernie-60",
+          "query": "HOP",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Humulus lupulus",
+          "reference": "Humulus lupulus"
+        },
+        {
+          "id": "fernie-62",
+          "query": "JOHN'S WORT",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "SUBJECT",
+          "answer": null,
+          "reference": "Hypericum perforatum"
+        },
+        {
+          "id": "fernie-65",
+          "query": "LEMON",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Citrus limon",
+          "reference": "Citrus limon"
+        },
+        {
+          "id": "fernie-67",
+          "query": "LETTUCE",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Lactuca sativa",
+          "reference": "Lactuca virosa"
+        },
+        {
+          "id": "fernie-70",
+          "query": "MARIGOLD",
+          "outcome": "WRONG",
+          "ai_audit": "ONE_OF_SEVERAL",
+          "answer": "Tagetes erecta",
+          "reference": "Chrysanthemum segetum"
+        },
+        {
+          "id": "fernie-71",
+          "query": "MARJORAM",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Origanum majorana",
+          "reference": "Origanum"
+        },
+        {
+          "id": "fernie-74",
+          "query": "MULBERRY",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Morus indica",
+          "reference": "Morus nigra"
+        },
+        {
+          "id": "fernie-75",
+          "query": "MULLEIN",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Verbascum spurium",
+          "reference": "Verbascum thapsus"
+        },
+        {
+          "id": "fernie-77",
+          "query": "MUSTARD",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Brassica cretica",
+          "reference": "Sinapis arvensis"
+        },
+        {
+          "id": "fernie-83",
+          "query": "PARSNIP",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Pastinaca sativa",
+          "reference": "Pastinaca sativa"
+        },
+        {
+          "id": "fernie-84",
+          "query": "PEA AND BEAN",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "ONE_OF_SEVERAL",
+          "answer": null,
+          "reference": "Phaseolus vulgaris"
+        },
+        {
+          "id": "fernie-85",
+          "query": "PEACH",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Prunus persica",
+          "reference": "Prunus persica"
+        },
+        {
+          "id": "fernie-92",
+          "query": "POPPY",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Papaver strigosum",
+          "reference": "Papaver rhoeas"
+        },
+        {
+          "id": "fernie-94",
+          "query": "PRIMROSE",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "SUBJECT",
+          "answer": null,
+          "reference": "Primula veris"
+        },
+        {
+          "id": "fernie-95",
+          "query": "QUINCE",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Cydonia oblonga",
+          "reference": "Cydonia"
+        },
+        {
+          "id": "fernie-96",
+          "query": "RADISH",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Raphanus sativus",
+          "reference": "Raphanus sativus"
+        },
+        {
+          "id": "fernie-97",
+          "query": "RAGWORT",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "SUBJECT",
+          "answer": null,
+          "reference": "Senecio jacobaea"
+        },
+        {
+          "id": "fernie-98",
+          "query": "RASPBERRY",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Rubus idaeus",
+          "reference": "Rubus idaeus"
+        },
+        {
+          "id": "fernie-101",
+          "query": "ROSEMARY",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Phylica polifolia",
+          "reference": "Salvia"
+        },
+        {
+          "id": "fernie-105",
+          "query": "SAVIN",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Juniperus sabina",
+          "reference": "Juniperus"
+        },
+        {
+          "id": "fernie-110",
+          "query": "SKULLCAP",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Scutellaria wrightii",
+          "reference": "Scutellaria"
+        },
+        {
+          "id": "fernie-112",
+          "query": "SOAPWORT",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Saponaria jagelii",
+          "reference": "Saponaria officinalis"
+        },
+        {
+          "id": "fernie-113",
+          "query": "SOLOMON'S SEAL",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Polygonatum biflorum",
+          "reference": "Convallaria polygonatum"
+        },
+        {
+          "id": "fernie-116",
+          "query": "SPINACH",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Basella alba",
+          "reference": "Rumex patientia"
+        },
+        {
+          "id": "fernie-118",
+          "query": "STITCHWORT",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Stellaria media",
+          "reference": "Rabelera holostea"
+        },
+        {
+          "id": "fernie-119",
+          "query": "STRAWBERRY",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Fragaria ananassa",
+          "reference": "Fragaria vesca"
+        },
+        {
+          "id": "fernie-120",
+          "query": "SUCCORY",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Cichorium intybus",
+          "reference": "Cichorium intybus"
+        },
+        {
+          "id": "fernie-122",
+          "query": "SUNFLOWER",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Osteospermum spinescens",
+          "reference": "Helianthus annuus"
+        },
+        {
+          "id": "fernie-124",
+          "query": "TARRAGON",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Artemisia dracunculus",
+          "reference": "Artemisia dracunculus"
+        },
+        {
+          "id": "fernie-126",
+          "query": "THYME",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Thymus vulgaris",
+          "reference": "Thymus serpyllum"
+        },
+        {
+          "id": "fernie-127",
+          "query": "TOADFLAX",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Nuttallanthus canadensis",
+          "reference": "Linaria vulgaris"
+        },
+        {
+          "id": "fernie-128",
+          "query": "TORMENTIL",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Potentilla erecta",
+          "reference": "Potentilla erecta"
+        },
+        {
+          "id": "fernie-129",
+          "query": "TURNIP",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Brassica rapa",
+          "reference": "Brassica rapa"
+        },
+        {
+          "id": "fernie-133",
+          "query": "VINE",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "SUBJECT",
+          "answer": null,
+          "reference": "Vitis vinifera"
+        },
+        {
+          "id": "fernie-134",
+          "query": "VIOLET",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Viola malteana",
+          "reference": "Viola tricolor"
+        },
+        {
+          "id": "fernie-135",
+          "query": "VIPER'S BUGLOSS",
+          "outcome": "WRONG",
+          "ai_audit": "COMPARISON_PLANT",
+          "answer": "Echium plantagineum",
+          "reference": "Pulmonaria"
+        },
+        {
+          "id": "fernie-136",
+          "query": "WALLFLOWER",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Erysimum cheiri",
+          "reference": "Erysimum cheiri"
+        },
+        {
+          "id": "fernie-139",
+          "query": "WOODRUFF",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Galium odoratum",
+          "reference": "Galium odoratum"
+        },
+        {
+          "id": "fernie-140",
+          "query": "WORMWOOD",
+          "outcome": "NO_ANSWER",
+          "ai_audit": "SUBJECT",
+          "answer": null,
+          "reference": "Artemisia absinthium"
+        },
+        {
+          "id": "fernie-141",
+          "query": "WOUNDWORT",
+          "outcome": "WRONG",
+          "ai_audit": "SUBJECT",
+          "answer": "Stachys pilosa",
+          "reference": "Stachys sylvatica"
+        },
+        {
+          "id": "fernie-142",
+          "query": "YARROW",
+          "outcome": "CORRECT",
+          "ai_audit": "SUBJECT",
+          "answer": "Achillea millefolium",
+          "reference": "Achillea millefolium"
+        }
+      ],
+      "scope": "GBIF backbone vernacular search recorded once; first ACCEPTED species whose English vernacular equals the heading. Open-world: it can name taxa outside the local snapshot. The local resolver can only abstain on those."
+    }
+  },
+  "git_commit": "fc0335cb1cac3b249712254f511a27d91b2927c2",
+  "snapshot_sha256": "e78da0d58f6b3d470ce7e75219e2faf40e183030b33a1ce976455ebbe4585602",
+  "protocol_version": "0.3 actual limited-scope evaluation; amendment documented",
+  "summary": [
+    {
+      "task": "Modern taxonomy lookup",
+      "method": "exact",
+      "n": 200,
+      "tier": "SILVER",
+      "result": "Top-1 100.0%; Top-3 100.0%; MRR 1.000"
+    },
+    {
+      "task": "Modern taxonomy lookup",
+      "method": "exact",
+      "n": 101,
+      "tier": "SYNTHETIC",
+      "result": "Top-1 76.2%; Top-3 76.2%; MRR 0.750"
+    },
+    {
+      "task": "Modern taxonomy lookup",
+      "method": "fuzzy",
+      "n": 200,
+      "tier": "SILVER",
+      "result": "Top-1 100.0%; Top-3 100.0%; MRR 1.000"
+    },
+    {
+      "task": "Modern taxonomy lookup",
+      "method": "fuzzy",
+      "n": 101,
+      "tier": "SYNTHETIC",
+      "result": "Top-1 99.0%; Top-3 99.0%; MRR 1.000"
+    },
+    {
+      "task": "Modern taxonomy lookup",
+      "method": "full",
+      "n": 200,
+      "tier": "SILVER",
+      "result": "Top-1 100.0%; Top-3 100.0%; MRR 1.000"
+    },
+    {
+      "task": "Modern taxonomy lookup",
+      "method": "full",
+      "n": 101,
+      "tier": "SYNTHETIC",
+      "result": "Top-1 100.0%; Top-3 100.0%; MRR 1.000"
+    },
+    {
+      "task": "Historical section-heading recognition",
+      "method": "gazetteer+patterns",
+      "n": 28,
+      "tier": "WEAK",
+      "result": "Recognized headings 67.9%; not exhaustive span F1"
+    },
+    {
+      "task": "Study-design classification",
+      "method": "TFIDF logistic",
+      "n": 33,
+      "tier": "SILVER",
+      "result": "Macro-F1 0.639; accuracy 78.8%"
+    },
+    {
+      "task": "Study-design classification",
+      "method": "text rules",
+      "n": 33,
+      "tier": "SILVER",
+      "result": "Macro-F1 0.479; accuracy 66.7%"
+    },
+    {
+      "task": "Literature retrieval",
+      "method": "bm25",
+      "n": 11,
+      "tier": "WEAK",
+      "result": "Recall@5 63.6%"
+    },
+    {
+      "task": "Literature retrieval",
+      "method": "embedding",
+      "n": 11,
+      "tier": "WEAK",
+      "result": "Recall@5 63.6%"
+    },
+    {
+      "task": "Literature retrieval",
+      "method": "hybrid",
+      "n": 11,
+      "tier": "WEAK",
+      "result": "Recall@5 63.6%"
+    },
+    {
+      "task": "Citation snapshot integrity",
+      "method": "identifier/title/span guard",
+      "n": 227,
+      "tier": "SILVER_SOURCE_RECORDS",
+      "result": "Source-record consistency 100.0%; not entailment precision"
+    },
+    {
+      "task": "Clinical direction / development",
+      "method": "lexical_direction",
+      "n": 15,
+      "tier": "EXTERNAL_HUMAN_GOLD",
+      "result": "Accuracy 6.7%; macro-F1 0.167; coverage 20.0%"
+    },
+    {
+      "task": "Clinical direction / development",
+      "method": "outcome_aware_rules",
+      "n": 15,
+      "tier": "EXTERNAL_HUMAN_GOLD",
+      "result": "Accuracy 20.0%; macro-F1 0.422; coverage 26.7%"
+    },
+    {
+      "task": "Clinical direction / transfer",
+      "method": "lexical_direction",
+      "n": 37,
+      "tier": "EXTERNAL_HUMAN_GOLD",
+      "result": "Accuracy 64.9%; macro-F1 0.805; coverage 67.6%"
+    },
+    {
+      "task": "Clinical direction / transfer",
+      "method": "outcome_aware_rules",
+      "n": 37,
+      "tier": "EXTERNAL_HUMAN_GOLD",
+      "result": "Accuracy 64.9%; macro-F1 0.805; coverage 67.6%"
+    },
+    {
+      "task": "Identity propagation (all 28 sections)",
+      "method": "single answer vs candidate branches",
+      "n": 10,
+      "tier": "BEHAVIOURAL_COUNT",
+      "result": "6 names change branch-level conclusion; 4 single answers would report no evidence while another branch has some; 9 papers hidden; 4 misattributed to the top candidate"
+    },
+    {
+      "task": "Historical identity transfer (Fernie 1897)",
+      "method": "resolver_exact",
+      "n": 55,
+      "tier": "SOURCE_ASSERTED_REFERENCE",
+      "result": "In-snapshot candidate recall 5/6; correct abstention 48/49; false certainty 1/6 single answers"
+    },
+    {
+      "task": "Historical identity transfer (Fernie 1897)",
+      "method": "resolver_fuzzy",
+      "n": 55,
+      "tier": "SOURCE_ASSERTED_REFERENCE",
+      "result": "In-snapshot candidate recall 6/6; correct abstention 38/49; false certainty 9/15 single answers"
+    },
+    {
+      "task": "Historical identity transfer (Fernie 1897)",
+      "method": "resolver_full_closed_world",
+      "n": 55,
+      "tier": "SOURCE_ASSERTED_REFERENCE",
+      "result": "In-snapshot candidate recall 6/6; correct abstention 48/49; false certainty 1/7 single answers"
+    },
+    {
+      "task": "Historical identity transfer (Fernie 1897)",
+      "method": "resolver_full_open_world_check",
+      "n": 55,
+      "tier": "SOURCE_ASSERTED_REFERENCE",
+      "result": "In-snapshot candidate recall 6/6; correct abstention 48/49; false certainty 0/3 single answers"
+    },
+    {
+      "task": "Historical identity transfer (Fernie 1897)",
+      "method": "GBIF vernacular search (recorded, open-world)",
+      "n": 55,
+      "tier": "SOURCE_ASSERTED_REFERENCE",
+      "result": "Correct 24, wrong 21, no answer 10; accuracy when answered 53.3%"
+    }
+  ],
+  "taxonomy": {
+    "exact_SILVER": {
+      "n": 200,
+      "top1": 1.0,
+      "top3": 1.0,
+      "mrr": 1.0,
+      "mrr_scope": "Resolvable cases only; abstention scored separately",
+      "abstention_negative_n": 0,
+      "abstention_accuracy": null,
+      "top1_cluster_ci95": {
+        "low": 1.0,
+        "high": 1.0,
+        "clusters": 24,
+        "draws": 1000,
+        "seed": 20261102
+      },
+      "ambiguous_reference_count": 4
+    },
+    "exact_SYNTHETIC": {
+      "n": 101,
+      "top1": 0.762,
+      "top3": 0.762,
+      "mrr": 0.75,
+      "mrr_scope": "Resolvable cases only; abstention scored separately",
+      "abstention_negative_n": 5,
+      "abstention_accuracy": 1.0,
+      "top1_cluster_ci95": {
+        "low": 0.75,
+        "high": 0.786,
+        "clusters": 25,
+        "draws": 1000,
+        "seed": 20261102
+      },
+      "ambiguous_reference_count": 0
+    },
+    "fuzzy_SILVER": {
+      "n": 200,
+      "top1": 1.0,
+      "top3": 1.0,
+      "mrr": 1.0,
+      "mrr_scope": "Resolvable cases only; abstention scored separately",
+      "abstention_negative_n": 0,
+      "abstention_accuracy": null,
+      "top1_cluster_ci95": {
+        "low": 1.0,
+        "high": 1.0,
+        "clusters": 24,
+        "draws": 1000,
+        "seed": 20261102
+      },
+      "ambiguous_reference_count": 4
+    },
+    "fuzzy_SYNTHETIC": {
+      "n": 101,
+      "top1": 0.99,
+      "top3": 0.99,
+      "mrr": 1.0,
+      "mrr_scope": "Resolvable cases only; abstention scored separately",
+      "abstention_negative_n": 5,
+      "abstention_accuracy": 0.8,
+      "top1_cluster_ci95": {
+        "low": 0.971,
+        "high": 1.0,
+        "clusters": 25,
+        "draws": 1000,
+        "seed": 20261102
+      },
+      "ambiguous_reference_count": 0
+    },
+    "full_SILVER": {
+      "n": 200,
+      "top1": 1.0,
+      "top3": 1.0,
+      "mrr": 1.0,
+      "mrr_scope": "Resolvable cases only; abstention scored separately",
+      "abstention_negative_n": 0,
+      "abstention_accuracy": null,
+      "top1_cluster_ci95": {
+        "low": 1.0,
+        "high": 1.0,
+        "clusters": 24,
+        "draws": 1000,
+        "seed": 20261102
+      },
+      "ambiguous_reference_count": 4
+    },
+    "full_SYNTHETIC": {
+      "n": 101,
+      "top1": 1.0,
+      "top3": 1.0,
+      "mrr": 1.0,
+      "mrr_scope": "Resolvable cases only; abstention scored separately",
+      "abstention_negative_n": 5,
+      "abstention_accuracy": 1.0,
+      "top1_cluster_ci95": {
+        "low": 1.0,
+        "high": 1.0,
+        "clusters": 25,
+        "draws": 1000,
+        "seed": 20261102
+      },
+      "ambiguous_reference_count": 0
+    }
+  },
+  "historical_headings": {
+    "n": 28,
+    "recognized_fraction": 0.6785714285714286,
+    "tier": "WEAK_SOURCE_STRUCTURE",
+    "details": [
+      {
+        "passage_id": "culpeper-24",
+        "heading": "BALM",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-52",
+        "heading": "BUCK’S-HORN PLANTAIN",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-60",
+        "heading": "CALAMINT, OR MOUNTAIN-MINT",
+        "recognized": false,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-61",
+        "heading": "CAMOMILE",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-105",
+        "heading": "DODDER OF THYME, EPITHYMUM, AND OTHER DODDERS",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-111",
+        "heading": "THE ELDER TREE",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-112",
+        "heading": "THE DWARF-ELDER",
+        "recognized": false,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-120",
+        "heading": "FEVERFEW OR FEATHERFEW",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-132",
+        "heading": "FOX-GLOVE",
+        "recognized": false,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-166",
+        "heading": "ST. JOHN’S WORT",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-173",
+        "heading": "LAVENDER",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-174",
+        "heading": "LAVENDER-COTTON",
+        "recognized": false,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-180",
+        "heading": "LIQUORICE",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-182",
+        "heading": "LOOSESTRIFE OR WILLOW-HERB",
+        "recognized": false,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-190",
+        "heading": "MALLOWS AND MARSHMALLOWS",
+        "recognized": false,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-201",
+        "heading": "MINT",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-214",
+        "heading": "NEP, OR CATMINT",
+        "recognized": false,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-215",
+        "heading": "NETTLES",
+        "recognized": false,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-238",
+        "heading": "PLANTAIN",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-256",
+        "heading": "ROSEMARY",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-266",
+        "heading": "SAGE",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-267",
+        "heading": "WOOD-SAGE",
+        "recognized": false,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-307",
+        "heading": "THYME",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-308",
+        "heading": "WILD THYME, OR MOTHER OF THYME",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-315",
+        "heading": "GARDEN VALERIAN",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-324",
+        "heading": "THE WILLOW TREE",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-327",
+        "heading": "WORMWOOD",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      },
+      {
+        "passage_id": "culpeper-328",
+        "heading": "YARROW, CALLED NOSE-BLEED, MILFOIL AND THOUSAND-LEAL",
+        "recognized": true,
+        "source_url": "https://www.gutenberg.org/ebooks/49513",
+        "tier": "WEAK_SOURCE_STRUCTURE"
+      }
+    ]
+  },
+  "study_type": {
+    "status": "RUN",
+    "tier": "SILVER_PUBLICATION_METADATA",
+    "train_n": 53,
+    "test_n": 33,
+    "split": "DOCUMENT_DISJOINT_STRATIFIED_SEED_20261102",
+    "train_ids": [
+      "PMC13547636",
+      "PMC12845297",
+      "PMC13509137",
+      "PMC12847301",
+      "PMC11280178",
+      "PMC13023761",
+      "PMC12868910",
+      "PMC13332484",
+      "PMC12567415",
+      "PMC13272137",
+      "PMC12785006",
+      "PMC13253510",
+      "PMC13437330",
+      "PMC13363246",
+      "PMC11663887",
+      "PMC12942355",
+      "PMC12987885",
+      "PMC12073644",
+      "PMC12472615",
+      "PMC13447387",
+      "PMC13566870",
+      "PMC11505096",
+      "PMC12468278",
+      "PMC12693992",
+      "PMC13131240",
+      "PMC13256381",
+      "PMC13363751",
+      "PMC13118515",
+      "PMC12647474",
+      "PMC12430055",
+      "PMC12784176",
+      "PMC10892689",
+      "PMC13613012",
+      "PMC11900588",
+      "PMC13028908",
+      "PMC12420874",
+      "PMC12620853",
+      "PMC13579663",
+      "PMC11939526",
+      "PMC9785912",
+      "PMC12472680",
+      "PMC12114791",
+      "PMC11973245",
+      "PMC12610505",
+      "PMC12855323",
+      "PMC12002086",
+      "PMC13204971",
+      "PMC11728764",
+      "PMC11754399",
+      "PMC12911922",
+      "PMC13441867",
+      "PMC12842271",
+      "PMC12525128"
+    ],
+    "test_ids": [
+      "PMC13590108",
+      "PMC12655015",
+      "PMC13275630",
+      "PMC13513852",
+      "PMC13029770",
+      "PMC12294836",
+      "PMC12938823",
+      "PMC13185284",
+      "PMC12784289",
+      "PMC11433692",
+      "PMC12843410",
+      "PMC13444213",
+      "PMC12945713",
+      "PMC12666612",
+      "PMC13140302",
+      "PMC13290721",
+      "PMC13116576",
+      "PMC10605615",
+      "PMC13567430",
+      "PMC11876209",
+      "PMC12511158",
+      "PMC12045525",
+      "PMC12194438",
+      "PMC13404584",
+      "PMC13288548",
+      "PMC12303899",
+      "PMC13514934",
+      "PMC12941037",
+      "PMC13008899",
+      "PMC13017404",
+      "PMC12590241",
+      "PMC13604378",
+      "PMC10820088"
+    ],
+    "training": {
+      "trained": true,
+      "n": 53,
+      "counts": {
+        "CLINICAL_TRIAL": 6,
+        "REVIEW": 39,
+        "SYSTEMATIC_REVIEW": 8
+      },
+      "label_tier": "SILVER_PUBLICATION_METADATA",
+      "model": "TFIDF_LOGISTIC_REGRESSION",
+      "seed": 20261102
+    },
+    "classifier_accuracy": 0.7878787878787878,
+    "classifier_macro_f1": 0.639308176100629,
+    "rules_macro_f1": 0.47918660287081344,
+    "per_class": {
+      "CLINICAL_TRIAL": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 3.0
+      },
+      "REVIEW": {
+        "precision": 0.7931034482758621,
+        "recall": 0.9583333333333334,
+        "f1-score": 0.8679245283018868,
+        "support": 24.0
+      },
+      "SYSTEMATIC_REVIEW": {
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1-score": 0.25,
+        "support": 6.0
+      },
+      "accuracy": 0.7878787878787878,
+      "macro avg": {
+        "precision": 0.764367816091954,
+        "recall": 0.5972222222222222,
+        "f1-score": 0.639308176100629,
+        "support": 33.0
+      },
+      "weighted avg": {
+        "precision": 0.7586206896551725,
+        "recall": 0.7878787878787878,
+        "f1-score": 0.7493996569468266,
+        "support": 33.0
+      }
+    },
+    "confusion_labels": [
+      "CLINICAL_TRIAL",
+      "REVIEW",
+      "SYSTEMATIC_REVIEW"
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        23,
+        1
+      ],
+      [
+        0,
+        5,
+        1
+      ]
+    ],
+    "calibration": {
+      "task": "SILVER_STUDY_DESIGN_ONLY",
+      "calibration_n": 21,
+      "calibration_ids": [
+        "PMC13567466",
+        "PMC12732952",
+        "PMC13449999",
+        "PMC13007261",
+        "PMC10281898",
+        "PMC13555779",
+        "PMC11280425",
+        "PMC11773322",
+        "PMC12134488",
+        "PMC11858087",
+        "PMC12843756",
+        "PMC12678061",
+        "PMC12954107",
+        "PMC13105356",
+        "PMC13242043",
+        "PMC13255622",
+        "PMC13120666",
+        "PMC13511735",
+        "PMC8105190",
+        "PMC13029452",
+        "PMC13164646"
+      ],
+      "test_n": 33,
+      "classes": [
+        "CLINICAL_TRIAL",
+        "REVIEW",
+        "SYSTEMATIC_REVIEW"
+      ],
+      "temperature": 0.3000066136914671,
+      "uncalibrated": {
+        "n": 33,
+        "multiclass_brier": 0.4530469707324597,
+        "ece_10_bins": 0.3053629365704835,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.1,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 5,
+            "accuracy": 0.6,
+            "mean_confidence": 0.37754242730131143
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 9,
+            "accuracy": 0.6666666666666666,
+            "mean_confidence": 0.44187771735309844
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 19,
+            "accuracy": 0.8947368421052632,
+            "mean_confidence": 0.5293900789731368
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          }
+        ],
+        "limitation": "Small silver-labelled study-design split; not historical identity, clinical efficacy or expert calibration."
+      },
+      "temperature_scaled": {
+        "n": 33,
+        "multiclass_brier": 0.28920637404986754,
+        "ece_10_bins": 0.06831927701147074,
+        "reliability_bins": [
+          {
+            "lower": 0.0,
+            "upper": 0.1,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          },
+          {
+            "lower": 0.1,
+            "upper": 0.2,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          },
+          {
+            "lower": 0.2,
+            "upper": 0.3,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          },
+          {
+            "lower": 0.3,
+            "upper": 0.4,
+            "n": 0,
+            "accuracy": null,
+            "mean_confidence": null
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 3,
+            "accuracy": 0.6666666666666666,
+            "mean_confidence": 0.44417496402317624
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "n": 6,
+            "accuracy": 0.5,
+            "mean_confidence": 0.5403626695293363
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "n": 2,
+            "accuracy": 0.5,
+            "mean_confidence": 0.6444579163719716
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "n": 1,
+            "accuracy": 1.0,
+            "mean_confidence": 0.7838964517848772
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 18,
+            "accuracy": 0.8888888888888888,
+            "mean_confidence": 0.8552428103020383
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 3,
+            "accuracy": 1.0,
+            "mean_confidence": 0.9219212597501101
+          }
+        ],
+        "limitation": "Small silver-labelled study-design split; not historical identity, clinical efficacy or expert calibration."
+      },
+      "method": "One temperature fitted on a distinct calibration split; test labels never used for fitting"
+    }
+  },
+  "retrieval": {
+    "bm25": {
+      "n_queries": 11,
+      "recall_at5": 0.6363636363636364,
+      "tier": "WEAK_TITLE_LEXICAL_QRELS",
+      "judgment_limit": "Title-name/condition matching, not expert relevance or entailment"
+    },
+    "embedding": {
+      "n_queries": 11,
+      "recall_at5": 0.6363636363636364,
+      "tier": "WEAK_TITLE_LEXICAL_QRELS",
+      "judgment_limit": "Title-name/condition matching, not expert relevance or entailment"
+    },
+    "hybrid": {
+      "n_queries": 11,
+      "recall_at5": 0.6363636363636364,
+      "tier": "WEAK_TITLE_LEXICAL_QRELS",
+      "judgment_limit": "Title-name/condition matching, not expert relevance or entailment"
+    }
+  },
+  "citations": {
+    "snapshot_metadata_checks_n": 227,
+    "snapshot_metadata_pass_rate": 1.0,
+    "synthetic_corruptions_n": 60,
+    "synthetic_corruption_rejection_rate": 1.0,
+    "expert_citation_grounding_precision": "NOT_MEASURED",
+    "unsupported_scientific_claim_rate": "NOT_MEASURED",
+    "reason": "Source/span integrity is not expert biomedical entailment; no human gold exists"
+  },
+  "external_gold_direction": {
+    "development_lexical_direction": {
+      "n": 15,
+      "articles": 4,
+      "accuracy": 0.06666666666666667,
+      "macro_f1": 0.16666666666666666,
+      "macro_scope": "Fixed three directions; absent classes score zero; inspect support counts",
+      "class_support": {
+        "1": 12,
+        "-1": 1,
+        "0": 2
+      },
+      "coverage": 0.2,
+      "upstream": "Evidence Inference published human annotations",
+      "task": "Outcome direction on supplied evidence; not end-to-end retrieval or historical identity",
+      "tier": "EXTERNAL_HUMAN_GOLD",
+      "subset": "development",
+      "confusion_labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "development_outcome_aware_rules": {
+      "n": 15,
+      "articles": 4,
+      "accuracy": 0.2,
+      "macro_f1": 0.4222222222222222,
+      "macro_scope": "Fixed three directions; absent classes score zero; inspect support counts",
+      "class_support": {
+        "1": 12,
+        "-1": 1,
+        "0": 2
+      },
+      "coverage": 0.26666666666666666,
+      "upstream": "Evidence Inference published human annotations",
+      "task": "Outcome direction on supplied evidence; not end-to-end retrieval or historical identity",
+      "tier": "EXTERNAL_HUMAN_GOLD",
+      "subset": "development",
+      "confusion_labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "transfer_lexical_direction": {
+      "n": 37,
+      "articles": 14,
+      "accuracy": 0.6486486486486487,
+      "macro_f1": 0.8047385620915034,
+      "macro_scope": "Fixed three directions; absent classes score zero; inspect support counts",
+      "class_support": {
+        "1": 6,
+        "-1": 9,
+        "0": 22
+      },
+      "coverage": 0.6756756756756757,
+      "upstream": "Evidence Inference published human annotations",
+      "task": "Outcome direction on supplied evidence; not end-to-end retrieval or historical identity",
+      "tier": "EXTERNAL_HUMAN_GOLD",
+      "subset": "transfer",
+      "confusion_labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          12,
+          1,
+          9
+        ],
+        [
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "transfer_outcome_aware_rules": {
+      "n": 37,
+      "articles": 14,
+      "accuracy": 0.6486486486486487,
+      "macro_f1": 0.8047385620915034,
+      "macro_scope": "Fixed three directions; absent classes score zero; inspect support counts",
+      "class_support": {
+        "1": 6,
+        "-1": 9,
+        "0": 22
+      },
+      "coverage": 0.6756756756756757,
+      "upstream": "Evidence Inference published human annotations",
+      "task": "Outcome direction on supplied evidence; not end-to-end retrieval or historical identity",
+      "tier": "EXTERNAL_HUMAN_GOLD",
+      "subset": "transfer",
+      "confusion_labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          12,
+          1,
+          9
+        ],
+        [
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "ablation": [
+    {
+      "method": "full",
+      "cases": [
+        {
+          "passage": "culpeper-61",
+          "branches_in_evidence": 3,
+          "evidence_records": 22,
+          "retained_span_links": 19,
+          "total_citation_links": 22,
+          "latency_ms": 10805.1
+        },
+        {
+          "passage": "culpeper-120",
+          "branches_in_evidence": 0,
+          "evidence_records": 0,
+          "retained_span_links": 0,
+          "total_citation_links": 0,
+          "latency_ms": 51.1
+        },
+        {
+          "passage": "culpeper-315",
+          "branches_in_evidence": 0,
+          "evidence_records": 0,
+          "retained_span_links": 0,
+          "total_citation_links": 0,
+          "latency_ms": 467.6
+        }
+      ],
+      "evidence_records": 22,
+      "branch_coverage_sum": 3,
+      "scope": "Component behavior on source-backed demo cases, not independent scientific accuracy"
+    },
+    {
+      "method": "no_synonyms",
+      "cases": [
+        {
+          "passage": "culpeper-61",
+          "branches_in_evidence": 0,
+          "evidence_records": 0,
+          "retained_span_links": 0,
+          "total_citation_links": 0,
+          "latency_ms": 62.7
+        },
+        {
+          "passage": "culpeper-120",
+          "branches_in_evidence": 0,
+          "evidence_records": 0,
+          "retained_span_links": 0,
+          "total_citation_links": 0,
+          "latency_ms": 32.8
+        },
+        {
+          "passage": "culpeper-315",
+          "branches_in_evidence": 0,
+          "evidence_records": 0,
+          "retained_span_links": 0,
+          "total_citation_links": 0,
+          "latency_ms": 38.0
+        }
+      ],
+      "evidence_records": 0,
+      "branch_coverage_sum": 0,
+      "scope": "Component behavior on source-backed demo cases, not independent scientific accuracy"
+    },
+    {
+      "method": "first_identity_only",
+      "cases": [
+        {
+          "passage": "culpeper-61",
+          "branches_in_evidence": 1,
+          "evidence_records": 7,
+          "retained_span_links": 6,
+          "total_citation_links": 7,
+          "latency_ms": 507.2
+        },
+        {
+          "passage": "culpeper-120",
+          "branches_in_evidence": 0,
+          "evidence_records": 0,
+          "retained_span_links": 0,
+          "total_citation_links": 0,
+          "latency_ms": 58.6
+        },
+        {
+          "passage": "culpeper-315",
+          "branches_in_evidence": 0,
+          "evidence_records": 0,
+          "retained_span_links": 0,
+          "total_citation_links": 0,
+          "latency_ms": 479.3
+        }
+      ],
+      "evidence_records": 7,
+      "branch_coverage_sum": 1,
+      "scope": "Component behavior on source-backed demo cases, not independent scientific accuracy"
+    },
+    {
+      "method": "no_citation_guard",
+      "cases": [
+        {
+          "passage": "culpeper-61",
+          "branches_in_evidence": 3,
+          "evidence_records": 22,
+          "retained_span_links": 19,
+          "total_citation_links": 22,
+          "latency_ms": 1723.7
+        },
+        {
+          "passage": "culpeper-120",
+          "branches_in_evidence": 0,
+          "evidence_records": 0,
+          "retained_span_links": 0,
+          "total_citation_links": 0,
+          "latency_ms": 51.2
+        },
+        {
+          "passage": "culpeper-315",
+          "branches_in_evidence": 0,
+          "evidence_records": 0,
+          "retained_span_links": 0,
+          "total_citation_links": 0,
+          "latency_ms": 476.6
+        }
+      ],
+      "evidence_records": 22,
+      "branch_coverage_sum": 3,
+      "scope": "Component behavior on source-backed demo cases, not independent scientific accuracy"
+    }
+  ],
+  "calibration": {
+    "historical_identity": "NOT_FIT",
+    "display": "QUALITATIVE_ONLY",
+    "reason": "No independent expert historical identity labels; study-design silver calibration is a separate task in study_type.calibration"
+  },
+  "runtime_seconds": 47.96,
+  "gold_cases": 52,
+  "historical_identity_gold_cases": 0,
+  "llm_baselines": {
+    "status": "NOT_RUN",
+    "reason": "No generative model installed; neural retrieval and supervised local classifier are the actual learned components"
+  },
+  "limitations": [
+    "No human historical-identity gold or generalization estimate; external clinical labels test a separate narrow task.",
+    "Taxonomy scores measure access to the same authoritative synonym snapshot; this is lookup capability.",
+    "Weak retrieval labels use title matching, not expert relevance or clinical support.",
+    "Publication design labels are database-derived silver; sparse classes and document-only split limit generalization.",
+    "Citation consistency and synthetic corruption detection do not measure expert entailment or clinical validity."
+  ],
+  "pipeline_code_fingerprint": "318a7babeee78e9b263c85304a5a211d872b6f53dbcd763d946e5620b78392b4",
+  "benchmark_runner_sha256": "b1f74f2405c0bd2d660a9f8fd35e5bf4f0578d81d40818063371bcf5a3d072e5",
+  "git_dirty": true
+}

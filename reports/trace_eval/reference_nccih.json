@@ -1,0 +1,5367 @@
+{
+ "summary": {
+  "claims": 12,
+  "mode": "qwen3-4b + rules",
+  "agree": 9,
+  "partial": 1,
+  "overclaim": 0,
+  "underclaim": 0,
+  "miss": 2,
+  "strict_match": 7,
+  "run_at": "2026-11-29 01:11",
+  "median_seconds": 7.9
+ },
+ "panel": {
+  "description": "End-to-end reference check for Evidence Trace. Twelve everyday claims, none of them built-in examples, each paired with the position of the US National Center for Complementary and Integrative Health (NCCIH, NIH) on the human evidence. Positions and scoring rules were frozen on 2026-11-25 before the agent was run on these claims.",
+  "reference": "NCCIH 'Usefulness and Safety' fact sheets and 'What the Science Says' digests, read 2026-11-25",
+  "classes": {
+   "supported": "NCCIH says the plant may help this use in people (even if the evidence is limited or short-term)",
+   "inconsistent": "NCCIH says trial results conflict or are too weak to conclude",
+   "not_supported": "NCCIH says trials found no benefit over placebo, or too little to say it helps"
+  },
+  "scoring": {
+   "agent_class": "Grid level of the reference species for the reference use: human_benefit -> benefit; human_mixed -> mixed; human_no_benefit -> no_benefit; lab_only/no_answer/not_studied/unread -> none. If the use was split into several topics, the strongest human level among them counts. If the reference species was not traced, the claim scores as a miss.",
+   "agree": "supported: benefit or mixed. inconsistent: mixed. not_supported: no_benefit or mixed.",
+   "partial": "inconsistent: benefit or no_benefit (the agent leans one way where the reference sees conflict).",
+   "overclaim": "benefit where the reference is not_supported.",
+   "underclaim": "no_benefit where the reference is supported.",
+   "miss": "none (no human result read)."
+  }
+ },
+ "rows": [
+  {
+   "id": "R01",
+   "text": "Peppermint oil capsules ease IBS symptoms.",
+   "species": "Mentha piperita",
+   "use": "IBS",
+   "reference": "supported",
+   "source": "https://www.nccih.nih.gov/health/peppermint-oil",
+   "agent": "mixed",
+   "species_traced": "Mentha piperita",
+   "cells": [
+    [
+     "Mentha piperita",
+     "IBS symptoms",
+     "human_mixed"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "differ",
+   "seconds": 8.1,
+   "pubmed_lookups": [],
+   "verdict": {
+    "headline": "Peppermint oil may help IBS symptoms, but results are mixed",
+    "sentences": [
+     {
+      "text": "Peppermint oil (Mentha piperita) shows mixed human results.",
+      "cites": [
+       "C1"
+      ]
+     },
+     {
+      "text": "A 2014 review found peppermint oil better than placebo.",
+      "cites": [
+       "S1"
+      ]
+     },
+     {
+      "text": "A 2021 trial found no benefit from peppermint oil.",
+      "cites": [
+       "S3"
+      ]
+     },
+     {
+      "text": "In the studies read here, species does not change the evidence level.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [],
+    "elapsed_seconds": 2.53
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Peppermint oil capsules ease IBS symptoms.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "b8eb575aa231568846d6ed72",
+    "reading": {
+     "input": "Peppermint oil capsules ease IBS symptoms.",
+     "plants": [
+      {
+       "label": "Peppermint oil",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 14,
+         "text": "Peppermint oil"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "IBS symptoms",
+       "wording": "IBS symptoms",
+       "by": "ai",
+       "start": 29,
+       "end": 41,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 14,
+       "text": "Peppermint oil"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.88
+     },
+     "run_id": "b8eb575aa231568846d6ed72"
+    },
+    "identity": {
+     "label": "Peppermint oil",
+     "status": "PROVISIONAL",
+     "species": [
+      {
+       "taxon_id": "gbif:8707933",
+       "name": "Mentha piperita",
+       "family": "Lamiaceae",
+       "common": "Peppermint Oil",
+       "reasons": [
+        "EXACT_VERNACULAR"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Peppermint oil"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "scope": {
+      "preparation": "oil",
+      "preparation_words": "peppermint oil",
+      "route": "oral",
+      "population": null
+     },
+     "scope_label": "peppermint oil",
+     "topics": [
+      "IBS symptoms"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "IBS symptoms",
+      "wording": "IBS symptoms",
+      "by": "ai",
+      "start": 29,
+      "end": 41,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Mentha piperita",
+      "taxon_id": "gbif:8707933",
+      "topic": "IBS symptoms",
+      "species_records": 72,
+      "ranked": 20,
+      "relevant": 3,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_mixed",
+      "query_plant": "Peppermint oil",
+      "single_name": true,
+      "label": "Human results are mixed",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID24100754",
+      "title": "Peppermint oil for the treatment of irritable bowel syndrome: a systematic review and meta-analysis.",
+      "year": "2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24100754/",
+      "doi": "10.1097/MCG.0b013e3182a88357",
+      "ai_score": 4.92881,
+      "keyword_rank": 4,
+      "species": "Mentha piperita",
+      "taxon_id": "gbif:8707933",
+      "topic": "IBS symptoms",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 11,
+        "text": "Peppermint oil was found to be significantly superior to placebo for global improvement of IBS symptoms (5 studies, 392 patients, relative risk 2.23; 95% confidence interval, 1.78-2.81) and improvement in abdominal pain (5 studies, 357 patients, relative risk 2.14; 95% confidence interval, 1.64-2.79).",
+        "start": 1009,
+        "end": 1311
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "BENEFIT",
+       "quote": "Peppermint oil was found to be significantly superior to placebo for global improvement of IBS symptoms (5 studies, 392 patients, relative risk 2.23; 95% confidence interval, 1.78-2.81) and improvement in abdominal pain (5 studies, 357 patients, relative risk 2.14; 95% confidence interval, 1.64-2.79).",
+       "quote_start": 1009,
+       "quote_end": 1311,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Peppermint oil"
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID41610933",
+      "title": "Peppermint Oil and Sweets in Pediatric Irritable Bowel Syndrome and Functional Abdominal Pain: A Randomized Trial.",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41610933/",
+      "doi": "10.1016/j.cgh.2026.01.014",
+      "ai_score": 3.82765,
+      "keyword_rank": 2,
+      "species": "Mentha piperita",
+      "taxon_id": "gbif:8707933",
+      "topic": "IBS symptoms",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "RESULTS: In 228 children (8-11 years: n = 92; 12-18 years: n = 135; 75-78 per group), treatment success was comparable between patients receiving peppermint oil (n = 30; 44.0%) and placebo (n = 28; 37.3%) (odds ratio [OR], 1.33; 97.5% confidence interval [CI], 0.58-3.09; P = .44), and between placebo and peppermint sweets (n = 30; 38.7%) (OR, 1.05; 97.5% CI, 0.45-2.44; P = .91).",
+        "start": 997,
+        "end": 1378
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NOT_REPORTED",
+       "quote": "RESULTS: In 228 children (8-11 years: n = 92; 12-18 years: n = 135; 75-78 per group), treatment success was comparable between patients receiving peppermint oil (n = 30; 44.0%) and placebo (n = 28; 37.3%) (odds ratio [OR], 1.33; 97.5% confidence interval [CI], 0.58-3.09; P = .44), and between placebo and peppermint sweets (n = 30; 38.7%) (OR, 1.05; 97.5% CI, 0.45-2.44; P = .91).",
+       "quote_start": 997,
+       "quote_end": 1378,
+       "quote_verified": true,
+       "gate_notes": [
+        "The claim names IBS symptoms; this result is about the broader condition, another cause, or a mixed group → not counted"
+       ],
+       "ai_finding": "NO_BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Peppermint oil"
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID34319275",
+      "title": "Peppermint Oil Treatment for Irritable Bowel Syndrome: A Randomized Placebo-Controlled Trial.",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34319275/",
+      "doi": "10.14309/ajg.0000000000001395",
+      "ai_score": 3.80254,
+      "keyword_rank": 9,
+      "species": "Mentha piperita",
+      "taxon_id": "gbif:8707933",
+      "topic": "IBS symptoms",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 9,
+        "text": "However, there were no significant differences between the groups.",
+        "start": 1693,
+        "end": 1759
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NO_BENEFIT",
+       "quote": "However, there were no significant differences between the groups.",
+       "quote_start": 1693,
+       "quote_end": 1759,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "NO_BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Peppermint oil"
+     }
+    ],
+    "splits": {
+     "Peppermint oil": {
+      "IBS symptoms": false
+     }
+    },
+    "verdict": {
+     "headline": "Peppermint oil may help IBS symptoms, but results are mixed",
+     "sentences": [
+      {
+       "text": "Peppermint oil (Mentha piperita) shows mixed human results.",
+       "cites": [
+        "C1"
+       ]
+      },
+      {
+       "text": "A 2014 review found peppermint oil better than placebo.",
+       "cites": [
+        "S1"
+       ]
+      },
+      {
+       "text": "A 2021 trial found no benefit from peppermint oil.",
+       "cites": [
+        "S3"
+       ]
+      },
+      {
+       "text": "In the studies read here, species does not change the evidence level.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [],
+     "elapsed_seconds": 2.53
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Peppermint oil",
+      "status": "PROVISIONAL",
+      "species": [
+       {
+        "taxon_id": "gbif:8707933",
+        "name": "Mentha piperita",
+        "family": "Lamiaceae",
+        "common": "Peppermint Oil",
+        "reasons": [
+         "EXACT_VERNACULAR"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Peppermint oil"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "scope": {
+       "preparation": "oil",
+       "preparation_words": "peppermint oil",
+       "route": "oral",
+       "population": null
+      },
+      "scope_label": "peppermint oil",
+      "topics": [
+       "IBS symptoms"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Peppermint oil' can refer to 1 species: Mentha piperita (Peppermint Oil)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Peppermint oil', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Mentha piperita for IBS symptoms: evidence level = Human results are mixed (human results read: 2). The claim names peppermint oil, so only studies of that count here."
+     },
+     {
+      "key": "S1",
+      "text": "Mentha piperita, IBS symptoms: human review (2014) says \"Peppermint oil was found to be significantly superior to placebo for global improvement of IBS symptoms (5 studies, 392 patients, relative risk 2.23; 95% confidence interval, 1.78-2.81) and improvement in abdominal pain (5 studies, 357 patients, relative risk \" (finding: benefit) The study names the plant only as 'Peppermint oil'; it does not say which species was used."
+     },
+     {
+      "key": "S3",
+      "text": "Mentha piperita, IBS symptoms: human trial (2021) says \"However, there were no significant differences between the groups.\" (finding: no benefit) The study names the plant only as 'Peppermint oil'; it does not say which species was used."
+     }
+    ],
+    "elapsed_seconds": 8.0,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R02",
+   "text": "Ginger helps with morning sickness in pregnancy.",
+   "species": "Zingiber officinale",
+   "use": "morning sickness",
+   "reference": "supported",
+   "source": "https://www.nccih.nih.gov/health/ginger",
+   "agent": "mixed",
+   "species_traced": "Zingiber officinale",
+   "cells": [
+    [
+     "Zingiber officinale",
+     "morning sickness",
+     "human_mixed"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "differ",
+   "seconds": 7.7,
+   "pubmed_lookups": [],
+   "verdict": {
+    "headline": "Ginger may help with morning sickness, evidence mixed",
+    "sentences": [
+     {
+      "text": "Ginger (Zingiber officinale) shows mixed human results (3).",
+      "cites": [
+       "C1"
+      ]
+     },
+     {
+      "text": "A 2026 human review found ginger supplements reduce nausea (finding: benefit).",
+      "cites": [
+       "S1"
+      ]
+     },
+     {
+      "text": "A 2022 review found ginger helps with nausea but not all symptoms (finding: mixed).",
+      "cites": [
+       "S3"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "A 2014 review found ginger improves morning sickness symptoms (finding: benefit).",
+      "reason": "speaks about Zingiber officinale for morning sickness without citing that result (C1)"
+     }
+    ],
+    "elapsed_seconds": 2.55
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Ginger helps with morning sickness in pregnancy.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "a2c95e04eea0e0c65e68a4e2",
+    "reading": {
+     "input": "Ginger helps with morning sickness in pregnancy.",
+     "plants": [
+      {
+       "label": "Ginger",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 6,
+         "text": "Ginger"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "morning sickness",
+       "wording": "morning sickness in pregnancy",
+       "by": "ai",
+       "start": 18,
+       "end": 47,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 6,
+       "text": "Ginger"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.77
+     },
+     "run_id": "a2c95e04eea0e0c65e68a4e2"
+    },
+    "identity": {
+     "label": "Ginger",
+     "status": "OPEN_WORLD_AMBIGUOUS",
+     "species": [
+      {
+       "taxon_id": "gbif:2757280",
+       "name": "Zingiber officinale",
+       "family": "Zingiberaceae",
+       "common": "Ginger",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Ginger"
+      }
+     ],
+     "more": 5,
+     "set_aside": 5,
+     "topics": [
+      "morning sickness"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "morning sickness",
+      "wording": "morning sickness in pregnancy",
+      "by": "ai",
+      "start": 18,
+      "end": 47,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Zingiber officinale",
+      "taxon_id": "gbif:2757280",
+      "topic": "morning sickness",
+      "species_records": 116,
+      "ranked": 20,
+      "relevant": 3,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_mixed",
+      "query_plant": "Ginger",
+      "single_name": true,
+      "label": "Human results are mixed",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID42322087",
+      "title": "Treatment of Nausea and Vomiting With Zingiber officinale in Pregnancy: An Umbrella Review of Systematic Reviews With Meta-Synthesis.",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42322087/",
+      "doi": "10.1002/ptr.70405",
+      "ai_score": 5.74276,
+      "keyword_rank": 5,
+      "species": "Zingiber officinale",
+      "taxon_id": "gbif:2757280",
+      "topic": "morning sickness",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "REVIEW",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 13,
+        "text": "Taking ginger supplements (usually between 450 and 1950 mg daily) significantly decreases the severity and occurrence of nausea and vomiting compared to a placebo.",
+        "start": 1499,
+        "end": 1662
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "BENEFIT",
+       "quote": "Taking ginger supplements (usually between 450 and 1950 mg daily) significantly decreases the severity and occurrence of nausea and vomiting compared to a placebo.",
+       "quote_start": 1499,
+       "quote_end": 1662,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID24390893",
+      "title": "Effects of ginger for nausea and vomiting in early pregnancy: a meta-analysis.",
+      "year": "2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24390893/",
+      "doi": "10.3122/jabfm.2014.01.130167",
+      "ai_score": 6.26082,
+      "keyword_rank": 8,
+      "species": "Zingiber officinale",
+      "taxon_id": "gbif:2757280",
+      "topic": "morning sickness",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "The use of ginger (∼1 g daily) for at least 4 days is associated with a 5-fold likelihood of improvement in NVEP.",
+        "start": 892,
+        "end": 1005
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "BENEFIT",
+       "quote": "The use of ginger (∼1 g daily) for at least 4 days is associated with a 5-fold likelihood of improvement in NVEP.",
+       "quote_start": 892,
+       "quote_end": 1005,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID31937153",
+      "title": "Effect of ginger in the treatment of nausea and vomiting compared with vitamin B6 and placebo during pregnancy: a meta-analysis.",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31937153/",
+      "doi": "10.1080/14767058.2020.1712714",
+      "ai_score": 3.20946,
+      "keyword_rank": 2,
+      "species": "Zingiber officinale",
+      "taxon_id": "gbif:2757280",
+      "topic": "morning sickness",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS"
+      ],
+      "window": [
+       {
+        "id": 9,
+        "text": "The result demonstrated that ginger intervention has significant effect in improving general symptom of NVP [OR = 7.475, 95% CI = (4.133, 13.520), I2 = 30.1%], relieving severity of nausea [SMD = 0.821, 95% CI = (0.585, 1.056), I2 = 38.9%], but not significant in reducing vomiting [SMD = 0.549, 95% CI = (-0.268, 1.365), I2 = 91.4%], compared with placebo.",
+        "start": 1181,
+        "end": 1538
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "MIXED",
+       "quote": "The result demonstrated that ginger intervention has significant effect in improving general symptom of NVP [OR = 7.475, 95% CI = (4.133, 13.520), I2 = 30.1%], relieving severity of nausea [SMD = 0.821, 95% CI = (0.585, 1.056), I2 = 38.9%], but not significant in reducing vomiting [SMD = 0.549, 95% CI = (-0.268, 1.365), I2 = 91.4%], compared with placebo.",
+       "quote_start": 1181,
+       "quote_end": 1538,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said benefit, but the same sentence reports no improvement on another measure → counted as mixed",
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Ginger"
+     }
+    ],
+    "splits": {
+     "Ginger": {
+      "morning sickness": false
+     }
+    },
+    "verdict": {
+     "headline": "Ginger may help with morning sickness, evidence mixed",
+     "sentences": [
+      {
+       "text": "Ginger (Zingiber officinale) shows mixed human results (3).",
+       "cites": [
+        "C1"
+       ]
+      },
+      {
+       "text": "A 2026 human review found ginger supplements reduce nausea (finding: benefit).",
+       "cites": [
+        "S1"
+       ]
+      },
+      {
+       "text": "A 2022 review found ginger helps with nausea but not all symptoms (finding: mixed).",
+       "cites": [
+        "S3"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "A 2014 review found ginger improves morning sickness symptoms (finding: benefit).",
+       "reason": "speaks about Zingiber officinale for morning sickness without citing that result (C1)"
+      }
+     ],
+     "elapsed_seconds": 2.55
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Ginger",
+      "status": "OPEN_WORLD_AMBIGUOUS",
+      "species": [
+       {
+        "taxon_id": "gbif:2757280",
+        "name": "Zingiber officinale",
+        "family": "Zingiberaceae",
+        "common": "Ginger",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Ginger"
+       }
+      ],
+      "more": 5,
+      "set_aside": 5,
+      "topics": [
+       "morning sickness"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Ginger' can refer to 1 species: Zingiber officinale (Ginger)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Ginger', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Zingiber officinale for morning sickness: evidence level = Human results are mixed (human results read: 3)."
+     },
+     {
+      "key": "S1",
+      "text": "Zingiber officinale, morning sickness: human review (2026) says \"Taking ginger supplements (usually between 450 and 1950 mg daily) significantly decreases the severity and occurrence of nausea and vomiting compared to a placebo.\" (finding: benefit)"
+     },
+     {
+      "key": "S2",
+      "text": "Zingiber officinale, morning sickness: human review (2014) says \"The use of ginger (∼1 g daily) for at least 4 days is associated with a 5-fold likelihood of improvement in NVEP.\" (finding: benefit)"
+     },
+     {
+      "key": "S3",
+      "text": "Zingiber officinale, morning sickness: human review (2022) says \"The result demonstrated that ginger intervention has significant effect in improving general symptom of NVP [OR = 7.475, 95% CI = (4.133, 13.520), I2 = 30.1%], relieving severity of nausea [SMD = 0.821, 95% CI = (0.585, 1.056), I2 = 38.9%], but not significant\" (finding: mixed) The study names the plant only as 'Ginger'; it does not say which species was used."
+     }
+    ],
+    "elapsed_seconds": 7.6,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R03",
+   "text": "Saw palmetto helps an enlarged prostate.",
+   "species": "Serenoa repens",
+   "use": "prostate",
+   "reference": "not_supported",
+   "source": "https://www.nccih.nih.gov/health/saw-palmetto",
+   "agent": "none",
+   "species_traced": "Serenoa repens",
+   "cells": [
+    [
+     "Serenoa repens",
+     "enlarged prostate",
+     "no_answer"
+    ]
+   ],
+   "outcome": "miss",
+   "strict": "miss",
+   "seconds": 7.5,
+   "pubmed_lookups": [],
+   "verdict": {
+    "headline": "What the studies read here say about 'Saw palmetto'",
+    "sentences": [
+     {
+      "text": "Saw palmetto (Serenoa repens) does not show human results for enlarged prostate in the studies read here.",
+      "cites": [
+       "C1"
+      ]
+     },
+     {
+      "text": "The species used here is Serenoa repens, and this does not change the evidence level.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "No human studies found evidence that Saw palmetto helps with enlarged prostate.",
+      "reason": "says no evidence exists; it may only say none was found in the studies read here; says something helps, but no human result counted for this claim backs it"
+     },
+     {
+      "text": "Saw palmetto and enlarged prostate: no human evidence found",
+      "reason": "headline replaced: it claimed more than the evidence grid shows"
+     }
+    ],
+    "elapsed_seconds": 2.14
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Saw palmetto helps an enlarged prostate.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "7119d9d6950afb7622a7861a",
+    "reading": {
+     "input": "Saw palmetto helps an enlarged prostate.",
+     "plants": [
+      {
+       "label": "Saw palmetto",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 12,
+         "text": "Saw palmetto"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "enlarged prostate",
+       "wording": "enlarged prostate",
+       "by": "ai",
+       "start": 22,
+       "end": 39,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 12,
+       "text": "Saw palmetto"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.77
+     },
+     "run_id": "7119d9d6950afb7622a7861a"
+    },
+    "identity": {
+     "label": "Saw palmetto",
+     "status": "PROVISIONAL",
+     "species": [
+      {
+       "taxon_id": "gbif:2735055",
+       "name": "Serenoa repens",
+       "family": "Not in snapshot",
+       "common": "Saw palmetto",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Saw palmetto"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "topics": [
+      "enlarged prostate"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "enlarged prostate",
+      "wording": "enlarged prostate",
+      "by": "ai",
+      "start": 22,
+      "end": 39,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Serenoa repens",
+      "taxon_id": "gbif:2735055",
+      "topic": "enlarged prostate",
+      "species_records": 36,
+      "ranked": 20,
+      "relevant": 3,
+      "common_name_leads": 18,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "no_answer",
+      "query_plant": "Saw palmetto",
+      "single_name": true,
+      "label": "Studies found, none answer this",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID19370565",
+      "title": "Serenoa repens for benign prostatic hyperplasia.",
+      "year": "2009",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19370565/",
+      "doi": "10.1002/14651858.CD001423.pub2",
+      "ai_score": 5.08767,
+      "keyword_rank": 4,
+      "species": "Serenoa repens",
+      "taxon_id": "gbif:2735055",
+      "topic": "enlarged prostate",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 14,
+        "text": "Twenty-six trials were double blinded and treatment allocation concealment was adequate in eighteen studies.Serenoa repens was not superior to placebo in improving IPSS urinary symptom scores, (WMD (weighted mean difference) -0.77 points, 95% CI -2.88 to 1.34, P > 0.05; 2 trials), finasteride (MD (mean difference) 0.40 points, 95% CI -0.57 to 1.37, P > 0.05; 1 trial), or tamsulosin (WMD -0.52 points, 95% CI -1.91 to 0.88, P > 0.05; 2 trials).For nocturia, Serenoa repens was significantly better than placebo (WMD -0.78 nocturnal visits, 95% CI -1.34 to -0.22, P < 0.05; 9 trials), but with the caveat of significant heterogeneity (I(2) = 66%).",
+        "start": 2095,
+        "end": 2743
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "Twenty-six trials were double blinded and treatment allocation concealment was adequate in eighteen studies.Serenoa repens was not superior to placebo in improving IPSS urinary symptom scores, (WMD (weighted mean difference) -0.77 points, 95% CI -2.88 to 1.34, P > 0.05; 2 trials), finasteride (MD (mean difference) 0.40 points, 95% CI -0.57 to 1.37, P > 0.05; 1 trial), or tamsulosin (WMD -0.52 points, 95% CI -1.91 to 0.88, P > 0.05; 2 trials).For nocturia, Serenoa repens was significantly better than placebo (WMD -0.78 nocturnal visits, 95% CI -1.34 to -0.22, P < 0.05; 9 trials), but with the caveat of significant heterogeneity (I(2) = 66%).",
+       "quote_start": 2095,
+       "quote_end": 2743,
+       "quote_verified": true,
+       "gate_notes": [
+        "The review pools the single plant with combination products, and the result sentence does not separate them → not counted",
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "NO_BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID12137626",
+      "title": "Serenoa repens for benign prostatic hyperplasia.",
+      "year": "2002",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12137626/",
+      "doi": "10.1002/14651858.CD001423",
+      "ai_score": 5.30609,
+      "keyword_rank": 3,
+      "species": "Serenoa repens",
+      "taxon_id": "gbif:2735055",
+      "topic": "enlarged prostate",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 19,
+        "text": "REVIEWER'S CONCLUSIONS: The evidence suggests that Serenoa repens provides mild to moderate improvement in urinary symptoms and flow measures.",
+        "start": 2901,
+        "end": 3043
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "REVIEWER'S CONCLUSIONS: The evidence suggests that Serenoa repens provides mild to moderate improvement in urinary symptoms and flow measures.",
+       "quote_start": 2901,
+       "quote_end": 3043,
+       "quote_verified": true,
+       "gate_notes": [
+        "The review pools the single plant with combination products, and the result sentence does not separate them → not counted",
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID26891611",
+      "title": "Saw Palmetto for Symptom Management During Radiation Therapy for Prostate Cancer.",
+      "year": "2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26891611/",
+      "doi": "10.1016/j.jpainsymman.2015.12.315",
+      "ai_score": 5.29052,
+      "keyword_rank": 12,
+      "species": "Serenoa repens",
+      "taxon_id": "gbif:2735055",
+      "topic": "enlarged prostate",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Saw palmetto": {
+      "enlarged prostate": false
+     }
+    },
+    "verdict": {
+     "headline": "What the studies read here say about 'Saw palmetto'",
+     "sentences": [
+      {
+       "text": "Saw palmetto (Serenoa repens) does not show human results for enlarged prostate in the studies read here.",
+       "cites": [
+        "C1"
+       ]
+      },
+      {
+       "text": "The species used here is Serenoa repens, and this does not change the evidence level.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "No human studies found evidence that Saw palmetto helps with enlarged prostate.",
+       "reason": "says no evidence exists; it may only say none was found in the studies read here; says something helps, but no human result counted for this claim backs it"
+      },
+      {
+       "text": "Saw palmetto and enlarged prostate: no human evidence found",
+       "reason": "headline replaced: it claimed more than the evidence grid shows"
+      }
+     ],
+     "elapsed_seconds": 2.14
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Saw palmetto",
+      "status": "PROVISIONAL",
+      "species": [
+       {
+        "taxon_id": "gbif:2735055",
+        "name": "Serenoa repens",
+        "family": "Not in snapshot",
+        "common": "Saw palmetto",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Saw palmetto"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "topics": [
+       "enlarged prostate"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Saw palmetto' can refer to 1 species: Serenoa repens (Saw palmetto)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Saw palmetto', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Serenoa repens for enlarged prostate: evidence level = Studies found, none answer this (human results read: none)."
+     }
+    ],
+    "elapsed_seconds": 7.4,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R04",
+   "text": "Ginkgo prevents dementia.",
+   "species": "Ginkgo biloba",
+   "use": "dementia",
+   "reference": "not_supported",
+   "source": "https://www.nccih.nih.gov/health/the-ginkgo-evaluation-of-memory-gem-study",
+   "agent": "no_benefit",
+   "species_traced": "Ginkgo biloba",
+   "cells": [
+    [
+     "Ginkgo biloba",
+     "dementia",
+     "human_no_benefit"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 7.7,
+   "pubmed_lookups": [],
+   "verdict": {
+    "headline": "Ginkgo biloba no benefit for dementia prevention (human studies)",
+    "sentences": [
+     {
+      "text": "Ginkgo biloba for dementia: human studies found no benefit.",
+      "cites": [
+       "C1"
+      ]
+     },
+     {
+      "text": "The evidence level remains the same regardless of species.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "A 2008 human trial found no significant difference in dementia risk between Ginkgo biloba and placebo (S1).",
+      "reason": "speaks about Ginkgo biloba for dementia without citing that result (C1)"
+     },
+     {
+      "text": "No studies here showed Ginkgo biloba prevents dementia in humans.",
+      "reason": "says no evidence exists; it may only say none was found in the studies read here; says nothing was found, but every cell it cites has results"
+     }
+    ],
+    "elapsed_seconds": 2.47
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Ginkgo prevents dementia.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "f16c3fcf227809643e48cc10",
+    "reading": {
+     "input": "Ginkgo prevents dementia.",
+     "plants": [
+      {
+       "label": "Ginkgo",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 6,
+         "text": "Ginkgo"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "dementia",
+       "wording": "dementia",
+       "by": "ai+rules",
+       "start": 16,
+       "end": 24,
+       "condition_ids": [
+        "condition:memory_cognition"
+       ],
+       "purpose": "prevention"
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 6,
+       "text": "Ginkgo"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 1.23
+     },
+     "run_id": "f16c3fcf227809643e48cc10"
+    },
+    "identity": {
+     "label": "Ginkgo",
+     "status": "OPEN_WORLD_AMBIGUOUS",
+     "species": [
+      {
+       "taxon_id": "gbif:2687885",
+       "name": "Ginkgo biloba",
+       "family": "Not in snapshot",
+       "common": "Ginkgo",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Ginkgo"
+      }
+     ],
+     "more": 2,
+     "set_aside": 2,
+     "topics": [
+      "dementia"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "dementia",
+      "wording": "dementia",
+      "by": "ai+rules",
+      "start": 16,
+      "end": 24,
+      "condition_ids": [
+       "condition:memory_cognition"
+      ],
+      "purpose": "prevention"
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Ginkgo biloba",
+      "taxon_id": "gbif:2687885",
+      "topic": "dementia",
+      "species_records": 78,
+      "ranked": 10,
+      "relevant": 3,
+      "common_name_leads": 0,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_no_benefit",
+      "query_plant": "Ginkgo",
+      "single_name": true,
+      "purpose": "prevention",
+      "label": "Human studies found no benefit",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID19017911",
+      "title": "Ginkgo biloba for prevention of dementia: a randomized controlled trial.",
+      "year": "2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19017911/",
+      "doi": "10.1001/jama.2008.683",
+      "ai_score": 6.53888,
+      "keyword_rank": 6,
+      "species": "Ginkgo biloba",
+      "taxon_id": "gbif:2687885",
+      "topic": "dementia",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 10,
+        "text": "The hazard ratio (HR) for G. biloba compared with placebo for all-cause dementia was 1.12 (95% confidence interval [CI], 0.94-1.33; P = .21) and for AD, 1.16 (95% CI, 0.97-1.39; P = .11).",
+        "start": 1519,
+        "end": 1706
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NO_BENEFIT",
+       "quote": "The hazard ratio (HR) for G. biloba compared with placebo for all-cause dementia was 1.12 (95% confidence interval [CI], 0.94-1.33; P = .21) and for AD, 1.16 (95% CI, 0.97-1.39; P = .11).",
+       "quote_start": 1519,
+       "quote_end": 1706,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "NO_BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID41641880",
+      "title": "Ginkgo biloba for cognitive impairment and dementia.",
+      "year": "2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41641880/",
+      "doi": "10.1002/14651858.CD013661.pub2",
+      "ai_score": 7.04383,
+      "keyword_rank": 5,
+      "species": "Ginkgo biloba",
+      "taxon_id": "gbif:2687885",
+      "topic": "dementia",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 37,
+        "text": "In people with dementia, there may be small to moderate benefits at six months for global status, cognition, and ADLs.",
+        "start": 6094,
+        "end": 6212
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "In people with dementia, there may be small to moderate benefits at six months for global status, cognition, and ADLs.",
+       "quote_start": 6094,
+       "quote_end": 6212,
+       "quote_verified": true,
+       "gate_notes": [
+        "The claim is about preventing dementia; this result is about treating it → not counted"
+       ],
+       "ai_finding": "MIXED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID39895346",
+      "title": "Ginkgo biloba extract EGb 761 is safe and effective in the treatment of mild dementia - a meta-analysis of patient subgroups in randomised controlled trials.",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39895346/",
+      "doi": "10.1080/15622975.2024.2446830",
+      "ai_score": 4.84229,
+      "keyword_rank": 14,
+      "species": "Ginkgo biloba",
+      "taxon_id": "gbif:2687885",
+      "topic": "dementia",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "Treatment with 240 mg EGb 761 daily was significantly superior to placebo in cognition (p = 0.04), global assessment (p = 0.01), activities of daily living (p = 0.01) and quality of life (p = 0.02).",
+        "start": 828,
+        "end": 1026
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "Treatment with 240 mg EGb 761 daily was significantly superior to placebo in cognition (p = 0.04), global assessment (p = 0.01), activities of daily living (p = 0.01) and quality of life (p = 0.02).",
+       "quote_start": 828,
+       "quote_end": 1026,
+       "quote_verified": true,
+       "gate_notes": [
+        "The claim is about preventing dementia; this result is about treating it → not counted",
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Ginkgo": {
+      "dementia": false
+     }
+    },
+    "verdict": {
+     "headline": "Ginkgo biloba no benefit for dementia prevention (human studies)",
+     "sentences": [
+      {
+       "text": "Ginkgo biloba for dementia: human studies found no benefit.",
+       "cites": [
+        "C1"
+       ]
+      },
+      {
+       "text": "The evidence level remains the same regardless of species.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "A 2008 human trial found no significant difference in dementia risk between Ginkgo biloba and placebo (S1).",
+       "reason": "speaks about Ginkgo biloba for dementia without citing that result (C1)"
+      },
+      {
+       "text": "No studies here showed Ginkgo biloba prevents dementia in humans.",
+       "reason": "says no evidence exists; it may only say none was found in the studies read here; says nothing was found, but every cell it cites has results"
+      }
+     ],
+     "elapsed_seconds": 2.47
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Ginkgo",
+      "status": "OPEN_WORLD_AMBIGUOUS",
+      "species": [
+       {
+        "taxon_id": "gbif:2687885",
+        "name": "Ginkgo biloba",
+        "family": "Not in snapshot",
+        "common": "Ginkgo",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Ginkgo"
+       }
+      ],
+      "more": 2,
+      "set_aside": 2,
+      "topics": [
+       "dementia"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Ginkgo' can refer to 1 species: Ginkgo biloba (Ginkgo)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Ginkgo', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Ginkgo biloba for dementia: evidence level = Human studies found no benefit (human results read: 1). The claim is about preventing this, so only results about prevention count here."
+     },
+     {
+      "key": "S1",
+      "text": "Ginkgo biloba, dementia: human trial (2008) says \"The hazard ratio (HR) for G. biloba compared with placebo for all-cause dementia was 1.12 (95% confidence interval [CI], 0.94-1.33; P = .21) and for AD, 1.16 (95% CI, 0.97-1.39; P = .11).\" (finding: no benefit)"
+     }
+    ],
+    "elapsed_seconds": 7.7,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R05",
+   "text": "Cranberry juice prevents urinary tract infections.",
+   "species": "Vaccinium macrocarpon",
+   "use": "urinary tract infection",
+   "reference": "inconsistent",
+   "source": "https://www.nccih.nih.gov/health/cranberry",
+   "agent": "mixed",
+   "species_traced": "Vaccinium macrocarpon",
+   "cells": [
+    [
+     "Vaccinium macrocarpon",
+     "urinary tract infections",
+     "human_mixed"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 7.0,
+   "pubmed_lookups": [],
+   "verdict": {
+    "headline": "Cranberry juice may reduce UTI risk, but results are mixed",
+    "sentences": [
+     {
+      "text": "Cranberry (Vaccinium macrocarpon) shows mixed results in human studies.",
+      "cites": [
+       "C1"
+      ]
+     },
+     {
+      "text": "A 2016 trial found cranberry reduced UTI episodes, but results are mixed.",
+      "cites": [
+       "S1"
+      ]
+     },
+     {
+      "text": "The species used in studies is not a factor in evidence level.",
+      "cites": [
+       "N2"
+      ]
+     },
+     {
+      "text": "Only studies on cranberry juice count for prevention claims.",
+      "cites": [
+       "C1"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [],
+    "elapsed_seconds": 2.47
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Cranberry juice prevents urinary tract infections.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "b9715a2ef11c8b4fd62ad3e3",
+    "reading": {
+     "input": "Cranberry juice prevents urinary tract infections.",
+     "plants": [
+      {
+       "label": "Cranberry",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 9,
+         "text": "Cranberry"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "urinary tract infections",
+       "wording": "prevents urinary tract infections",
+       "by": "ai+rules",
+       "start": 16,
+       "end": 49,
+       "condition_ids": [
+        "condition:urinary"
+       ],
+       "purpose": "prevention"
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 9,
+       "text": "Cranberry"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.78
+     },
+     "run_id": "b9715a2ef11c8b4fd62ad3e3"
+    },
+    "identity": {
+     "label": "Cranberry",
+     "status": "OPEN_WORLD_AMBIGUOUS",
+     "species": [
+      {
+       "taxon_id": "gbif:2882841",
+       "name": "Vaccinium macrocarpon",
+       "family": "Not in snapshot",
+       "common": "American cranberry",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": {
+        "class": "TRADITIONAL",
+        "indication": "prevention of recurrent u ncomplicated lower urinary tract infections in women, after serious conditions have been excluded by a medical doctor",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/vaccinii-macrocarpi-fructus",
+        "substance": "Vaccinii macrocarpi fructus"
+       },
+       "name_label": "Cranberry"
+      }
+     ],
+     "more": 1,
+     "set_aside": 1,
+     "scope": {
+      "preparation": "juice",
+      "preparation_words": "cranberry juice",
+      "route": "oral",
+      "population": null
+     },
+     "scope_label": "cranberry juice",
+     "topics": [
+      "urinary tract infections"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "urinary tract infections",
+      "wording": "prevents urinary tract infections",
+      "by": "ai+rules",
+      "start": 16,
+      "end": 49,
+      "condition_ids": [
+       "condition:urinary"
+      ],
+      "purpose": "prevention"
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Vaccinium macrocarpon",
+      "taxon_id": "gbif:2882841",
+      "topic": "urinary tract infections",
+      "species_records": 10,
+      "ranked": 20,
+      "relevant": 3,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_mixed",
+      "query_plant": "Cranberry",
+      "single_name": true,
+      "purpose": "prevention",
+      "label": "Human results are mixed",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID27251185",
+      "title": "Consumption of a cranberry juice beverage lowered the number of clinical urinary tract infection episodes in women with a recent history of urinary tract infection.",
+      "year": "2016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27251185/",
+      "doi": "10.3945/ajcn.116.130542",
+      "ai_score": 1.69508,
+      "keyword_rank": 3,
+      "species": "Vaccinium macrocarpon",
+      "taxon_id": "gbif:2882841",
+      "topic": "urinary tract infections",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 8,
+        "text": "There were 39 investigator-diagnosed episodes of clinical UTI in the cranberry group compared with 67 episodes in the placebo group (antibiotic use-adjusted incidence rate ratio: 0.61; 95% CI: 0.41, 0.91; P = 0.016).",
+        "start": 1188,
+        "end": 1404
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "MIXED",
+       "quote": "There were 39 investigator-diagnosed episodes of clinical UTI in the cranberry group compared with 67 episodes in the placebo group (antibiotic use-adjusted incidence rate ratio: 0.61; 95% CI: 0.41, 0.91; P = 0.016).",
+       "quote_start": 1188,
+       "quote_end": 1404,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said benefit, but another sentence reports no difference from placebo or control → counted as mixed"
+       ],
+       "ai_finding": "BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Cranberry"
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID37068952",
+      "title": "Cranberries for preventing urinary tract infections.",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37068952/",
+      "doi": "10.1002/14651858.CD001321.pub6",
+      "ai_score": 1.39151,
+      "keyword_rank": 9,
+      "species": "Vaccinium macrocarpon",
+      "taxon_id": "gbif:2882841",
+      "topic": "urinary tract infections",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "REVIEW",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 22,
+        "text": "Compared to antibiotics, cranberry products may make little or no difference to the risk of symptomatic, culture-verified UTIs (2 studies, 385 participants: RR 1.03, 95% CI 0.80 to 1.33; I² = 0%) or the risk of clinical symptoms without culture (2 studies, 336 participants: RR 1.30, 95% CI 0.79 to 2.14; I² = 68%).",
+        "start": 3616,
+        "end": 3931
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_OBSERVATIONAL",
+       "finding": "NOT_REPORTED",
+       "quote": "Compared to antibiotics, cranberry products may make little or no difference to the risk of symptomatic, culture-verified UTIs (2 studies, 385 participants: RR 1.03, 95% CI 0.80 to 1.33; I² = 0%) or the risk of clinical symptoms without culture (2 studies, 336 participants: RR 1.30, 95% CI 0.79 to 2.14; I² = 68%).",
+       "quote_start": 3616,
+       "quote_end": 3931,
+       "quote_verified": true,
+       "gate_notes": [
+        "The abstract covers cranberry juice together with capsules or tablets; the result is not given for cranberry juice alone → not counted"
+       ],
+       "ai_finding": "NO_BENEFIT",
+       "scope": "pooled",
+       "scope_note": "The abstract covers cranberry juice together with capsules or tablets; the result is not given for cranberry juice alone",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Cranberry"
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID37947276",
+      "title": "Cranberries for preventing urinary tract infections.",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37947276/",
+      "doi": "10.1002/14651858.CD001321.pub7",
+      "ai_score": 1.34493,
+      "keyword_rank": 11,
+      "species": "Vaccinium macrocarpon",
+      "taxon_id": "gbif:2882841",
+      "topic": "urinary tract infections",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "REVIEW",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 22,
+        "text": "Compared to antibiotics, cranberry products may make little or no difference to the risk of symptomatic, culture-verified UTIs (2 studies, 385 participants: RR 1.03, 95% CI 0.80 to 1.33; I² = 0%) or the risk of clinical symptoms without culture (2 studies, 336 participants: RR 1.30, 95% CI 0.79 to 2.14; I² = 68%).",
+        "start": 3697,
+        "end": 4012
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_OBSERVATIONAL",
+       "finding": "NOT_REPORTED",
+       "quote": "Compared to antibiotics, cranberry products may make little or no difference to the risk of symptomatic, culture-verified UTIs (2 studies, 385 participants: RR 1.03, 95% CI 0.80 to 1.33; I² = 0%) or the risk of clinical symptoms without culture (2 studies, 336 participants: RR 1.30, 95% CI 0.79 to 2.14; I² = 68%).",
+       "quote_start": 3697,
+       "quote_end": 4012,
+       "quote_verified": true,
+       "gate_notes": [
+        "The abstract covers cranberry juice together with capsules or tablets; the result is not given for cranberry juice alone → not counted"
+       ],
+       "ai_finding": "NO_BENEFIT",
+       "scope": "pooled",
+       "scope_note": "The abstract covers cranberry juice together with capsules or tablets; the result is not given for cranberry juice alone",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Cranberry"
+     }
+    ],
+    "splits": {
+     "Cranberry": {
+      "urinary tract infections": false
+     }
+    },
+    "verdict": {
+     "headline": "Cranberry juice may reduce UTI risk, but results are mixed",
+     "sentences": [
+      {
+       "text": "Cranberry (Vaccinium macrocarpon) shows mixed results in human studies.",
+       "cites": [
+        "C1"
+       ]
+      },
+      {
+       "text": "A 2016 trial found cranberry reduced UTI episodes, but results are mixed.",
+       "cites": [
+        "S1"
+       ]
+      },
+      {
+       "text": "The species used in studies is not a factor in evidence level.",
+       "cites": [
+        "N2"
+       ]
+      },
+      {
+       "text": "Only studies on cranberry juice count for prevention claims.",
+       "cites": [
+        "C1"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [],
+     "elapsed_seconds": 2.47
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Cranberry",
+      "status": "OPEN_WORLD_AMBIGUOUS",
+      "species": [
+       {
+        "taxon_id": "gbif:2882841",
+        "name": "Vaccinium macrocarpon",
+        "family": "Not in snapshot",
+        "common": "American cranberry",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": {
+         "class": "TRADITIONAL",
+         "indication": "prevention of recurrent u ncomplicated lower urinary tract infections in women, after serious conditions have been excluded by a medical doctor",
+         "url": "https://www.ema.europa.eu/en/medicines/herbal/vaccinii-macrocarpi-fructus",
+         "substance": "Vaccinii macrocarpi fructus"
+        },
+        "name_label": "Cranberry"
+       }
+      ],
+      "more": 1,
+      "set_aside": 1,
+      "scope": {
+       "preparation": "juice",
+       "preparation_words": "cranberry juice",
+       "route": "oral",
+       "population": null
+      },
+      "scope_label": "cranberry juice",
+      "topics": [
+       "urinary tract infections"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Cranberry' can refer to 1 species: Vaccinium macrocarpon (American cranberry)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Cranberry', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Vaccinium macrocarpon for urinary tract infections: evidence level = Human results are mixed (human results read: 1). The claim is about preventing this, so only results about prevention count here. The claim names cranberry juice, so only studies of that count here."
+     },
+     {
+      "key": "S1",
+      "text": "Vaccinium macrocarpon, urinary tract infections: human trial (2016) says \"There were 39 investigator-diagnosed episodes of clinical UTI in the cranberry group compared with 67 episodes in the placebo group (antibiotic use-adjusted incidence rate ratio: 0.61; 95% CI: 0.41, 0.91; P = 0.016).\" (finding: mixed) The study names the plant only as 'Cranberry'; it does not say which species was used."
+     }
+    ],
+    "elapsed_seconds": 7.0,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R06",
+   "text": "Black cohosh relieves hot flashes.",
+   "species": "Actaea racemosa|Cimicifuga racemosa",
+   "use": "hot flash",
+   "reference": "inconsistent",
+   "source": "https://www.nccih.nih.gov/health/black-cohosh",
+   "agent": "none",
+   "species_traced": "Actaea racemosa",
+   "cells": [
+    [
+     "Actaea racemosa",
+     "hot flashes",
+     "no_answer"
+    ]
+   ],
+   "outcome": "miss",
+   "strict": "miss",
+   "seconds": 5.6,
+   "pubmed_lookups": [],
+   "verdict": {
+    "headline": "What the studies read here say about 'Black cohosh'",
+    "sentences": [
+     {
+      "text": "Hot flashes: none of the studies read here reports a result for any candidate species.",
+      "cites": [
+       "C1"
+      ]
+     }
+    ],
+    "by": "template",
+    "rejected": [
+     {
+      "text": "Black cohosh (Actaea racemosa) does not show relief for hot flashes in human studies, as no human results answer this.",
+      "reason": "says no evidence exists; it may only say none was found in the studies read here"
+     },
+     {
+      "text": "No human studies found evidence that Black cohosh relieves hot flashes.",
+      "reason": "says no evidence exists; it may only say none was found in the studies read here; says something helps, but no human result counted for this claim backs it"
+     },
+     {
+      "text": "Black cohosh and hot flashes: no human evidence found",
+      "reason": "headline replaced: it claimed more than the evidence grid shows"
+     }
+    ],
+    "fallback_reason": "Only 1 AI sentence(s) passed verification",
+    "elapsed_seconds": 1.95
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Black cohosh relieves hot flashes.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "e0793ad692d6a536c504d50d",
+    "reading": {
+     "input": "Black cohosh relieves hot flashes.",
+     "plants": [
+      {
+       "label": "Black cohosh",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 12,
+         "text": "Black cohosh"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "hot flashes",
+       "wording": "relieves hot flashes",
+       "by": "ai",
+       "start": 13,
+       "end": 33,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 12,
+       "text": "Black cohosh"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.73
+     },
+     "run_id": "e0793ad692d6a536c504d50d"
+    },
+    "identity": {
+     "label": "Black cohosh",
+     "status": "AGENT_OPEN_WORLD_LOOKUP",
+     "species": [
+      {
+       "taxon_id": "gbif:6376106",
+       "name": "Actaea racemosa",
+       "family": "Ranunculaceae",
+       "common": "Black cohosh",
+       "reasons": [
+        "OPEN_WORLD_NAME_LOOKUP"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Black cohosh"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "topics": [
+      "hot flashes"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "hot flashes",
+      "wording": "relieves hot flashes",
+      "by": "ai",
+      "start": 13,
+      "end": 33,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Actaea racemosa",
+      "taxon_id": "gbif:6376106",
+      "topic": "hot flashes",
+      "species_records": 4,
+      "ranked": 14,
+      "relevant": 3,
+      "common_name_leads": 14,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "no_answer",
+      "query_plant": "Black cohosh",
+      "single_name": true,
+      "label": "Studies found, none answer this",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID33021111",
+      "title": "Review & meta-analysis: isopropanolic black cohosh extract iCR for menopausal symptoms - an update on the evidence.",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33021111/",
+      "doi": "10.1080/13697137.2020.1820477",
+      "ai_score": -1.21806,
+      "keyword_rank": 8,
+      "species": "Actaea racemosa",
+      "taxon_id": "gbif:6376106",
+      "topic": "hot flashes",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 1,
+        "text": "Compared to placebo, iCR was significantly superior for treating neurovegetative and psychological menopausal symptoms, with a standardized mean difference of -0.694 in favor of iCR (p < 0.0001).",
+        "start": 190,
+        "end": 385
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "Compared to placebo, iCR was significantly superior for treating neurovegetative and psychological menopausal symptoms, with a standardized mean difference of -0.694 in favor of iCR (p < 0.0001).",
+       "quote_start": 190,
+       "quote_end": 385,
+       "quote_verified": true,
+       "gate_notes": [
+        "The review pools the single plant with combination products, and the result sentence does not separate them → not counted"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Black cohosh"
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID15900287",
+      "title": "In vivo effects of goldenseal, kava kava, black cohosh, and valerian on human cytochrome P450 1A2, 2D6, 2E1, and 3A4/5 phenotypes.",
+      "year": "2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15900287/",
+      "doi": "10.1016/j.clpt.2005.01.009",
+      "ai_score": -1.24086,
+      "keyword_rank": 2,
+      "species": "Actaea racemosa",
+      "taxon_id": "gbif:6376106",
+      "topic": "hot flashes",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [],
+      "reading": {
+       "design": "ANIMAL_OR_LAB",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Black cohosh"
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID16221754",
+      "title": "Effect of milk thistle (Silybum marianum) and black cohosh (Cimicifuga racemosa) supplementation on digoxin pharmacokinetics in humans.",
+      "year": "2006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16221754/",
+      "doi": "10.1124/dmd.105.006312",
+      "ai_score": -0.56879,
+      "keyword_rank": 3,
+      "species": "Actaea racemosa",
+      "taxon_id": "gbif:6376106",
+      "topic": "hot flashes",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": true,
+      "named_as": "Black cohosh"
+     }
+    ],
+    "splits": {
+     "Black cohosh": {
+      "hot flashes": false
+     }
+    },
+    "verdict": {
+     "headline": "What the studies read here say about 'Black cohosh'",
+     "sentences": [
+      {
+       "text": "Hot flashes: none of the studies read here reports a result for any candidate species.",
+       "cites": [
+        "C1"
+       ]
+      }
+     ],
+     "by": "template",
+     "rejected": [
+      {
+       "text": "Black cohosh (Actaea racemosa) does not show relief for hot flashes in human studies, as no human results answer this.",
+       "reason": "says no evidence exists; it may only say none was found in the studies read here"
+      },
+      {
+       "text": "No human studies found evidence that Black cohosh relieves hot flashes.",
+       "reason": "says no evidence exists; it may only say none was found in the studies read here; says something helps, but no human result counted for this claim backs it"
+      },
+      {
+       "text": "Black cohosh and hot flashes: no human evidence found",
+       "reason": "headline replaced: it claimed more than the evidence grid shows"
+      }
+     ],
+     "fallback_reason": "Only 1 AI sentence(s) passed verification",
+     "elapsed_seconds": 1.95
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Black cohosh",
+      "status": "AGENT_OPEN_WORLD_LOOKUP",
+      "species": [
+       {
+        "taxon_id": "gbif:6376106",
+        "name": "Actaea racemosa",
+        "family": "Ranunculaceae",
+        "common": "Black cohosh",
+        "reasons": [
+         "OPEN_WORLD_NAME_LOOKUP"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Black cohosh"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "topics": [
+       "hot flashes"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Black cohosh' can refer to 1 species: Actaea racemosa (Black cohosh)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Black cohosh', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Actaea racemosa for hot flashes: evidence level = Studies found, none answer this (human results read: none)."
+     }
+    ],
+    "elapsed_seconds": 5.6,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R07",
+   "text": "Garlic lowers blood pressure.",
+   "species": "Allium sativum",
+   "use": "blood pressure",
+   "reference": "inconsistent",
+   "source": "https://www.nccih.nih.gov/health/providers/digest/complementary-health-approaches-for-hypertension-science",
+   "agent": "mixed",
+   "species_traced": "Allium sativum",
+   "cells": [
+    [
+     "Allium sativum",
+     "blood pressure",
+     "human_mixed"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 7.4,
+   "pubmed_lookups": [],
+   "verdict": {
+    "headline": "Garlic may lower blood pressure, but results are mixed",
+    "sentences": [
+     {
+      "text": "Garlic (Allium sativum) shows mixed human results.",
+      "cites": [
+       "C1"
+      ]
+     },
+     {
+      "text": "A 2021 trial found a trend toward lower blood pressure but no significant difference.",
+      "cites": [
+       "S3"
+      ]
+     },
+     {
+      "text": "The species used does not affect the evidence level.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "A 2023 trial found garlic reduced systolic and diastolic blood pressure (S1).",
+      "reason": "speaks about Allium sativum for blood pressure without citing that result (C1)"
+     }
+    ],
+    "elapsed_seconds": 2.56
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Garlic lowers blood pressure.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "4957107e7456361bbea68aa8",
+    "reading": {
+     "input": "Garlic lowers blood pressure.",
+     "plants": [
+      {
+       "label": "Garlic",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 6,
+         "text": "Garlic"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "blood pressure",
+       "wording": "lowers blood pressure",
+       "by": "ai",
+       "start": 7,
+       "end": 28,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 6,
+       "text": "Garlic"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.73
+     },
+     "run_id": "4957107e7456361bbea68aa8"
+    },
+    "identity": {
+     "label": "Garlic",
+     "status": "PROVISIONAL",
+     "species": [
+      {
+       "taxon_id": "gbif:2856681",
+       "name": "Allium sativum",
+       "family": "Amaryllidaceae",
+       "common": "Garlic",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Garlic"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "topics": [
+      "blood pressure"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "blood pressure",
+      "wording": "lowers blood pressure",
+      "by": "ai",
+      "start": 7,
+      "end": 28,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Allium sativum",
+      "taxon_id": "gbif:2856681",
+      "topic": "blood pressure",
+      "species_records": 96,
+      "ranked": 20,
+      "relevant": 3,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_mixed",
+      "query_plant": "Garlic",
+      "single_name": true,
+      "label": "Human results are mixed",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID37686723",
+      "title": "Antihypertensive Effects of an Optimized Aged Garlic Extract in Subjects with Grade I Hypertension and Antihypertensive Drug Therapy: A Randomized, Triple-Blind Controlled Trial.",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37686723/",
+      "doi": "10.3390/nu15173691",
+      "ai_score": 6.02985,
+      "keyword_rank": 1,
+      "species": "Allium sativum",
+      "taxon_id": "gbif:2856681",
+      "topic": "blood pressure",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 4,
+        "text": "A reduction in systolic and diastolic blood pressure of 1.8 mmHg (0.7 to 4.1 95% CI) and 1.5 mmHg (0.3 to 3.0 95% CI), respectively, was observed.",
+        "start": 679,
+        "end": 825
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "BENEFIT",
+       "quote": "A reduction in systolic and diastolic blood pressure of 1.8 mmHg (0.7 to 4.1 95% CI) and 1.5 mmHg (0.3 to 3.0 95% CI), respectively, was observed.",
+       "quote_start": 679,
+       "quote_end": 825,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID35791476",
+      "title": "Analysis of dose and duration dependent effects of Allium sativum Linn and other hypocholesterolemic agents exhibited on dyslipidemia in patients with essential hypertension.",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35791476/",
+      "doi": null,
+      "ai_score": 2.57942,
+      "keyword_rank": 6,
+      "species": "Allium sativum",
+      "taxon_id": "gbif:2856681",
+      "topic": "blood pressure",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 8,
+        "text": "Results showed remarkable improvements in different serum lipid levels (Cholesterol, Triglycerides, Low density lipoproteins and High density lipoproteins) based on different doses and duration as compared to placebo and standard Lipid-lowering agent simvastatin.",
+        "start": 1158,
+        "end": 1421
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NOT_REPORTED",
+       "quote": "Results showed remarkable improvements in different serum lipid levels (Cholesterol, Triglycerides, Low density lipoproteins and High density lipoproteins) based on different doses and duration as compared to placebo and standard Lipid-lowering agent simvastatin.",
+       "quote_start": 1158,
+       "quote_end": 1421,
+       "quote_verified": true,
+       "gate_notes": [
+        "Result sentence reports lipid, not “blood pressure” → not counted"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID34496450",
+      "title": "The effect of garlic (Allium sativum) supplementation on the lipid parameters and blood pressure levels in women with polycystic ovary syndrome: A randomized controlled trial.",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34496450/",
+      "doi": "10.1002/ptr.7282",
+      "ai_score": 6.04485,
+      "keyword_rank": 5,
+      "species": "Allium sativum",
+      "taxon_id": "gbif:2856681",
+      "topic": "blood pressure",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "In addition, a trend to a significant decrease was found in serum triglyceride levels and Systolic blood pressure; however, no significant difference was observed between two groups in HDL-C and diastolic blood pressure levels.",
+        "start": 944,
+        "end": 1171
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "MIXED",
+       "quote": "In addition, a trend to a significant decrease was found in serum triglyceride levels and Systolic blood pressure; however, no significant difference was observed between two groups in HDL-C and diastolic blood pressure levels.",
+       "quote_start": 944,
+       "quote_end": 1171,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said benefit, but the same sentence reports no improvement on another measure → counted as mixed"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Garlic": {
+      "blood pressure": false
+     }
+    },
+    "verdict": {
+     "headline": "Garlic may lower blood pressure, but results are mixed",
+     "sentences": [
+      {
+       "text": "Garlic (Allium sativum) shows mixed human results.",
+       "cites": [
+        "C1"
+       ]
+      },
+      {
+       "text": "A 2021 trial found a trend toward lower blood pressure but no significant difference.",
+       "cites": [
+        "S3"
+       ]
+      },
+      {
+       "text": "The species used does not affect the evidence level.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "A 2023 trial found garlic reduced systolic and diastolic blood pressure (S1).",
+       "reason": "speaks about Allium sativum for blood pressure without citing that result (C1)"
+      }
+     ],
+     "elapsed_seconds": 2.56
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Garlic",
+      "status": "PROVISIONAL",
+      "species": [
+       {
+        "taxon_id": "gbif:2856681",
+        "name": "Allium sativum",
+        "family": "Amaryllidaceae",
+        "common": "Garlic",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Garlic"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "topics": [
+       "blood pressure"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Garlic' can refer to 1 species: Allium sativum (Garlic)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Garlic', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Allium sativum for blood pressure: evidence level = Human results are mixed (human results read: 2)."
+     },
+     {
+      "key": "S1",
+      "text": "Allium sativum, blood pressure: human trial (2023) says \"A reduction in systolic and diastolic blood pressure of 1.8 mmHg (0.7 to 4.1 95% CI) and 1.5 mmHg (0.3 to 3.0 95% CI), respectively, was observed.\" (finding: benefit)"
+     },
+     {
+      "key": "S3",
+      "text": "Allium sativum, blood pressure: human trial (2021) says \"In addition, a trend to a significant decrease was found in serum triglyceride levels and Systolic blood pressure; however, no significant difference was observed between two groups in HDL-C and diastolic blood pressure levels.\" (finding: mixed)"
+     }
+    ],
+    "elapsed_seconds": 7.4,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R08",
+   "text": "Milk thistle protects the liver.",
+   "species": "Silybum marianum",
+   "use": "liver",
+   "reference": "not_supported",
+   "source": "https://www.nccih.nih.gov/health/milk-thistle",
+   "agent": "no_benefit",
+   "species_traced": "Silybum marianum",
+   "cells": [
+    [
+     "Silybum marianum",
+     "liver",
+     "human_no_benefit"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 11.5,
+   "pubmed_lookups": [
+    {
+     "species": "Sonchus oleraceus",
+     "topic": "liver",
+     "query_words": [
+      "liver",
+      "hepatic",
+      "hepatoprotective",
+      "transaminase",
+      "liver disease",
+      "liver injury"
+     ],
+     "found": 0,
+     "added": 0
+    },
+    {
+     "species": "Lactuca serriola",
+     "topic": "liver",
+     "query_words": [
+      "liver",
+      "hepatic",
+      "hepatoprotective",
+      "transaminase",
+      "liver disease",
+      "liver injury"
+     ],
+     "found": 0,
+     "added": 0
+    }
+   ],
+   "verdict": {
+    "headline": "Milk thistle may not help liver health, study says",
+    "sentences": [
+     {
+      "text": "For liver health, studies found no benefit from Silybum marianum (Milk thistle).",
+      "cites": [
+       "C1",
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "text": "In the studies read here, no species of Milk thistle showed liver protection.",
+      "cites": [
+       "C2",
+       "C3"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "Other species like Sonchus oleraceus and Lactuca serriola have no evidence for liver benefits.",
+      "reason": "says no evidence exists; it may only say none was found in the studies read here"
+     }
+    ],
+    "elapsed_seconds": 2.38
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Milk thistle protects the liver.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "977932eed82d93773ed6bf60",
+    "reading": {
+     "input": "Milk thistle protects the liver.",
+     "plants": [
+      {
+       "label": "Milk thistle",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 12,
+         "text": "Milk thistle"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "liver",
+       "wording": "protects the liver",
+       "by": "ai+rules",
+       "start": 13,
+       "end": 31,
+       "condition_ids": [
+        "condition:liver_jaundice"
+       ]
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 12,
+       "text": "Milk thistle"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.83
+     },
+     "run_id": "977932eed82d93773ed6bf60"
+    },
+    "identity": {
+     "label": "Milk thistle",
+     "status": "OPEN_WORLD_AMBIGUOUS",
+     "species": [
+      {
+       "taxon_id": "gbif:3145214",
+       "name": "Silybum marianum",
+       "family": "Asteraceae",
+       "common": "Milk thistle",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": {
+        "class": "TRADITIONAL",
+        "indication": "the symptomatic relief of digestive disorders, sensation of fullness and indigestion and to support the liver function, after serious conditions have been excluded by a medical doctor",
+        "url": "https://www.ema.europa.eu/en/medicines/herbal/silybi-mariani-fructus",
+        "substance": "Silybi mariani fructus"
+       },
+       "name_label": "Milk thistle"
+      },
+      {
+       "taxon_id": "gbif:8228544",
+       "name": "Sonchus oleraceus",
+       "family": "Asteraceae",
+       "common": "Milk Thistle",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Milk thistle"
+      },
+      {
+       "taxon_id": "gbif:3140490",
+       "name": "Lactuca serriola",
+       "family": "Not in snapshot",
+       "common": "Scarola",
+       "reasons": [
+        "GBIF_EXACT_COMMON_NAME"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Milk thistle"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "topics": [
+      "liver"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "liver",
+      "wording": "protects the liver",
+      "by": "ai+rules",
+      "start": 13,
+      "end": 31,
+      "condition_ids": [
+       "condition:liver_jaundice"
+      ]
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Silybum marianum",
+      "taxon_id": "gbif:3145214",
+      "topic": "liver",
+      "species_records": 95,
+      "ranked": 10,
+      "relevant": 2,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2"
+      ],
+      "level": "human_no_benefit",
+      "query_plant": "Milk thistle",
+      "single_name": false,
+      "label": "Human studies found no benefit",
+      "pooled": false
+     },
+     {
+      "key": "C2",
+      "species": "Sonchus oleraceus",
+      "taxon_id": "gbif:8228544",
+      "topic": "liver",
+      "species_records": 17,
+      "ranked": 10,
+      "relevant": 1,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S3"
+      ],
+      "level": "no_answer",
+      "query_plant": "Milk Thistle",
+      "single_name": false,
+      "label": "Studies found, none answer this",
+      "pooled": false
+     },
+     {
+      "key": "C3",
+      "species": "Lactuca serriola",
+      "taxon_id": "gbif:3140490",
+      "topic": "liver",
+      "species_records": 12,
+      "ranked": 10,
+      "relevant": 1,
+      "common_name_leads": 0,
+      "ai_status": "RANKED",
+      "studies": [
+       "S4"
+      ],
+      "level": "no_answer",
+      "query_plant": "Scarola",
+      "single_name": false,
+      "label": "Studies found, none answer this",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID17943794",
+      "title": "Milk thistle for alcoholic and/or hepatitis B or C virus liver diseases.",
+      "year": "2007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17943794/",
+      "doi": "10.1002/14651858.CD003620.pub3",
+      "ai_score": 5.5718,
+      "keyword_rank": 7,
+      "species": "Silybum marianum",
+      "taxon_id": "gbif:3145214",
+      "topic": "liver",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 14,
+        "text": "Milk thistle versus placebo or no intervention had no significant effect on mortality (RR 0.78, 95% CI 0.53 to 1.15), complications of liver disease (RR 0.95, 95% CI 0.83 to 1.09), or liver histology.",
+        "start": 1674,
+        "end": 1874
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NO_BENEFIT",
+       "quote": "Milk thistle versus placebo or no intervention had no significant effect on mortality (RR 0.78, 95% CI 0.53 to 1.15), complications of liver disease (RR 0.95, 95% CI 0.83 to 1.09), or liver histology.",
+       "quote_start": 1674,
+       "quote_end": 1874,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "NO_BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID15846671",
+      "title": "Milk thistle for alcoholic and/or hepatitis B or C virus liver diseases.",
+      "year": "2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15846671/",
+      "doi": "10.1002/14651858.CD003620.pub2",
+      "ai_score": 5.77031,
+      "keyword_rank": 8,
+      "species": "Silybum marianum",
+      "taxon_id": "gbif:3145214",
+      "topic": "liver",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 14,
+        "text": "Milk thistle versus placebo or no intervention had no significant effect on mortality (RR 0.78, 95% CI 0.53 to 1.15), complications of liver disease (RR 0.95, 95% CI 0.83 to 1.09), or liver histology.",
+        "start": 1718,
+        "end": 1918
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NO_BENEFIT",
+       "quote": "Milk thistle versus placebo or no intervention had no significant effect on mortality (RR 0.78, 95% CI 0.53 to 1.15), complications of liver disease (RR 0.95, 95% CI 0.83 to 1.09), or liver histology.",
+       "quote_start": 1718,
+       "quote_end": 1918,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "NO_BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C2",
+      "paper_id": "PMID32031184",
+      "title": "A self-emulsifying formulation of Sonchus oleraceus Linn for an improved anti-diabetic effect in vivo.",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32031184/",
+      "doi": "10.1039/c9fo00772e",
+      "ai_score": -1.33855,
+      "keyword_rank": 16,
+      "species": "Sonchus oleraceus",
+      "taxon_id": "gbif:8228544",
+      "topic": "liver",
+      "rule_design": "ANIMAL_OR_LAB",
+      "rule_types": [
+       "IN_VITRO",
+       "IN_VIVO_ANIMAL"
+      ],
+      "window": [],
+      "reading": {
+       "design": "ANIMAL_OR_LAB",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S4",
+      "cell": "C3",
+      "paper_id": "PMID33879443",
+      "title": "Anti-oxidant and hepatoprotective effects of Lactuca serriola and its phytochemical screening by HPLC and FTIR analysis.",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33879443/",
+      "doi": null,
+      "ai_score": 2.11074,
+      "keyword_rank": 1,
+      "species": "Lactuca serriola",
+      "taxon_id": "gbif:3140490",
+      "topic": "liver",
+      "rule_design": "ANIMAL_OR_LAB",
+      "rule_types": [
+       "IN_VITRO"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "Pre-treatment with Lactuca serriola caused restoration of hepatic biomarkers, blood lipid profile and antioxidant enzymes.",
+        "start": 778,
+        "end": 900
+       }
+      ],
+      "reading": {
+       "design": "ANIMAL_OR_LAB",
+       "finding": "NOT_REPORTED",
+       "quote": "Pre-treatment with Lactuca serriola caused restoration of hepatic biomarkers, blood lipid profile and antioxidant enzymes.",
+       "quote_start": 778,
+       "quote_end": 900,
+       "quote_verified": true,
+       "gate_notes": [
+        "The result sentence reports a mechanism or lab measure (“biomarkers”), not liver itself → not counted",
+        "AI said human study; text rules found animal/lab methods → kept the conservative label"
+       ],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Milk thistle": {
+      "liver": true
+     }
+    },
+    "verdict": {
+     "headline": "Milk thistle may not help liver health, study says",
+     "sentences": [
+      {
+       "text": "For liver health, studies found no benefit from Silybum marianum (Milk thistle).",
+       "cites": [
+        "C1",
+        "S1",
+        "S2"
+       ]
+      },
+      {
+       "text": "In the studies read here, no species of Milk thistle showed liver protection.",
+       "cites": [
+        "C2",
+        "C3"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "Other species like Sonchus oleraceus and Lactuca serriola have no evidence for liver benefits.",
+       "reason": "says no evidence exists; it may only say none was found in the studies read here"
+      }
+     ],
+     "elapsed_seconds": 2.38
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Milk thistle",
+      "status": "OPEN_WORLD_AMBIGUOUS",
+      "species": [
+       {
+        "taxon_id": "gbif:3145214",
+        "name": "Silybum marianum",
+        "family": "Asteraceae",
+        "common": "Milk thistle",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": {
+         "class": "TRADITIONAL",
+         "indication": "the symptomatic relief of digestive disorders, sensation of fullness and indigestion and to support the liver function, after serious conditions have been excluded by a medical doctor",
+         "url": "https://www.ema.europa.eu/en/medicines/herbal/silybi-mariani-fructus",
+         "substance": "Silybi mariani fructus"
+        },
+        "name_label": "Milk thistle"
+       },
+       {
+        "taxon_id": "gbif:8228544",
+        "name": "Sonchus oleraceus",
+        "family": "Asteraceae",
+        "common": "Milk Thistle",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Milk thistle"
+       },
+       {
+        "taxon_id": "gbif:3140490",
+        "name": "Lactuca serriola",
+        "family": "Not in snapshot",
+        "common": "Scarola",
+        "reasons": [
+         "GBIF_EXACT_COMMON_NAME"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Milk thistle"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "topics": [
+       "liver"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Sonchus oleraceus",
+      "topic": "liver",
+      "query_words": [
+       "liver",
+       "hepatic",
+       "hepatoprotective",
+       "transaminase",
+       "liver disease",
+       "liver injury"
+      ],
+      "found": 0,
+      "added": 0
+     },
+     {
+      "species": "Lactuca serriola",
+      "topic": "liver",
+      "query_words": [
+       "liver",
+       "hepatic",
+       "hepatoprotective",
+       "transaminase",
+       "liver disease",
+       "liver injury"
+      ],
+      "found": 0,
+      "added": 0
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Milk thistle' can refer to 3 species: Silybum marianum (Milk thistle), Sonchus oleraceus (Milk Thistle), Lactuca serriola (Scarola)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Milk thistle', which species is meant CHANGES the evidence for: liver."
+     },
+     {
+      "key": "C1",
+      "text": "Silybum marianum for liver: evidence level = Human studies found no benefit (human results read: 2)."
+     },
+     {
+      "key": "C2",
+      "text": "Sonchus oleraceus for liver: evidence level = Studies found, none answer this (human results read: none)."
+     },
+     {
+      "key": "C3",
+      "text": "Lactuca serriola for liver: evidence level = Studies found, none answer this (human results read: none)."
+     },
+     {
+      "key": "S1",
+      "text": "Silybum marianum, liver: human review (2007) says \"Milk thistle versus placebo or no intervention had no significant effect on mortality (RR 0.78, 95% CI 0.53 to 1.15), complications of liver disease (RR 0.95, 95% CI 0.83 to 1.09), or liver histology.\" (finding: no benefit)"
+     },
+     {
+      "key": "S2",
+      "text": "Silybum marianum, liver: human review (2005) says \"Milk thistle versus placebo or no intervention had no significant effect on mortality (RR 0.78, 95% CI 0.53 to 1.15), complications of liver disease (RR 0.95, 95% CI 0.83 to 1.09), or liver histology.\" (finding: no benefit)"
+     }
+    ],
+    "elapsed_seconds": 11.5,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R09",
+   "text": "Cinnamon lowers blood sugar.",
+   "species": "Cinnamomum",
+   "use": "blood sugar",
+   "reference": "inconsistent",
+   "source": "https://www.nccih.nih.gov/health/providers/digest/type-2-diabetes-and-dietary-supplements-science",
+   "agent": "benefit",
+   "species_traced": "Cinnamomum verum",
+   "cells": [
+    [
+     "Cinnamomum verum",
+     "blood sugar",
+     "human_benefit"
+    ],
+    [
+     "Cinnamomum cassia",
+     "blood sugar",
+     "human_mixed"
+    ]
+   ],
+   "outcome": "partial",
+   "strict": "differ",
+   "seconds": 12.5,
+   "pubmed_lookups": [
+    {
+     "species": "Cinnamomum verum",
+     "topic": "blood sugar",
+     "query_words": [
+      "blood sugar",
+      "glucose",
+      "glycaemic",
+      "glycemic",
+      "diabetes"
+     ],
+     "found": 8,
+     "added": 0
+    },
+    {
+     "species": "Cinnamomum cassia",
+     "topic": "blood sugar",
+     "query_words": [
+      "blood sugar",
+      "glucose",
+      "glycaemic",
+      "glycemic",
+      "diabetes"
+     ],
+     "found": 8,
+     "added": 4
+    },
+    {
+     "species": "Cinnamomum verum",
+     "topic": "blood sugar",
+     "query_words": [
+      "blood sugar",
+      "glucose",
+      "glycaemic",
+      "glycemic",
+      "diabetes"
+     ],
+     "found": 8,
+     "added": 5,
+     "purpose": "counter-evidence"
+    }
+   ],
+   "verdict": {
+    "headline": "Cinnamon may lower blood sugar, but species matters",
+    "sentences": [
+     {
+      "text": "Cinnamon (Cinnamomum verum) may lower blood sugar, as human studies show benefit.",
+      "cites": [
+       "N1",
+       "N2",
+       "C1",
+       "S1"
+      ]
+     },
+     {
+      "text": "Cinnamon (Cinnamomum cassia) shows mixed results in human studies.",
+      "cites": [
+       "N2",
+       "C2",
+       "S2",
+       "S3"
+      ]
+     },
+     {
+      "text": "In the studies read here, Cinnamomum cassia shows both benefit and no benefit.",
+      "cites": [
+       "S2",
+       "S3"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "Studies read here show no evidence of no difference for Cinnamomum verum (C1).",
+      "reason": "says nothing was found, but every cell it cites has results"
+     }
+    ],
+    "elapsed_seconds": 3.69
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Cinnamon lowers blood sugar.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "64493bb3cfe2e06ead841cfd",
+    "reading": {
+     "input": "Cinnamon lowers blood sugar.",
+     "plants": [
+      {
+       "label": "Cinnamon",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 8,
+         "text": "Cinnamon"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "blood sugar",
+       "wording": "lowers blood sugar",
+       "by": "ai",
+       "start": 9,
+       "end": 27,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 8,
+       "text": "Cinnamon"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.8
+     },
+     "run_id": "64493bb3cfe2e06ead841cfd"
+    },
+    "identity": {
+     "label": "Cinnamon",
+     "status": "OPEN_WORLD_AMBIGUOUS",
+     "species": [
+      {
+       "taxon_id": "gbif:3033987",
+       "name": "Cinnamomum verum",
+       "family": "Lauraceae",
+       "common": "Ceylon cinnamon",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Cinnamon"
+      },
+      {
+       "taxon_id": "gbif:7512166",
+       "name": "Cinnamomum cassia",
+       "family": "Not in snapshot",
+       "common": "Cassia cinnamon",
+       "reasons": [
+        "SOLD_UNDER_THIS_NAME"
+       ],
+       "note": "Ceylon (C. verum) and cassia (C. cassia) cinnamon are both sold as \"cinnamon\"; food-safety agencies distinguish them by coumarin content (BfR, 2006).",
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Cinnamon"
+      }
+     ],
+     "more": 0,
+     "set_aside": 1,
+     "topics": [
+      "blood sugar"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "blood sugar",
+      "wording": "lowers blood sugar",
+      "by": "ai",
+      "start": 9,
+      "end": 27,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Cinnamomum verum",
+      "taxon_id": "gbif:3033987",
+      "topic": "blood sugar",
+      "species_records": 11,
+      "ranked": 10,
+      "relevant": 1,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1"
+      ],
+      "level": "human_benefit",
+      "query_plant": "Ceylon cinnamon",
+      "single_name": false,
+      "challenge": {
+       "searched": true,
+       "pubmed": true,
+       "found": null
+      },
+      "label": "Human studies report benefit",
+      "pooled": true
+     },
+     {
+      "key": "C2",
+      "species": "Cinnamomum cassia",
+      "taxon_id": "gbif:7512166",
+      "topic": "blood sugar",
+      "species_records": 17,
+      "ranked": 10,
+      "relevant": 3,
+      "common_name_leads": 1,
+      "ai_status": "RANKED",
+      "studies": [
+       "S2",
+       "S3",
+       "S4"
+      ],
+      "level": "human_mixed",
+      "query_plant": "Cassia cinnamon",
+      "single_name": false,
+      "label": "Human results are mixed",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID22579946",
+      "title": "Cinnamon in glycaemic control: Systematic review and meta analysis.",
+      "year": "2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22579946/",
+      "doi": "10.1016/j.clnu.2012.04.003",
+      "ai_score": 2.47987,
+      "keyword_rank": 1,
+      "species": "Cinnamomum verum",
+      "taxon_id": "gbif:3033987",
+      "topic": "blood sugar",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "Meta-analysis of RCTs showed a significant decrease in mean HbA1c [0.09%; 95% CI was 0.04-0.14] and mean FPG [0.84 mmol/l; 95% CI was 0.66-1.02].",
+        "start": 902,
+        "end": 1047
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "BENEFIT",
+       "quote": "Meta-analysis of RCTs showed a significant decrease in mean HbA1c [0.09%; 95% CI was 0.04-0.14] and mean FPG [0.84 mmol/l; 95% CI was 0.66-1.02].",
+       "quote_start": 902,
+       "quote_end": 1047,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [
+       "Cinnamomum cassia"
+      ],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C2",
+      "paper_id": "PMID37262194",
+      "title": "Cinnamomum cassia on Arterial Stiffness and Endothelial Dysfunction in Type 2 Diabetes Mellitus: Outcomes of a Randomized, Double-Blind, Placebo-Controlled Clinical Trial.",
+      "year": "2023",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37262194/",
+      "doi": "10.1089/jmf.2022.0089",
+      "ai_score": 4.16187,
+      "keyword_rank": 8,
+      "species": "Cinnamomum cassia",
+      "taxon_id": "gbif:7512166",
+      "topic": "blood sugar",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "No changes statistically significant on arterial stiffness, ED, FG, BP, and lipids were observed.",
+        "start": 1531,
+        "end": 1628
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NO_BENEFIT",
+       "quote": "No changes statistically significant on arterial stiffness, ED, FG, BP, and lipids were observed.",
+       "quote_start": 1531,
+       "quote_end": 1628,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "NO_BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C2",
+      "paper_id": "PMID22579946",
+      "title": "Cinnamon in glycaemic control: Systematic review and meta analysis.",
+      "year": "2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22579946/",
+      "doi": "10.1016/j.clnu.2012.04.003",
+      "ai_score": 4.45924,
+      "keyword_rank": 2,
+      "species": "Cinnamomum cassia",
+      "taxon_id": "gbif:7512166",
+      "topic": "blood sugar",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "Meta-analysis of RCTs showed a significant decrease in mean HbA1c [0.09%; 95% CI was 0.04-0.14] and mean FPG [0.84 mmol/l; 95% CI was 0.66-1.02].",
+        "start": 902,
+        "end": 1047
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "BENEFIT",
+       "quote": "Meta-analysis of RCTs showed a significant decrease in mean HbA1c [0.09%; 95% CI was 0.04-0.14] and mean FPG [0.84 mmol/l; 95% CI was 0.66-1.02].",
+       "quote_start": 902,
+       "quote_end": 1047,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S4",
+      "cell": "C2",
+      "paper_id": "PMID22972104",
+      "title": "Cinnamon for diabetes mellitus.",
+      "year": "2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22972104/",
+      "doi": "10.1002/14651858.CD007170.pub2",
+      "ai_score": 1.21952,
+      "keyword_rank": 4,
+      "species": "Cinnamomum cassia",
+      "taxon_id": "gbif:7512166",
+      "topic": "blood sugar",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Cinnamon": {
+      "blood sugar": true
+     }
+    },
+    "verdict": {
+     "headline": "Cinnamon may lower blood sugar, but species matters",
+     "sentences": [
+      {
+       "text": "Cinnamon (Cinnamomum verum) may lower blood sugar, as human studies show benefit.",
+       "cites": [
+        "N1",
+        "N2",
+        "C1",
+        "S1"
+       ]
+      },
+      {
+       "text": "Cinnamon (Cinnamomum cassia) shows mixed results in human studies.",
+       "cites": [
+        "N2",
+        "C2",
+        "S2",
+        "S3"
+       ]
+      },
+      {
+       "text": "In the studies read here, Cinnamomum cassia shows both benefit and no benefit.",
+       "cites": [
+        "S2",
+        "S3"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "Studies read here show no evidence of no difference for Cinnamomum verum (C1).",
+       "reason": "says nothing was found, but every cell it cites has results"
+      }
+     ],
+     "elapsed_seconds": 3.69
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Cinnamon",
+      "status": "OPEN_WORLD_AMBIGUOUS",
+      "species": [
+       {
+        "taxon_id": "gbif:3033987",
+        "name": "Cinnamomum verum",
+        "family": "Lauraceae",
+        "common": "Ceylon cinnamon",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Cinnamon"
+       },
+       {
+        "taxon_id": "gbif:7512166",
+        "name": "Cinnamomum cassia",
+        "family": "Not in snapshot",
+        "common": "Cassia cinnamon",
+        "reasons": [
+         "SOLD_UNDER_THIS_NAME"
+        ],
+        "note": "Ceylon (C. verum) and cassia (C. cassia) cinnamon are both sold as \"cinnamon\"; food-safety agencies distinguish them by coumarin content (BfR, 2006).",
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Cinnamon"
+       }
+      ],
+      "more": 0,
+      "set_aside": 1,
+      "topics": [
+       "blood sugar"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Cinnamomum verum",
+      "topic": "blood sugar",
+      "query_words": [
+       "blood sugar",
+       "glucose",
+       "glycaemic",
+       "glycemic",
+       "diabetes"
+      ],
+      "found": 8,
+      "added": 0
+     },
+     {
+      "species": "Cinnamomum cassia",
+      "topic": "blood sugar",
+      "query_words": [
+       "blood sugar",
+       "glucose",
+       "glycaemic",
+       "glycemic",
+       "diabetes"
+      ],
+      "found": 8,
+      "added": 4
+     },
+     {
+      "species": "Cinnamomum verum",
+      "topic": "blood sugar",
+      "query_words": [
+       "blood sugar",
+       "glucose",
+       "glycaemic",
+       "glycemic",
+       "diabetes"
+      ],
+      "found": 8,
+      "added": 5,
+      "purpose": "counter-evidence"
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Cinnamon' can refer to 2 species: Cinnamomum verum (Ceylon cinnamon), Cinnamomum cassia (Cassia cinnamon)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Cinnamon', which species is meant CHANGES the evidence for: blood sugar."
+     },
+     {
+      "key": "C1",
+      "text": "Cinnamomum verum for blood sugar: evidence level = Human studies report benefit (human results read: 1). Every result here comes from studies that also cover other species or other ingredients, so they do not isolate this species. A search for human studies reporting no difference found none."
+     },
+     {
+      "key": "C2",
+      "text": "Cinnamomum cassia for blood sugar: evidence level = Human results are mixed (human results read: 2)."
+     },
+     {
+      "key": "S1",
+      "text": "Cinnamomum verum, blood sugar: human review (2012) says \"Meta-analysis of RCTs showed a significant decrease in mean HbA1c [0.09%; 95% CI was 0.04-0.14] and mean FPG [0.84 mmol/l; 95% CI was 0.66-1.02].\" (finding: benefit) This study also covers Cinnamomum cassia."
+     },
+     {
+      "key": "S2",
+      "text": "Cinnamomum cassia, blood sugar: human trial (2023) says \"No changes statistically significant on arterial stiffness, ED, FG, BP, and lipids were observed.\" (finding: no benefit)"
+     },
+     {
+      "key": "S3",
+      "text": "Cinnamomum cassia, blood sugar: human review (2012) says \"Meta-analysis of RCTs showed a significant decrease in mean HbA1c [0.09%; 95% CI was 0.04-0.14] and mean FPG [0.84 mmol/l; 95% CI was 0.66-1.02].\" (finding: benefit)"
+     }
+    ],
+    "elapsed_seconds": 12.5,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R10",
+   "text": "Turmeric eases knee arthritis pain.",
+   "species": "Curcuma longa",
+   "use": "arthritis",
+   "reference": "supported",
+   "source": "https://www.nccih.nih.gov/health/providers/digest/nutritional-approaches-for-musculoskeletal-pain-and-inflammation-science",
+   "agent": "benefit",
+   "species_traced": "Curcuma longa",
+   "cells": [
+    [
+     "Curcuma longa",
+     "knee arthritis pain",
+     "human_benefit"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 12.1,
+   "pubmed_lookups": [
+    {
+     "species": "Curcuma longa",
+     "topic": "knee arthritis pain",
+     "query_words": [
+      "knee arthritis pain",
+      "pain",
+      "analgesic",
+      "analgesia",
+      "arthritis",
+      "gout",
+      "osteoarthritis"
+     ],
+     "found": 8,
+     "added": 7,
+     "purpose": "counter-evidence"
+    }
+   ],
+   "verdict": {
+    "headline": "What the studies read here say about 'Turmeric'",
+    "sentences": [
+     {
+      "text": "Turmeric (Curcuma longa) shows benefit in knee arthritis pain from human studies.",
+      "cites": [
+       "C1",
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "text": "The studies read here found no reports of no difference in pain reduction.",
+      "cites": [
+       "C1"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "A 2020 trial found Turmeric reduced pain by 9.1 mm compared to placebo (S1).",
+      "reason": "speaks about Curcuma longa for knee arthritis pain without citing that result (C1)"
+     },
+     {
+      "text": "A 2025 review found Turmeric reduced pain by 30% compared to placebo (S2).",
+      "reason": "speaks about Curcuma longa for knee arthritis pain without citing that result (C1)"
+     },
+     {
+      "text": "Turmeric reduces knee arthritis pain in humans (2020, 2025)",
+      "reason": "headline replaced: it claimed more than the evidence grid shows"
+     }
+    ],
+    "elapsed_seconds": 3.17
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Turmeric eases knee arthritis pain.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "a3828dcad7db456bcd5a2d4b",
+    "reading": {
+     "input": "Turmeric eases knee arthritis pain.",
+     "plants": [
+      {
+       "label": "Turmeric",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 8,
+         "text": "Turmeric"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "knee arthritis pain",
+       "wording": "knee arthritis pain",
+       "by": "ai+rules",
+       "start": 15,
+       "end": 34,
+       "condition_ids": [
+        "condition:joint_gout",
+        "condition:pain"
+       ]
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 8,
+       "text": "Turmeric"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.77
+     },
+     "run_id": "a3828dcad7db456bcd5a2d4b"
+    },
+    "identity": {
+     "label": "Turmeric",
+     "status": "PROVISIONAL",
+     "species": [
+      {
+       "taxon_id": "gbif:2757624",
+       "name": "Curcuma longa",
+       "family": "Not in snapshot",
+       "common": "Turmeric",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Turmeric"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "topics": [
+      "knee arthritis pain"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "knee arthritis pain",
+      "wording": "knee arthritis pain",
+      "by": "ai+rules",
+      "start": 15,
+      "end": 34,
+      "condition_ids": [
+       "condition:joint_gout",
+       "condition:pain"
+      ]
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Curcuma longa",
+      "taxon_id": "gbif:2757624",
+      "topic": "knee arthritis pain",
+      "species_records": 82,
+      "ranked": 20,
+      "relevant": 3,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_benefit",
+      "query_plant": "Turmeric",
+      "single_name": true,
+      "challenge": {
+       "searched": true,
+       "pubmed": true,
+       "found": null
+      },
+      "label": "Human studies report benefit",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID32926799",
+      "title": "Effectiveness of Curcuma longa Extract for the Treatment of Symptoms and Effusion-Synovitis of Knee Osteoarthritis : A Randomized Trial.",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32926799/",
+      "doi": "10.7326/M20-0990",
+      "ai_score": 2.52364,
+      "keyword_rank": 3,
+      "species": "Curcuma longa",
+      "taxon_id": "gbif:2757624",
+      "topic": "knee arthritis pain",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [
+       {
+        "id": 10,
+        "text": "RESULTS: CL improved VAS pain compared with placebo by -9.1 mm (95% CI, -17.8 to -0.4 mm [P = 0.039]) but did not change effusion-synovitis volume (3.2 mL [CI, -0.3 to 6.8 mL]).",
+        "start": 1056,
+        "end": 1233
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "BENEFIT",
+       "quote": "RESULTS: CL improved VAS pain compared with placebo by -9.1 mm (95% CI, -17.8 to -0.4 mm [P = 0.039]) but did not change effusion-synovitis volume (3.2 mL [CI, -0.3 to 6.8 mL]).",
+       "quote_start": 1056,
+       "quote_end": 1233,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID40731001",
+      "title": "Effect of turmeric products on knee osteoarthritis: a systematic review and network meta-analysis.",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40731001/",
+      "doi": "10.1186/s12906-025-05045-z",
+      "ai_score": 1.69812,
+      "keyword_rank": 4,
+      "species": "Curcuma longa",
+      "taxon_id": "gbif:2757624",
+      "topic": "knee arthritis pain",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 10,
+        "text": "The BE preparation also demonstrated a 30% reduction in WOMAC pain compared to placebo, reaching the MCID threshold.",
+        "start": 1449,
+        "end": 1565
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "BENEFIT",
+       "quote": "The BE preparation also demonstrated a 30% reduction in WOMAC pain compared to placebo, reaching the MCID threshold.",
+       "quote_start": 1449,
+       "quote_end": 1565,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": "Turmeric"
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID32180294",
+      "title": "Herbal formulation \"turmeric extract, black pepper, and ginger\" versus Naproxen for chronic knee osteoarthritis: A randomized, double-blind, controlled clinical trial.",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32180294/",
+      "doi": "10.1002/ptr.6671",
+      "ai_score": 2.08449,
+      "keyword_rank": 2,
+      "species": "Curcuma longa",
+      "taxon_id": "gbif:2757624",
+      "topic": "knee arthritis pain",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": true,
+      "named_as": "Turmeric"
+     }
+    ],
+    "splits": {
+     "Turmeric": {
+      "knee arthritis pain": false
+     }
+    },
+    "verdict": {
+     "headline": "What the studies read here say about 'Turmeric'",
+     "sentences": [
+      {
+       "text": "Turmeric (Curcuma longa) shows benefit in knee arthritis pain from human studies.",
+       "cites": [
+        "C1",
+        "S1",
+        "S2"
+       ]
+      },
+      {
+       "text": "The studies read here found no reports of no difference in pain reduction.",
+       "cites": [
+        "C1"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "A 2020 trial found Turmeric reduced pain by 9.1 mm compared to placebo (S1).",
+       "reason": "speaks about Curcuma longa for knee arthritis pain without citing that result (C1)"
+      },
+      {
+       "text": "A 2025 review found Turmeric reduced pain by 30% compared to placebo (S2).",
+       "reason": "speaks about Curcuma longa for knee arthritis pain without citing that result (C1)"
+      },
+      {
+       "text": "Turmeric reduces knee arthritis pain in humans (2020, 2025)",
+       "reason": "headline replaced: it claimed more than the evidence grid shows"
+      }
+     ],
+     "elapsed_seconds": 3.17
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Turmeric",
+      "status": "PROVISIONAL",
+      "species": [
+       {
+        "taxon_id": "gbif:2757624",
+        "name": "Curcuma longa",
+        "family": "Not in snapshot",
+        "common": "Turmeric",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Turmeric"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "topics": [
+       "knee arthritis pain"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Curcuma longa",
+      "topic": "knee arthritis pain",
+      "query_words": [
+       "knee arthritis pain",
+       "pain",
+       "analgesic",
+       "analgesia",
+       "arthritis",
+       "gout",
+       "osteoarthritis"
+      ],
+      "found": 8,
+      "added": 7,
+      "purpose": "counter-evidence"
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Turmeric' can refer to 1 species: Curcuma longa (Turmeric)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Turmeric', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Curcuma longa for knee arthritis pain: evidence level = Human studies report benefit (human results read: 2). A search for human studies reporting no difference found none."
+     },
+     {
+      "key": "S1",
+      "text": "Curcuma longa, knee arthritis pain: human trial (2020) says \"RESULTS: CL improved VAS pain compared with placebo by -9.1 mm (95% CI, -17.8 to -0.4 mm [P = 0.039]) but did not change effusion-synovitis volume (3.2 mL [CI, -0.3 to 6.8 mL]).\" (finding: benefit)"
+     },
+     {
+      "key": "S2",
+      "text": "Curcuma longa, knee arthritis pain: human review (2025) says \"The BE preparation also demonstrated a 30% reduction in WOMAC pain compared to placebo, reaching the MCID threshold.\" (finding: benefit) The study names the plant only as 'Turmeric'; it does not say which species was used."
+     }
+    ],
+    "elapsed_seconds": 12.1,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R11",
+   "text": "Lavender oil capsules calm anxiety.",
+   "species": "Lavandula angustifolia",
+   "use": "anxiety",
+   "reference": "supported",
+   "source": "https://www.nccih.nih.gov/health/lavender",
+   "agent": "benefit",
+   "species_traced": "Lavandula angustifolia",
+   "cells": [
+    [
+     "Lavandula angustifolia",
+     "anxiety",
+     "human_benefit"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 12.7,
+   "pubmed_lookups": [
+    {
+     "species": "Lavandula angustifolia",
+     "topic": "anxiety",
+     "query_words": [
+      "anxiety",
+      "anxious",
+      "anxiolytic"
+     ],
+     "found": 8,
+     "added": 0
+    },
+    {
+     "species": "Lavandula latifolia",
+     "topic": "anxiety",
+     "query_words": [
+      "anxiety",
+      "anxious",
+      "anxiolytic"
+     ],
+     "found": 0,
+     "added": 0
+    },
+    {
+     "species": "Lavandula stoechas",
+     "topic": "anxiety",
+     "query_words": [
+      "anxiety",
+      "anxious",
+      "anxiolytic"
+     ],
+     "found": 0,
+     "added": 0
+    },
+    {
+     "species": "Lavandula angustifolia",
+     "topic": "anxiety",
+     "query_words": [
+      "anxiety",
+      "anxious",
+      "anxiolytic"
+     ],
+     "found": 8,
+     "added": 0,
+     "purpose": "counter-evidence"
+    }
+   ],
+   "verdict": {
+    "headline": "Lavender oil may help anxiety, but species matter",
+    "sentences": [
+     {
+      "text": "Lavandula angustifolia (English lavender) shows benefit in human studies.",
+      "cites": [
+       "C1",
+       "S1"
+      ]
+     },
+     {
+      "text": "The species of lavender changes the evidence for anxiety.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "Lavandula latifolia (Spike lavender) has no human studies on anxiety (C2).",
+      "reason": "says no evidence exists; it may only say none was found in the studies read here"
+     },
+     {
+      "text": "Lavandula stoechas (Spanish lavender) also has no human studies on anxiety (C3).",
+      "reason": "says no evidence exists; it may only say none was found in the studies read here"
+     }
+    ],
+    "elapsed_seconds": 2.98
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Lavender oil capsules calm anxiety.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "6aaa23cd7b23c09e76f2f884",
+    "reading": {
+     "input": "Lavender oil capsules calm anxiety.",
+     "plants": [
+      {
+       "label": "Lavender",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 8,
+         "text": "Lavender"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "anxiety",
+       "wording": "calm anxiety",
+       "by": "ai",
+       "start": 22,
+       "end": 34,
+       "condition_ids": []
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 8,
+       "text": "Lavender"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.77
+     },
+     "run_id": "6aaa23cd7b23c09e76f2f884"
+    },
+    "identity": {
+     "label": "Lavender",
+     "status": "OPEN_WORLD_AMBIGUOUS",
+     "species": [
+      {
+       "taxon_id": "gbif:2927305",
+       "name": "Lavandula angustifolia",
+       "family": "Lamiaceae",
+       "common": "English lavender",
+       "reasons": [
+        "EXACT_VERNACULAR"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Lavender"
+      },
+      {
+       "taxon_id": "gbif:2927304",
+       "name": "Lavandula latifolia",
+       "family": "Lamiaceae",
+       "common": "Spike lavender",
+       "reasons": [
+        "GBIF_GENUS_MEMBER",
+        "SOLD_UNDER_THIS_NAME"
+       ],
+       "note": "True, spike and Spanish lavender are all sold as lavender oil.",
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Lavender"
+      },
+      {
+       "taxon_id": "gbif:2927303",
+       "name": "Lavandula stoechas",
+       "family": "Not in snapshot",
+       "common": "Spanish lavender",
+       "reasons": [
+        "GBIF_GENUS_MEMBER",
+        "SOLD_UNDER_THIS_NAME"
+       ],
+       "note": "True, spike and Spanish lavender are all sold as lavender oil.",
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Lavender"
+      }
+     ],
+     "more": 1,
+     "set_aside": 1,
+     "scope": {
+      "preparation": "oil",
+      "preparation_words": "lavender oil",
+      "route": "oral",
+      "population": null
+     },
+     "scope_label": "lavender oil",
+     "topics": [
+      "anxiety"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "anxiety",
+      "wording": "calm anxiety",
+      "by": "ai",
+      "start": 22,
+      "end": 34,
+      "condition_ids": []
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Lavandula angustifolia",
+      "taxon_id": "gbif:2927305",
+      "topic": "anxiety",
+      "species_records": 53,
+      "ranked": 10,
+      "relevant": 2,
+      "common_name_leads": 20,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2"
+      ],
+      "level": "human_benefit",
+      "query_plant": "English lavender",
+      "single_name": false,
+      "challenge": {
+       "searched": true,
+       "pubmed": true,
+       "found": null
+      },
+      "label": "Human studies report benefit",
+      "pooled": false,
+      "scope_set_aside": [
+       {
+        "key": "S2",
+        "note": "The abstract does not say which preparation was tested, so it cannot be checked against lavender oil",
+        "scope": "unstated",
+        "finding": "MIXED"
+       }
+      ]
+     },
+     {
+      "key": "C2",
+      "species": "Lavandula latifolia",
+      "taxon_id": "gbif:2927304",
+      "topic": "anxiety",
+      "species_records": 10,
+      "ranked": 9,
+      "relevant": 1,
+      "common_name_leads": 1,
+      "ai_status": "RANKED",
+      "studies": [
+       "S3"
+      ],
+      "level": "no_answer",
+      "query_plant": "Spike lavender",
+      "single_name": false,
+      "label": "Studies found, none answer this",
+      "pooled": false
+     },
+     {
+      "key": "C3",
+      "species": "Lavandula stoechas",
+      "taxon_id": "gbif:2927303",
+      "topic": "anxiety",
+      "species_records": 14,
+      "ranked": 10,
+      "relevant": 1,
+      "common_name_leads": 0,
+      "ai_status": "RANKED",
+      "studies": [
+       "S4"
+      ],
+      "level": "no_answer",
+      "query_plant": "Spanish lavender",
+      "single_name": false,
+      "label": "Studies found, none answer this",
+      "pooled": false,
+      "scope_set_aside": [
+       {
+        "key": "S4",
+        "note": "The abstract does not say which preparation was tested, so it cannot be checked against lavender oil",
+        "scope": "unstated"
+       }
+      ]
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID36259937",
+      "title": "Effect of anxiolytic drug silexan on sleep - a narrative review.",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36259937/",
+      "doi": "10.1080/15622975.2021.2013092",
+      "ai_score": 2.39838,
+      "keyword_rank": 6,
+      "species": "Lavandula angustifolia",
+      "taxon_id": "gbif:2927305",
+      "topic": "anxiety",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "REVIEW"
+      ],
+      "window": [
+       {
+        "id": 5,
+        "text": "RESULTS: In randomised, placebo-controlled trials in patients suffering from anxiety disorders silexan had a significant anxiolytic effect and improved sleep along with recovery from anxiety.",
+        "start": 797,
+        "end": 988
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "BENEFIT",
+       "quote": "RESULTS: In randomised, placebo-controlled trials in patients suffering from anxiety disorders silexan had a significant anxiolytic effect and improved sleep along with recovery from anxiety.",
+       "quote_start": 797,
+       "quote_end": 988,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+       ],
+       "ai_finding": "BENEFIT",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID22464012",
+      "title": "Is lavender an anxiolytic drug? A systematic review of randomised clinical trials.",
+      "year": "2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22464012/",
+      "doi": "10.1016/j.phymed.2012.02.013",
+      "ai_score": 6.05451,
+      "keyword_rank": 2,
+      "species": "Lavandula angustifolia",
+      "taxon_id": "gbif:2927305",
+      "topic": "anxiety",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "Results from seven trials appeared to favour lavender over controls for at least one relevant outcome.",
+        "start": 654,
+        "end": 756
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "Results from seven trials appeared to favour lavender over controls for at least one relevant outcome.",
+       "quote_start": 654,
+       "quote_end": 756,
+       "quote_verified": true,
+       "gate_notes": [
+        "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used",
+        "The abstract does not say which preparation was tested, so it cannot be checked against lavender oil → not counted"
+       ],
+       "ai_finding": "MIXED",
+       "scope": "unstated",
+       "scope_note": "The abstract does not say which preparation was tested, so it cannot be checked against lavender oil",
+       "unscoped_finding": "MIXED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C2",
+      "paper_id": "PMID28911377",
+      "title": "By-product of Lavandula latifolia essential oil distillation as source of antioxidants.",
+      "year": "2015",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28911377/",
+      "doi": "10.1016/j.jfda.2014.07.003",
+      "ai_score": -2.49942,
+      "keyword_rank": 3,
+      "species": "Lavandula latifolia",
+      "taxon_id": "gbif:2927304",
+      "topic": "anxiety",
+      "rule_design": "OTHER",
+      "rule_types": [
+       "UNKNOWN"
+      ],
+      "window": [],
+      "reading": {
+       "design": "OTHER",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "scope": "match",
+       "scope_note": null,
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S4",
+      "cell": "C3",
+      "paper_id": "PMID33224252",
+      "title": "The Effect of Lavender (Lavandula stoechas L.) on Reducing Labor Pain: A Systematic Review and Meta-Analysis.",
+      "year": "2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33224252/",
+      "doi": "10.1155/2020/4384350",
+      "ai_score": -0.23667,
+      "keyword_rank": 6,
+      "species": "Lavandula stoechas",
+      "taxon_id": "gbif:2927303",
+      "topic": "anxiety",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "REVIEW",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "scope": "unstated",
+       "scope_note": "The abstract does not say which preparation was tested, so it cannot be checked against lavender oil",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Lavender": {
+      "anxiety": true
+     }
+    },
+    "verdict": {
+     "headline": "Lavender oil may help anxiety, but species matter",
+     "sentences": [
+      {
+       "text": "Lavandula angustifolia (English lavender) shows benefit in human studies.",
+       "cites": [
+        "C1",
+        "S1"
+       ]
+      },
+      {
+       "text": "The species of lavender changes the evidence for anxiety.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "Lavandula latifolia (Spike lavender) has no human studies on anxiety (C2).",
+       "reason": "says no evidence exists; it may only say none was found in the studies read here"
+      },
+      {
+       "text": "Lavandula stoechas (Spanish lavender) also has no human studies on anxiety (C3).",
+       "reason": "says no evidence exists; it may only say none was found in the studies read here"
+      }
+     ],
+     "elapsed_seconds": 2.98
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Lavender",
+      "status": "OPEN_WORLD_AMBIGUOUS",
+      "species": [
+       {
+        "taxon_id": "gbif:2927305",
+        "name": "Lavandula angustifolia",
+        "family": "Lamiaceae",
+        "common": "English lavender",
+        "reasons": [
+         "EXACT_VERNACULAR"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Lavender"
+       },
+       {
+        "taxon_id": "gbif:2927304",
+        "name": "Lavandula latifolia",
+        "family": "Lamiaceae",
+        "common": "Spike lavender",
+        "reasons": [
+         "GBIF_GENUS_MEMBER",
+         "SOLD_UNDER_THIS_NAME"
+        ],
+        "note": "True, spike and Spanish lavender are all sold as lavender oil.",
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Lavender"
+       },
+       {
+        "taxon_id": "gbif:2927303",
+        "name": "Lavandula stoechas",
+        "family": "Not in snapshot",
+        "common": "Spanish lavender",
+        "reasons": [
+         "GBIF_GENUS_MEMBER",
+         "SOLD_UNDER_THIS_NAME"
+        ],
+        "note": "True, spike and Spanish lavender are all sold as lavender oil.",
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Lavender"
+       }
+      ],
+      "more": 1,
+      "set_aside": 1,
+      "scope": {
+       "preparation": "oil",
+       "preparation_words": "lavender oil",
+       "route": "oral",
+       "population": null
+      },
+      "scope_label": "lavender oil",
+      "topics": [
+       "anxiety"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Lavandula angustifolia",
+      "topic": "anxiety",
+      "query_words": [
+       "anxiety",
+       "anxious",
+       "anxiolytic"
+      ],
+      "found": 8,
+      "added": 0
+     },
+     {
+      "species": "Lavandula latifolia",
+      "topic": "anxiety",
+      "query_words": [
+       "anxiety",
+       "anxious",
+       "anxiolytic"
+      ],
+      "found": 0,
+      "added": 0
+     },
+     {
+      "species": "Lavandula stoechas",
+      "topic": "anxiety",
+      "query_words": [
+       "anxiety",
+       "anxious",
+       "anxiolytic"
+      ],
+      "found": 0,
+      "added": 0
+     },
+     {
+      "species": "Lavandula angustifolia",
+      "topic": "anxiety",
+      "query_words": [
+       "anxiety",
+       "anxious",
+       "anxiolytic"
+      ],
+      "found": 8,
+      "added": 0,
+      "purpose": "counter-evidence"
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Lavender' can refer to 3 species: Lavandula angustifolia (English lavender), Lavandula latifolia (Spike lavender), Lavandula stoechas (Spanish lavender)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Lavender', which species is meant CHANGES the evidence for: anxiety."
+     },
+     {
+      "key": "C1",
+      "text": "Lavandula angustifolia for anxiety: evidence level = Human studies report benefit (human results read: 1). The claim names lavender oil, so only studies of that count here. 1 study read here did not say which form was taken, so it is not counted; what it found: S2 reports mixed results. A search for human studies reporting no difference found none."
+     },
+     {
+      "key": "C2",
+      "text": "Lavandula latifolia for anxiety: evidence level = Studies found, none answer this (human results read: none). The claim names lavender oil, so only studies of that count here."
+     },
+     {
+      "key": "C3",
+      "text": "Lavandula stoechas for anxiety: evidence level = Studies found, none answer this (human results read: none). The claim names lavender oil, so only studies of that count here. 1 study read here did not say which form was taken, so it is not counted."
+     },
+     {
+      "key": "S1",
+      "text": "Lavandula angustifolia, anxiety: human review (2022) says \"RESULTS: In randomised, placebo-controlled trials in patients suffering from anxiety disorders silexan had a significant anxiolytic effect and improved sleep along with recovery from anxiety.\" (finding: benefit)"
+     }
+    ],
+    "elapsed_seconds": 12.7,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  },
+  {
+   "id": "R12",
+   "text": "Ashwagandha helps you sleep.",
+   "species": "Withania somnifera",
+   "use": "sleep",
+   "reference": "supported",
+   "source": "https://www.nccih.nih.gov/health/ashwagandha",
+   "agent": "benefit",
+   "species_traced": "Withania somnifera",
+   "cells": [
+    [
+     "Withania somnifera",
+     "sleep",
+     "human_benefit"
+    ]
+   ],
+   "outcome": "agree",
+   "strict": "match",
+   "seconds": 9.0,
+   "pubmed_lookups": [
+    {
+     "species": "Withania somnifera",
+     "topic": "sleep",
+     "query_words": [
+      "sleep",
+      "insomnia",
+      "sleep quality",
+      "sleep disorder"
+     ],
+     "found": 1,
+     "added": 0,
+     "purpose": "counter-evidence"
+    }
+   ],
+   "verdict": {
+    "headline": "Ashwagandha may improve sleep, study says",
+    "sentences": [
+     {
+      "text": "Ashwagandha (Withania somnifera) shows benefit for sleep in human studies.",
+      "cites": [
+       "C1",
+       "S2"
+      ]
+     },
+     {
+      "text": "A 2021 review found a small but significant effect on sleep.",
+      "cites": [
+       "S2"
+      ]
+     },
+     {
+      "text": "The species used does not affect the evidence level.",
+      "cites": [
+       "N2"
+      ]
+     }
+    ],
+    "by": "ai",
+    "rejected": [
+     {
+      "text": "No human studies found no difference in sleep results (C1).",
+      "reason": "says no evidence exists; it may only say none was found in the studies read here; says nothing was found, but every cell it cites has results"
+     }
+    ],
+    "elapsed_seconds": 2.7
+   },
+   "trace": {
+    "version": "evidence-trace-v1",
+    "input": "Ashwagandha helps you sleep.",
+    "source": {
+     "id": "user-provided",
+     "title": "Claim to trace",
+     "url": null,
+     "licence": "USER_RIGHTS_UNVERIFIED",
+     "context": "Text supplied by the reader; provenance not independently verified",
+     "community": null
+    },
+    "run_id": "8d5f066ffa6d14c0254540ce",
+    "reading": {
+     "input": "Ashwagandha helps you sleep.",
+     "plants": [
+      {
+       "label": "Ashwagandha",
+       "occurrences": [
+        {
+         "start": 0,
+         "end": 11,
+         "text": "Ashwagandha"
+        }
+       ]
+      }
+     ],
+     "uses": [
+      {
+       "topic": "sleep",
+       "wording": "sleep",
+       "by": "ai+rules",
+       "start": 22,
+       "end": 27,
+       "condition_ids": [
+        "condition:sleep"
+       ]
+      }
+     ],
+     "other_statements": [],
+     "plant_spans": [
+      {
+       "start": 0,
+       "end": 11,
+       "text": "Ashwagandha"
+      }
+     ],
+     "ai": {
+      "used": true,
+      "error": null,
+      "skipped_reason": null,
+      "accepted": 1,
+      "rejected": 0,
+      "elapsed_seconds": 0.73
+     },
+     "run_id": "8d5f066ffa6d14c0254540ce"
+    },
+    "identity": {
+     "label": "Ashwagandha",
+     "status": "PROVISIONAL",
+     "species": [
+      {
+       "taxon_id": "gbif:2928840",
+       "name": "Withania somnifera",
+       "family": "Not in snapshot",
+       "common": "Ashwagandha",
+       "reasons": [
+        "EXACT_VERNACULAR",
+        "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+       ],
+       "note": null,
+       "poisonous": false,
+       "regulatory": null,
+       "name_label": "Ashwagandha"
+      }
+     ],
+     "more": 0,
+     "set_aside": 0,
+     "topics": [
+      "sleep"
+     ]
+    },
+    "searched_topics": [
+     {
+      "topic": "sleep",
+      "wording": "sleep",
+      "by": "ai+rules",
+      "start": 22,
+      "end": 27,
+      "condition_ids": [
+       "condition:sleep"
+      ]
+     }
+    ],
+    "cells": [
+     {
+      "key": "C1",
+      "species": "Withania somnifera",
+      "taxon_id": "gbif:2928840",
+      "topic": "sleep",
+      "species_records": 45,
+      "ranked": 20,
+      "relevant": 3,
+      "common_name_leads": 13,
+      "ai_status": "RANKED",
+      "studies": [
+       "S1",
+       "S2",
+       "S3"
+      ],
+      "level": "human_benefit",
+      "query_plant": "Ashwagandha",
+      "single_name": true,
+      "challenge": {
+       "searched": true,
+       "pubmed": true,
+       "found": null
+      },
+      "label": "Human studies report benefit",
+      "pooled": false
+     }
+    ],
+    "studies": [
+     {
+      "key": "S1",
+      "cell": "C1",
+      "paper_id": "PMID39083548",
+      "title": "Safety and efficacy of Withania somnifera for anxiety and insomnia: Systematic review and meta-analysis.",
+      "year": "2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39083548/",
+      "doi": "10.1002/hup.2911",
+      "ai_score": 4.72857,
+      "keyword_rank": 6,
+      "species": "Withania somnifera",
+      "taxon_id": "gbif:2928840",
+      "topic": "sleep",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "REVIEW",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [
+        "No supporting sentence → finding withheld"
+       ],
+       "ai_finding": "NO_BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S2",
+      "cell": "C1",
+      "paper_id": "PMID34559859",
+      "title": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis.",
+      "year": "2021",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34559859/",
+      "doi": "10.1371/journal.pone.0257843",
+      "ai_score": 7.28935,
+      "keyword_rank": 2,
+      "species": "Withania somnifera",
+      "taxon_id": "gbif:2928840",
+      "topic": "sleep",
+      "rule_design": "HUMAN_REVIEW",
+      "rule_types": [
+       "META_ANALYSIS",
+       "SYSTEMATIC_REVIEW"
+      ],
+      "window": [
+       {
+        "id": 7,
+        "text": "Ashwagandha extract exhibited a small but significant effect on overall sleep (Standardized Mean Difference -0.59; 95% Confidence Interval -0.75 to -0.42; I2 = 62%).",
+        "start": 810,
+        "end": 975
+       }
+      ],
+      "reading": {
+       "design": "HUMAN_REVIEW",
+       "finding": "BENEFIT",
+       "quote": "Ashwagandha extract exhibited a small but significant effect on overall sleep (Standardized Mean Difference -0.59; 95% Confidence Interval -0.75 to -0.42; I2 = 62%).",
+       "quote_start": 810,
+       "quote_end": 975,
+       "quote_verified": true,
+       "gate_notes": [],
+       "ai_finding": "BENEFIT",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     },
+     {
+      "key": "S3",
+      "cell": "C1",
+      "paper_id": "PMID35984871",
+      "title": "The Impact of Ashwagandha on Stress, Sleep Quality, and Food Cravings in College Students: Quantitative Analysis of a Double-Blind Randomized Control Trial.",
+      "year": "2022",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35984871/",
+      "doi": "10.1089/jmf.2022.0040",
+      "ai_score": 5.14976,
+      "keyword_rank": 16,
+      "species": "Withania somnifera",
+      "taxon_id": "gbif:2928840",
+      "topic": "sleep",
+      "rule_design": "HUMAN_TRIAL",
+      "rule_types": [
+       "CLINICAL_TRIAL"
+      ],
+      "window": [],
+      "reading": {
+       "design": "HUMAN_TRIAL",
+       "finding": "NOT_REPORTED",
+       "quote": "",
+       "quote_start": null,
+       "quote_end": null,
+       "quote_verified": false,
+       "gate_notes": [],
+       "ai_finding": "NOT_REPORTED",
+       "by": "ai"
+      },
+      "pooled_with": [],
+      "combination": false,
+      "named_as": null
+     }
+    ],
+    "splits": {
+     "Ashwagandha": {
+      "sleep": false
+     }
+    },
+    "verdict": {
+     "headline": "Ashwagandha may improve sleep, study says",
+     "sentences": [
+      {
+       "text": "Ashwagandha (Withania somnifera) shows benefit for sleep in human studies.",
+       "cites": [
+        "C1",
+        "S2"
+       ]
+      },
+      {
+       "text": "A 2021 review found a small but significant effect on sleep.",
+       "cites": [
+        "S2"
+       ]
+      },
+      {
+       "text": "The species used does not affect the evidence level.",
+       "cites": [
+        "N2"
+       ]
+      }
+     ],
+     "by": "ai",
+     "rejected": [
+      {
+       "text": "No human studies found no difference in sleep results (C1).",
+       "reason": "says no evidence exists; it may only say none was found in the studies read here; says nothing was found, but every cell it cites has results"
+      }
+     ],
+     "elapsed_seconds": 2.7
+    },
+    "model": "Qwen3-4B-Q4_K_M",
+    "ai": true,
+    "identities": [
+     {
+      "label": "Ashwagandha",
+      "status": "PROVISIONAL",
+      "species": [
+       {
+        "taxon_id": "gbif:2928840",
+        "name": "Withania somnifera",
+        "family": "Not in snapshot",
+        "common": "Ashwagandha",
+        "reasons": [
+         "EXACT_VERNACULAR",
+         "OPEN_WORLD_CHECK_NOT_AVAILABLE"
+        ],
+        "note": null,
+        "poisonous": false,
+        "regulatory": null,
+        "name_label": "Ashwagandha"
+       }
+      ],
+      "more": 0,
+      "set_aside": 0,
+      "topics": [
+       "sleep"
+      ]
+     }
+    ],
+    "other_topics": [],
+    "untraced_plants": [],
+    "pubmed_lookups": [
+     {
+      "species": "Withania somnifera",
+      "topic": "sleep",
+      "query_words": [
+       "sleep",
+       "insomnia",
+       "sleep quality",
+       "sleep disorder"
+      ],
+      "found": 1,
+      "added": 0,
+      "purpose": "counter-evidence"
+     }
+    ],
+    "facts": [
+     {
+      "key": "N1",
+      "text": "The name 'Ashwagandha' can refer to 1 species: Withania somnifera (Ashwagandha)."
+     },
+     {
+      "key": "N2",
+      "text": "For 'Ashwagandha', which species is meant does NOT change the evidence level found here."
+     },
+     {
+      "key": "C1",
+      "text": "Withania somnifera for sleep: evidence level = Human studies report benefit (human results read: 1). A search for human studies reporting no difference found none."
+     },
+     {
+      "key": "S2",
+      "text": "Withania somnifera, sleep: human review (2021) says \"Ashwagandha extract exhibited a small but significant effect on overall sleep (Standardized Mean Difference -0.59; 95% Confidence Interval -0.75 to -0.42; I2 = 62%).\" (finding: benefit)"
+     }
+    ],
+    "elapsed_seconds": 9.0,
+    "scope": "Research reading aid. Abstract-level reading of a bounded local library; not a systematic review, not proof of what a historical author meant, and not medical advice."
+   }
+  }
+ ]
+}

@@ -1,0 +1,2034 @@
+{
+  "created_at": "2026-11-04T19:14:08.476048+00:00",
+  "rule": "References are the books' own scientific names, reconciled through GBIF. Latin names are then hidden so only common and local names remain.",
+  "tiers": {
+    "development": {
+      "harding-1908": {
+        "gutenberg": 34570,
+        "reference_not_in_gbif": 3,
+        "as_printed": {
+          "entries": 37,
+          "reference_among_candidates": 1.0,
+          "reference_leads_its_name": 1.0,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.649,
+          "with_publications": 0.405,
+          "with_human_study_topic": 0.081
+        },
+        "latin_names_hidden": {
+          "entries": 37,
+          "reference_among_candidates": 0.973,
+          "reference_leads_its_name": 0.946,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.568,
+          "with_publications": 0.378,
+          "with_human_study_topic": 0.054
+        },
+        "misses": [
+          {
+            "heading": "Queen-of-the-Meadow",
+            "reference": "Eupatorium purpureum",
+            "as_printed": false
+          }
+        ]
+      },
+      "pardo-de-tavera-1901": {
+        "gutenberg": 26393,
+        "reference_not_in_gbif": 7,
+        "as_printed": {
+          "entries": 53,
+          "reference_among_candidates": 0.981,
+          "reference_leads_its_name": 0.962,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.943,
+          "with_publications": 0.792,
+          "with_human_study_topic": 0.17
+        },
+        "latin_names_hidden": {
+          "entries": 53,
+          "reference_among_candidates": 0.83,
+          "reference_leads_its_name": 0.792,
+          "some_plant_found": 0.981,
+          "with_use_statements": 0.868,
+          "with_publications": 0.736,
+          "with_human_study_topic": 0.208
+        },
+        "misses": [
+          {
+            "heading": "Hydrocotyle Asiatica",
+            "reference": "Hydrocotyle asiatica",
+            "as_printed": true
+          },
+          {
+            "heading": "Cassytha filiformis",
+            "reference": "Cassytha filiformis",
+            "as_printed": false
+          },
+          {
+            "heading": "Euphorbia Tirucalli",
+            "reference": "Euphorbia tirucalli",
+            "as_printed": false
+          },
+          {
+            "heading": "Garuga pinnata",
+            "reference": "Garuga pinnata",
+            "as_printed": false
+          },
+          {
+            "heading": "Limnophila menthastrum",
+            "reference": "Limnophila menthastrum",
+            "as_printed": false
+          },
+          {
+            "heading": "Adhatoda vasica",
+            "reference": "Adhatoda vasica",
+            "as_printed": false
+          },
+          {
+            "heading": "Tylophora asthmatica",
+            "reference": "Tylophora asthmatica",
+            "as_printed": false
+          },
+          {
+            "heading": "Ipomoea hederacea",
+            "reference": "Ipomoea hederacea",
+            "as_printed": false
+          },
+          {
+            "heading": "Averrhoa Carambola",
+            "reference": "Averrhoa carambola",
+            "as_printed": false
+          }
+        ]
+      }
+    },
+    "blind": {
+      "henkel-1904": {
+        "gutenberg": 76922,
+        "reference_not_in_gbif": 1,
+        "as_printed": {
+          "entries": 23,
+          "reference_among_candidates": 1.0,
+          "reference_leads_its_name": 1.0,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.522,
+          "with_publications": 0.522,
+          "with_human_study_topic": 0.13
+        },
+        "latin_names_hidden": {
+          "entries": 23,
+          "reference_among_candidates": 0.87,
+          "reference_leads_its_name": 0.739,
+          "some_plant_found": 0.957,
+          "with_use_statements": 0.391,
+          "with_publications": 0.391,
+          "with_human_study_topic": 0.087
+        },
+        "misses": [
+          {
+            "heading": "COUCH GRASS",
+            "reference": "Agropyron repens",
+            "as_printed": false
+          },
+          {
+            "heading": "GUM PLANT",
+            "reference": "Grindelia robusta",
+            "as_printed": false
+          },
+          {
+            "heading": "SCALY GRINDELIA",
+            "reference": "Grindelia squarrosa",
+            "as_printed": false
+          }
+        ]
+      },
+      "romero-1954": {
+        "gutenberg": 55009,
+        "reference_not_in_gbif": 28,
+        "as_printed": {
+          "entries": 70,
+          "reference_among_candidates": 0.986,
+          "reference_leads_its_name": 0.986,
+          "some_plant_found": 0.986,
+          "with_use_statements": 0.357,
+          "with_publications": 0.129,
+          "with_human_study_topic": 0.0
+        },
+        "latin_names_hidden": {
+          "entries": 70,
+          "reference_among_candidates": 0.171,
+          "reference_leads_its_name": 0.1,
+          "some_plant_found": 0.729,
+          "with_use_statements": 0.157,
+          "with_publications": 0.086,
+          "with_human_study_topic": 0.0
+        },
+        "misses": [
+          {
+            "heading": "SISYRINCHIUM ANGUSTIFOLIUM",
+            "reference": "Sisyrinchium angustifolium",
+            "as_printed": false
+          },
+          {
+            "heading": "HEDEOMA PULEGIOIDES",
+            "reference": "Hedeoma pulegioides",
+            "as_printed": false
+          },
+          {
+            "heading": "ANTHEMIS NOBILIS",
+            "reference": "Anthemis nobilis",
+            "as_printed": false
+          },
+          {
+            "heading": "ROSA CALIFORNICA",
+            "reference": "Rosa californica",
+            "as_printed": false
+          },
+          {
+            "heading": "JUNIPERUS CALIFORNICA",
+            "reference": "Juniperus californica",
+            "as_printed": false
+          },
+          {
+            "heading": "PAEONIA BROWNII",
+            "reference": "Paeonia brownii",
+            "as_printed": false
+          },
+          {
+            "heading": "VERBENA HASTATA",
+            "reference": "Verbena hastata",
+            "as_printed": false
+          },
+          {
+            "heading": "GRINDELIA CUNEIFOLIA",
+            "reference": "Grindelia cuneifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "RHUS DIVERSILOBA",
+            "reference": "Rhus diversiloba",
+            "as_printed": false
+          },
+          {
+            "heading": "ANTENNARIA MARGARITACEA",
+            "reference": "Antennaria margaritacea",
+            "as_printed": false
+          },
+          {
+            "heading": "SOLIDAGO NEMORALIS",
+            "reference": "Solidago nemoralis",
+            "as_printed": false
+          },
+          {
+            "heading": "ARTEMISIA TRIDENTATA",
+            "reference": "Artemisia tridentata",
+            "as_printed": false
+          },
+          {
+            "heading": "ARTEMISIA CALIFORNICA",
+            "reference": "Artemisia californica",
+            "as_printed": false
+          },
+          {
+            "heading": "RAMONA POLYSTACHYA",
+            "reference": "Ramona polystachya",
+            "as_printed": false
+          },
+          {
+            "heading": "LARREA MEXICANA",
+            "reference": "Larrea mexicana",
+            "as_printed": false
+          },
+          {
+            "heading": "CRACCA VIRGINIANA",
+            "reference": "Cracca virginiana",
+            "as_printed": false
+          },
+          {
+            "heading": "ANEMOPSIS CALIFORNICA",
+            "reference": "Anemopsis californica",
+            "as_printed": false
+          },
+          {
+            "heading": "GRINDELIA SQUARROSA",
+            "reference": "Grindelia squarrosa",
+            "as_printed": false
+          },
+          {
+            "heading": "PRUNUS ILICIFOLIA",
+            "reference": "Prunus ilicifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "SPIRAEA SALICIFOLIA",
+            "reference": "Spiraea salicifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "EUPATORIUM PURPUREUM",
+            "reference": "Eupatorium purpureum",
+            "as_printed": false
+          },
+          {
+            "heading": "DENNSTAEDTIA PUNCTILOBULA",
+            "reference": "Dennstaedtia punctilobula",
+            "as_printed": false
+          },
+          {
+            "heading": "ERIODICTYON GLUTINOSUM",
+            "reference": "Eriodictyon glutinosum",
+            "as_printed": true
+          },
+          {
+            "heading": "ERIODICTYON CALIFORNICUM",
+            "reference": "Eriodictyon californicum",
+            "as_printed": false
+          },
+          {
+            "heading": "ERIOGONUM ELATUM",
+            "reference": "Eriogonum elatum",
+            "as_printed": false
+          },
+          {
+            "heading": "EQUISETUM HYEMALE",
+            "reference": "Equisetum hyemale",
+            "as_printed": false
+          },
+          {
+            "heading": "PELLAEA ATROPURPUREA",
+            "reference": "Pellaea atropurpurea",
+            "as_printed": false
+          },
+          {
+            "heading": "ERIOGONUM ELONGATUM",
+            "reference": "Eriogonum elongatum",
+            "as_printed": false
+          },
+          {
+            "heading": "VERONICA OFFICINALIS",
+            "reference": "Veronica officinalis",
+            "as_printed": false
+          },
+          {
+            "heading": "MENTHA CANADENSIS",
+            "reference": "Mentha canadensis",
+            "as_printed": false
+          },
+          {
+            "heading": "MICROMERIA DOUGLASII",
+            "reference": "Micromeria douglasii",
+            "as_printed": false
+          },
+          {
+            "heading": "PLATANUS OCCIDENTALIS",
+            "reference": "Platanus occidentalis",
+            "as_printed": false
+          },
+          {
+            "heading": "ANDROMEDA POLIFOLIA",
+            "reference": "Andromeda polifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "QUERCUS RUBRA",
+            "reference": "Quercus rubra",
+            "as_printed": false
+          },
+          {
+            "heading": "ULMUS PUBESCENS",
+            "reference": "Ulmus pubescens",
+            "as_printed": false
+          },
+          {
+            "heading": "FOUQUIERIA SPLENDENS",
+            "reference": "Fouquieria splendens",
+            "as_printed": false
+          },
+          {
+            "heading": "HOSACKIA GLABRA",
+            "reference": "Hosackia glabra",
+            "as_printed": false
+          },
+          {
+            "heading": "ASTRAGALUS MOLLISSIMUS",
+            "reference": "Astragalus mollissimus",
+            "as_printed": false
+          },
+          {
+            "heading": "LARREA MEXICANA",
+            "reference": "Larrea mexicana",
+            "as_printed": false
+          },
+          {
+            "heading": "LOPHOPHORA WILLIAMSII",
+            "reference": "Lophophora williamsii",
+            "as_printed": false
+          }
+        ]
+      },
+      "stockberger-1920": {
+        "gutenberg": 62715,
+        "reference_not_in_gbif": 6,
+        "as_printed": {
+          "entries": 49,
+          "reference_among_candidates": 1.0,
+          "reference_leads_its_name": 1.0,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.0,
+          "with_publications": 0.0,
+          "with_human_study_topic": 0.0
+        },
+        "latin_names_hidden": {
+          "entries": 49,
+          "reference_among_candidates": 0.796,
+          "reference_leads_its_name": 0.653,
+          "some_plant_found": 0.918,
+          "with_use_statements": 0.0,
+          "with_publications": 0.0,
+          "with_human_study_topic": 0.0
+        },
+        "misses": [
+          {
+            "heading": "ALETRIS",
+            "reference": "Aletris farinosa",
+            "as_printed": false
+          },
+          {
+            "heading": "ARNICA",
+            "reference": "Arnica montana",
+            "as_printed": false
+          },
+          {
+            "heading": "BURDOCK",
+            "reference": "Arctium lappa",
+            "as_printed": false
+          },
+          {
+            "heading": "CANNABIS",
+            "reference": "Cannabis sativa",
+            "as_printed": false
+          },
+          {
+            "heading": "GENTIAN",
+            "reference": "Gentiana lutea",
+            "as_printed": false
+          },
+          {
+            "heading": "LOBELIA",
+            "reference": "Lobelia inflata",
+            "as_printed": false
+          },
+          {
+            "heading": "ORRIS",
+            "reference": "Iris florentina",
+            "as_printed": false
+          },
+          {
+            "heading": "PENNYROYAL",
+            "reference": "Hedeoma pulegioides",
+            "as_printed": false
+          },
+          {
+            "heading": "SERPENTARIA",
+            "reference": "Aristolochia serpentaria",
+            "as_printed": false
+          },
+          {
+            "heading": "VETIVER",
+            "reference": "Vetiveria zizanioides",
+            "as_printed": false
+          }
+        ]
+      },
+      "pardo-de-tavera-1901-fresh-entries": {
+        "gutenberg": 26393,
+        "reference_not_in_gbif": 27,
+        "as_printed": {
+          "entries": 102,
+          "reference_among_candidates": 0.961,
+          "reference_leads_its_name": 0.961,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.618,
+          "with_publications": 0.49,
+          "with_human_study_topic": 0.127
+        },
+        "latin_names_hidden": {
+          "entries": 102,
+          "reference_among_candidates": 0.353,
+          "reference_leads_its_name": 0.343,
+          "some_plant_found": 0.725,
+          "with_use_statements": 0.225,
+          "with_publications": 0.167,
+          "with_human_study_topic": 0.039
+        },
+        "misses": [
+          {
+            "heading": "Illicium anisatum",
+            "reference": "Illicium anisatum",
+            "as_printed": false
+          },
+          {
+            "heading": "Cissampelos Pareira",
+            "reference": "Cissampelos pareira",
+            "as_printed": false
+          },
+          {
+            "heading": "Argemone Mexicana",
+            "reference": "Argemone mexicana",
+            "as_printed": false
+          },
+          {
+            "heading": "Bixa Orellana",
+            "reference": "Bixa orellana",
+            "as_printed": false
+          },
+          {
+            "heading": "Portulaca oleracea",
+            "reference": "Portulaca oleracea",
+            "as_printed": false
+          },
+          {
+            "heading": "Calophyllum Inophyllum",
+            "reference": "Calophyllum inophyllum",
+            "as_printed": false
+          },
+          {
+            "heading": "Mesua ferrea",
+            "reference": "Mesua ferrea",
+            "as_printed": false
+          },
+          {
+            "heading": "Abutilon Indicum",
+            "reference": "Abutilon indicum",
+            "as_printed": false
+          },
+          {
+            "heading": "Urena sinuata",
+            "reference": "Urena sinuata",
+            "as_printed": false
+          },
+          {
+            "heading": "Hibiscus Rosa-Sinensis",
+            "reference": "Hibiscus rosa-sinensis",
+            "as_printed": true
+          },
+          {
+            "heading": "Thespesia populnea",
+            "reference": "Thespesia populnea",
+            "as_printed": false
+          },
+          {
+            "heading": "Gossypium herbaceum",
+            "reference": "Gossypium herbaceum",
+            "as_printed": false
+          },
+          {
+            "heading": "Sterculia foetida",
+            "reference": "Sterculia foetida",
+            "as_printed": false
+          },
+          {
+            "heading": "Sterculia urens",
+            "reference": "Sterculia urens",
+            "as_printed": false
+          },
+          {
+            "heading": "Helicteres Isora",
+            "reference": "Helicteres isora",
+            "as_printed": false
+          },
+          {
+            "heading": "Abroma fastuosa",
+            "reference": "Abroma fastuosa",
+            "as_printed": false
+          },
+          {
+            "heading": "Theobroma Cacao",
+            "reference": "Theobroma cacao",
+            "as_printed": false
+          },
+          {
+            "heading": "Biophytum sensitivum",
+            "reference": "Biophytum sensitivum",
+            "as_printed": false
+          },
+          {
+            "heading": "Ruta graveolens",
+            "reference": "Ruta graveolens",
+            "as_printed": false
+          },
+          {
+            "heading": "Citrus decumana",
+            "reference": "Citrus decumana",
+            "as_printed": false
+          },
+          {
+            "heading": "Samadera Indica",
+            "reference": "Samadera indica",
+            "as_printed": false
+          },
+          {
+            "heading": "Dysoxylum Blancoi",
+            "reference": "Dysoxylum blancoi",
+            "as_printed": false
+          },
+          {
+            "heading": "Carapa Moluccensis",
+            "reference": "Carapa moluccensis",
+            "as_printed": false
+          },
+          {
+            "heading": "Zizyphus Jujuba",
+            "reference": "Zizyphus jujuba",
+            "as_printed": false
+          },
+          {
+            "heading": "Rhamnus Wightii",
+            "reference": "Rhamnus wightii",
+            "as_printed": false
+          },
+          {
+            "heading": "Mangifera Indica",
+            "reference": "Mangifera indica",
+            "as_printed": false
+          },
+          {
+            "heading": "Anacardium occidentale",
+            "reference": "Anacardium occidentale",
+            "as_printed": false
+          },
+          {
+            "heading": "Odina Wodier",
+            "reference": "Odina wodier",
+            "as_printed": false
+          },
+          {
+            "heading": "Moringa pterygosperma",
+            "reference": "Moringa pterygosperma",
+            "as_printed": false
+          },
+          {
+            "heading": "Agati grandiflora",
+            "reference": "Agati grandiflora",
+            "as_printed": false
+          },
+          {
+            "heading": "Abrus precatorius",
+            "reference": "Abrus precatorius",
+            "as_printed": false
+          },
+          {
+            "heading": "Mucuna pruriens",
+            "reference": "Mucuna pruriens",
+            "as_printed": false
+          },
+          {
+            "heading": "Erythrina Indica",
+            "reference": "Erythrina indica",
+            "as_printed": false
+          },
+          {
+            "heading": "Pongamia glabra",
+            "reference": "Pongamia glabra",
+            "as_printed": false
+          },
+          {
+            "heading": "Entada scandens",
+            "reference": "Entada scandens",
+            "as_printed": false
+          },
+          {
+            "heading": "Parkia Roxburghii",
+            "reference": "Parkia roxburghii",
+            "as_printed": false
+          },
+          {
+            "heading": "Kalanchoe laciniata",
+            "reference": "Kalanchoe laciniata",
+            "as_printed": false
+          },
+          {
+            "heading": "Terminalia Chebula",
+            "reference": "Terminalia chebula",
+            "as_printed": false
+          },
+          {
+            "heading": "Hymenodictyon excelsum",
+            "reference": "Hymenodictyon excelsum",
+            "as_printed": false
+          },
+          {
+            "heading": "Oldenlandia corymbosa",
+            "reference": "Oldenlandia corymbosa",
+            "as_printed": false
+          }
+        ]
+      }
+    },
+    "revisited_after_blind": {
+      "henkel-1904": {
+        "gutenberg": 76922,
+        "reference_not_in_gbif": 1,
+        "as_printed": {
+          "entries": 23,
+          "reference_among_candidates": 1.0,
+          "reference_leads_its_name": 0.957,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.609,
+          "with_publications": 0.609,
+          "with_human_study_topic": 0.13
+        },
+        "latin_names_hidden": {
+          "entries": 23,
+          "reference_among_candidates": 0.957,
+          "reference_leads_its_name": 0.826,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.522,
+          "with_publications": 0.522,
+          "with_human_study_topic": 0.13
+        },
+        "misses": [
+          {
+            "heading": "GUM PLANT",
+            "reference": "Grindelia robusta",
+            "as_printed": false
+          }
+        ]
+      },
+      "romero-1954": {
+        "gutenberg": 55009,
+        "reference_not_in_gbif": 28,
+        "as_printed": {
+          "entries": 70,
+          "reference_among_candidates": 0.971,
+          "reference_leads_its_name": 0.957,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.457,
+          "with_publications": 0.257,
+          "with_human_study_topic": 0.014
+        },
+        "latin_names_hidden": {
+          "entries": 70,
+          "reference_among_candidates": 0.143,
+          "reference_leads_its_name": 0.129,
+          "some_plant_found": 0.929,
+          "with_use_statements": 0.3,
+          "with_publications": 0.186,
+          "with_human_study_topic": 0.014
+        },
+        "misses": [
+          {
+            "heading": "SISYRINCHIUM ANGUSTIFOLIUM",
+            "reference": "Sisyrinchium angustifolium",
+            "as_printed": false
+          },
+          {
+            "heading": "VITIS VULPINA",
+            "reference": "Vitis vulpina",
+            "as_printed": false
+          },
+          {
+            "heading": "HEDEOMA PULEGIOIDES",
+            "reference": "Hedeoma pulegioides",
+            "as_printed": false
+          },
+          {
+            "heading": "ANTHEMIS NOBILIS",
+            "reference": "Anthemis nobilis",
+            "as_printed": false
+          },
+          {
+            "heading": "ROSA CALIFORNICA",
+            "reference": "Rosa californica",
+            "as_printed": false
+          },
+          {
+            "heading": "JUNIPERUS CALIFORNICA",
+            "reference": "Juniperus californica",
+            "as_printed": false
+          },
+          {
+            "heading": "PAEONIA BROWNII",
+            "reference": "Paeonia brownii",
+            "as_printed": false
+          },
+          {
+            "heading": "VERBENA HASTATA",
+            "reference": "Verbena hastata",
+            "as_printed": false
+          },
+          {
+            "heading": "GRINDELIA CUNEIFOLIA",
+            "reference": "Grindelia cuneifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "RHUS DIVERSILOBA",
+            "reference": "Rhus diversiloba",
+            "as_printed": false
+          },
+          {
+            "heading": "ANTENNARIA MARGARITACEA",
+            "reference": "Antennaria margaritacea",
+            "as_printed": false
+          },
+          {
+            "heading": "SOLIDAGO NEMORALIS",
+            "reference": "Solidago nemoralis",
+            "as_printed": false
+          },
+          {
+            "heading": "ARTEMISIA TRIDENTATA",
+            "reference": "Artemisia tridentata",
+            "as_printed": false
+          },
+          {
+            "heading": "ARTEMISIA CALIFORNICA",
+            "reference": "Artemisia californica",
+            "as_printed": false
+          },
+          {
+            "heading": "RAMONA POLYSTACHYA",
+            "reference": "Ramona polystachya",
+            "as_printed": true
+          },
+          {
+            "heading": "LARREA MEXICANA",
+            "reference": "Larrea mexicana",
+            "as_printed": false
+          },
+          {
+            "heading": "CRACCA VIRGINIANA",
+            "reference": "Cracca virginiana",
+            "as_printed": false
+          },
+          {
+            "heading": "ANEMOPSIS CALIFORNICA",
+            "reference": "Anemopsis californica",
+            "as_printed": false
+          },
+          {
+            "heading": "CLEMATIS LIGUSTICIFOLIA",
+            "reference": "Clematis ligusticifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "PRUNUS SEROTINA",
+            "reference": "Prunus serotina",
+            "as_printed": false
+          },
+          {
+            "heading": "PRUNUS ILICIFOLIA",
+            "reference": "Prunus ilicifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "SPIRAEA SALICIFOLIA",
+            "reference": "Spiraea salicifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "EUPATORIUM PURPUREUM",
+            "reference": "Eupatorium purpureum",
+            "as_printed": false
+          },
+          {
+            "heading": "DENNSTAEDTIA PUNCTILOBULA",
+            "reference": "Dennstaedtia punctilobula",
+            "as_printed": false
+          },
+          {
+            "heading": "ERIODICTYON GLUTINOSUM",
+            "reference": "Eriodictyon glutinosum",
+            "as_printed": true
+          },
+          {
+            "heading": "ERIODICTYON CALIFORNICUM",
+            "reference": "Eriodictyon californicum",
+            "as_printed": false
+          },
+          {
+            "heading": "ERIOGONUM ELATUM",
+            "reference": "Eriogonum elatum",
+            "as_printed": false
+          },
+          {
+            "heading": "EQUISETUM HYEMALE",
+            "reference": "Equisetum hyemale",
+            "as_printed": false
+          },
+          {
+            "heading": "PELLAEA ATROPURPUREA",
+            "reference": "Pellaea atropurpurea",
+            "as_printed": false
+          },
+          {
+            "heading": "ERIOGONUM ELONGATUM",
+            "reference": "Eriogonum elongatum",
+            "as_printed": false
+          },
+          {
+            "heading": "VERONICA OFFICINALIS",
+            "reference": "Veronica officinalis",
+            "as_printed": false
+          },
+          {
+            "heading": "MENTHA CANADENSIS",
+            "reference": "Mentha canadensis",
+            "as_printed": false
+          },
+          {
+            "heading": "MICROMERIA DOUGLASII",
+            "reference": "Micromeria douglasii",
+            "as_printed": false
+          },
+          {
+            "heading": "ANDROMEDA POLIFOLIA",
+            "reference": "Andromeda polifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "QUERCUS RUBRA",
+            "reference": "Quercus rubra",
+            "as_printed": false
+          },
+          {
+            "heading": "ULMUS PUBESCENS",
+            "reference": "Ulmus pubescens",
+            "as_printed": false
+          },
+          {
+            "heading": "FOUQUIERIA SPLENDENS",
+            "reference": "Fouquieria splendens",
+            "as_printed": false
+          },
+          {
+            "heading": "HOSACKIA GLABRA",
+            "reference": "Hosackia glabra",
+            "as_printed": false
+          },
+          {
+            "heading": "ASTRAGALUS MOLLISSIMUS",
+            "reference": "Astragalus mollissimus",
+            "as_printed": false
+          },
+          {
+            "heading": "LARREA MEXICANA",
+            "reference": "Larrea mexicana",
+            "as_printed": false
+          }
+        ]
+      },
+      "stockberger-1920": {
+        "gutenberg": 62715,
+        "reference_not_in_gbif": 6,
+        "as_printed": {
+          "entries": 49,
+          "reference_among_candidates": 1.0,
+          "reference_leads_its_name": 1.0,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.0,
+          "with_publications": 0.0,
+          "with_human_study_topic": 0.0
+        },
+        "latin_names_hidden": {
+          "entries": 49,
+          "reference_among_candidates": 0.837,
+          "reference_leads_its_name": 0.714,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.0,
+          "with_publications": 0.0,
+          "with_human_study_topic": 0.0
+        },
+        "misses": [
+          {
+            "heading": "ALETRIS",
+            "reference": "Aletris farinosa",
+            "as_printed": false
+          },
+          {
+            "heading": "ARNICA",
+            "reference": "Arnica montana",
+            "as_printed": false
+          },
+          {
+            "heading": "CANNABIS",
+            "reference": "Cannabis sativa",
+            "as_printed": false
+          },
+          {
+            "heading": "LOBELIA",
+            "reference": "Lobelia inflata",
+            "as_printed": false
+          },
+          {
+            "heading": "ORRIS",
+            "reference": "Iris florentina",
+            "as_printed": false
+          },
+          {
+            "heading": "PENNYROYAL",
+            "reference": "Hedeoma pulegioides",
+            "as_printed": false
+          },
+          {
+            "heading": "SERPENTARIA",
+            "reference": "Aristolochia serpentaria",
+            "as_printed": false
+          },
+          {
+            "heading": "VETIVER",
+            "reference": "Vetiveria zizanioides",
+            "as_printed": false
+          }
+        ]
+      },
+      "pardo-de-tavera-1901-fresh-entries": {
+        "gutenberg": 26393,
+        "reference_not_in_gbif": 27,
+        "as_printed": {
+          "entries": 102,
+          "reference_among_candidates": 1.0,
+          "reference_leads_its_name": 1.0,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.873,
+          "with_publications": 0.755,
+          "with_human_study_topic": 0.167
+        },
+        "latin_names_hidden": {
+          "entries": 102,
+          "reference_among_candidates": 0.755,
+          "reference_leads_its_name": 0.725,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.804,
+          "with_publications": 0.676,
+          "with_human_study_topic": 0.196
+        },
+        "misses": [
+          {
+            "heading": "Illicium anisatum",
+            "reference": "Illicium anisatum",
+            "as_printed": false
+          },
+          {
+            "heading": "Cissampelos Pareira",
+            "reference": "Cissampelos pareira",
+            "as_printed": false
+          },
+          {
+            "heading": "Argemone Mexicana",
+            "reference": "Argemone mexicana",
+            "as_printed": false
+          },
+          {
+            "heading": "Mesua ferrea",
+            "reference": "Mesua ferrea",
+            "as_printed": false
+          },
+          {
+            "heading": "Gossypium herbaceum",
+            "reference": "Gossypium herbaceum",
+            "as_printed": false
+          },
+          {
+            "heading": "Helicteres Isora",
+            "reference": "Helicteres isora",
+            "as_printed": false
+          },
+          {
+            "heading": "Biophytum sensitivum",
+            "reference": "Biophytum sensitivum",
+            "as_printed": false
+          },
+          {
+            "heading": "Ruta graveolens",
+            "reference": "Ruta graveolens",
+            "as_printed": false
+          },
+          {
+            "heading": "Carapa Moluccensis",
+            "reference": "Carapa moluccensis",
+            "as_printed": false
+          },
+          {
+            "heading": "Mangifera Indica",
+            "reference": "Mangifera indica",
+            "as_printed": false
+          },
+          {
+            "heading": "Odina Wodier",
+            "reference": "Odina wodier",
+            "as_printed": false
+          },
+          {
+            "heading": "Mucuna pruriens",
+            "reference": "Mucuna pruriens",
+            "as_printed": false
+          },
+          {
+            "heading": "Acacia Farnesiana",
+            "reference": "Acacia farnesiana",
+            "as_printed": false
+          },
+          {
+            "heading": "Hymenodictyon excelsum",
+            "reference": "Hymenodictyon excelsum",
+            "as_printed": false
+          },
+          {
+            "heading": "Oldenlandia corymbosa",
+            "reference": "Oldenlandia corymbosa",
+            "as_printed": false
+          },
+          {
+            "heading": "Randia dumetorum",
+            "reference": "Randia dumetorum",
+            "as_printed": false
+          },
+          {
+            "heading": "Allamanda cathartica",
+            "reference": "Allamanda cathartica",
+            "as_printed": false
+          },
+          {
+            "heading": "Justicia Gendarussa",
+            "reference": "Justicia gendarussa",
+            "as_printed": false
+          },
+          {
+            "heading": "Lippia nodiflora",
+            "reference": "Lippia nodiflora",
+            "as_printed": false
+          },
+          {
+            "heading": "Vitex trifolia",
+            "reference": "Vitex trifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "Coleus aromaticus",
+            "reference": "Coleus aromaticus",
+            "as_printed": false
+          },
+          {
+            "heading": "Anisomeles ovata",
+            "reference": "Anisomeles ovata",
+            "as_printed": false
+          },
+          {
+            "heading": "Chloranthus officinalis",
+            "reference": "Chloranthus officinalis",
+            "as_printed": false
+          },
+          {
+            "heading": "Acalypha Indica",
+            "reference": "Acalypha indica",
+            "as_printed": false
+          },
+          {
+            "heading": "Casuarina Sumatrana",
+            "reference": "Casuarina sumatrana",
+            "as_printed": false
+          }
+        ]
+      }
+    },
+    "blind_round3": {
+      "dalziel-1916-hausa": {
+        "gutenberg": 74245,
+        "reference_not_in_gbif": 21,
+        "as_printed": {
+          "entries": 99,
+          "reference_among_candidates": 0.96,
+          "reference_leads_its_name": 0.939,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.02,
+          "with_publications": 0.01,
+          "with_human_study_topic": 0.0
+        },
+        "latin_names_hidden": {
+          "entries": 99,
+          "reference_among_candidates": 0.101,
+          "reference_leads_its_name": 0.101,
+          "some_plant_found": 0.394,
+          "with_use_statements": 0.02,
+          "with_publications": 0.0,
+          "with_human_study_topic": 0.0
+        },
+        "misses": [
+          {
+            "heading": "buddari",
+            "reference": "Eragrostis major",
+            "as_printed": false
+          },
+          {
+            "heading": "marin kusu",
+            "reference": "Pupalia lappacea",
+            "as_printed": false
+          },
+          {
+            "heading": "gautan zomo",
+            "reference": "Mukia scabrella",
+            "as_printed": false
+          },
+          {
+            "heading": "balbela",
+            "reference": "Pulicaria crispa",
+            "as_printed": false
+          },
+          {
+            "heading": "gwaza",
+            "reference": "Colocasia antiquorum",
+            "as_printed": true
+          },
+          {
+            "heading": "rai ḍore",
+            "reference": "Cassia occidentalis",
+            "as_printed": false
+          },
+          {
+            "heading": "tumkiyar rafi",
+            "reference": "Heliotropium ovalifolium",
+            "as_printed": false
+          },
+          {
+            "heading": "suren fadama",
+            "reference": "Triumfetta pentandra",
+            "as_printed": false
+          },
+          {
+            "heading": "gurjiya",
+            "reference": "Bombax buonopozense",
+            "as_printed": false
+          },
+          {
+            "heading": "gujiyar dawaki",
+            "reference": "Polygala arenaria",
+            "as_printed": false
+          },
+          {
+            "heading": "rama",
+            "reference": "Hibiscus cannabinus",
+            "as_printed": false
+          },
+          {
+            "heading": "sa hankaki dako",
+            "reference": "Polygala arenaria",
+            "as_printed": false
+          },
+          {
+            "heading": "kurḍi",
+            "reference": "Burkea africana",
+            "as_printed": false
+          },
+          {
+            "heading": "gwano rafi",
+            "reference": "Olax subscorpioidea",
+            "as_printed": false
+          },
+          {
+            "heading": "tsira faḳo",
+            "reference": "Stylosanthes erecta",
+            "as_printed": false
+          },
+          {
+            "heading": "ḍan marike",
+            "reference": "Indigofera secundiflora",
+            "as_printed": false
+          },
+          {
+            "heading": "doka",
+            "reference": "Isoberlinia doka",
+            "as_printed": true
+          },
+          {
+            "heading": "bushi",
+            "reference": "Bergia suffruticosa",
+            "as_printed": false
+          },
+          {
+            "heading": "alale",
+            "reference": "Blighia sapida",
+            "as_printed": false
+          },
+          {
+            "heading": "aya",
+            "reference": "Cyperus esculentus",
+            "as_printed": false
+          },
+          {
+            "heading": "sasabani",
+            "reference": "Parkinsonia aculeata",
+            "as_printed": false
+          },
+          {
+            "heading": "magariyar kura",
+            "reference": "Zizyphus mucronata",
+            "as_printed": false
+          },
+          {
+            "heading": "burburwa",
+            "reference": "Eragrostis tremula",
+            "as_printed": false
+          },
+          {
+            "heading": "sabani",
+            "reference": "Tephrosia elongata",
+            "as_printed": false
+          },
+          {
+            "heading": "roba",
+            "reference": "Panicum pyramidale",
+            "as_printed": false
+          },
+          {
+            "heading": "kuka",
+            "reference": "Adansonia digitata",
+            "as_printed": false
+          },
+          {
+            "heading": "mai-kain dubu",
+            "reference": "Alternanthera sessilis",
+            "as_printed": false
+          },
+          {
+            "heading": "kiriya",
+            "reference": "Prosopis oblonga",
+            "as_printed": false
+          },
+          {
+            "heading": "taru",
+            "reference": "Combretum herbaceum",
+            "as_printed": false
+          },
+          {
+            "heading": "Ba-Zanfare",
+            "reference": "Cassia occidentalis",
+            "as_printed": false
+          },
+          {
+            "heading": "fafewa",
+            "reference": "Pennisetum unisetum",
+            "as_printed": false
+          },
+          {
+            "heading": "ka fi rama",
+            "reference": "Urena lobata",
+            "as_printed": false
+          },
+          {
+            "heading": "shair",
+            "reference": "Hordeum sativum",
+            "as_printed": false
+          },
+          {
+            "heading": "gatarin zomo",
+            "reference": "Tacca pinnatifida",
+            "as_printed": false
+          },
+          {
+            "heading": "uwar maganni",
+            "reference": "Urena sinuata",
+            "as_printed": false
+          },
+          {
+            "heading": "kaskawami",
+            "reference": "Psorospermum senegalense",
+            "as_printed": false
+          },
+          {
+            "heading": "ka ḳi zuwa Hausa",
+            "reference": "Costus afer",
+            "as_printed": false
+          },
+          {
+            "heading": "ḳarama anta",
+            "reference": "Withania somnifera",
+            "as_printed": false
+          },
+          {
+            "heading": "hatsin manoma",
+            "reference": "Pancratium trianthum",
+            "as_printed": false
+          },
+          {
+            "heading": "tafasa",
+            "reference": "Cassia tora",
+            "as_printed": true
+          }
+        ]
+      }
+    },
+    "blind_round4": {
+      "waring-1897-india": {
+        "gutenberg": 58525,
+        "reference_not_in_gbif": 6,
+        "as_printed": {
+          "entries": 45,
+          "reference_among_candidates": 0.933,
+          "reference_leads_its_name": 0.889,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.556,
+          "with_publications": 0.511,
+          "with_human_study_topic": 0.2
+        },
+        "latin_names_hidden": {
+          "entries": 45,
+          "reference_among_candidates": 0.356,
+          "reference_leads_its_name": 0.311,
+          "some_plant_found": 0.911,
+          "with_use_statements": 0.422,
+          "with_publications": 0.378,
+          "with_human_study_topic": 0.111
+        },
+        "misses": "first run: summary kept; see revisited_round4 for the misses after fixes"
+      }
+    },
+    "revisited_round4": {
+      "waring-1897-india": {
+        "gutenberg": 58525,
+        "reference_not_in_gbif": 6,
+        "as_printed": {
+          "entries": 45,
+          "reference_among_candidates": 0.956,
+          "reference_leads_its_name": 0.956,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.756,
+          "with_publications": 0.689,
+          "with_human_study_topic": 0.356
+        },
+        "latin_names_hidden": {
+          "entries": 45,
+          "reference_among_candidates": 0.644,
+          "reference_leads_its_name": 0.6,
+          "some_plant_found": 0.956,
+          "with_use_statements": 0.578,
+          "with_publications": 0.511,
+          "with_human_study_topic": 0.244
+        },
+        "misses": [
+          {
+            "heading": "Abrus, or Country Liquorice Root",
+            "reference": "Abrus precatorius",
+            "as_printed": false
+          },
+          {
+            "heading": "Atis, or Atees",
+            "reference": "Aconitum heterophyllum",
+            "as_printed": false
+          },
+          {
+            "heading": "Bonduc Nut",
+            "reference": "Caesalpinia bonducella",
+            "as_printed": true
+          },
+          {
+            "heading": "Butea Gum. Bengal Kino",
+            "reference": "Butea frondosa",
+            "as_printed": false
+          },
+          {
+            "heading": "Butea Seeds",
+            "reference": "Butea frondosa",
+            "as_printed": false
+          },
+          {
+            "heading": "Capsicum",
+            "reference": "Capsicum fastigiatum",
+            "as_printed": false
+          },
+          {
+            "heading": "Castor Oil",
+            "reference": "Ricinus communis",
+            "as_printed": false
+          },
+          {
+            "heading": "Chaulmugra",
+            "reference": "Gynocardia odorata",
+            "as_printed": false
+          },
+          {
+            "heading": "Chiretta",
+            "reference": "Ophelia chirata",
+            "as_printed": false
+          },
+          {
+            "heading": "Dill Seeds",
+            "reference": "Anethum sowa",
+            "as_printed": false
+          },
+          {
+            "heading": "Hydrocotyle Asiatica",
+            "reference": "Hydrocotyle asiatica",
+            "as_printed": true
+          },
+          {
+            "heading": "Kala-dana",
+            "reference": "Pharbitis nil",
+            "as_printed": false
+          },
+          {
+            "heading": "Kokum Butter",
+            "reference": "Garcinia purpurea",
+            "as_printed": false
+          },
+          {
+            "heading": "The Plantain or Banana Tree",
+            "reference": "Musa sapientum",
+            "as_printed": false
+          },
+          {
+            "heading": "Sandal-wood Oil",
+            "reference": "Santalum album",
+            "as_printed": false
+          },
+          {
+            "heading": "Vateria Indica",
+            "reference": "Vateria indica",
+            "as_printed": false
+          }
+        ]
+      }
+    },
+    "blind_round5": {
+      "broun-1929-sudan-arabic": {
+        "gutenberg": 75659,
+        "reference_not_in_gbif": 12,
+        "as_printed": {
+          "entries": 70,
+          "reference_among_candidates": 0.871,
+          "reference_leads_its_name": 0.857,
+          "some_plant_found": 0.986,
+          "with_use_statements": 0.014,
+          "with_publications": 0.014,
+          "with_human_study_topic": 0.0
+        },
+        "latin_names_hidden": {
+          "entries": 70,
+          "reference_among_candidates": 0.171,
+          "reference_leads_its_name": 0.143,
+          "some_plant_found": 0.629,
+          "with_use_statements": 0.014,
+          "with_publications": 0.014,
+          "with_human_study_topic": 0.0
+        },
+        "misses": [
+          {
+            "heading": "ERG EL HAGGAR",
+            "reference": "Tinospora bakis",
+            "as_printed": false
+          },
+          {
+            "heading": "ZEGAI",
+            "reference": "Cocculus leaeba",
+            "as_printed": true
+          },
+          {
+            "heading": "SAFEIRA",
+            "reference": "Cleome chrysantha",
+            "as_printed": false
+          },
+          {
+            "heading": "IRKIS",
+            "reference": "Cadaba glandulosa",
+            "as_printed": false
+          },
+          {
+            "heading": "MAI",
+            "reference": "Moringa aptera",
+            "as_printed": false
+          },
+          {
+            "heading": "TAGHAL",
+            "reference": "Morettia philaeana",
+            "as_printed": true
+          },
+          {
+            "heading": "DAHAIAN",
+            "reference": "Farsetia aegyptiaca",
+            "as_printed": true
+          },
+          {
+            "heading": "GARGUIR",
+            "reference": "Eruca sativa",
+            "as_printed": false
+          },
+          {
+            "heading": "MAHAD",
+            "reference": "Schouwia arabica",
+            "as_printed": false
+          },
+          {
+            "heading": "RASHAD",
+            "reference": "Senebiera nilotica",
+            "as_printed": false
+          },
+          {
+            "heading": "FIGL",
+            "reference": "Raphanus sativus",
+            "as_printed": false
+          },
+          {
+            "heading": "DENABA",
+            "reference": "Caylusea canescens",
+            "as_printed": false
+          },
+          {
+            "heading": "GURDI",
+            "reference": "Ochradenus baccatus",
+            "as_printed": false
+          },
+          {
+            "heading": "SAGGAT",
+            "reference": "Securidaca longipedunculata",
+            "as_printed": true
+          },
+          {
+            "heading": "FISS EL KELAB",
+            "reference": "Chenopodium album",
+            "as_printed": false
+          },
+          {
+            "heading": "DEBERRAH",
+            "reference": "Salsola foetida",
+            "as_printed": true
+          },
+          {
+            "heading": "ABU TUMRA",
+            "reference": "Alternanthera nodiflora",
+            "as_printed": false
+          },
+          {
+            "heading": "EL GURUN",
+            "reference": "Monsonia senegalensis",
+            "as_printed": false
+          },
+          {
+            "heading": "TAMR EL FAR",
+            "reference": "Ammannia senegalensis",
+            "as_printed": false
+          },
+          {
+            "heading": "SHA’ALUK",
+            "reference": "Kedrostis foetidissima",
+            "as_printed": false
+          },
+          {
+            "heading": "ERG EL NĀL",
+            "reference": "Waltheria americana",
+            "as_printed": false
+          },
+          {
+            "heading": "KHUBBEIZA",
+            "reference": "Malva parviflora",
+            "as_printed": false
+          },
+          {
+            "heading": "UMBERRU",
+            "reference": "Pavonia hirsuta",
+            "as_printed": false
+          },
+          {
+            "heading": "UMDILEIDMĀN",
+            "reference": "Croton lobatus",
+            "as_printed": false
+          },
+          {
+            "heading": "LASAKWA",
+            "reference": "Caperonia serrata",
+            "as_printed": false
+          },
+          {
+            "heading": "SESABAN",
+            "reference": "Parkinsonia aculeata",
+            "as_printed": false
+          },
+          {
+            "heading": "TAURI",
+            "reference": "Sesbania punctata",
+            "as_printed": false
+          },
+          {
+            "heading": "FERAISHA",
+            "reference": "Alysicarpus monilifer",
+            "as_printed": false
+          },
+          {
+            "heading": "GILBAN",
+            "reference": "Lathyrus sativus",
+            "as_printed": false
+          },
+          {
+            "heading": "ABU GAWI",
+            "reference": "Voandzeia subterranea",
+            "as_printed": false
+          },
+          {
+            "heading": "ADS SUDANI",
+            "reference": "Cajanus indicus",
+            "as_printed": false
+          },
+          {
+            "heading": "HASHISH",
+            "reference": "Cannabis sativa",
+            "as_printed": false
+          },
+          {
+            "heading": "MEIKAH",
+            "reference": "Dobera roxburghii",
+            "as_printed": false
+          },
+          {
+            "heading": "HARGAL",
+            "reference": "Solenostemma argel",
+            "as_printed": true
+          },
+          {
+            "heading": "ABU LEBBEN",
+            "reference": "Kanahia laniflora",
+            "as_printed": false
+          },
+          {
+            "heading": "SHAGAR EL FIL",
+            "reference": "Marsdenia spissa",
+            "as_printed": false
+          },
+          {
+            "heading": "NAKHSHASH EL DUBBAN",
+            "reference": "Conyza aegyptiaca",
+            "as_printed": true
+          },
+          {
+            "heading": "KHARAQ EL BAHR",
+            "reference": "Xanthium strumarium",
+            "as_printed": false
+          },
+          {
+            "heading": "GHUBEYRA",
+            "reference": "Heliotropium supinum",
+            "as_printed": false
+          },
+          {
+            "heading": "GHAREIR",
+            "reference": "Arnebia hispidissima",
+            "as_printed": false
+          }
+        ]
+      }
+    },
+    "blind_round6": {
+      "wild-plants-henkel-1906-usa": {
+        "gutenberg": 79110,
+        "reference_not_in_gbif": 7,
+        "as_printed": {
+          "entries": 53,
+          "reference_among_candidates": 1.0,
+          "reference_leads_its_name": 1.0,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.0,
+          "with_publications": 0.0,
+          "with_human_study_topic": 0.0
+        },
+        "latin_names_hidden": {
+          "entries": 53,
+          "reference_among_candidates": 0.377,
+          "reference_leads_its_name": 0.358,
+          "some_plant_found": 0.849,
+          "with_use_statements": 0.0,
+          "with_publications": 0.0,
+          "with_human_study_topic": 0.0
+        },
+        "misses": [
+          {
+            "heading": "White bay",
+            "reference": "Magnolia virginiana",
+            "as_printed": false
+          },
+          {
+            "heading": "Veratrum",
+            "reference": "Veratrum viride",
+            "as_printed": false
+          },
+          {
+            "heading": "Goldthread",
+            "reference": "Coptis trifolia",
+            "as_printed": false
+          },
+          {
+            "heading": "Lion’s-foot",
+            "reference": "Nabalus serpentarius",
+            "as_printed": false
+          },
+          {
+            "heading": "Leptandra",
+            "reference": "Veronica virginica",
+            "as_printed": false
+          },
+          {
+            "heading": "Aspidium",
+            "reference": "Dryopteris marginalis",
+            "as_printed": false
+          },
+          {
+            "heading": "Horsemint",
+            "reference": "Monarda punctata",
+            "as_printed": false
+          },
+          {
+            "heading": "Wild yam",
+            "reference": "Dioscorea villosa",
+            "as_printed": false
+          },
+          {
+            "heading": "Spiraea",
+            "reference": "Spiraea tomentosa",
+            "as_printed": false
+          },
+          {
+            "heading": "Trumpetleaf",
+            "reference": "Sarracenia flava",
+            "as_printed": false
+          },
+          {
+            "heading": "Virginia stonecrop",
+            "reference": "Penthorum sedoides",
+            "as_printed": false
+          },
+          {
+            "heading": "Twinleaf",
+            "reference": "Jeffersonia diphylla",
+            "as_printed": false
+          },
+          {
+            "heading": "Manzanita",
+            "reference": "Arctostaphylos glauca",
+            "as_printed": false
+          },
+          {
+            "heading": "Spicebush",
+            "reference": "Benzoin benzoin",
+            "as_printed": false
+          },
+          {
+            "heading": "Canada thistle",
+            "reference": "Carduus arvensis",
+            "as_printed": false
+          },
+          {
+            "heading": "White Indian hemp",
+            "reference": "Asclepias incarnata",
+            "as_printed": false
+          },
+          {
+            "heading": "Black raspberry",
+            "reference": "Rubus occidentalis",
+            "as_printed": false
+          },
+          {
+            "heading": "Red maple",
+            "reference": "Acer rubrum",
+            "as_printed": false
+          },
+          {
+            "heading": "Triticum",
+            "reference": "Agropyron repens",
+            "as_printed": false
+          },
+          {
+            "heading": "White pine",
+            "reference": "Pinus strobus",
+            "as_printed": false
+          },
+          {
+            "heading": "Marsh-rosemary",
+            "reference": "Limonium carolinianum",
+            "as_printed": false
+          },
+          {
+            "heading": "Hop-hornbeam",
+            "reference": "Ostrya virginiana",
+            "as_printed": false
+          },
+          {
+            "heading": "Stillingia",
+            "reference": "Stillingia sylvatica",
+            "as_printed": false
+          },
+          {
+            "heading": "True (not false) unicorn-root",
+            "reference": "Chamaelirium luteum",
+            "as_printed": false
+          },
+          {
+            "heading": "Quercus",
+            "reference": "Quercus alba",
+            "as_printed": false
+          },
+          {
+            "heading": "Spigelia",
+            "reference": "Spigelia marilandica",
+            "as_printed": false
+          },
+          {
+            "heading": "Alum-root",
+            "reference": "Heuchera americana",
+            "as_printed": false
+          },
+          {
+            "heading": "Rubus",
+            "reference": "Rubus cuneifolius",
+            "as_printed": false
+          },
+          {
+            "heading": "Rubus",
+            "reference": "Rubus trivialis",
+            "as_printed": false
+          },
+          {
+            "heading": "Frostweed",
+            "reference": "Helianthemum canadense",
+            "as_printed": false
+          },
+          {
+            "heading": "Vervain",
+            "reference": "Verbena hastata",
+            "as_printed": false
+          },
+          {
+            "heading": "Perfoliate bellwort",
+            "reference": "Uvularia perfoliata",
+            "as_printed": false
+          },
+          {
+            "heading": "Larger skullcap",
+            "reference": "Scutellaria integrifolia",
+            "as_printed": false
+          }
+        ]
+      }
+    },
+    "revisited_round6": {
+      "wild-plants-henkel-1906-usa": {
+        "gutenberg": 79110,
+        "reference_not_in_gbif": 7,
+        "as_printed": {
+          "entries": 53,
+          "reference_among_candidates": 1.0,
+          "reference_leads_its_name": 1.0,
+          "some_plant_found": 1.0,
+          "with_use_statements": 0.0,
+          "with_publications": 0.0,
+          "with_human_study_topic": 0.0
+        },
+        "latin_names_hidden": {
+          "entries": 53,
+          "reference_among_candidates": 0.642,
+          "reference_leads_its_name": 0.566,
+          "some_plant_found": 0.943,
+          "with_use_statements": 0.0,
+          "with_publications": 0.0,
+          "with_human_study_topic": 0.0
+        },
+        "misses": [
+          {
+            "heading": "White bay",
+            "reference": "Magnolia virginiana",
+            "as_printed": false
+          },
+          {
+            "heading": "Veratrum",
+            "reference": "Veratrum viride",
+            "as_printed": false
+          },
+          {
+            "heading": "Leptandra",
+            "reference": "Veronica virginica",
+            "as_printed": false
+          },
+          {
+            "heading": "Aspidium",
+            "reference": "Dryopteris marginalis",
+            "as_printed": false
+          },
+          {
+            "heading": "Horsemint",
+            "reference": "Monarda punctata",
+            "as_printed": false
+          },
+          {
+            "heading": "Spiraea",
+            "reference": "Spiraea tomentosa",
+            "as_printed": false
+          },
+          {
+            "heading": "Trumpetleaf",
+            "reference": "Sarracenia flava",
+            "as_printed": false
+          },
+          {
+            "heading": "Twinleaf",
+            "reference": "Jeffersonia diphylla",
+            "as_printed": false
+          },
+          {
+            "heading": "Manzanita",
+            "reference": "Arctostaphylos glauca",
+            "as_printed": false
+          },
+          {
+            "heading": "Canada thistle",
+            "reference": "Carduus arvensis",
+            "as_printed": false
+          },
+          {
+            "heading": "White Indian hemp",
+            "reference": "Asclepias incarnata",
+            "as_printed": false
+          },
+          {
+            "heading": "Stillingia",
+            "reference": "Stillingia sylvatica",
+            "as_printed": false
+          },
+          {
+            "heading": "True (not false) unicorn-root",
+            "reference": "Chamaelirium luteum",
+            "as_printed": false
+          },
+          {
+            "heading": "Quercus",
+            "reference": "Quercus alba",
+            "as_printed": false
+          },
+          {
+            "heading": "Spigelia",
+            "reference": "Spigelia marilandica",
+            "as_printed": false
+          },
+          {
+            "heading": "Rubus",
+            "reference": "Rubus cuneifolius",
+            "as_printed": false
+          },
+          {
+            "heading": "Rubus",
+            "reference": "Rubus trivialis",
+            "as_printed": false
+          },
+          {
+            "heading": "Vervain",
+            "reference": "Verbena hastata",
+            "as_printed": false
+          },
+          {
+            "heading": "Larger skullcap",
+            "reference": "Scutellaria integrifolia",
+            "as_printed": false
+          }
+        ]
+      }
+    }
+  },
+  "caveat": "In tiers.blind the as-printed column is the valid first run. Its Latin-hidden column is inflated: the printed text ran first and taught the name index. tiers.revisited_after_blind closes that leak but is no longer blind.",
+  "code_fingerprint": "d8d8b4104cf6bf6db767f0fd09609eda5b238fc2281fd2a2f132152ca7464495"
+}

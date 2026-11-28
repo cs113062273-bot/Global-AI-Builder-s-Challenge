@@ -1,0 +1,130 @@
+[
+  {
+    "method": "full",
+    "cases": [
+      {
+        "passage": "culpeper-61",
+        "branches_in_evidence": 3,
+        "evidence_records": 22,
+        "retained_span_links": 19,
+        "total_citation_links": 22,
+        "latency_ms": 10805.1
+      },
+      {
+        "passage": "culpeper-120",
+        "branches_in_evidence": 0,
+        "evidence_records": 0,
+        "retained_span_links": 0,
+        "total_citation_links": 0,
+        "latency_ms": 51.1
+      },
+      {
+        "passage": "culpeper-315",
+        "branches_in_evidence": 0,
+        "evidence_records": 0,
+        "retained_span_links": 0,
+        "total_citation_links": 0,
+        "latency_ms": 467.6
+      }
+    ],
+    "evidence_records": 22,
+    "branch_coverage_sum": 3,
+    "scope": "Component behavior on source-backed demo cases, not independent scientific accuracy"
+  },
+  {
+    "method": "no_synonyms",
+    "cases": [
+      {
+        "passage": "culpeper-61",
+        "branches_in_evidence": 0,
+        "evidence_records": 0,
+        "retained_span_links": 0,
+        "total_citation_links": 0,
+        "latency_ms": 62.7
+      },
+      {
+        "passage": "culpeper-120",
+        "branches_in_evidence": 0,
+        "evidence_records": 0,
+        "retained_span_links": 0,
+        "total_citation_links": 0,
+        "latency_ms": 32.8
+      },
+      {
+        "passage": "culpeper-315",
+        "branches_in_evidence": 0,
+        "evidence_records": 0,
+        "retained_span_links": 0,
+        "total_citation_links": 0,
+        "latency_ms": 38.0
+      }
+    ],
+    "evidence_records": 0,
+    "branch_coverage_sum": 0,
+    "scope": "Component behavior on source-backed demo cases, not independent scientific accuracy"
+  },
+  {
+    "method": "first_identity_only",
+    "cases": [
+      {
+        "passage": "culpeper-61",
+        "branches_in_evidence": 1,
+        "evidence_records": 7,
+        "retained_span_links": 6,
+        "total_citation_links": 7,
+        "latency_ms": 507.2
+      },
+      {
+        "passage": "culpeper-120",
+        "branches_in_evidence": 0,
+        "evidence_records": 0,
+        "retained_span_links": 0,
+        "total_citation_links": 0,
+        "latency_ms": 58.6
+      },
+      {
+        "passage": "culpeper-315",
+        "branches_in_evidence": 0,
+        "evidence_records": 0,
+        "retained_span_links": 0,
+        "total_citation_links": 0,
+        "latency_ms": 479.3
+      }
+    ],
+    "evidence_records": 7,
+    "branch_coverage_sum": 1,
+    "scope": "Component behavior on source-backed demo cases, not independent scientific accuracy"
+  },
+  {
+    "method": "no_citation_guard",
+    "cases": [
+      {
+        "passage": "culpeper-61",
+        "branches_in_evidence": 3,
+        "evidence_records": 22,
+        "retained_span_links": 19,
+        "total_citation_links": 22,
+        "latency_ms": 1723.7
+      },
+      {
+        "passage": "culpeper-120",
+        "branches_in_evidence": 0,
+        "evidence_records": 0,
+        "retained_span_links": 0,
+        "total_citation_links": 0,
+        "latency_ms": 51.2
+      },
+      {
+        "passage": "culpeper-315",
+        "branches_in_evidence": 0,
+        "evidence_records": 0,
+        "retained_span_links": 0,
+        "total_citation_links": 0,
+        "latency_ms": 476.6
+      }
+    ],
+    "evidence_records": 22,
+    "branch_coverage_sum": 3,
+    "scope": "Component behavior on source-backed demo cases, not independent scientific accuracy"
+  }
+]

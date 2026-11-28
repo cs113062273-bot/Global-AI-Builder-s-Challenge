@@ -1,0 +1,785 @@
+{
+ "totals": {
+  "studies": 137,
+  "old_counted": 82,
+  "new_counted": 38,
+  "old_only": 44,
+  "new_only": 0,
+  "no_abstract": 0
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "text": "Peppermint tea relieves irritable bowel syndrome.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Peppermint oil for irritable bowel syndrome: a critical review and metaanalysis.",
+     "old": "MIXED",
+     "new": "not counted",
+     "why_new": [
+      "The study tested oil, not peppermint tea → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "text": "Enteric-coated peppermint oil capsules reduce IBS-related abdominal pain in adults.",
+   "agent": "mixed",
+   "changes": []
+  },
+  {
+   "id": "C04",
+   "text": "Ginger prevents motion sickness.",
+   "agent": "mixed",
+   "changes": []
+  },
+  {
+   "id": "N07",
+   "text": "Flaxseed oil lowers LDL cholesterol.",
+   "agent": "no_benefit",
+   "changes": [
+    {
+     "key": "S3",
+     "title": "Meta-analysis of the effects of flaxseed interventions on blood lipids.",
+     "old": "BENEFIT",
+     "new": "NO_BENEFIT",
+     "why_new": [
+      "The sentence gives results for several preparations; for flaxseed oil it reports no improvement → counted as no benefit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R05",
+   "text": "Cranberry juice prevents urinary tract infections.",
+   "agent": "mixed",
+   "changes": []
+  },
+  {
+   "id": "N04",
+   "text": "Kava relieves symptoms of generalized anxiety disorder.",
+   "agent": "mixed",
+   "changes": [
+    {
+     "key": "S2",
+     "title": "Complementary and Alternative Medicine Treatments for Generalized Anxiety Disorder: Systematic Review and Meta-analysis ",
+     "old": "BENEFIT",
+     "new": "MIXED",
+     "why_new": [
+      "AI said benefit, but the estimate does not rule out no effect (not statistically significant) → counted as mixed",
+      "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "[Medicinal plants for the treatment of generalized anxiety disorder: a review of controlled clinical studies].",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The result pools generalized anxiety disorder with other conditions → not counted",
+      "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R11",
+   "text": "Lavender oil capsules calm anxiety.",
+   "agent": "benefit",
+   "changes": []
+  },
+  {
+   "id": "C03",
+   "text": "Green tea extract raises HDL cholesterol.",
+   "agent": "no_benefit",
+   "changes": [
+    {
+     "key": "S2",
+     "title": "Cholesterol-lowering effect of a theaflavin-enriched green tea extract: a randomized controlled trial.",
+     "old": "BENEFIT",
+     "new": "NO_BENEFIT",
+     "why_new": [
+      "The sentence lists several outcomes; the result for “HDL cholesterol” has P =.27 (not significant) → counted as no benefit"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "Effects of green tea extract combined with brisk walking on lipid profiles and the liver function in overweight and obes",
+     "old": "MIXED",
+     "new": "NO_BENEFIT",
+     "why_new": [
+      "A benefit for “HDL cholesterol” is a rise; the sentence reports it went down → counted as no benefit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "H1",
+   "text": "Ground flaxseed lowers LDL cholesterol.",
+   "agent": "benefit",
+   "changes": []
+  },
+  {
+   "id": "H2",
+   "text": "Ginger capsules ease nausea in pregnancy.",
+   "agent": "mixed",
+   "changes": [
+    {
+     "key": "S2",
+     "title": "Effects of ginger for nausea and vomiting in early pregnancy: a meta-analysis.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used",
+      "The abstract does not say which preparation was tested, so it cannot be checked against ginger capsules → not counted"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "A systematic review of the efficacy of alternative medicine in the treatment of nausea and vomiting of pregnancy.",
+     "old": "MIXED",
+     "new": "not counted",
+     "why_new": [
+      "The abstract does not say which preparation was tested, so it cannot be checked against ginger capsules → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "text": "Cranberry capsules help prevent urinary tract infections.",
+   "agent": "mixed",
+   "changes": []
+  },
+  {
+   "id": "H4",
+   "text": "Lavender aromatherapy eases anxiety before surgery.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Efficacy of Auricular Acupuncture and Lavender Oil Aromatherapy in Reducing Preinterventional Anxiety in Cardiovascular ",
+     "old": "MIXED",
+     "new": "not counted",
+     "why_new": [
+      "The claim names anxiety; this result is about the broader condition, another cause, or a mixed group → not counted"
+     ]
+    },
+    {
+     "key": "S2",
+     "title": "Influence of lavender oil inhalation on vital signs and anxiety: A randomized clinical trial.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The conclusion reports a benefit for anxiety that the results section does not show → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "text": "Garlic supplements lower blood pressure in adults with hypertension.",
+   "agent": "mixed",
+   "changes": [
+    {
+     "key": "S2",
+     "title": "Analysis of dose and duration dependent effects of Allium sativum Linn and other hypocholesterolemic agents exhibited on",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "Result sentence reports lipid, not “blood pressure” → not counted"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "Supplementation of garlic and coriander seed powder: Impact on body mass index, lipid profile and blood pressure of hype",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The claim names blood pressure; this result is about the broader condition, another cause, or a mixed group → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "text": "Fennel tea relieves colic in babies.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "The effect of fennel (Foeniculum Vulgare) seed oil emulsion in infantile colic: a randomized, placebo-controlled study.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The result is for oil, not fennel tea → not counted"
+     ]
+    },
+    {
+     "key": "S2",
+     "title": "A randomized double-blind placebo-controlled trial of a standardized extract of Matricariae recutita, Foeniculum vulgare",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The abstract does not say which preparation was tested, so it cannot be checked against fennel tea → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "H7",
+   "text": "Valerian tea helps you sleep.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Valerian Root in Treating Sleep Problems and Associated Disorders-A Systematic Review and Meta-Analysis.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The abstract does not say which preparation was tested, so it cannot be checked against valerian tea → not counted"
+     ]
+    },
+    {
+     "key": "S2",
+     "title": "Valerian for sleep: a systematic review and meta-analysis.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The study tested extract, not valerian tea → not counted",
+      "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "Standardized Extract of Valeriana officinalis Improves Overall Sleep Quality in Human Subjects with Sleep Complaints: A ",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The study tested extract, not valerian tea → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "H8",
+   "text": "Peppermint oil capsules relieve IBS symptoms in children.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Peppermint Oil and Sweets in Pediatric Irritable Bowel Syndrome and Functional Abdominal Pain: A Randomized Trial.",
+     "old": "NO_BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The result pools IBS symptoms with other conditions → not counted"
+     ]
+    },
+    {
+     "key": "S2",
+     "title": "Peppermint oil for irritable bowel syndrome: a critical review and metaanalysis.",
+     "old": "MIXED",
+     "new": "not counted",
+     "why_new": [
+      "The abstract does not say how the plant was given, so it cannot be checked against by mouth → not counted"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "Systematic review and meta-analysis: efficacy of peppermint oil in irritable bowel syndrome.",
+     "old": "MIXED",
+     "new": "not counted",
+     "why_new": [
+      "The abstract does not say how the plant was given, so it cannot be checked against by mouth → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "text": "Drinking peppermint tea eases IBS symptoms.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Peppermint oil for irritable bowel syndrome: a critical review and metaanalysis.",
+     "old": "MIXED",
+     "new": "not counted",
+     "why_new": [
+      "The study tested oil, not peppermint tea → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "text": "Ginger helps prevent seasickness.",
+   "agent": "benefit",
+   "changes": [
+    {
+     "key": "S2",
+     "title": "Can nausea and vomiting be treated with ginger extract?",
+     "old": "MIXED",
+     "new": "not counted",
+     "why_new": [
+      "The claim names seasickness; this result is about the broader condition, another cause, or a mixed group → not counted",
+      "AI said other; the abstract describes a systematic review → rule label used"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "Effects of ginger for nausea and vomiting in early pregnancy: a meta-analysis.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The claim names seasickness; this result is about the broader condition, another cause, or a mixed group → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "text": "Garlic pills reduce high blood pressure in adults.",
+   "agent": "mixed",
+   "changes": [
+    {
+     "key": "S2",
+     "title": "Analysis of dose and duration dependent effects of Allium sativum Linn and other hypocholesterolemic agents exhibited on",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "Result sentence reports lipid, not “high blood pressure” → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "P4",
+   "text": "Taking flaxseed oil reduces LDL cholesterol.",
+   "agent": "no_benefit",
+   "changes": [
+    {
+     "key": "S3",
+     "title": "Meta-analysis of the effects of flaxseed interventions on blood lipids.",
+     "old": "BENEFIT",
+     "new": "NO_BENEFIT",
+     "why_new": [
+      "The sentence gives results for several preparations; for flaxseed oil it reports no improvement → counted as no benefit"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G1",
+   "text": "Ginkgo biloba extract prevents dementia in older adults.",
+   "agent": "no_benefit",
+   "changes": []
+  },
+  {
+   "id": "G2",
+   "text": "St. John's wort extract relieves mild to moderate depression.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Clinical use of Hypericum perforatum (St John's wort) in depression: A meta-analysis.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The claim names mild to moderate depression; this result is about the broader condition, another cause, or a mixed group → not counted"
+     ]
+    },
+    {
+     "key": "S2",
+     "title": "St John's wort for major depression.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The claim names mild to moderate depression; this result is about the broader condition, another cause, or a mixed group → not counted",
+      "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G3",
+   "text": "Peppermint oil rubbed on the forehead relieves tension headache.",
+   "agent": "benefit",
+   "changes": [
+    {
+     "key": "S2",
+     "title": "Randomized Trial Examining Efficacy of Mentha piperita in Reducing Chronic Headache Discomfort in Youth.",
+     "old": "NO_BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The study gave the plant by a bath or soak, not on the skin → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G4",
+   "text": "Echinacea tea prevents colds.",
+   "agent": "none",
+   "changes": []
+  },
+  {
+   "id": "G5",
+   "text": "Chamomile tea improves sleep quality in women after childbirth.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Effects of chamomile (Matricaria chamomilla L.) on sleep: A systematic review and meta-analysis of clinical trials.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The abstract does not say which preparation was tested, so it cannot be checked against chamomile tea → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G6",
+   "text": "Fenugreek seed powder lowers blood sugar in people with type 2 diabetes.",
+   "agent": "benefit",
+   "changes": [
+    {
+     "key": "S3",
+     "title": "Antidiabetic Effect of Fenugreek Seed Powder Solution (Trigonella foenum-graecum L.) on Hyperlipidemia in Diabetic Patie",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "Result sentence reports total cholesterol, not “blood sugar” → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G7",
+   "text": "Black cohosh extract reduces hot flashes in menopausal women.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Review & meta-analysis: isopropanolic black cohosh extract iCR for menopausal symptoms - an update on the evidence.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The review pools the single plant with combination products, and the result sentence does not separate them → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "G8",
+   "text": "Saw palmetto extract improves urinary symptoms of an enlarged prostate.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Updated meta-analysis of clinical trials of Serenoa repens extract in the treatment of symptomatic benign prostatic hype",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The result sentence gives a change from baseline, not a difference from placebo or control → not counted",
+      "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+     ]
+    },
+    {
+     "key": "S2",
+     "title": "Serenoa repens for benign prostatic hyperplasia.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The review pools the single plant with combination products, and the result sentence does not separate them → not counted",
+      "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1",
+   "text": "Oral horse chestnut seed extract capsules reduce leg pain in adults with chronic venous insufficiency.",
+   "agent": "none",
+   "changes": []
+  },
+  {
+   "id": "A2",
+   "text": "Red clover isoflavone extract alone reduces the frequency of hot flashes in postmenopausal women.",
+   "agent": "mixed",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Evaluation of Clinical Meaningfulness of Red Clover (Trifolium pratense L.) Extract to Relieve Hot Flushes and Menopausa",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The claim names frequency of hot flashes in postmenopausal women; this result is about the broader condition, another cause, or a mixed group → not counted"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "Red clover extract for alleviating hot flushes in postmenopausal women: a meta-analysis.",
+     "old": "BENEFIT",
+     "new": "MIXED",
+     "why_new": [
+      "The benefit did not last to a later time point in the same sentence → counted as mixed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "text": "Oral German chamomile extract reduces anxiety symptoms in adults diagnosed with generalized anxiety disorder.",
+   "agent": "benefit",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Putative Antidepressant Effect of Chamomile (Matricaria chamomilla L.) Oral Extract in Subjects with Comorbid Generalize",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The result sentence gives a change from baseline, not a difference from placebo or control → not counted"
+     ]
+    },
+    {
+     "key": "S2",
+     "title": "Short-term open-label chamomile (Matricaria chamomilla L.) therapy of moderate to severe generalized anxiety disorder.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The result sentence gives a change from baseline, not a difference from placebo or control → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "text": "Oral Ginkgo biloba extract reduces tinnitus severity in adults whose main complaint is tinnitus.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Pharmacotherapy options for the management of subjective tinnitus: a systematic review and network meta-analysis.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The abstract does not say which preparation was tested, so it cannot be checked against ginkgo biloba extract → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "text": "Topical tea tree oil relieves the symptoms of athlete's foot.",
+   "agent": "none",
+   "changes": []
+  },
+  {
+   "id": "A6",
+   "text": "Oral American ginseng reduces cancer-related fatigue in adults receiving active cancer treatment.",
+   "agent": "mixed",
+   "changes": [
+    {
+     "key": "S2",
+     "title": "Pilot study of Panax quinquefolius (American ginseng) to improve cancer-related fatigue: a randomized, double-blind, dos",
+     "old": "BENEFIT",
+     "new": "MIXED",
+     "why_new": [
+      "AI said benefit, but the estimate does not rule out no effect (not statistically significant) → counted as mixed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A7",
+   "text": "Oral ginger supplements added to standard antiemetics reduce nausea in adults receiving chemotherapy.",
+   "agent": "mixed",
+   "changes": [
+    {
+     "key": "S3",
+     "title": "Effect of a Standardized Ginger Root Powder Regimen on Chemotherapy-Induced Nausea and Vomiting: A Multicenter, Double-B",
+     "old": "NO_BENEFIT",
+     "new": "MIXED",
+     "why_new": [
+      "The sentence reports no effect for acute and anticipatory symptoms only; the abstract also reports delayed and overall → counted as mixed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A8",
+   "text": "Oral turmeric-derived curcumin added to mesalamine or sulfasalazine helps maintain remission in ulcerative colitis.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S3",
+     "title": "Topical Turmeric Ointment in the Treatment of Diabetic Foot Ulcers: A Randomized, Placebo-Controlled Study.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The study gave the plant by skin application, not by mouth → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "V1",
+   "text": "Oral Boswellia serrata extract taken alone reduces knee pain in adults with knee osteoarthritis.",
+   "agent": "benefit",
+   "changes": []
+  },
+  {
+   "id": "V2",
+   "text": "Topical arnica gel relieves hand osteoarthritis pain as much as topical ibuprofen in adults.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Arnica montana gel in osteoarthritis of the knee: an open, multicenter clinical trial.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The claim names hand osteoarthritis pain; this result is about the broader condition, another cause, or a mixed group → not counted"
+     ]
+    },
+    {
+     "key": "S2",
+     "title": "Physiotherapy and a Homeopathic Complex for Chronic Low-back Pain Due to Osteoarthritis: A Randomized, Controlled Pilot ",
+     "old": "MIXED",
+     "new": "not counted",
+     "why_new": [
+      "The claim names hand osteoarthritis pain; this result is about the broader condition, another cause, or a mixed group → not counted"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "Effect of homeopathy on analgesic intake following knee ligament reconstruction: a phase III monocentre randomized place",
+     "old": "NO_BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The claim names hand osteoarthritis pain; this result is about the broader condition, another cause, or a mixed group → not counted",
+      "AI said trial; the abstract describes a systematic review or meta-analysis → rule label used"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "V3",
+   "text": "Oral Korean red ginseng produces a clinically meaningful improvement in erectile function in adult men.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S4",
+     "title": "Effects of tissue-cultured mountain ginseng (Panax ginseng CA Meyer) extract on male patients with erectile dysfunction.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The claim names erectile function; this result is about the broader condition, another cause, or a mixed group → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "V4",
+   "text": "Drinking high-flavanol cocoa improves brachial artery flow-mediated dilation in healthy adults.",
+   "agent": "benefit",
+   "changes": []
+  },
+  {
+   "id": "V5",
+   "text": "Oral soy isoflavone supplements lower hot flash frequency in postmenopausal women.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S3",
+     "title": "Extracted or synthesized soybean isoflavones reduce menopausal hot flash frequency and severity: systematic review and m",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The claim names hot flash frequency in postmenopausal women; this result is about the broader condition, another cause, or a mixed group → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "V6",
+   "text": "Oral saffron stigma capsules reduce symptoms of mild to moderate depression in adults compared with placebo.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Comparison of Crocus sativus L. and imipramine in the treatment of mild to moderate depression: a pilot double-blind ran",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The result sentence compares the plant with a drug, not with placebo or no treatment → not counted"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "The Efficacy of Saffron in the Treatment of Mild to Moderate Depression: A Meta-analysis.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The abstract does not say which preparation was tested, so it cannot be checked against saffron capsules → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "V7",
+   "text": "Oral pelargonium root extract EPs 7630 reduces cough severity in children with acute bronchitis.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Efficacy and tolerability of EPs 7630 in children and adolescents with acute bronchitis - a randomized, double-blind, pl",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The result sentence reports a combined symptom score, not cough severity alone → not counted"
+     ]
+    },
+    {
+     "key": "S2",
+     "title": "Pelargonium sidoides for acute bronchitis: a systematic review and meta-analysis.",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The abstract does not say the study included children, so it cannot be checked against a claim about children → not counted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "V8",
+   "text": "Oral black elderberry syrup shortens symptom duration in adults with laboratory-confirmed influenza.",
+   "agent": "none",
+   "changes": [
+    {
+     "key": "S1",
+     "title": "Inhibition of several strains of influenza virus in vitro and reduction of symptoms by an elderberry extract (Sambucus n",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The abstract does not say how the plant was given, so it cannot be checked against by mouth → not counted"
+     ]
+    },
+    {
+     "key": "S3",
+     "title": "Black elderberry (Sambucus nigra) supplementation effectively treats upper respiratory symptoms: A meta-analysis of rand",
+     "old": "BENEFIT",
+     "new": "not counted",
+     "why_new": [
+      "The claim names symptom duration; this result is about the broader condition, another cause, or a mixed group → not counted"
+     ]
+    }
+   ]
+  }
+ ]
+}

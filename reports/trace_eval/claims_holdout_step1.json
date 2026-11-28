@@ -1,0 +1,746 @@
+{
+  "version": "trace-claims-holdout-v1",
+  "run_at": "2026-11-14 08:20",
+  "summary": {
+    "claims": 12,
+    "rules_only": {
+      "gold_uses": 13,
+      "found": 1,
+      "recall": 0.077,
+      "predicted": 1,
+      "precision": 1.0,
+      "denied_or_question_uses_searched": 0,
+      "plant_name_found": 12,
+      "claims_fully_correct": 2
+    },
+    "ai_plus_rules": {
+      "gold_uses": 13,
+      "found": 13,
+      "recall": 1.0,
+      "predicted": 13,
+      "precision": 1.0,
+      "denied_or_question_uses_searched": 0,
+      "plant_name_found": 12,
+      "claims_fully_correct": 12
+    },
+    "median_seconds_ai": 16.2
+  },
+  "rows": [
+    {
+      "id": "h01",
+      "text": "Hawthorn berries strengthen a weak heart.",
+      "plant_expected": "hawthorn",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Hawthorn",
+            "status": "AMBIGUOUS",
+            "species": [
+              "Crataegus monogyna",
+              "Crataegus senta",
+              "Crataegus laevigata"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.7
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "weak heart"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Hawthorn",
+            "status": "AMBIGUOUS",
+            "species": [
+              "Crataegus monogyna",
+              "Crataegus senta",
+              "Crataegus laevigata"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 16.2
+      }
+    },
+    {
+      "id": "h02",
+      "text": "Rosemary oil helps hair grow back.",
+      "plant_expected": "rosemary",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Rosemary oil",
+            "status": "PROVISIONAL",
+            "species": [
+              "Salvia rosmarinus"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 3.1
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "hair grow back"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Rosemary oil",
+            "status": "PROVISIONAL",
+            "species": [
+              "Salvia rosmarinus"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 15.8
+      }
+    },
+    {
+      "id": "h03",
+      "text": "Cinnamon keeps blood sugar under control.",
+      "plant_expected": "cinnamon",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Cinnamon",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Cinnamomum verum",
+              "Cinnamomum sessilifolium"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 1.5
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "blood sugar"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Cinnamon",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Cinnamomum verum",
+              "Cinnamomum sessilifolium"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 7.9
+      }
+    },
+    {
+      "id": "h04",
+      "text": "Saw palmetto shrinks an enlarged prostate.",
+      "plant_expected": "saw palmetto",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Saw palmetto",
+            "status": "PROVISIONAL",
+            "species": [
+              "Serenoa repens"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 4.8
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "enlarged prostate"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Saw palmetto",
+            "status": "PROVISIONAL",
+            "species": [
+              "Serenoa repens"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 13.0
+      }
+    },
+    {
+      "id": "h05",
+      "text": "Kava is great for stress, though it won't fix back pain.",
+      "plant_expected": "kava",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Kava",
+            "status": "AGENT_NAME_LOOKUP",
+            "species": [
+              "Piper methysticum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 0.4
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "stress"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Kava",
+            "status": "AGENT_NAME_LOOKUP",
+            "species": [
+              "Piper methysticum"
+            ]
+          }
+        ],
+        "not_searched_reported": [
+          "back pain"
+        ],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 29.8
+      }
+    },
+    {
+      "id": "h06",
+      "text": "Can dandelion tea detox your liver?",
+      "plant_expected": "dandelion",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 0,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "dandelion",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Taraxacum officinale",
+              "Taraxacum erythrospermum",
+              "Taraxacum palustre"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 6.5
+      },
+      "ai_plus_rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 0,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "dandelion",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Taraxacum officinale",
+              "Taraxacum erythrospermum",
+              "Taraxacum palustre"
+            ]
+          }
+        ],
+        "not_searched_reported": [
+          "detox your liver"
+        ],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 15.9
+      }
+    },
+    {
+      "id": "h07",
+      "text": "Calendula cream soothes eczema and nappy rash.",
+      "plant_expected": "calendula",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 2,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Calendula",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Calendula officinalis",
+              "Calendula arvensis",
+              "Calendula suffruticosa"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 6.1
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "eczema",
+          "nappy rash"
+        ],
+        "recall_hits": 2,
+        "gold": 2,
+        "correct": 2,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Calendula",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Calendula officinalis",
+              "Calendula arvensis",
+              "Calendula suffruticosa"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 20.5
+      }
+    },
+    {
+      "id": "h08",
+      "text": "Horse chestnut reduces swollen varicose veins.",
+      "plant_expected": "horse chestnut",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Horse chestnut",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Aesculus hippocastanum",
+              "Aesculus assamica",
+              "Barringtonia racemosa"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 28.8
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "swollen varicose veins"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Horse chestnut",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Aesculus hippocastanum",
+              "Aesculus assamica",
+              "Barringtonia racemosa"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 17.7
+      }
+    },
+    {
+      "id": "h09",
+      "text": "Holy basil lowers stress and anxiety.",
+      "plant_expected": "holy basil",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 2,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Holy basil",
+            "status": "PROVISIONAL",
+            "species": [
+              "Ocimum tenuiflorum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 3.1
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "stress",
+          "anxiety"
+        ],
+        "recall_hits": 2,
+        "gold": 2,
+        "correct": 2,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Holy basil",
+            "status": "PROVISIONAL",
+            "species": [
+              "Ocimum tenuiflorum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 17.5
+      }
+    },
+    {
+      "id": "h10",
+      "text": "Comfrey heals broken bones.",
+      "plant_expected": "comfrey",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Comfrey",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Symphytum officinale",
+              "Symphytum uplandicum",
+              "Symphytum asperum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 2.0
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "broken bones"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Comfrey",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Symphytum officinale",
+              "Symphytum uplandicum",
+              "Symphytum asperum"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 14.3
+      }
+    },
+    {
+      "id": "h11",
+      "text": "Senna tea relieves constipation.",
+      "plant_expected": "senna",
+      "rules": {
+        "predicted": [
+          "constipation"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Senna",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Senna alexandrina",
+              "Senna occidentalis",
+              "Senna alata"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 11.6
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "constipation"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Senna",
+            "status": "OPEN_WORLD_AMBIGUOUS",
+            "species": [
+              "Senna alexandrina",
+              "Senna occidentalis",
+              "Senna alata"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 12.7
+      }
+    },
+    {
+      "id": "h12",
+      "text": "Goldenseal and echinacea fight colds together.",
+      "plant_expected": "goldenseal",
+      "rules": {
+        "predicted": [],
+        "recall_hits": 0,
+        "gold": 1,
+        "correct": 0,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Goldenseal",
+            "status": "PROVISIONAL",
+            "species": [
+              "Hydrastis canadensis"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": false,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 2.4
+      },
+      "ai_plus_rules": {
+        "predicted": [
+          "colds together"
+        ],
+        "recall_hits": 1,
+        "gold": 1,
+        "correct": 1,
+        "extra": 0,
+        "searched_denied_or_question": [],
+        "plant_found": true,
+        "names": [
+          {
+            "label": "Goldenseal",
+            "status": "PROVISIONAL",
+            "species": [
+              "Hydrastis canadensis"
+            ]
+          }
+        ],
+        "not_searched_reported": [],
+        "ai": {
+          "used": true,
+          "error": null,
+          "rejected": 0
+        },
+        "seconds": 18.2
+      }
+    }
+  ]
+}

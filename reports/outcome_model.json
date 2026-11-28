@@ -1,0 +1,305 @@
+{
+  "created_at": "2026-10-21T00:53:15.850871+00:00",
+  "scope": "Outcome direction on supplied human-selected evidence with explicit intervention, comparator and outcome. Not historical identity, abstract extraction, clinical benefit or therapeutic efficacy.",
+  "label_tier": "EXTERNAL_PUBLISHED_HUMAN_ANNOTATIONS",
+  "split": "Upstream article-disjoint train/validation/test; all earlier audit articles excluded. Selection uses validation only; no test-driven parameter changes.",
+  "corpus_sha256": "e4a41ef054dc84fedf422bf8533e7e7e2052ce20f3f4e541a55f82cee28bc3a6",
+  "selected_method": "word_char_C2.0",
+  "selection_metric": "Validation macro-F1, accuracy tie-break",
+  "development": {
+    "word_C1.0": {
+      "n": 276,
+      "accuracy": 0.6920289855072463,
+      "accuracy_when_answered": 0.6920289855072463,
+      "macro_f1": 0.6422797313236309,
+      "labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          24,
+          25,
+          23,
+          0
+        ],
+        [
+          2,
+          107,
+          11,
+          0
+        ],
+        [
+          7,
+          17,
+          60,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 1.0
+    },
+    "word_char_C0.5": {
+      "n": 276,
+      "accuracy": 0.6847826086956522,
+      "accuracy_when_answered": 0.6847826086956522,
+      "macro_f1": 0.6349361630463669,
+      "labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          24,
+          21,
+          27,
+          0
+        ],
+        [
+          5,
+          106,
+          9,
+          0
+        ],
+        [
+          6,
+          19,
+          59,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 1.0
+    },
+    "word_char_C2.0": {
+      "n": 276,
+      "accuracy": 0.6884057971014492,
+      "accuracy_when_answered": 0.6884057971014492,
+      "macro_f1": 0.6492497114274721,
+      "labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          28,
+          16,
+          28,
+          0
+        ],
+        [
+          6,
+          102,
+          12,
+          0
+        ],
+        [
+          7,
+          17,
+          60,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 1.0
+    },
+    "word_char_C8.0": {
+      "n": 276,
+      "accuracy": 0.6702898550724637,
+      "accuracy_when_answered": 0.6702898550724637,
+      "macro_f1": 0.6290325420236925,
+      "labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          26,
+          16,
+          30,
+          0
+        ],
+        [
+          6,
+          99,
+          15,
+          0
+        ],
+        [
+          9,
+          15,
+          60,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 1.0
+    }
+  },
+  "test": {
+    "selected_supervised": {
+      "n": 369,
+      "accuracy": 0.6802168021680217,
+      "accuracy_when_answered": 0.6802168021680217,
+      "macro_f1": 0.619510757441792,
+      "labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          24,
+          19,
+          27,
+          0
+        ],
+        [
+          8,
+          136,
+          15,
+          0
+        ],
+        [
+          15,
+          34,
+          91,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 1.0
+    },
+    "lexical_outcome_aware": {
+      "n": 369,
+      "accuracy": 0.3821138211382114,
+      "accuracy_when_answered": 0.8493975903614458,
+      "macro_f1": 0.514529414269924,
+      "labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          25,
+          0,
+          4,
+          41
+        ],
+        [
+          7,
+          68,
+          7,
+          77
+        ],
+        [
+          5,
+          2,
+          48,
+          85
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 0.44986449864498645
+    },
+    "train_majority": {
+      "n": 369,
+      "accuracy": 0.43089430894308944,
+      "accuracy_when_answered": 0.43089430894308944,
+      "macro_f1": 0.20075757575757577,
+      "labels": [
+        -1,
+        0,
+        1,
+        99
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          70,
+          0,
+          0
+        ],
+        [
+          0,
+          159,
+          0,
+          0
+        ],
+        [
+          0,
+          140,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "coverage": 1.0
+    }
+  },
+  "test_articles": 102,
+  "delta_macro_f1_vs_lexical_article_bootstrap_95": [
+    0.027458935359158772,
+    0.18286776107526695
+  ],
+  "model_sha256": "270c126f2f7682f1676cb8097284f937f3b4332f02f11dd8ede128d22bb9760b",
+  "model_bytes": 2509208,
+  "limitations": [
+    "Three-way prediction always emits a direction; no calibrated confidence or clinical reliability guarantee.",
+    "Published annotations contain residual noise; unanimous available labels and author caveat exclusions do not remove all errors.",
+    "Rights filtering and article caps change the original task distribution.",
+    "These prompts/spans are supplied by annotators; performance does not measure retrieving or extracting the right span from a whole abstract."
+  ],
+  "both_answered_subset": {
+    "n": 166,
+    "supervised_accuracy": 0.7289156626506024,
+    "lexical_accuracy": 0.8493975903614458,
+    "scope": "Both methods compared only where lexical rules emit a label. Different coverage/precision trade-offs must remain visible."
+  }
+}
