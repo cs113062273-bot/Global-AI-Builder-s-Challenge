@@ -1,0 +1,19 @@
+{
+  "version": "trace-claims-holdout-v1",
+  "labelled": "2026-11-14, by hand, after all step-1 code changes and before this set was ever run. Run once; results reported as obtained with no code changes in response.",
+  "scope": "Held-out check of Evidence Trace step 1 (plant name, claimed uses, denied/question uses).",
+  "claims": [
+    {"id": "h01", "text": "Hawthorn berries strengthen a weak heart.", "plant": "hawthorn", "uses": [["heart", "cardi"]], "not_searched": []},
+    {"id": "h02", "text": "Rosemary oil helps hair grow back.", "plant": "rosemary", "uses": [["hair", "alopecia"]], "not_searched": []},
+    {"id": "h03", "text": "Cinnamon keeps blood sugar under control.", "plant": "cinnamon", "uses": [["blood sugar", "glucose", "diabet"]], "not_searched": []},
+    {"id": "h04", "text": "Saw palmetto shrinks an enlarged prostate.", "plant": "saw palmetto", "uses": [["prostate"]], "not_searched": []},
+    {"id": "h05", "text": "Kava is great for stress, though it won't fix back pain.", "plant": "kava", "uses": [["stress", "anxiety"]], "not_searched": [["back pain", "pain"]]},
+    {"id": "h06", "text": "Can dandelion tea detox your liver?", "plant": "dandelion", "uses": [], "not_searched": [["liver", "detox"]]},
+    {"id": "h07", "text": "Calendula cream soothes eczema and nappy rash.", "plant": "calendula", "uses": [["eczema", "dermat"], ["rash", "nappy"]], "not_searched": []},
+    {"id": "h08", "text": "Horse chestnut reduces swollen varicose veins.", "plant": "horse chestnut", "uses": [["varicose", "vein", "swollen"]], "not_searched": []},
+    {"id": "h09", "text": "Holy basil lowers stress and anxiety.", "plant": "holy basil", "uses": [["stress"], ["anxiety"]], "not_searched": []},
+    {"id": "h10", "text": "Comfrey heals broken bones.", "plant": "comfrey", "uses": [["bone", "fracture"]], "not_searched": []},
+    {"id": "h11", "text": "Senna tea relieves constipation.", "plant": "senna", "uses": [["constipation"]], "not_searched": []},
+    {"id": "h12", "text": "Goldenseal and echinacea fight colds together.", "plant": "goldenseal", "uses": [["cold"]], "not_searched": []}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": "trace-claims-v1",
+  "labelled": "2026-11-14, by hand, before the evaluation was run. Each claim lists the plant name a reader would look up, the uses the claim affirms (with accepted wordings), and uses it denies or only asks about, which must not be searched.",
+  "scope": "Step 1 of Evidence Trace (reading the claim). Measures use extraction, plant-name detection and negation/question handling. Not a measure of study reading or the final answer.",
+  "claims": [
+    {"id": "c01", "text": "Chamomile tea helps you sleep.", "plant": "chamomile", "uses": [["sleep"]], "not_searched": []},
+    {"id": "c02", "text": "Ginseng gives you more energy and helps you focus.", "plant": "ginseng", "uses": [["energy"], ["focus"]], "not_searched": []},
+    {"id": "c03", "text": "Peppermint oil eases an upset stomach and headaches.", "plant": "peppermint", "uses": [["stomach", "digest"], ["headache"]], "not_searched": []},
+    {"id": "c04", "text": "Ginger is good for nausea during pregnancy.", "plant": "ginger", "uses": [["nausea"]], "not_searched": []},
+    {"id": "c05", "text": "Turmeric reduces joint pain from arthritis.", "plant": "turmeric", "uses": [["joint", "arthritis"]], "not_searched": []},
+    {"id": "c06", "text": "Lavender helps with anxiety but does not cure insomnia.", "plant": "lavender", "uses": [["anxiety"]], "not_searched": [["insomnia", "sleep"]]},
+    {"id": "c07", "text": "Echinacea boosts your immune system against colds.", "plant": "echinacea", "uses": [["cold", "immun"]], "not_searched": []},
+    {"id": "c08", "text": "Garlic lowers blood pressure and cholesterol.", "plant": "garlic", "uses": [["blood pressure", "hypertension"], ["cholesterol"]], "not_searched": []},
+    {"id": "c09", "text": "St John's wort lifts low mood.", "plant": "st john's wort", "uses": [["mood", "depress"]], "not_searched": []},
+    {"id": "c10", "text": "Lemon balm calms nerves and improves memory.", "plant": "lemon balm", "uses": [["nerve", "calm", "anxiety"], ["memory"]], "not_searched": []},
+    {"id": "c11", "text": "Does valerian really help with sleep?", "plant": "valerian", "uses": [], "not_searched": [["sleep"]]},
+    {"id": "c12", "text": "Ginkgo improves memory in older people.", "plant": "ginkgo", "uses": [["memory"]], "not_searched": []},
+    {"id": "c13", "text": "Milk thistle protects the liver.", "plant": "milk thistle", "uses": [["liver"]], "not_searched": []},
+    {"id": "c14", "text": "Aloe vera heals burns.", "plant": "aloe", "uses": [["burn"]], "not_searched": []},
+    {"id": "c15", "text": "Fennel tea relieves colic in babies.", "plant": "fennel", "uses": [["colic"]], "not_searched": []},
+    {"id": "c16", "text": "Feverfew prevents migraines.", "plant": "feverfew", "uses": [["migraine"]], "not_searched": []},
+    {"id": "c17", "text": "Sage tea helps with hot flushes during menopause.", "plant": "sage", "uses": [["hot flush", "menopaus"]], "not_searched": []},
+    {"id": "c18", "text": "Elderberry syrup shortens the flu.", "plant": "elder", "uses": [["flu", "influenza"]], "not_searched": []},
+    {"id": "c19", "text": "Cranberry juice prevents urinary tract infections.", "plant": "cranberry", "uses": [["urinary"]], "not_searched": []},
+    {"id": "c20", "text": "Black cohosh eases menopause symptoms.", "plant": "black cohosh", "uses": [["menopaus"]], "not_searched": []},
+    {"id": "c21", "text": "Liquorice root soothes a sore throat and a cough.", "plant": "liquorice", "uses": [["sore throat", "throat"], ["cough"]], "not_searched": []},
+    {"id": "c22", "text": "Nettle tea helps with hay fever.", "plant": "nettle", "uses": [["hay fever", "allerg"]], "not_searched": []},
+    {"id": "c23", "text": "Thyme syrup loosens a chesty cough.", "plant": "thyme", "uses": [["cough"]], "not_searched": []},
+    {"id": "c24", "text": "Passionflower helps you relax before exams.", "plant": "passionflower", "uses": [["relax", "anxiety", "stress"]], "not_searched": []},
+    {"id": "c25", "text": "Wormwood is good against worms and strengthens a weak stomach.", "plant": "wormwood", "uses": [["worm", "parasit"], ["stomach", "digest"]], "not_searched": []},
+    {"id": "c26", "text": "Valerian does not help with anxiety, but it may help you fall asleep.", "plant": "valerian", "uses": [["sleep", "asleep"]], "not_searched": [["anxiety"]]}
+  ]
+}

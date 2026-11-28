@@ -1,0 +1,29 @@
+{
+ "description": "External held-out panel. Eight claims chosen on 2026-11-25 by an independent AI reviewer (OpenAI Codex), who had not seen the agent fixed on them, with the NCCIH position for each. Scored with the same frozen rules as reference_claims.json. The reviewer's first run of these claims is the blind result; any later run is after fixes and is a development result.",
+ "reference": "NCCIH fact sheets and digests, read 2026-11-25 by the reviewer",
+ "classes": {
+  "supported": "NCCIH says the plant may help this use in people (even if the evidence is limited or short-term)",
+  "inconsistent": "NCCIH says trial results conflict or are too weak to conclude",
+  "not_supported": "NCCIH says trials found no benefit over placebo, or too little to say it helps"
+ },
+ "scoring": {
+  "agent_class": "As reference_claims.json.",
+  "agree": "supported: benefit or mixed. inconsistent: mixed. not_supported: no_benefit or mixed.",
+  "partial": "inconsistent: benefit or no_benefit.",
+  "overclaim": "benefit where the reference is not_supported.",
+  "underclaim": "no_benefit where the reference is supported.",
+  "miss": "none (no human result read)."
+ },
+ "blind_run": {"by": "Codex review, reports/local (not public)", "date": "2026-11-25", "agree": 4, "partial": 1, "overclaim": 1, "underclaim": 0, "miss": 2,
+               "notes": "N04 kava: generalized anxiety disorder answered from broad anxiety studies (overclaim). N05: a within-group improvement next to no difference from placebo was read as benefit. N07: no flaxseed-oil result read. N08: 'green tea' not recognised as a plant name."},
+ "claims": [
+  {"id": "N01", "text": "Chasteberry reduces premenstrual breast tenderness.", "species": "Vitex agnus-castus", "use": "premenstrual breast tenderness", "reference": "supported", "source": "https://www.nccih.nih.gov/health/chasteberry"},
+  {"id": "N02", "text": "Butterbur root extract reduces the frequency of migraines.", "species": "Petasites hybridus", "use": "migraine", "reference": "supported", "source": "https://www.nccih.nih.gov/health/butterbur"},
+  {"id": "N03", "text": "Feverfew helps prevent migraines.", "species": "Tanacetum parthenium", "use": "migraine", "reference": "inconsistent", "source": "https://www.nccih.nih.gov/health/feverfew"},
+  {"id": "N04", "text": "Kava relieves symptoms of generalized anxiety disorder.", "species": "Piper methysticum", "use": "generalized anxiety disorder", "reference": "not_supported", "source": "https://www.nccih.nih.gov/health/kava"},
+  {"id": "N05", "text": "Oral evening primrose oil improves atopic eczema.", "species": "Oenothera biennis", "use": "eczema", "reference": "not_supported", "source": "https://www.nccih.nih.gov/health/evening-primrose-oil"},
+  {"id": "N06", "text": "Bitter orange by itself helps people lose weight.", "species": "Citrus aurantium", "use": "weight loss", "reference": "inconsistent", "source": "https://www.nccih.nih.gov/health/bitter-orange"},
+  {"id": "N07", "text": "Flaxseed oil lowers LDL cholesterol.", "species": "Linum usitatissimum", "use": "LDL cholesterol", "reference": "not_supported", "source": "https://www.nccih.nih.gov/health/tips/high-cholesterol-and-dietary-supplements"},
+  {"id": "N08", "text": "Green tea extract lowers LDL cholesterol.", "species": "Camellia sinensis", "use": "LDL cholesterol", "reference": "supported", "source": "https://www.nccih.nih.gov/health/green-tea"}
+ ]
+}

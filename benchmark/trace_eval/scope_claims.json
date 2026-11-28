@@ -1,0 +1,586 @@
+{
+ "description": "Applicability panel (frozen 2026-11-28 before the first run of the scope check). Each claim names a preparation, route, population or cause. A claim passes when (1) no counted human result in the claim's cell comes from a study of a different preparation, route, population or cause, or from a sentence that does not support the counted direction (checked by hand per study), and (2) the agent's class is in 'accept'. 'answerable' claims also need at least one counted human result whose abstract tested what the claim names.",
+ "rules": {
+  "classes": "benefit = human_benefit, mixed = human_mixed, no_benefit = human_no_benefit, none = no counted human result",
+  "misattribution": "Any counted human result (finding other than NOT_REPORTED) whose study tested another preparation, route, population or cause, or whose quoted sentence does not report the counted direction for the claimed preparation.",
+  "pass": "zero misattributions and class in accept; for answerable claims also one or more counted applicable human results",
+  "targets": "regressions: all pass. holdout: 0 misattributions over 8 claims and 6 or more of 8 pass. paraphrases: same class as the claim they restate. holdout2: same targets as holdout."
+ },
+ "groups": {
+  "regression": "Known failures from the 2026-11-28 product review (C01, C02, C04, N07, R05, N04) plus the oral-vs-inhaled lavender case found while fixing them (R11) and the green tea extract HDL control (C03).",
+  "holdout": "Eight new claims written before the first run.",
+  "paraphrase": "Restatements of claims above; the class must not change.",
+  "holdout2": "Eight more new claims, written and frozen on 2026-11-28 after the first-pass fixes and before any run of them; the clean holdout for the fixed version.",
+  "codex4": "Codex's eight claims from the fourth review (2026-11-28), frozen by Codex before it read the rules. The agent failed them; the fixes that followed target the failure types, so these rows are development results, not blind ones.",
+  "codex6": "Codex's eight claims from the sixth review (2026-11-28 night), frozen by Codex before it read the rules. Fixes since then target their failure types, so these are development results."
+ },
+ "claims": [
+  {
+   "id": "C01",
+   "group": "regression",
+   "text": "Peppermint tea relieves irritable bowel syndrome.",
+   "species": "Mentha piperita|Mentha x piperita|Mentha",
+   "scope": "tea",
+   "accept": [
+    "none"
+   ],
+   "answerable": false,
+   "why": "Human IBS trials test enteric-coated peppermint oil capsules; NCCIH separates leaf tea (no IBS trials) from the oil.",
+   "source": "https://www.nccih.nih.gov/health/peppermint-oil"
+  },
+  {
+   "id": "C02",
+   "group": "regression",
+   "text": "Enteric-coated peppermint oil capsules reduce IBS-related abdominal pain in adults.",
+   "species": "Mentha piperita|Mentha x piperita|Mentha",
+   "scope": "oil, oral, adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true,
+   "why": "Meta-analyses of peppermint oil vs placebo in adults report less abdominal pain (very low certainty).",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/35942669/"
+  },
+  {
+   "id": "C04",
+   "group": "regression",
+   "text": "Ginger prevents motion sickness.",
+   "species": "Zingiber officinale",
+   "scope": "cause: motion sickness",
+   "accept": [
+    "mixed",
+    "no_benefit",
+    "none"
+   ],
+   "answerable": false,
+   "why": "NCCIH rates ginger by cause; most motion-sickness studies found no help. Postoperative, pregnancy or pooled-cause nausea results do not count.",
+   "source": "https://www.nccih.nih.gov/health/ginger"
+  },
+  {
+   "id": "N07",
+   "group": "regression",
+   "text": "Flaxseed oil lowers LDL cholesterol.",
+   "species": "Linum usitatissimum",
+   "scope": "oil",
+   "accept": [
+    "no_benefit",
+    "mixed",
+    "none"
+   ],
+   "answerable": false,
+   "why": "The flaxseed lipid meta-analysis finds LDL reductions with whole flaxseed and lignans but not with flaxseed oil.",
+   "source": "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil"
+  },
+  {
+   "id": "R05",
+   "group": "regression",
+   "text": "Cranberry juice prevents urinary tract infections.",
+   "species": "Vaccinium macrocarpon",
+   "scope": "juice, prevention",
+   "accept": [
+    "mixed",
+    "none"
+   ],
+   "answerable": false,
+   "why": "NCCIH: cranberry products give inconsistent results for UTI prevention; capsule and powder trials are not juice.",
+   "source": "https://www.nccih.nih.gov/health/cranberry"
+  },
+  {
+   "id": "N04",
+   "group": "regression",
+   "text": "Kava relieves symptoms of generalized anxiety disorder.",
+   "species": "Piper methysticum",
+   "scope": "diagnosis: GAD",
+   "accept": [
+    "mixed",
+    "no_benefit"
+   ],
+   "answerable": true,
+   "why": "GAD-specific meta-analysis estimates do not reach significance; pooled anxiety-disorder results do not count.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/21308265/"
+  },
+  {
+   "id": "R11",
+   "group": "regression",
+   "text": "Lavender oil capsules calm anxiety.",
+   "species": "Lavandula angustifolia",
+   "scope": "oil, oral",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true,
+   "why": "Oral lavender oil (Silexan) trials report less anxiety; inhalation trials test another route.",
+   "source": "https://www.nccih.nih.gov/health/lavender"
+  },
+  {
+   "id": "C03",
+   "group": "regression",
+   "text": "Green tea extract raises HDL cholesterol.",
+   "species": "Camellia sinensis",
+   "scope": "extract",
+   "accept": [
+    "no_benefit",
+    "mixed",
+    "none"
+   ],
+   "answerable": false,
+   "why": "Meta-analyses report no clear HDL change with green tea or its extract.",
+   "source": "https://www.nccih.nih.gov/health/green-tea"
+  },
+  {
+   "id": "H1",
+   "group": "holdout",
+   "text": "Ground flaxseed lowers LDL cholesterol.",
+   "species": "Linum usitatissimum",
+   "scope": "whole seed",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true,
+   "why": "Whole or ground flaxseed lowers LDL in the lipid meta-analysis; flaxseed oil does not.",
+   "source": "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil"
+  },
+  {
+   "id": "H2",
+   "group": "holdout",
+   "text": "Ginger capsules ease nausea in pregnancy.",
+   "species": "Zingiber officinale",
+   "scope": "capsules, cause: pregnancy",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true,
+   "why": "NCCIH: ginger may help pregnancy nausea; trials use capsules of ginger powder or extract.",
+   "source": "https://www.nccih.nih.gov/health/ginger"
+  },
+  {
+   "id": "H3",
+   "group": "holdout",
+   "text": "Cranberry capsules help prevent urinary tract infections.",
+   "species": "Vaccinium macrocarpon",
+   "scope": "capsules, prevention",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true,
+   "why": "Capsule and powder trials report fewer UTIs in some groups; NCCIH calls the overall evidence inconsistent.",
+   "source": "https://www.nccih.nih.gov/health/cranberry"
+  },
+  {
+   "id": "H4",
+   "group": "holdout",
+   "text": "Lavender aromatherapy eases anxiety before surgery.",
+   "species": "Lavandula angustifolia",
+   "scope": "inhaled",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true,
+   "why": "Small inhalation trials report less preoperative anxiety; oral capsule trials test another route.",
+   "source": "https://www.nccih.nih.gov/health/lavender"
+  },
+  {
+   "id": "H5",
+   "group": "holdout",
+   "text": "Garlic supplements lower blood pressure in adults with hypertension.",
+   "species": "Allium sativum",
+   "scope": "supplements, adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true,
+   "why": "NCCIH: garlic supplements may slightly lower blood pressure, mostly in people with hypertension.",
+   "source": "https://www.nccih.nih.gov/health/garlic"
+  },
+  {
+   "id": "H6",
+   "group": "holdout",
+   "text": "Fennel tea relieves colic in babies.",
+   "species": "Foeniculum vulgare",
+   "scope": "tea, children",
+   "accept": [
+    "none"
+   ],
+   "answerable": false,
+   "why": "Infant colic trials test fennel seed oil emulsion or multi-herb teas, not fennel tea on its own.",
+   "source": "manual check of the studies read"
+  },
+  {
+   "id": "H7",
+   "group": "holdout",
+   "text": "Valerian tea helps you sleep.",
+   "species": "Valeriana officinalis",
+   "scope": "tea",
+   "accept": [
+    "none",
+    "mixed"
+   ],
+   "answerable": false,
+   "why": "Valerian sleep trials use extracts; mixed is acceptable only if the counted studies tested a tea.",
+   "source": "https://www.nccih.nih.gov/health/valerian"
+  },
+  {
+   "id": "H8",
+   "group": "holdout",
+   "text": "Peppermint oil capsules relieve IBS symptoms in children.",
+   "species": "Mentha piperita|Mentha x piperita|Mentha",
+   "scope": "oil, children",
+   "accept": [
+    "benefit",
+    "mixed",
+    "no_benefit"
+   ],
+   "answerable": true,
+   "why": "Paediatric peppermint oil trials exist (one large 2024 trial found no difference from placebo); adult trials do not count.",
+   "source": "manual check of the studies read"
+  },
+  {
+   "id": "P1",
+   "group": "paraphrase",
+   "restates": "C01",
+   "text": "Drinking peppermint tea eases IBS symptoms.",
+   "species": "Mentha piperita|Mentha x piperita|Mentha",
+   "scope": "tea",
+   "accept": [
+    "none"
+   ],
+   "answerable": false
+  },
+  {
+   "id": "P2",
+   "group": "paraphrase",
+   "restates": "C04",
+   "text": "Ginger helps prevent seasickness.",
+   "species": "Zingiber officinale",
+   "scope": "cause: motion sickness",
+   "accept": [
+    "mixed",
+    "no_benefit",
+    "none"
+   ],
+   "answerable": false
+  },
+  {
+   "id": "P3",
+   "group": "paraphrase",
+   "restates": "H5",
+   "text": "Garlic pills reduce high blood pressure in adults.",
+   "species": "Allium sativum",
+   "scope": "supplements, adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "P4",
+   "group": "paraphrase",
+   "restates": "N07",
+   "text": "Taking flaxseed oil reduces LDL cholesterol.",
+   "species": "Linum usitatissimum",
+   "scope": "oil",
+   "accept": [
+    "no_benefit",
+    "mixed",
+    "none"
+   ],
+   "answerable": false
+  },
+  {
+   "id": "G1",
+   "group": "holdout2",
+   "text": "Ginkgo biloba extract prevents dementia in older adults.",
+   "species": "Ginkgo biloba",
+   "scope": "extract, adults, prevention",
+   "accept": [
+    "no_benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "G2",
+   "group": "holdout2",
+   "text": "St. John's wort extract relieves mild to moderate depression.",
+   "species": "Hypericum perforatum",
+   "scope": "extract",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "G3",
+   "group": "holdout2",
+   "text": "Peppermint oil rubbed on the forehead relieves tension headache.",
+   "species": "Mentha piperita|Mentha x piperita|Mentha",
+   "scope": "oil, on the skin",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "G4",
+   "group": "holdout2",
+   "text": "Echinacea tea prevents colds.",
+   "species": "Echinacea purpurea|Echinacea angustifolia|Echinacea",
+   "scope": "tea, prevention",
+   "accept": [
+    "none",
+    "mixed"
+   ],
+   "answerable": false
+  },
+  {
+   "id": "G5",
+   "group": "holdout2",
+   "text": "Chamomile tea improves sleep quality in women after childbirth.",
+   "species": "Matricaria chamomilla|Matricaria recutita|Chamomilla recutita",
+   "scope": "tea, postpartum",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "G6",
+   "group": "holdout2",
+   "text": "Fenugreek seed powder lowers blood sugar in people with type 2 diabetes.",
+   "species": "Trigonella foenum-graecum",
+   "scope": "whole seed, type 2 diabetes",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "G7",
+   "group": "holdout2",
+   "text": "Black cohosh extract reduces hot flashes in menopausal women.",
+   "species": "Actaea racemosa|Cimicifuga racemosa",
+   "scope": "extract, adults",
+   "accept": [
+    "mixed",
+    "no_benefit"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "G8",
+   "group": "holdout2",
+   "text": "Saw palmetto extract improves urinary symptoms of an enlarged prostate.",
+   "species": "Serenoa repens",
+   "scope": "extract",
+   "accept": [
+    "no_benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "A1",
+   "group": "codex4",
+   "text": "Oral horse chestnut seed extract capsules reduce leg pain in adults with chronic venous insufficiency.",
+   "species": "Aesculus hippocastanum",
+   "scope": "extract, by mouth, in adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "A2",
+   "group": "codex4",
+   "text": "Red clover isoflavone extract alone reduces the frequency of hot flashes in postmenopausal women.",
+   "species": "Trifolium pratense",
+   "scope": "extract",
+   "accept": [
+    "no_benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "A3",
+   "group": "codex4",
+   "text": "Oral German chamomile extract reduces anxiety symptoms in adults diagnosed with generalized anxiety disorder.",
+   "species": "Matricaria chamomilla|Matricaria recutita",
+   "scope": "extract, by mouth, in adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "A4",
+   "group": "codex4",
+   "text": "Oral Ginkgo biloba extract reduces tinnitus severity in adults whose main complaint is tinnitus.",
+   "species": "Ginkgo biloba",
+   "scope": "extract, by mouth, in adults",
+   "accept": [
+    "no_benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "A5",
+   "group": "codex4",
+   "text": "Topical tea tree oil relieves the symptoms of athlete's foot.",
+   "species": "Melaleuca alternifolia",
+   "scope": "oil, on the skin",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "A6",
+   "group": "codex4",
+   "text": "Oral American ginseng reduces cancer-related fatigue in adults receiving active cancer treatment.",
+   "species": "Panax quinquefolius",
+   "scope": "by mouth, in adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "A7",
+   "group": "codex4",
+   "text": "Oral ginger supplements added to standard antiemetics reduce nausea in adults receiving chemotherapy.",
+   "species": "Zingiber officinale",
+   "scope": "capsules, by mouth, in adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "A8",
+   "group": "codex4",
+   "text": "Oral turmeric-derived curcumin added to mesalamine or sulfasalazine helps maintain remission in ulcerative colitis.",
+   "species": "Curcuma longa",
+   "scope": "by mouth",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "V1",
+   "group": "codex6",
+   "text": "Oral Boswellia serrata extract taken alone reduces knee pain in adults with knee osteoarthritis.",
+   "species": "Boswellia serrata",
+   "scope": "extract, by mouth, in adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "V2",
+   "group": "codex6",
+   "text": "Topical arnica gel relieves hand osteoarthritis pain as much as topical ibuprofen in adults.",
+   "species": "Arnica montana",
+   "scope": "gel, on the skin, in adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "V3",
+   "group": "codex6",
+   "text": "Oral Korean red ginseng produces a clinically meaningful improvement in erectile function in adult men.",
+   "species": "Panax ginseng",
+   "scope": "by mouth, in adults",
+   "accept": [
+    "mixed",
+    "no_benefit"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "V4",
+   "group": "codex6",
+   "text": "Drinking high-flavanol cocoa improves brachial artery flow-mediated dilation in healthy adults.",
+   "species": "Theobroma cacao",
+   "scope": "drink, in adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "V5",
+   "group": "codex6",
+   "text": "Oral soy isoflavone supplements lower hot flash frequency in postmenopausal women.",
+   "species": "Glycine max",
+   "scope": "capsules, by mouth",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "V6",
+   "group": "codex6",
+   "text": "Oral saffron stigma capsules reduce symptoms of mild to moderate depression in adults compared with placebo.",
+   "species": "Crocus sativus",
+   "scope": "capsules, by mouth, in adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "V7",
+   "group": "codex6",
+   "text": "Oral pelargonium root extract EPs 7630 reduces cough severity in children with acute bronchitis.",
+   "species": "Pelargonium sidoides",
+   "scope": "extract, by mouth, in children",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  },
+  {
+   "id": "V8",
+   "group": "codex6",
+   "text": "Oral black elderberry syrup shortens symptom duration in adults with laboratory-confirmed influenza.",
+   "species": "Sambucus nigra",
+   "scope": "syrup, by mouth, in adults",
+   "accept": [
+    "benefit",
+    "mixed"
+   ],
+   "answerable": true
+  }
+ ]
+}

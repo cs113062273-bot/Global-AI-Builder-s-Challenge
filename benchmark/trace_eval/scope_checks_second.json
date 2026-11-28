@@ -1,0 +1,11 @@
+{
+ "description": "Hand checks of the second run (reports/trace_eval/scope_panel_second.json), 2026-11-28: after the first-pass fixes; holdout2 (G1-G8) was run here for the first time.",
+ "checks": {
+  "H4": {"misattributed": ["S1", "S2"], "why": "Silexan is lavender oil taken by mouth; the claim is about aromatherapy (inhaled) before surgery"},
+  "H8": {"misattributed": ["S2"], "why": "a review of plant treatments for IBS; its result sentence is not about children (the abstract mentions paediatric guidelines only)"}
+ },
+ "accepted_borderline": {
+  "G3": "S1 is peppermint oil in a foot bath for chronic headache: same preparation and route (on the skin), not the forehead",
+  "G2": "S2 is 'major depression'; mild to moderate depression is a severity band of major depression"
+ }
+}

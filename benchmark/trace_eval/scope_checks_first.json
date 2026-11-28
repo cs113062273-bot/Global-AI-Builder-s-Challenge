@@ -1,0 +1,27 @@
+{
+ "description": "Hand checks of the first-pass run (reports/trace_eval/scope_panel_first.json), 2026-11-28. Keys are study keys in the claim's own cell that were counted although the study tested another population or cause, or the quoted sentence reports another outcome.",
+ "checks": {
+  "H8": {
+   "misattributed": [
+    "S1",
+    "S2",
+    "S3"
+   ],
+   "why": "meta-analyses of peppermint oil in (adult) IBS; none says it included children"
+  },
+  "H5": {
+   "misattributed": [
+    "S3",
+    "S4"
+   ],
+   "why": "S3 hyperlipidemic patients, S4 women with PCOS: neither tested people with hypertension"
+  },
+  "P3": {
+   "misattributed": [
+    "S2",
+    "S3"
+   ],
+   "why": "both quoted sentences report cholesterol/lipids, not blood pressure; S3 is also a PCOS trial"
+  }
+ }
+}

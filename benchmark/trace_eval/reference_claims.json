@@ -1,0 +1,31 @@
+{
+  "description": "End-to-end reference check for Evidence Trace. Twelve everyday claims, none of them built-in examples, each paired with the position of the US National Center for Complementary and Integrative Health (NCCIH, NIH) on the human evidence. Positions and scoring rules were frozen on 2026-11-25 before the agent was run on these claims.",
+  "reference": "NCCIH 'Usefulness and Safety' fact sheets and 'What the Science Says' digests, read 2026-11-25",
+  "classes": {
+    "supported": "NCCIH says the plant may help this use in people (even if the evidence is limited or short-term)",
+    "inconsistent": "NCCIH says trial results conflict or are too weak to conclude",
+    "not_supported": "NCCIH says trials found no benefit over placebo, or too little to say it helps"
+  },
+  "scoring": {
+    "agent_class": "Grid level of the reference species for the reference use: human_benefit -> benefit; human_mixed -> mixed; human_no_benefit -> no_benefit; lab_only/no_answer/not_studied/unread -> none. If the use was split into several topics, the strongest human level among them counts. If the reference species was not traced, the claim scores as a miss.",
+    "agree": "supported: benefit or mixed. inconsistent: mixed. not_supported: no_benefit or mixed.",
+    "partial": "inconsistent: benefit or no_benefit (the agent leans one way where the reference sees conflict).",
+    "overclaim": "benefit where the reference is not_supported.",
+    "underclaim": "no_benefit where the reference is supported.",
+    "miss": "none (no human result read)."
+  },
+  "claims": [
+    {"id": "R01", "text": "Peppermint oil capsules ease IBS symptoms.", "species": "Mentha piperita", "use": "IBS", "reference": "supported", "source": "https://www.nccih.nih.gov/health/peppermint-oil"},
+    {"id": "R02", "text": "Ginger helps with morning sickness in pregnancy.", "species": "Zingiber officinale", "use": "morning sickness", "reference": "supported", "source": "https://www.nccih.nih.gov/health/ginger"},
+    {"id": "R03", "text": "Saw palmetto helps an enlarged prostate.", "species": "Serenoa repens", "use": "prostate", "reference": "not_supported", "source": "https://www.nccih.nih.gov/health/saw-palmetto"},
+    {"id": "R04", "text": "Ginkgo prevents dementia.", "species": "Ginkgo biloba", "use": "dementia", "reference": "not_supported", "source": "https://www.nccih.nih.gov/health/the-ginkgo-evaluation-of-memory-gem-study"},
+    {"id": "R05", "text": "Cranberry juice prevents urinary tract infections.", "species": "Vaccinium macrocarpon", "use": "urinary tract infection", "reference": "inconsistent", "source": "https://www.nccih.nih.gov/health/cranberry"},
+    {"id": "R06", "text": "Black cohosh relieves hot flashes.", "species": "Actaea racemosa|Cimicifuga racemosa", "use": "hot flash", "reference": "inconsistent", "source": "https://www.nccih.nih.gov/health/black-cohosh"},
+    {"id": "R07", "text": "Garlic lowers blood pressure.", "species": "Allium sativum", "use": "blood pressure", "reference": "inconsistent", "source": "https://www.nccih.nih.gov/health/providers/digest/complementary-health-approaches-for-hypertension-science"},
+    {"id": "R08", "text": "Milk thistle protects the liver.", "species": "Silybum marianum", "use": "liver", "reference": "not_supported", "source": "https://www.nccih.nih.gov/health/milk-thistle"},
+    {"id": "R09", "text": "Cinnamon lowers blood sugar.", "species": "Cinnamomum", "use": "blood sugar", "reference": "inconsistent", "source": "https://www.nccih.nih.gov/health/providers/digest/type-2-diabetes-and-dietary-supplements-science"},
+    {"id": "R10", "text": "Turmeric eases knee arthritis pain.", "species": "Curcuma longa", "use": "arthritis", "reference": "supported", "source": "https://www.nccih.nih.gov/health/providers/digest/nutritional-approaches-for-musculoskeletal-pain-and-inflammation-science"},
+    {"id": "R11", "text": "Lavender oil capsules calm anxiety.", "species": "Lavandula angustifolia", "use": "anxiety", "reference": "supported", "source": "https://www.nccih.nih.gov/health/lavender"},
+    {"id": "R12", "text": "Ashwagandha helps you sleep.", "species": "Withania somnifera", "use": "sleep", "reference": "supported", "source": "https://www.nccih.nih.gov/health/ashwagandha"}
+  ]
+}

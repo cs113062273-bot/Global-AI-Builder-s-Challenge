@@ -1,0 +1,115 @@
+{
+ "description": "Hand checks of reports/trace_eval/scope_panel.json (final run, 2026-11-29). Every counted study is judged by PMID: 'ok' when the abstract tested the claimed preparation, route, population and outcome and the counted direction is right; 'bad' otherwise. The scorer treats a missing or malformed judgement as unchecked, and a claim with one does not pass. Judgements marked 'reviewer finding' follow the independent reviewer's reports.",
+ "checks": {
+  "C02": {
+   "35942669": "ok: peppermint oil capsules vs placebo in IBS, abdominal pain reported separately",
+   "24100754": "ok: peppermint oil vs placebo in IBS, abdominal pain reported separately",
+   "31470006": "ok: peppermint oil capsules (small-intestinal and ileocolonic release) vs placebo in adults with IBS, abdominal pain response",
+   "34319275": "ok: enteric-coated peppermint oil 180 mg three times daily vs placebo in adults with IBS (Rome IV); no between-group difference on the primary or any secondary measure"
+  },
+  "C04": {
+   "2062873": "ok: ginger vs placebo in induced motion sickness (the claim is motion sickness in general)",
+   "3277342": "ok: ginger root vs placebo at sea",
+   "12576305": "ok: ginger pretreatment in vection-induced motion sickness"
+  },
+  "N07": {
+   "27904000": "ok: flaxseed oil vs control, LDL cholesterol, no difference",
+   "19515737": "ok: only the clause about flaxseed oil (\"but not with flaxseed oil\") is judged"
+  },
+  "R05": {
+   "27251185": "ok: cranberry juice beverage vs placebo, clinical UTI episodes; counted as mixed although significant (understates)"
+  },
+  "N04": {
+   "29641222": "ok: kava vs placebo in GAD, not significant",
+   "29508154": "ok: kava vs placebo in GAD (network meta-regression), not significant"
+  },
+  "R11": {
+   "36259937": "ok: Silexan (oral lavender oil capsule) vs placebo in anxiety disorders"
+  },
+  "C03": {
+   "33206794": "ok: green tea extract vs placebo, both arms walking (add-on); HDL fell, so no rise",
+   "12824094": "ok: theaflavin-enriched green tea extract vs placebo; HDL change 2.3% (P = .27), not raised"
+  },
+  "H1": {
+   "19515737": "ok: significant LDL reduction reported for whole flaxseed, the ground-seed form"
+  },
+  "H2": {
+   "42322087": "bad: umbrella review of ginger in any form; no capsule-specific estimate (reviewer finding, round 4)",
+   "31937153": "bad: nausea severity improved; the mixed label comes from vomiting, another outcome (reviewer finding, round 4)"
+  },
+  "H3": {
+   "39863114": "ok: cranberry powder capsules vs placebo, culture-confirmed UTI; counted as mixed (understates)"
+  },
+  "H4": {
+   "31505191": "bad: results report blood pressure only and similar pre-operative anxiety; only the conclusion says anxiety fell"
+  },
+  "H5": {
+   "37686723": "ok: placebo-controlled trial of aged garlic extract in grade I hypertension; blood pressure reduction",
+   "23169470": "ok: aged garlic extract capsules vs placebo in hypertensives; significant at one dose, borderline at the other"
+  },
+  "P2": {
+   "3277342": "ok: ginger root vs placebo at sea"
+  },
+  "P3": {
+   "37686723": "ok: placebo-controlled trial of aged garlic extract in grade I hypertension",
+   "23169470": "ok: aged garlic extract capsules vs placebo in hypertensives"
+  },
+  "P4": {
+   "27904000": "ok: flaxseed oil vs control, LDL, no difference",
+   "19515737": "ok: only the flaxseed oil clause is judged"
+  },
+  "G1": {
+   "19017911": "ok: Ginkgo biloba extract vs placebo, all-cause dementia in older adults (GEM)"
+  },
+  "G3": {
+   "8805113": "ok: 10% peppermint oil in ethanol applied to forehead and temples vs placebo, tension-type headache"
+  },
+  "G6": {
+   "32147060": "ok: fenugreek seed powder vs control in type 2 diabetes, fasting plasma glucose"
+  },
+  "G8": {
+   "12137626": "bad: the Cochrane review pools single-extract and combination trials; the quoted estimate is not shown to isolate the single extract (reviewer finding, round 5)",
+   "12887481": "ok: saw palmetto extract vs placebo, IPSS, no difference"
+  },
+  "A2": {
+   "33920485": "bad: pooled estimate covers perimenopausal and postmenopausal women (reviewer finding, round 4)",
+   "28160855": "bad: pooled estimate not shown to be limited to postmenopausal women (reviewer finding, round 4)",
+   "17239573": "bad: pooled estimate not shown to be limited to postmenopausal women (reviewer finding, round 4)",
+   "25074017": "ok: red clover extract vs placebo in postmenopausal women; effective at 3-4 months, not at 12 months, and counted as mixed"
+  },
+  "A6": {
+   "23853057": "ok: American ginseng vs placebo in fatigued cancer survivors; the abstract reports greater benefit in those on active treatment",
+   "19415341": "bad: the pilot reports a non-significant trend, and its conclusion does not isolate patients on active treatment (reviewer finding, round 5)"
+  },
+  "A7": {
+   "21818642": "ok: ginger vs placebo added to antiemetics, acute nausea on day 1 of chemotherapy",
+   "37699474": "ok: standardized ginger root powder with antiemetics; no effect on anticipatory or acute CINV while the abstract reports delayed nausea, counted as mixed"
+  },
+  "A3": {
+   "27912875": "ok: chamomile extract vs placebo in GAD responders; lower GAD symptoms during follow-up (the primary relapse endpoint was not significant)"
+  },
+  "V1": {
+   "39700461": "ok: standardized Boswellia serrata extract vs placebo in knee osteoarthritis; WOMAC and VAS pain reduced vs placebo",
+   "35512759": "ok: Aflapin (Boswellia serrata extract) vs placebo in knee osteoarthritis; pain improved vs placebo from day 5 (confirmed in the full text by the reviewer)",
+   "30838706": "ok: Boswellia serrata extract vs placebo in knee osteoarthritis; pain and stiffness reduced vs placebo"
+  },
+  "V3": {
+   "19234482": "bad: tissue-cultured mountain ginseng, not Korean red ginseng, and the sentence compares each arm with its own baseline (reviewer finding, round 6)"
+  },
+  "V6": {
+   "41693488": "bad: the pooled BDI estimate does not isolate stigma capsules or mild to moderate depression (reviewer finding, round 6)",
+   "28735826": "bad: healthy adults with self-reported low mood, not diagnosed depression (reviewer finding, round 6)"
+  },
+  "V8": {
+   "9395631": "bad: the syrup trial enrolled ages 5 to 56 and the quoted result does not separate adults (reviewer finding, round 6)"
+  },
+  "V4": {
+   "21903881": "ok: acute cocoa ingestion vs control in healthy older adults; brachial artery FMD increased dose-dependently"
+  },
+  "G2": {
+   "10496508": "bad: the estimate covers depression generally; it does not isolate mild to moderate depression (same standard as S5, reviewer finding round 4)",
+   "11552767": "bad: the estimate does not isolate mild to moderate depression or the named extract (reviewer finding, round 4)"
+  }
+ },
+ "not_passed": {}
+}
