@@ -17,7 +17,7 @@ def main():
 def working_tree(output):
     from datetime import datetime, timezone
     from public_source import is_public
-    roots={'src','frontend','scripts','benchmark','data','docs','schemas','reports','tests'}
+    roots={'src','frontend','scripts','benchmark','data','docs','schemas','reports','tests','sites'}
     files={'README.md','LICENSE','package.json','package-lock.json','requirements.in','requirements.lock','app.py','.gitignore','.gitattributes','.env.example'}
     excluded={'__pycache__','node_modules','.cache','.runtime','.venv','local','private','raw'}
     paths=[]
@@ -31,6 +31,10 @@ def working_tree(output):
                 continue
             if is_public(p.relative_to(ROOT).as_posix()):
                 paths.append(p)
+    allowed=corpus_abstracts()
+    leaks=[p for p in paths if abstract_leak(p, allowed)]
+    if leaks:
+        sys.exit('Refusing to package: abstract text in '+', '.join(p.relative_to(ROOT).as_posix() for p in leaks[:10]))
     manifest={'created_at':datetime.now(timezone.utc).isoformat(),'git_head_if_available':None,
               'scope':'Public working-tree source. Internal audits/prompts, models, private caches, user databases and demo excluded. No Git history or dates fabricated. Not published.',
               'files':{p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(paths)}}
@@ -42,5 +46,42 @@ def working_tree(output):
         for p in sorted(paths):archive.write(p,p.relative_to(ROOT).as_posix())
         archive.writestr('SOURCE_BUILD_INFO.json',json.dumps(manifest,ensure_ascii=False,indent=2))
     print('Local source package:',len(paths),'files;',output.stat().st_size,'bytes. Not published.')
+
+def corpus_abstracts():
+    """Abstracts of the reusable (CC BY/CC0) records bundled under data/; reports may quote these."""
+    found=set()
+    def walk(o):
+        if isinstance(o,dict):
+            if isinstance(o.get('abstract'),str) and o['abstract'].strip(): found.add(o['abstract'].strip())
+            for v in o.values(): walk(v)
+        elif isinstance(o,list):
+            for v in o: walk(v)
+    for name in ('papers.json','papers_extended.json'):
+        f=ROOT/'data/demo'/name
+        if f.exists(): walk(json.loads(f.read_text(encoding='utf-8')))
+    return found
+
+def abstract_leak(p, allowed):
+    """Recorded traces and reports must not carry publisher abstracts (data/NOTICE.md). Only abstracts
+    of the distributable corpus under data/ may appear; any other non-empty "abstract" blocks the build."""
+    rel=p.relative_to(ROOT).parts
+    if rel[0] not in {'reports','sites'} or p.suffix.lower() not in {'.json','.jsonl','.ndjson','.js'}:
+        return False
+    def walk(o):
+        if isinstance(o,dict):
+            a=o.get('abstract')
+            return (bool(a) and not (isinstance(a,str) and a.strip() in allowed)) or any(walk(v) for v in o.values())
+        return isinstance(o,list) and any(walk(v) for v in o)
+    text=p.read_text(encoding='utf-8',errors='replace')
+    if '"abstract"' not in text:
+        return False
+    try:
+        docs=[json.loads(text)]
+    except ValueError:
+        docs=[]
+        for line in text.splitlines():
+            try: docs.append(json.loads(line))
+            except ValueError: return p.suffix.lower()!='.js'
+    return any(walk(d) for d in docs)
 
 if __name__=='__main__':main()
