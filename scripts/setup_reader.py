@@ -1,4 +1,4 @@
-"""Download the pinned CPU reader. Downloads are opt-in, about 2.5 GB."""
+"""Download the pinned reader: the model, the CPU build and the GPU (Vulkan) build. Downloads are opt-in, about 2.6 GB."""
 import hashlib
 import json
 from pathlib import Path
@@ -62,4 +62,16 @@ if __name__ == '__main__':
             if not (destination / member.filename).resolve().is_relative_to(destination):
                 raise RuntimeError('Unsafe archive member')
         package.extractall(destination)
-    print('Pinned CPU reader installed. Run scripts/start_reader.ps1.', flush=True)
+    print('Pinned CPU reader installed.', flush=True)
+    if lock.get('gpu_runtime_url'):
+        # The same llama.cpp release built for Vulkan: a discrete GPU runs the reader several times faster.
+        archive = ROOT / '.runtime/reader-gpu.zip'
+        download(lock['gpu_runtime_url'], archive, lock['gpu_runtime_sha256'])
+        with zipfile.ZipFile(archive) as package:
+            destination = (ROOT / '.runtime/reader-gpu').resolve()
+            for member in package.infolist():
+                if not (destination / member.filename).resolve().is_relative_to(destination):
+                    raise RuntimeError('Unsafe archive member')
+            package.extractall(destination)
+        print('GPU reader installed; it is used automatically when a discrete GPU is found.', flush=True)
+    print('Run scripts/start_reader.ps1.', flush=True)

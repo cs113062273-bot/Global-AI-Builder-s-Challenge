@@ -6,5 +6,8 @@
   "licence": "Apache-2.0; Qwen authors, GGUF quantization by bartowski",
   "runtime": "llama.cpp b12144 (Windows CPU x64)",
   "runtime_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12144/llama-b12144-bin-win-cpu-x64.zip",
-  "runtime_sha256": "569990fcbacbe305aef41490f71df70088474a59d514ae3b1ee65c130ee74555"
+  "runtime_sha256": "569990fcbacbe305aef41490f71df70088474a59d514ae3b1ee65c130ee74555",
+  "gpu_runtime": "llama.cpp b12144 (Windows Vulkan x64; any discrete GPU, used automatically when present)",
+  "gpu_runtime_url": "https://github.com/ggml-org/llama.cpp/releases/download/b12144/llama-b12144-bin-win-vulkan-x64.zip",
+  "gpu_runtime_sha256": "4824892a8bf28726a2790c8c9041e146c4357c51f6fb22184f8ac58985ed6384"
 }
