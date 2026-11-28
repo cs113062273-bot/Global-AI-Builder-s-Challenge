@@ -1,0 +1,5 @@
+/* Online preview: only Evidence Trace exists here; the Research desk needs the local server. */
+body.replay .view-tab:not([data-view=trace]), body.replay .nav-caption, body.replay #api-link,
+body.replay .appbar-actions, body.replay .engine-strip .tested a { display:none }
+body.replay .app-shell > footer { display:none }
+.replay-banner { margin:0 0 14px; padding:9px 14px; border-radius:10px; background:#fbf3dc; color:#6b4f12; font-size:13.5px; line-height:1.45; border:1px solid #ecd9a8 }
